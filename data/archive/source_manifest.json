@@ -29,8 +29,8 @@
   "crs": "EPSG:3031",
   "region": "weddell-peninsula",
   "missing_sources": {
-    "ERA5": "CDS retrieval requires a configured access token and accepted terms.",
-    "GLORYS12V1": "No provider subset acquired. Surface current slots remain masked."
+    "ERA5": "Build the separate prescribed-forcing product to populate these reserved slots.",
+    "GLORYS12V1": "Build the separate prescribed-forcing product to populate these reserved slots."
   },
   "products": {
     "feature_cube.nc": "8c8aa6efeea09bc881dd3433e4ebeb8ddf0e27c4a2e4a69cfbf0a6eb3cdc4130",
@@ -1126,7 +1126,7 @@
       "filename": "byu-icebergs-v8.zip",
       "units": {
         "coordinates": "degrees",
-        "size_fields": "km; retained as raw archive values"
+        "size_fields": "nautical miles; retained as raw archive values"
       },
       "source_crs": "EPSG:4326",
       "historical_publication_times": "unavailable"

@@ -488,6 +488,18 @@ MODEL_FILES: dict[str, tuple[str, Path, list[str]]] = {
         "archival-observation-date", ROOT / "data/archive/sic_temporal_cnn_metrics.json",
         ["Small regional CNN benchmark with SIC-only inputs."],
     ),
+    "prescribed-iceberg-drift": (
+        "prescribed-forcing", ROOT / "data/archive/prescribed_iceberg_metrics.json",
+        ["Retrospective ERA5/GLORYS forcing with direct-date scatterometer targets."],
+    ),
+    "issue-time-sic": (
+        "issue-time-realistic", ROOT / "data/archive/nrt_sic_metrics.json",
+        ["Sea-ice persistence only. Input vintages were gated by retained release metadata."],
+    ),
+    "issue-time-sic-routes": (
+        "issue-time-realistic", ROOT / "data/archive/nrt_route_metrics.json",
+        ["Controlled sea-ice-only route benchmark. Icebergs, currents, winds, and bathymetry were unassessed."],
+    ),
     "synthetic-ablations": (
         "synthetic-fixture", ROOT / "data/synthetic_metrics.json",
         ["Controlled fixture evaluation. Limitations and negative results accompany metrics."],

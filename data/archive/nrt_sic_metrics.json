@@ -1,0 +1,81 @@
+{
+  "mode": "issue-time-realistic",
+  "scope": "SIC persistence only",
+  "issue_hour_utc": 0,
+  "period": [
+    "2026-08-18",
+    "2026-11-04"
+  ],
+  "availability_rule": "Latest exact file vintage with max(coverage end, creation, HTTP Last-Modified) at or before issue.",
+  "sic_by_lead_hours": {
+    "24": {
+      "test_issued_forecast_count": 13,
+      "n": 14677,
+      "mae": 0.06614907830953598,
+      "rmse": 0.1564655900001526,
+      "interval_80": {
+        "validation_radius": 0.0,
+        "n": 14677,
+        "coverage": 0.48797438168563056,
+        "mean_width": 0.0
+      },
+      "interval_95": {
+        "validation_radius": 0.12999999523162842,
+        "n": 14677,
+        "coverage": 0.8683654697826532,
+        "mean_width": 0.15511548519134521
+      }
+    },
+    "72": {
+      "test_issued_forecast_count": 13,
+      "n": 14677,
+      "mae": 0.07702459394931793,
+      "rmse": 0.17954619228839874,
+      "interval_80": {
+        "validation_radius": 0.010000020265579224,
+        "n": 14677,
+        "coverage": 0.5498398855351911,
+        "mean_width": 0.013321531005203724
+      },
+      "interval_95": {
+        "validation_radius": 0.19999998807907104,
+        "n": 14677,
+        "coverage": 0.8731348368195135,
+        "mean_width": 0.2342093288898468
+      }
+    },
+    "168": {
+      "test_issued_forecast_count": 13,
+      "n": 14677,
+      "mae": 0.09509436041116714,
+      "rmse": 0.21633610129356384,
+      "interval_80": {
+        "validation_radius": 0.030000001192092896,
+        "n": 14677,
+        "coverage": 0.65060979764257,
+        "mean_width": 0.03879333287477493
+      },
+      "interval_95": {
+        "validation_radius": 0.2900000214576721,
+        "n": 14677,
+        "coverage": 0.8683654697826532,
+        "mean_width": 0.33445459604263306
+      }
+    }
+  },
+  "test_input_age_days": {
+    "min": 6,
+    "median": 6.0,
+    "max": 11
+  },
+  "replay_index": {
+    "name": "nrt_issue_index.csv",
+    "sha256": "5f0f9b57b9829824fa40081d856e26d9441574467e6113c3972fd8661703de1b"
+  },
+  "limitations": [
+    "The archive provides retained near-real-time file vintages and HTTP modification timestamps. Original service uptime was not independently reconstructed.",
+    "Held-out daily mean SIC grids serve as observation targets. The restricted QA mask is applied to inputs and targets.",
+    "No contemporaneous iceberg or wind/current forecasts are used in this benchmark."
+  ],
+  "source_manifest": "nrt_source_manifest.json"
+}

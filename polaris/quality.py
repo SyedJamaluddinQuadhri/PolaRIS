@@ -15,7 +15,7 @@ class Quality(StrEnum):
 
 def assess(scenario: ScenarioSet, y: int, x: int, bin_index: int, disagreement: float) -> dict:
     lead_hours = int(LEADS[bin_index])
-    reasons = ["LARGE_TRACKED_ICEBERGS_ONLY"]
+    reasons = ["LARGE_TRACKED_ICEBERGS_ONLY" if scenario.assess_icebergs else "ICEBERGS_NOT_ASSESSED"]
     sic_age = float(scenario.sic_age_h[y, x])
     insufficient = bool(scenario.land[y, x] or scenario.missing[y, x])
     if scenario.land[y, x]:
@@ -24,7 +24,7 @@ def assess(scenario: ScenarioSet, y: int, x: int, bin_index: int, disagreement: 
         reasons.append("SIC_MISSING")
     if sic_age > 24:
         reasons.append("STALE_SIC")
-    if scenario.iceberg_age_h > 48:
+    if scenario.iceberg_age_h is not None and scenario.iceberg_age_h > 48:
         reasons.append("STALE_ICEBERG")
     if disagreement > .18:
         reasons.append("MODEL_DISAGREEMENT")
@@ -35,7 +35,7 @@ def assess(scenario: ScenarioSet, y: int, x: int, bin_index: int, disagreement: 
 
     if insufficient:
         status = Quality.INSUFFICIENT
-    elif len(reasons) > 1:
+    elif len(reasons) > 1 or not scenario.assess_icebergs:
         status = Quality.LOW
     elif lead_hours == 0:
         status = Quality.OBSERVED

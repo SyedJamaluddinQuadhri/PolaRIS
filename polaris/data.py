@@ -134,7 +134,13 @@ def sic_arrays(path: Path, xs: np.ndarray, ys: np.ndarray, day: date) -> tuple:
         return np.where(unavailable, np.nan, sic * .01), flags, temporal, ds.attrs["date_created"], selection
 
 
-def nic_tracks(path: Path, days: list[date], bounds: list[int]) -> pd.DataFrame:
+def sensor_tracks(path: Path, days: list[date], bounds: list[int], sensor: str) -> pd.DataFrame:
+    labels = {
+        "nic": "USNIC original-report flags in BYU consolidated archive v8.0",
+        "ascat": "BYU original ASCAT-series observation flags in consolidated archive v8.0",
+    }
+    source_label = labels[sensor]
+    lat_col, lon_col, flag_col = (f"{sensor}_{ordinal}" for ordinal in (1, 2, 3))
     project = Transformer.from_crs(4326, 3031, always_xy=True)
     rows = []
     with ZipFile(path) as archive:
@@ -146,13 +152,13 @@ def nic_tracks(path: Path, days: list[date], bounds: list[int]) -> pd.DataFrame:
                 continue
             with archive.open(name) as source:
                 frame = pd.read_csv(source)
-            if not {"nic_1", "nic_2", "nic_3"}.issubset(frame.columns):
+            if not {lat_col, lon_col, flag_col}.issubset(frame.columns):
                 continue
             for record in frame.to_dict("records"):
-                if record["nic_3"] != 1:
+                if record[flag_col] != 1:
                     continue
                 day = datetime.strptime(str(int(record["date"])), "%Y%j").date()
-                lat, lon = record["nic_1"], record["nic_2"]
+                lat, lon = record[lat_col], record[lon_col]
                 if not days[0] <= day <= days[-1] or not (-90 <= lat < -45 and -180 <= lon <= 180):
                     continue
                 x, y = project.transform(lon, lat)
@@ -165,13 +171,17 @@ def nic_tracks(path: Path, days: list[date], bounds: list[int]) -> pd.DataFrame:
     conflicts = frame.duplicated(["iceberg_id", "observation_date"], keep=False)
     frame = frame.loc[~conflicts].copy()
     frame["available_at"] = pd.NaT
-    frame["source"] = "USNIC original-report flags in BYU consolidated archive v8.0"
+    frame["source"] = source_label
     frame["observation_quality"] = "archival_report_publication_unknown"
     for _, track in frame.groupby("iceberg_id"):
         gaps = pd.to_datetime(track.observation_date).diff().dt.total_seconds()
         speed = np.hypot(track.x_m.diff(), track.y_m.diff()) / gaps
         frame.loc[track.index[speed > 1.25], "observation_quality"] = "implausible_jump"
     return frame
+
+
+def nic_tracks(path: Path, days: list[date], bounds: list[int]) -> pd.DataFrame:
+    return sensor_tracks(path, days, bounds, "nic")
 
 
 def build_archive(raw_dir: Path, target: Path) -> dict:
@@ -245,15 +255,15 @@ def build_archive(raw_dir: Path, target: Path) -> dict:
         "archival_issues": [{"date": d, "split": k} for k, v in splits.items() for d in v["issue_dates"]],
     })
     records[-2].update(units="categorical", source_crs="EPSG:3412")
-    records[-1].update(units={"coordinates": "degrees", "size_fields": "km; retained as raw archive values"},
+    records[-1].update(units={"coordinates": "degrees", "size_fields": "nautical miles; retained as raw archive values"},
                        source_crs="EPSG:4326", historical_publication_times="unavailable")
     summary = {
         "mode": Mode.ARCHIVAL.value, "sic_days": len(days), "shape": list(values.shape),
         "track_rows": len(tracks), "icebergs": sorted(tracks.iceberg_id.unique().tolist()),
         "variables": feature_names, "crs": "EPSG:3031", "region": region["id"],
         "missing_sources": {
-            "ERA5": "CDS retrieval requires a configured access token and accepted terms.",
-            "GLORYS12V1": "No provider subset acquired. Surface current slots remain masked.",
+            "ERA5": "Build the separate prescribed-forcing product to populate these reserved slots.",
+            "GLORYS12V1": "Build the separate prescribed-forcing product to populate these reserved slots.",
         },
         "products": {name: sha256(target / name) for name in (
             "feature_cube.nc", "iceberg_tracks.csv", "split_manifest.json", "replay_index.json")},

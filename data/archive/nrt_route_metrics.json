@@ -1,0 +1,130 @@
+{
+  "mode": "issue-time-realistic",
+  "scope": "sea-ice-only route benchmark",
+  "corridors": {
+    "outer-peninsula": {
+      "start": [
+        27,
+        5
+      ],
+      "goal": [
+        31,
+        15
+      ]
+    },
+    "weddell-crossing": {
+      "start": [
+        26,
+        10
+      ],
+      "goal": [
+        26,
+        28
+      ]
+    },
+    "training-selected-control": {
+      "start": [
+        17,
+        2
+      ],
+      "goal": [
+        31,
+        2
+      ],
+      "training_minimum_open_fraction": 0.9230769230769231,
+      "training_straight_line_distance_km": 350.0,
+      "selection": "training SIC vintages only"
+    }
+  },
+  "vessel": {
+    "id": "ice-capable",
+    "label": "Ice-capable vessel",
+    "speed_kmh": 25.0,
+    "ice_limit": 0.87,
+    "clearance_km": 20.0,
+    "fuel_per_km": 1.22,
+    "ice_fuel_coefficient": 1.35,
+    "risk_preference": 0.85
+  },
+  "tail_level": 0.9,
+  "summary": {
+    "outer-peninsula": {
+      "fast": {
+        "issued_with_available_sic": 13,
+        "planned": 0,
+        "verified_sic_exposure": 0,
+        "mean_realized_sic_exposure_index_hours": null,
+        "observed_ice_limit_cases": 0
+      },
+      "safer": {
+        "issued_with_available_sic": 13,
+        "planned": 0,
+        "verified_sic_exposure": 0,
+        "mean_realized_sic_exposure_index_hours": null,
+        "observed_ice_limit_cases": 0
+      },
+      "paired_exposure_first_minus_fast": {
+        "n": 0,
+        "mean_exposure_delta_index_hours": null,
+        "mean_planned_eta_delta_hours": null
+      }
+    },
+    "weddell-crossing": {
+      "fast": {
+        "issued_with_available_sic": 13,
+        "planned": 0,
+        "verified_sic_exposure": 0,
+        "mean_realized_sic_exposure_index_hours": null,
+        "observed_ice_limit_cases": 0
+      },
+      "safer": {
+        "issued_with_available_sic": 13,
+        "planned": 0,
+        "verified_sic_exposure": 0,
+        "mean_realized_sic_exposure_index_hours": null,
+        "observed_ice_limit_cases": 0
+      },
+      "paired_exposure_first_minus_fast": {
+        "n": 0,
+        "mean_exposure_delta_index_hours": null,
+        "mean_planned_eta_delta_hours": null
+      }
+    },
+    "training-selected-control": {
+      "fast": {
+        "issued_with_available_sic": 13,
+        "planned": 13,
+        "verified_sic_exposure": 13,
+        "mean_realized_sic_exposure_index_hours": 0.0,
+        "observed_ice_limit_cases": 0
+      },
+      "safer": {
+        "issued_with_available_sic": 13,
+        "planned": 13,
+        "verified_sic_exposure": 13,
+        "mean_realized_sic_exposure_index_hours": 0.0,
+        "observed_ice_limit_cases": 0
+      },
+      "paired_exposure_first_minus_fast": {
+        "n": 13,
+        "mean_exposure_delta_index_hours": 0.0,
+        "mean_planned_eta_delta_hours": 0.0
+      }
+    }
+  },
+  "held_out_issues": 13,
+  "case_file": {
+    "name": "nrt_route_cases.json",
+    "sha256": "e66975fd04a99a4d82cfdae1195c89bdbd7d1085a309083044638d2a17cd77d1"
+  },
+  "inputs": {
+    "nrt_sic_cube.nc": "419d6a2b914cc0ee3f862c659b708f41d4bc97a748b8fff2288d5aca9665adb0",
+    "nrt_issue_index.csv": "5f0f9b57b9829824fa40081d856e26d9441574467e6113c3972fd8661703de1b"
+  },
+  "limitations": [
+    "The route exposure index only uses SIC. Icebergs, wind, current, and bathymetry were not assessed.",
+    "Endpoints are fixed research grid cells. Vessel capabilities are illustrative.",
+    "Exposure uses the original route schedule and archived daily SIC at touched cells. Later observations are isolated from route planning.",
+    "A deterministic member yields identical mean and CVaR. The experiment tests aging SIC and exposure trade-offs on real grids without joint hazard validation."
+  ]
+}

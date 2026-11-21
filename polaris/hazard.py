@@ -9,7 +9,7 @@ from pydantic import BaseModel, Field
 
 from polaris.data import config
 from polaris.quality import Quality, assess
-from polaris.scenarios import LEADS, X_M, Y_M, Case, Pairing, ScenarioSet, build
+from polaris.scenarios import LEADS, Case, Pairing, ScenarioSet, build
 
 
 class VesselProfile(BaseModel):
@@ -40,25 +40,30 @@ class HazardField:
 
 
 def field(scenario: ScenarioSet, vessel: VesselProfile) -> HazardField:
-    col, row = np.meshgrid(X_M, Y_M)
-    distance = np.hypot(
-        col[None, None] - scenario.iceberg_m[..., 0, None, None],
-        row[None, None] - scenario.iceberg_m[..., 1, None, None],
-    ) / 1_000
     sic = np.nan_to_num(scenario.sic, nan=0)
-    wind_speed = np.linalg.norm(scenario.wind_m_s, axis=-1)[..., None, None]
-    current = np.linalg.norm(scenario.current_m_s, axis=-1)[..., None, None]
     friction = sic / vessel.ice_limit
-    proximity = np.clip(1 - distance / (vessel.clearance_km * 4), 0, 1)
-    severity = friction**2 + 2.3 * proximity**2 + .007 * wind_speed + .10 * current
-    event = (sic >= vessel.ice_limit) | (distance <= vessel.clearance_km)
-    center = scenario.iceberg_m.mean(axis=0)
-    center_distance = np.hypot(col[None] - center[:, 0, None, None],
-                               row[None] - center[:, 1, None, None]) / 1000
+    event = sic >= vessel.ice_limit
+    severity = friction**2
+    blocked_berg = np.zeros(sic.shape[1:], dtype=bool)
+    if scenario.assess_icebergs:
+        col, row = np.meshgrid(scenario.x_m, scenario.y_m)
+        distance = np.hypot(
+            col[None, None] - scenario.iceberg_m[..., 0, None, None],
+            row[None, None] - scenario.iceberg_m[..., 1, None, None],
+        ) / 1_000
+        wind_speed = np.linalg.norm(scenario.wind_m_s, axis=-1)[..., None, None]
+        current = np.linalg.norm(scenario.current_m_s, axis=-1)[..., None, None]
+        proximity = np.clip(1 - distance / (vessel.clearance_km * 4), 0, 1)
+        severity += 2.3 * proximity**2 + .007 * wind_speed + .10 * current
+        event |= distance <= vessel.clearance_km
+        center = scenario.iceberg_m.mean(axis=0)
+        center_distance = np.hypot(col[None] - center[:, 0, None, None],
+                                   row[None] - center[:, 1, None, None]) / 1000
+        blocked_berg = center_distance <= vessel.clearance_km
     return HazardField(scenario, vessel, severity, event.mean(axis=0), sic.std(axis=0),
                        sic.mean(axis=0), scenario.land | scenario.restricted,
                        (sic >= vessel.ice_limit).mean(axis=0) >= .60,
-                       center_distance <= vessel.clearance_km)
+                       blocked_berg)
 
 
 @lru_cache(maxsize=32)
@@ -79,12 +84,13 @@ def query(grid: HazardField, row: int, column: int, bin_index: int) -> dict:
         constraints.append("TRACKED_ICEBERG_BUFFER")
     unknown = evidence["status"] == Quality.INSUFFICIENT
     return {
-        "row": row, "column": column, "x_m": float(X_M[column]), "y_m": float(Y_M[row]),
+        "row": row, "column": column, "x_m": float(scenario.x_m[column]), "y_m": float(scenario.y_m[row]),
         "valid_time": (scenario.issue_time + timedelta(hours=int(LEADS[bin_index]))).isoformat(),
         "vessel_id": grid.vessel.id, "scenario_set_id": scenario.id,
-        "event_definition": "Scenario SIC reaches vessel limit or tracked iceberg enters clearance buffer.",
+        "event_definition": ("Scenario SIC reaches vessel limit or tracked iceberg enters clearance buffer."
+                             if scenario.assess_icebergs else "Scenario SIC reaches the illustrative vessel limit."),
         "event_frequency": None if unknown else float(grid.frequency[idx]),
         "severity_by_member": None if unknown else dict(zip(
             scenario.member_ids, grid.severity[:, bin_index, row, column].tolist())),
-        "constraints": constraints, "evidence": evidence, "provenance": "synthetic-fixture",
+        "constraints": constraints, "evidence": evidence, "provenance": scenario.provenance.value,
     }

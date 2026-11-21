@@ -12,6 +12,32 @@ interface Historical {
   limitations: string[];
 }
 interface Trained { sic_by_lead_hours: SicMetrics }
+interface Prescribed {
+  observation_rows: number;
+  matched_iceberg_by_lead_hours: Record<string, {
+    n: number; test_icebergs: string[]; models: Record<string, {
+      fde_km: number | null; calibration_n: number;
+    }>;
+  }>;
+  limitations: string[];
+}
+interface IssueTimeSic {
+  sic_by_lead_hours: Record<string, SicMetrics[string] & {test_issued_forecast_count: number}>;
+  test_input_age_days: {min: number; median: number; max: number};
+  limitations: string[];
+}
+interface RoutePolicy {
+  issued_with_available_sic: number; planned: number; verified_sic_exposure: number;
+  mean_realized_sic_exposure_index_hours: number | null;
+}
+interface IssueTimeRoutes {
+  held_out_issues: number;
+  summary: Record<string, {
+    fast: RoutePolicy; safer: RoutePolicy;
+    paired_exposure_first_minus_fast: {n: number; mean_exposure_delta_index_hours: number | null};
+  }>;
+  limitations: string[];
+}
 interface Synthetic {
   variants: Record<string, {pairing: string; mean_realized_exposure: number; realized_tail_exposure: number;
     would_recommend_unsupported_route_under_policy: boolean;
@@ -28,6 +54,9 @@ const pct = (value: number | null) => value === null ? '—' : number(value * 10
 export function Research() {
   const [historical, setHistorical] = useState<Historical | null>(null);
   const [trained, setTrained] = useState<Trained | null>(null);
+  const [prescribed, setPrescribed] = useState<Prescribed | null>(null);
+  const [issuedSic, setIssuedSic] = useState<IssueTimeSic | null>(null);
+  const [issuedRoutes, setIssuedRoutes] = useState<IssueTimeRoutes | null>(null);
   const [synthetic, setSynthetic] = useState<Synthetic | null>(null);
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(true);
@@ -37,8 +66,12 @@ export function Research() {
       api<ModelReport<Historical>>('/model/historical-baselines', undefined, controller.signal),
       api<ModelReport<Synthetic>>('/model/synthetic-ablations', undefined, controller.signal),
       api<ModelReport<Trained>>('/model/historical-temporal-cnn', undefined, controller.signal),
-    ]).then(([h, s, t]) => {
-      setHistorical(h.report); setSynthetic(s.report); setTrained(t.report); setLoading(false);
+      api<ModelReport<Prescribed>>('/model/prescribed-iceberg-drift', undefined, controller.signal),
+      api<ModelReport<IssueTimeSic>>('/model/issue-time-sic', undefined, controller.signal),
+      api<ModelReport<IssueTimeRoutes>>('/model/issue-time-sic-routes', undefined, controller.signal),
+    ]).then(([h, s, t, p, i, r]) => {
+      setHistorical(h.report); setSynthetic(s.report); setTrained(t.report);
+      setPrescribed(p.report); setIssuedSic(i.report); setIssuedRoutes(r.report); setLoading(false);
     }).catch((reason: Error) => {
       if (!controller.signal.aborted) { setError(reason.message); setLoading(false); }
     });
@@ -72,6 +105,49 @@ export function Research() {
         {' '}({historical.iceberg_ade_complete_episodes} complete 24/48/72 h episodes).</p>
       <ul>{historical.limitations.map((item) => <li key={item}>{item}</li>)}</ul>
     </section>}
+    {!loading && prescribed && <section className="panel report">
+      <header><h2>Iceberg drift hindcast</h2><span className="badge">PRESCRIBED FORCING</span></header>
+      <p>{prescribed.observation_rows} direct scatterometer positions from August–October 2023.
+        Each model was evaluated on the same exact reports at each lead.</p>
+      <div className="table-scroll"><table><thead><tr><th>Lead</th><th>Matched test cases</th>
+        <th>Initial position</th><th>Constant velocity</th><th>GLORYS current</th>
+        <th>Current and 2% ERA5 windage</th></tr></thead><tbody>
+        {Object.entries(prescribed.matched_iceberg_by_lead_hours).map(([lead, item]) => <tr key={lead}>
+          <td>{lead} h</td><td>{item.n}</td>
+          {['position_persistence', 'constant_velocity', 'current_only', 'wind_current'].map((model) => {
+            const error = item.models[model].fde_km;
+            return <td key={model}>{error === null ? '—' : number(error, 2) + ' km'}</td>;
+          })}
+        </tr>)}</tbody></table></div>
+      <ul>{prescribed.limitations.map((item) => <li key={item}>{item}</li>)}</ul>
+    </section>}
+    {!loading && issuedSic && <section className="panel report">
+      <header><h2>Issue-time sea-ice benchmark</h2><span className="badge">NEAR-REAL-TIME VINTAGES</span></header>
+      <p>NOAA/NSIDC G10016 v4, August–November 2026. Each forecast uses only files eligible at its issue time.
+        The median age of the latest held-out input was {issuedSic.test_input_age_days.median} days.</p>
+      <div className="table-scroll"><table><thead><tr><th>Lead</th><th>Issued forecasts</th><th>MAE</th>
+        <th>RMSE</th><th>80% coverage</th><th>95% coverage</th></tr></thead><tbody>
+        {Object.entries(issuedSic.sic_by_lead_hours).map(([lead, item]) => <tr key={lead}>
+          <td>{lead} h</td><td>{item.test_issued_forecast_count}</td><td>{pct(item.mae)}</td>
+          <td>{pct(item.rmse)}</td><td>{pct(item.interval_80.coverage)}</td><td>{pct(item.interval_95.coverage)}</td>
+        </tr>)}</tbody></table></div>
+      <ul>{issuedSic.limitations.map((item) => <li key={item}>{item}</li>)}</ul>
+    </section>}
+    {!loading && issuedRoutes && <section className="panel report">
+      <header><h2>Historical sea-ice route replay</h2><span className="badge">SEA ICE ONLY</span></header>
+      <p>{issuedRoutes.held_out_issues} held-out issue dates. Routes use the issue-time SIC forecast and are scored
+        against later observed SIC on their original schedules.</p>
+      <div className="table-scroll"><table><thead><tr><th>Corridor</th><th>Objective</th><th>Planned</th>
+        <th>Verified SIC</th><th>Mean SIC exposure index-hours</th></tr></thead><tbody>
+        {Object.entries(issuedRoutes.summary).flatMap(([key, item]) =>
+          (['fast', 'safer'] as const).map((policy) => <tr key={key + policy}>
+            <td>{key.replaceAll('-', ' ')}</td><td>{policy === 'fast' ? 'Fastest' : 'Lower SIC exposure'}</td>
+            <td>{item[policy].planned} / {item[policy].issued_with_available_sic}</td>
+            <td>{item[policy].verified_sic_exposure}</td>
+            <td>{number(item[policy].mean_realized_sic_exposure_index_hours, 3)}</td>
+          </tr>))}</tbody></table></div>
+      <ul>{issuedRoutes.limitations.map((item) => <li key={item}>{item}</li>)}</ul>
+    </section>}
     {!loading && synthetic && <section className="panel report">
       <header><h2>Controlled route ablations</h2><span className="badge amber">SYNTHETIC FIXTURE</span></header>
       <p>Each variant is evaluated against the same 24 held-out simulated realizations.</p>
@@ -103,6 +179,6 @@ export function Research() {
       </>}
       <ul>{synthetic.limitations.map((item) => <li key={item}>{item}</li>)}</ul>
     </section>}
-    {!loading && !error && !historical && !synthetic && <p>Evaluation reports are unavailable.</p>}
+    {!loading && !error && !historical && !synthetic && !prescribed && !issuedSic && !issuedRoutes && <p>Evaluation reports are unavailable.</p>}
   </main>;
 }

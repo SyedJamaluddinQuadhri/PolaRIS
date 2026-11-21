@@ -1,0 +1,2916 @@
+{
+  "mode": "prescribed-forcing",
+  "output": "prescribed_forcing.nc",
+  "sha256": "32a4b2e3824f45a5f4dba693ca2afd951653cb61e2b972efad001a41f761d80a",
+  "valid_start": "2023-08-01T00:00:00",
+  "valid_end": "2023-10-15T00:00:00",
+  "time_steps": 76,
+  "region": "weddell-peninsula",
+  "public_stac_record": {
+    "url": "https://stac.marine.copernicus.eu/metadata/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/dataset.stac.json",
+    "sha256": "88744175a75a7c23a9a9629f26791572fb17d35e61be1cd4f9268f9f36fd3109",
+    "bytes": 33650,
+    "retrieved_at": "2026-11-21T13:37:26.005011+00:00",
+    "etag": "\"b3a03220ce556ed529e79ff213518a26\"",
+    "last_modified": "Tue, 17 Nov 2026 10:49:37 GMT"
+  },
+  "provider_attributes": {
+    "ERA5": {
+      "last_updated": "2026-11-20 09:12:48.800781+00:00",
+      "valid_time_start": "1940-01-01",
+      "valid_time_stop": "2026-06-30",
+      "valid_time_stop_era5t": "2026-11-04"
+    },
+    "GLORYS12V1": {
+      "Conventions": "CF-1.4",
+      "bulletin_date": "2021-07-07 00:00:00",
+      "bulletin_type": "operational",
+      "comment": "CMEMS product",
+      "domain_name": "GL12",
+      "easting": "longitude",
+      "field_date": "2021-06-30 00:00:00",
+      "field_julian_date": 26113.0,
+      "field_type": "mean",
+      "forecast_range": "",
+      "forecast_type": "",
+      "history": "2023/06/01 16:20:05 MERCATOR OCEAN Netcdf creation",
+      "institution": "MERCATOR OCEAN",
+      "julian_day_unit": "days since 1950-01-01 00:00:00",
+      "latitude_max": 90.0,
+      "latitude_min": -80.0,
+      "longitude_max": 179.9166717529297,
+      "longitude_min": -180.0,
+      "northing": "latitude",
+      "references": "http://www.mercator-ocean.fr",
+      "source": "MERCATOR GLORYS12V1",
+      "title": "daily mean fields from Global Ocean Physics Analysis and Forecast updated Daily",
+      "z_max": 5727.9169921875,
+      "z_min": 0.49402499198913574
+    }
+  },
+  "fields": {
+    "wind_east": {
+      "units": "m/s",
+      "valid_values": 107008
+    },
+    "wind_north": {
+      "units": "m/s",
+      "valid_values": 107008
+    },
+    "current_east": {
+      "units": "m/s",
+      "valid_values": 84664
+    },
+    "current_north": {
+      "units": "m/s",
+      "valid_values": 84664
+    }
+  },
+  "sources": {
+    "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3": [
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/.zattrs",
+        "sha256": "14c58804cbfb6d5f871299942cc975217838edf6f706f7f926018a2df2ec1b1a",
+        "bytes": 176,
+        "retrieved_at": "2026-11-21T13:37:26.175536+00:00",
+        "etag": "\"e0569432b5cbb7f0936828fa1a15805c\"",
+        "last_modified": "Fri, 20 Nov 2026 09:13:00 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/.zarray",
+        "sha256": "1e97549514364c3270a42a3af331173226d8f23a57c2378be9db14b924580800",
+        "bytes": 373,
+        "retrieved_at": "2026-11-21T13:37:29.201932+00:00",
+        "etag": "\"5dce91b288b22808b961baac7568605c\"",
+        "last_modified": "Wed, 21 Aug 2024 06:19:29 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/.zattrs",
+        "sha256": "603c9ea7304a189b015c61d9381a24b0c37c4f7e73105e878dff55d95784f85c",
+        "bytes": 187,
+        "retrieved_at": "2026-11-21T13:37:29.321204+00:00",
+        "etag": "\"d0d13a4bdab07a63532d3188b0611088\"",
+        "last_modified": "Tue, 19 Sep 2023 07:00:24 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083288.0.0",
+        "sha256": "de4e10a15922750e30eb445390ee8d4a9d6f36b5304f584c6d3fb053ec673893",
+        "bytes": 3327709,
+        "retrieved_at": "2026-11-21T13:37:30.510936+00:00",
+        "etag": "\"bb364c37e5eb01d5ea8cdf1a452b269c\"",
+        "last_modified": "Fri, 10 Nov 2023 09:18:12 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083312.0.0",
+        "sha256": "d92de0f7657e1032d71409a1a2761bc8ef62ecf3bd8ea3954320fd3536ee4972",
+        "bytes": 3319634,
+        "retrieved_at": "2026-11-21T13:37:30.146643+00:00",
+        "etag": "\"ceb31fd15580224636a26326b87d2872\"",
+        "last_modified": "Fri, 10 Nov 2023 09:11:19 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083336.0.0",
+        "sha256": "21a307d5711a6575824301a0c56f8871ce3ca3c9f091968783c02150ba576459",
+        "bytes": 3319273,
+        "retrieved_at": "2026-11-21T13:37:30.441532+00:00",
+        "etag": "\"a912c40acb06f01abf1acadb395eb4f7\"",
+        "last_modified": "Fri, 10 Nov 2023 09:48:02 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083360.0.0",
+        "sha256": "d1abe0a53e7801a7eca3dab99c4523e370fb89ef64351bf39917b6ef3473d022",
+        "bytes": 3319015,
+        "retrieved_at": "2026-11-21T13:37:30.463548+00:00",
+        "etag": "\"236b216b3fedc37f7c17429460e1bed1\"",
+        "last_modified": "Fri, 10 Nov 2023 08:09:32 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083384.0.0",
+        "sha256": "bb1b3e3c96a16439320880da9dc881ad96a5839c144d3c0285dd35fe45210f23",
+        "bytes": 3328057,
+        "retrieved_at": "2026-11-21T13:37:30.366611+00:00",
+        "etag": "\"5eb87a00afb9299ea9e162bbd2e3fc89\"",
+        "last_modified": "Fri, 10 Nov 2023 07:57:46 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083408.0.0",
+        "sha256": "734629ecfb14f434635ad233e3974aaef99ee8fae5c9b1d9b203f38a6c5ede15",
+        "bytes": 3331065,
+        "retrieved_at": "2026-11-21T13:37:30.355656+00:00",
+        "etag": "\"7869534e28cee5d51878f045f83854db\"",
+        "last_modified": "Fri, 10 Nov 2023 08:04:07 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083432.0.0",
+        "sha256": "bd989c5721c9bbaad57a6abe5794853b21c758718f24839a73929b5ca6f9bbc7",
+        "bytes": 3322788,
+        "retrieved_at": "2026-11-21T13:37:30.206815+00:00",
+        "etag": "\"f1a76359385b16589cd7cf681afed6e2\"",
+        "last_modified": "Fri, 10 Nov 2023 08:59:47 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083456.0.0",
+        "sha256": "ace3b7d09292ff3deb0f4b94d1aecb449b1ec4651299b1336dfdae2be511810b",
+        "bytes": 3321238,
+        "retrieved_at": "2026-11-21T13:37:30.298989+00:00",
+        "etag": "\"be9efacfa73515ebd044477696e242de\"",
+        "last_modified": "Fri, 10 Nov 2023 08:34:44 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083480.0.0",
+        "sha256": "4f30329c445293f2d6981485d56b9d6ef6e423da7bf57ebeceb0b690452d4f6d",
+        "bytes": 3323208,
+        "retrieved_at": "2026-11-21T13:37:30.553955+00:00",
+        "etag": "\"30064afa8fcb1ebdfbcda166c87cb2f6\"",
+        "last_modified": "Fri, 10 Nov 2023 08:28:29 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083504.0.0",
+        "sha256": "571e5fd3fa723047908b622eca69aba0807b13e37ed957293bbfb7101b45970e",
+        "bytes": 3325274,
+        "retrieved_at": "2026-11-21T13:37:30.530200+00:00",
+        "etag": "\"17bc7cfb44972599c42ba4da47c29dbc\"",
+        "last_modified": "Fri, 10 Nov 2023 09:50:06 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083528.0.0",
+        "sha256": "fc246bc0e7948f5b50504bfd5f46097b39f412028de273321793f064fdb7fedb",
+        "bytes": 3324360,
+        "retrieved_at": "2026-11-21T13:37:31.267104+00:00",
+        "etag": "\"7b96d4ba1b55121ddf13ddba4cdd87e4\"",
+        "last_modified": "Fri, 10 Nov 2023 10:07:16 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083552.0.0",
+        "sha256": "707727d06affd34870f2f01936e239ce3c6811bf841990e54ddf5979ef5595c2",
+        "bytes": 3326239,
+        "retrieved_at": "2026-11-21T13:37:31.044967+00:00",
+        "etag": "\"868ac507f61fc3aa21c3730159576d13\"",
+        "last_modified": "Fri, 10 Nov 2023 09:42:42 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083576.0.0",
+        "sha256": "b82164ea1fd90d4b9e9c846bdcdbcf80a9df42babd0ff9a6afa07c29730f852e",
+        "bytes": 3323560,
+        "retrieved_at": "2026-11-21T13:37:31.235713+00:00",
+        "etag": "\"89479034efce59aaf24f6fea2473d6a1\"",
+        "last_modified": "Fri, 10 Nov 2023 10:01:15 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083600.0.0",
+        "sha256": "2f0534962288bd1462251b14872dc57426772026bae02f096db086dcc5258a9d",
+        "bytes": 3331303,
+        "retrieved_at": "2026-11-21T13:37:31.281679+00:00",
+        "etag": "\"bc98cf37d48b1d7fe01515e505041326\"",
+        "last_modified": "Fri, 10 Nov 2023 08:22:16 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083624.0.0",
+        "sha256": "5c531d38d3d0b527f175552f7ea3e34c966e4c300b2f0dd5e3865bcbbc0374fa",
+        "bytes": 3334344,
+        "retrieved_at": "2026-11-21T13:37:31.497692+00:00",
+        "etag": "\"cb39d73ed021eea74f9d7073e556ac16\"",
+        "last_modified": "Fri, 10 Nov 2023 07:18:32 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083648.0.0",
+        "sha256": "3f958b10be5aa4669e1b1d1661cf16437a6ffd772e461a60aa08969eee9bc3a7",
+        "bytes": 3330060,
+        "retrieved_at": "2026-11-21T13:37:31.288377+00:00",
+        "etag": "\"d897821be974bad8badbb586ec3482af\"",
+        "last_modified": "Fri, 10 Nov 2023 07:20:30 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083672.0.0",
+        "sha256": "fc66fbeba86048c76ece673378d55cd9b2b96e6701bfe557a3996bb5d554fd76",
+        "bytes": 3323482,
+        "retrieved_at": "2026-11-21T13:37:31.520492+00:00",
+        "etag": "\"6a239745aaba7266da4933be20cee2ed\"",
+        "last_modified": "Fri, 10 Nov 2023 08:52:46 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083696.0.0",
+        "sha256": "b1db10e6a2d2200ac334edac9601e1074665c36b95cc3b0ac12a2a1b73323123",
+        "bytes": 3324254,
+        "retrieved_at": "2026-11-21T13:37:31.495386+00:00",
+        "etag": "\"c599da1bf62dbae22ec576f231b9fd3f\"",
+        "last_modified": "Fri, 10 Nov 2023 07:39:20 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083720.0.0",
+        "sha256": "d088a4de019e66b73d7733fa91cf16d2df6855f0cd4db939c7dfc1a91b15e8d7",
+        "bytes": 3318006,
+        "retrieved_at": "2026-11-21T13:37:31.376102+00:00",
+        "etag": "\"b1edb2efebbdc533b949318fea341318\"",
+        "last_modified": "Fri, 10 Nov 2023 07:32:53 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083744.0.0",
+        "sha256": "b03f41f0c9a49799ce45807c30b7bc123307abc8e3d7a7abf41cc12c99a38b65",
+        "bytes": 3324413,
+        "retrieved_at": "2026-11-21T13:37:31.423165+00:00",
+        "etag": "\"90ab1e5e20656ff9e5821dbc602fe9ac\"",
+        "last_modified": "Fri, 10 Nov 2023 07:06:51 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083768.0.0",
+        "sha256": "04e9ffb67770fc9dd85759f3ef63bb8a704efda0a93002f34042b1eb4a48dcf5",
+        "bytes": 3332453,
+        "retrieved_at": "2026-11-21T13:37:31.954005+00:00",
+        "etag": "\"7efd0497db2fbc900b587acdeb0c47c2\"",
+        "last_modified": "Fri, 10 Nov 2023 07:44:17 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083792.0.0",
+        "sha256": "3e7410147372d0c4009802202267327a721c13263d0a0bdccbfaca1b41c60a57",
+        "bytes": 3335424,
+        "retrieved_at": "2026-11-21T13:37:32.348839+00:00",
+        "etag": "\"d10be7c91d7a2fc66fcb347f0d5657dd\"",
+        "last_modified": "Fri, 10 Nov 2023 08:58:20 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083816.0.0",
+        "sha256": "bc8f9c80939211bf81e5ed58166c6c81f5605db155ea0a00725953ed96200046",
+        "bytes": 3334742,
+        "retrieved_at": "2026-11-21T13:37:31.955169+00:00",
+        "etag": "\"e11a4783d6562a85c5ae50066d373c8e\"",
+        "last_modified": "Fri, 10 Nov 2023 08:34:21 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083840.0.0",
+        "sha256": "4452c1d89ae954e8cc241d9a85a9f91911ee2408495f960a14658e2ed373bcab",
+        "bytes": 3339888,
+        "retrieved_at": "2026-11-21T13:37:32.151863+00:00",
+        "etag": "\"b39670dc0198466b2192e71f640d5e10\"",
+        "last_modified": "Fri, 10 Nov 2023 08:09:57 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083864.0.0",
+        "sha256": "feb4d6abebe02f4adfd7b221f75cba46e4a450103e7f8f59839e0dbe1900f8e0",
+        "bytes": 3335696,
+        "retrieved_at": "2026-11-21T13:37:32.189584+00:00",
+        "etag": "\"cbc2f7dc5ab819734bd8c65614073e4b\"",
+        "last_modified": "Fri, 10 Nov 2023 08:46:51 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083888.0.0",
+        "sha256": "c16f8b570289d4ea46eff4768bafb52c1b9575b9472586bd9fefa5a448b856aa",
+        "bytes": 3332396,
+        "retrieved_at": "2026-11-21T13:37:32.232941+00:00",
+        "etag": "\"109bd3d0419056c02e0ae0fe36ef3250\"",
+        "last_modified": "Fri, 10 Nov 2023 09:25:00 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083912.0.0",
+        "sha256": "f127b27e72b2f4b3b39f659bcfcdc332ac2e674beda5424582224d49f4fcf176",
+        "bytes": 3319255,
+        "retrieved_at": "2026-11-21T13:37:32.380696+00:00",
+        "etag": "\"80580b3dc4ffe03341bc882a2e769c94\"",
+        "last_modified": "Fri, 10 Nov 2023 07:14:04 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083936.0.0",
+        "sha256": "7023078bee0ac0fbd8250ec7de446aba7f218ec5d5c1668ed15d79bff28af233",
+        "bytes": 3319984,
+        "retrieved_at": "2026-11-21T13:37:32.328542+00:00",
+        "etag": "\"8412d9bccc055e93190fce68a3f0759a\"",
+        "last_modified": "Fri, 10 Nov 2023 09:36:21 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083960.0.0",
+        "sha256": "4463a3a0225725b0e88679f85f5a98b568a8067fa916393d63bfabbbb8d4d89c",
+        "bytes": 3327893,
+        "retrieved_at": "2026-11-21T13:37:32.225672+00:00",
+        "etag": "\"f6e2be20b9a87957a308b0987b831258\"",
+        "last_modified": "Fri, 10 Nov 2023 09:23:01 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1083984.0.0",
+        "sha256": "fd0b843d9f69b92ecd43149cc6ac863b6beca1f7f8d20ec1317e594945c6eb0a",
+        "bytes": 3334530,
+        "retrieved_at": "2026-11-21T13:37:32.324587+00:00",
+        "etag": "\"a8959e8911a0200c3b11ac43d2dc5372\"",
+        "last_modified": "Fri, 10 Nov 2023 07:45:30 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084008.0.0",
+        "sha256": "f1f87d95aa27f91a40fe16107f679978950e82ba41bffc5cd4c55b18f0dbe07d",
+        "bytes": 3334233,
+        "retrieved_at": "2026-11-21T13:37:32.596482+00:00",
+        "etag": "\"30f21081ad50229bdd16663cdb6e27cb\"",
+        "last_modified": "Wed, 10 Jul 2024 10:45:07 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084032.0.0",
+        "sha256": "03e73ff08c492ae970c1c037e7f2db4eee832bdf53f217b47dba7528d187690f",
+        "bytes": 3324848,
+        "retrieved_at": "2026-11-21T13:37:32.934908+00:00",
+        "etag": "\"bd3584140a57531a566210d73d9f21e4\"",
+        "last_modified": "Sun, 10 Dec 2023 14:51:15 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084056.0.0",
+        "sha256": "563c1b1c4ed8b072036ed783b16ef50948da5d993c45aa6356737d9e86714ec1",
+        "bytes": 3329044,
+        "retrieved_at": "2026-11-21T13:37:33.167693+00:00",
+        "etag": "\"5680f4092d6d9a0b926ee2d2df30ebae\"",
+        "last_modified": "Sun, 10 Dec 2023 09:52:07 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084080.0.0",
+        "sha256": "f6a155815f1f1044a26e3f89630532e0f4df1a82921f4e84f2e71f3a3014be7a",
+        "bytes": 3331530,
+        "retrieved_at": "2026-11-21T13:37:33.018510+00:00",
+        "etag": "\"b4c1dbaf3419a4878a9dc7844db6a6ce\"",
+        "last_modified": "Sat, 09 Dec 2023 15:45:16 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084104.0.0",
+        "sha256": "8f15b1d4b7aef61acacbc3a5c9d4b30a12f780ad90e54ab293b54adc9445e538",
+        "bytes": 3320208,
+        "retrieved_at": "2026-11-21T13:37:33.176754+00:00",
+        "etag": "\"78a0dd0c5426445aea7c8c6c96375204\"",
+        "last_modified": "Sun, 10 Dec 2023 13:12:45 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084128.0.0",
+        "sha256": "586a6c2cdb0476913fdd4ae6ee17789f2d134a19408b5b1d1dcbb1697eef250e",
+        "bytes": 3327628,
+        "retrieved_at": "2026-11-21T13:37:33.414833+00:00",
+        "etag": "\"0c53dc498994cfa71eac8ce40dd9da13\"",
+        "last_modified": "Sun, 10 Dec 2023 11:55:56 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084152.0.0",
+        "sha256": "f18013302558142a76928e4f809164582ffcf4483206b632758b835dd9f46a49",
+        "bytes": 3326442,
+        "retrieved_at": "2026-11-21T13:37:33.127915+00:00",
+        "etag": "\"e14f0f360a3edab424fd1940d1643234\"",
+        "last_modified": "Sun, 10 Dec 2023 15:16:24 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084176.0.0",
+        "sha256": "5af1ba15e18e0777124049dc26123a2a87bd1521ce237dbc161c8c34782334e0",
+        "bytes": 3326957,
+        "retrieved_at": "2026-11-21T13:37:33.256725+00:00",
+        "etag": "\"53aa9bd670c8866bcb368802ea294a91\"",
+        "last_modified": "Sun, 10 Dec 2023 10:40:44 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084200.0.0",
+        "sha256": "635965b1c6fcd669d6aeb9ed45b5ad343e180c069e820b88e198362585524857",
+        "bytes": 3324263,
+        "retrieved_at": "2026-11-21T13:37:33.375238+00:00",
+        "etag": "\"82739fd3bacceefbcbb1bbe605c7ce27\"",
+        "last_modified": "Sun, 10 Dec 2023 16:07:52 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084224.0.0",
+        "sha256": "87d3d7fd471578375cfaec24b2a313609a483e1b8cbbdb65dc67e690badeb970",
+        "bytes": 3321183,
+        "retrieved_at": "2026-11-21T13:37:33.311163+00:00",
+        "etag": "\"78c8e25569cbba91220fb100eda7ee34\"",
+        "last_modified": "Sun, 10 Dec 2023 13:36:58 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084248.0.0",
+        "sha256": "5f9494b9eff3407bda596b767142751189844bbfb258f37c24bcaeeca75b0d28",
+        "bytes": 3321844,
+        "retrieved_at": "2026-11-21T13:37:33.457457+00:00",
+        "etag": "\"1c28ffdf241c9c466054339474f317fe\"",
+        "last_modified": "Sun, 10 Dec 2023 10:16:24 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084272.0.0",
+        "sha256": "aec34623c576c3f54f1bb8e406cc5474d7aaa3860502cf29938be5cabb04f59a",
+        "bytes": 3323186,
+        "retrieved_at": "2026-11-21T13:37:34.057117+00:00",
+        "etag": "\"33c95643c563e93332cbacdc7cd61a4e\"",
+        "last_modified": "Sat, 09 Dec 2023 14:57:11 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084296.0.0",
+        "sha256": "6d3cb2c730e5991d599402f58d32cc7dd47d6298a6463908fd0d995559a1aec2",
+        "bytes": 3323769,
+        "retrieved_at": "2026-11-21T13:37:33.815187+00:00",
+        "etag": "\"6d42551346bf2e729d4484aacf2557dc\"",
+        "last_modified": "Sun, 10 Dec 2023 12:21:12 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084320.0.0",
+        "sha256": "835468949026835058faa192e97eaa1e4e185da092b33ebba2462abfddccd57b",
+        "bytes": 3316301,
+        "retrieved_at": "2026-11-21T13:37:34.476995+00:00",
+        "etag": "\"6ff64af1f9e58977a994fb796722b5b0\"",
+        "last_modified": "Sun, 10 Dec 2023 09:26:27 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084344.0.0",
+        "sha256": "5e41b087eb22df9eee90a667b8dcfd205ad2e540ad5aaaf8b4c3fda458636a48",
+        "bytes": 3315387,
+        "retrieved_at": "2026-11-21T13:37:34.051116+00:00",
+        "etag": "\"b0e169c04a908e63891be40ae91554f4\"",
+        "last_modified": "Sat, 09 Dec 2023 14:34:15 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084368.0.0",
+        "sha256": "493852f7d538beced2308e314727e78bc60fcecfc73fac40c8e24a82763314fa",
+        "bytes": 3325652,
+        "retrieved_at": "2026-11-21T13:37:34.181221+00:00",
+        "etag": "\"f64bbc76fea9c4b215ffef0d0d4eab91\"",
+        "last_modified": "Sun, 10 Dec 2023 16:57:30 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084392.0.0",
+        "sha256": "46284691ab9c628f271aea6afb83ebd7ab766e2c83c726344331320855cde4d0",
+        "bytes": 3327190,
+        "retrieved_at": "2026-11-21T13:37:34.031623+00:00",
+        "etag": "\"85d93e06d13e94c7c351235afb0a6123\"",
+        "last_modified": "Sun, 10 Dec 2023 14:26:10 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084416.0.0",
+        "sha256": "cb48af8768cbfb842e3c63ecd977d5a30c27a8b33b14afaf3df1eb214e4722da",
+        "bytes": 3324101,
+        "retrieved_at": "2026-11-21T13:37:34.065250+00:00",
+        "etag": "\"0263416c016aa43d7e6390734614102a\"",
+        "last_modified": "Sat, 09 Dec 2023 14:58:44 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084440.0.0",
+        "sha256": "702983a9eb7548eef7c74745c6da28565528dcf59c5e60908530a19a77e4c556",
+        "bytes": 3324500,
+        "retrieved_at": "2026-11-21T13:37:34.336802+00:00",
+        "etag": "\"9ce743a6a8d2b7092809789ae42f039c\"",
+        "last_modified": "Sat, 09 Dec 2023 16:09:20 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084464.0.0",
+        "sha256": "dec5e939c53393ab3d06d8c710d1d3a67d5da33cc7d71ddd71546d9f27530587",
+        "bytes": 3326114,
+        "retrieved_at": "2026-11-21T13:37:34.333800+00:00",
+        "etag": "\"24fd61b1e324fb6232ed186826a7ae05\"",
+        "last_modified": "Sun, 10 Dec 2023 11:05:24 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084488.0.0",
+        "sha256": "9c571105ee9b50b9b49b576cdb5fee8f75b6b326441a33e8d3291db2068c1881",
+        "bytes": 3317503,
+        "retrieved_at": "2026-11-21T13:37:34.327766+00:00",
+        "etag": "\"81aeac01f8e53549f2fec9e9a99c6713\"",
+        "last_modified": "Sat, 09 Dec 2023 15:37:27 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084512.0.0",
+        "sha256": "c5c21ca942f1e4932d6c54c2938ba0a1453095131d6a5a4af6d026d0a5cff074",
+        "bytes": 3323914,
+        "retrieved_at": "2026-11-21T13:37:35.127303+00:00",
+        "etag": "\"02b9b6bd59823efd0445a475357cd211\"",
+        "last_modified": "Sun, 10 Dec 2023 14:01:42 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084536.0.0",
+        "sha256": "0d4a33e404226380a6155e29af6bbf23b2725cfbe36354d7c1628527cb5f7ba7",
+        "bytes": 3316224,
+        "retrieved_at": "2026-11-21T13:37:35.696760+00:00",
+        "etag": "\"d977539a1ebc8b298461254e4c3d3032\"",
+        "last_modified": "Sat, 09 Dec 2023 16:02:12 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084560.0.0",
+        "sha256": "840cbdd1bb81eaa5723eebbd49003468afa17dcf142c8245717a6aee96c7ae35",
+        "bytes": 3308957,
+        "retrieved_at": "2026-11-21T13:37:35.100530+00:00",
+        "etag": "\"60a34fab995f7bfa7debab9a89f90d63\"",
+        "last_modified": "Sun, 10 Dec 2023 08:34:34 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084584.0.0",
+        "sha256": "f2d777be1f1426bf79cc5531bc3022170c025d9827d324e0bb8bf86676e49835",
+        "bytes": 3318856,
+        "retrieved_at": "2026-11-21T13:37:35.583577+00:00",
+        "etag": "\"f2f7a98b7d9a44bf42f1cd3580a1a89d\"",
+        "last_modified": "Sun, 10 Dec 2023 15:42:49 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084608.0.0",
+        "sha256": "7ec9e86e1ececc3af3254cd340eda4b351c4a6daffeef4f643d45cc5b486d65e",
+        "bytes": 3324592,
+        "retrieved_at": "2026-11-21T13:37:35.232699+00:00",
+        "etag": "\"872b1685d930c5f0e390552a5715a03e\"",
+        "last_modified": "Sun, 10 Dec 2023 09:01:14 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084632.0.0",
+        "sha256": "4d728a867bb190e1ec4a95bcb2d36ca66ad36ad832628a9ab2cf089bd2646204",
+        "bytes": 3314761,
+        "retrieved_at": "2026-11-21T13:37:35.645565+00:00",
+        "etag": "\"03ff0fada6b67e33e185f5e134280d1d\"",
+        "last_modified": "Sun, 10 Dec 2023 11:30:39 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084656.0.0",
+        "sha256": "f00d2e8455df71a9b8a5c2c8dd0407a423bb03f3fc474a5b9526476f18419d86",
+        "bytes": 3312645,
+        "retrieved_at": "2026-11-21T13:37:35.676101+00:00",
+        "etag": "\"738a8b44131f34df89797cff56598155\"",
+        "last_modified": "Sun, 10 Dec 2023 12:46:55 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084680.0.0",
+        "sha256": "24c3b4c0651b0abfafa676a2cc0ebab1a318fe0df26e28c14bd4be3f2d9d171a",
+        "bytes": 3323967,
+        "retrieved_at": "2026-11-21T13:37:35.644972+00:00",
+        "etag": "\"66c0314d80e3eb01ab694e0fa8080390\"",
+        "last_modified": "Sun, 10 Dec 2023 16:32:05 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084704.0.0",
+        "sha256": "dafb0471e51098e469fdf1850769d314b63f072c2e16efefd95b57068551db07",
+        "bytes": 3328210,
+        "retrieved_at": "2026-11-21T13:37:35.724133+00:00",
+        "etag": "\"04530df8bc5dce93ab333fbf5dfcf189\"",
+        "last_modified": "Sat, 09 Dec 2023 16:41:18 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084728.0.0",
+        "sha256": "8a339ce15effa73e59b717b4a426edcb554880758696105920bd6f365f432637",
+        "bytes": 3333389,
+        "retrieved_at": "2026-11-21T13:37:35.648873+00:00",
+        "etag": "\"22e7c761786b875e47301626f65cb402\"",
+        "last_modified": "Wed, 10 Jul 2024 09:09:37 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084752.0.0",
+        "sha256": "1f72967271697446b8c14cf6e5d9b66476097d2d7504c1021e9215b8738fe312",
+        "bytes": 3332306,
+        "retrieved_at": "2026-11-21T13:37:36.232370+00:00",
+        "etag": "\"a2f69c56861cf1178f2a810065a7adf0\"",
+        "last_modified": "Sun, 14 Jan 2024 16:16:29 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084776.0.0",
+        "sha256": "2d37d5083c8666b5d2ef9724debe3b4f23e987c68de16e6bdce0fd87a3e4ba84",
+        "bytes": 3326418,
+        "retrieved_at": "2026-11-21T13:37:36.037163+00:00",
+        "etag": "\"404ed384574c181feeae69ff9b1f3049\"",
+        "last_modified": "Sun, 14 Jan 2024 17:04:43 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084800.0.0",
+        "sha256": "67b3dceb225c5527c8e5424a3f1fc35ff5eaf795af300385a4838d51b864ce66",
+        "bytes": 3314105,
+        "retrieved_at": "2026-11-21T13:37:36.328916+00:00",
+        "etag": "\"d69a40a208a72348d1f9b5a79869aa2a\"",
+        "last_modified": "Sun, 14 Jan 2024 17:28:37 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084824.0.0",
+        "sha256": "0a6232753a7a77ed9fbd0b38588555a170b37596fa9c1dc443e1d8fefd671746",
+        "bytes": 3316651,
+        "retrieved_at": "2026-11-21T13:37:36.831710+00:00",
+        "etag": "\"d8a85fee1d0cee4eac870ceeadd4dbbb\"",
+        "last_modified": "Sun, 14 Jan 2024 20:51:08 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084848.0.0",
+        "sha256": "5118c7a09b9dc85bbb57dc278d1aa143573e36a099b55fe1672c4fb15b7a72a4",
+        "bytes": 3314598,
+        "retrieved_at": "2026-11-21T13:37:36.869178+00:00",
+        "etag": "\"88f8e4dc5139e9b636dd08c1f28ed3b0\"",
+        "last_modified": "Sun, 14 Jan 2024 21:33:29 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084872.0.0",
+        "sha256": "76f2b09dd890aba32b906a63596da76e8e7a1fedde5148ada9e5870eb02bbc8a",
+        "bytes": 3313138,
+        "retrieved_at": "2026-11-21T13:37:37.098333+00:00",
+        "etag": "\"7241478490c65c6bcab3e6172562a516\"",
+        "last_modified": "Sun, 14 Jan 2024 16:57:00 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084896.0.0",
+        "sha256": "d2a5eb55824d6fc0ae8f12a54ff43222171de4631c3788a2ce8e02f28857676f",
+        "bytes": 3320358,
+        "retrieved_at": "2026-11-21T13:37:37.095385+00:00",
+        "etag": "\"1b41fb881f94e287162032ceac03206b\"",
+        "last_modified": "Sun, 14 Jan 2024 20:42:59 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084920.0.0",
+        "sha256": "e85270b889b9265e7b8d27afa7d5afe20f22b863811ed0f89635a3a9678c21f1",
+        "bytes": 3325573,
+        "retrieved_at": "2026-11-21T13:37:36.940459+00:00",
+        "etag": "\"3dd7c1212026dcc6f2db422e962539f5\"",
+        "last_modified": "Sun, 14 Jan 2024 18:35:18 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084944.0.0",
+        "sha256": "389e0d72b3437591bbb2ab91ebd824ad75527be1b698e2591e8a3a57c182d14f",
+        "bytes": 3320774,
+        "retrieved_at": "2026-11-21T13:37:37.105763+00:00",
+        "etag": "\"e51a3ba60eee434acb3d129d2aadf754\"",
+        "last_modified": "Sun, 14 Jan 2024 16:08:37 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084968.0.0",
+        "sha256": "4305a6f9882eabe8737df5d8e49c2e611f987b948e33cd029cb4a1719e4b0d18",
+        "bytes": 3321374,
+        "retrieved_at": "2026-11-21T13:37:37.296250+00:00",
+        "etag": "\"82d2ab529a80165172fc100c8dc5a278\"",
+        "last_modified": "Sun, 14 Jan 2024 21:15:55 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1084992.0.0",
+        "sha256": "c14383466f548597606ad97742f9562b0d4e4ca7d7211529c35e3b217d5b64fa",
+        "bytes": 3318543,
+        "retrieved_at": "2026-11-21T13:37:37.376471+00:00",
+        "etag": "\"51cb3a3528719a8e1048beac3ded2030\"",
+        "last_modified": "Sun, 14 Jan 2024 18:17:42 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1085016.0.0",
+        "sha256": "9916438310b212fc34136e418806867e97866149b8be095f246f07e7ed62750d",
+        "bytes": 3322581,
+        "retrieved_at": "2026-11-21T13:37:37.232879+00:00",
+        "etag": "\"49f3436dde7a7ea2d0b24a12710d9774\"",
+        "last_modified": "Sun, 14 Jan 2024 18:43:44 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1085040.0.0",
+        "sha256": "854b5f8875511bda93d14fe84eb99c80e0dc0e182ccc61518856b24abac89e17",
+        "bytes": 3324175,
+        "retrieved_at": "2026-11-21T13:37:38.006552+00:00",
+        "etag": "\"d0f962e718c2ff8d764f4a60e02a51a8\"",
+        "last_modified": "Sun, 14 Jan 2024 19:01:14 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1085064.0.0",
+        "sha256": "115188b5fd25f83b05e1e5fdeb2d5d3141a8d0d3c16cc7fec9316a72cde1bb01",
+        "bytes": 3314714,
+        "retrieved_at": "2026-11-21T13:37:38.710469+00:00",
+        "etag": "\"b67bb232280f45a29c66c03488a604c4\"",
+        "last_modified": "Sun, 14 Jan 2024 19:09:35 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/1085088.0.0",
+        "sha256": "8f1c0529bcd14cd69edca3469e71972b70e4a64b91165c9a5e42941adcbbc3d5",
+        "bytes": 3315262,
+        "retrieved_at": "2026-11-21T13:37:38.690836+00:00",
+        "etag": "\"9c1f1fed9b20af3b6021a6f30c987728\"",
+        "last_modified": "Sun, 14 Jan 2024 20:25:34 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/.zarray",
+        "sha256": "1e97549514364c3270a42a3af331173226d8f23a57c2378be9db14b924580800",
+        "bytes": 373,
+        "retrieved_at": "2026-11-21T13:37:29.442227+00:00",
+        "etag": "\"5dce91b288b22808b961baac7568605c\"",
+        "last_modified": "Wed, 21 Aug 2024 06:19:56 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/.zattrs",
+        "sha256": "1b7d939ed31f60db4db3c518926a83a439c55fc1714d9aed613e00ca0af67ad9",
+        "bytes": 187,
+        "retrieved_at": "2026-11-21T13:37:29.577179+00:00",
+        "etag": "\"88960845af1e7b5d17847e8e861f151e\"",
+        "last_modified": "Tue, 19 Sep 2023 06:55:26 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083288.0.0",
+        "sha256": "e1e89fb15cf75f86e1315cd12a33b6757d7f1969595709d63e8383bd19718b16",
+        "bytes": 3340732,
+        "retrieved_at": "2026-11-21T13:37:38.519726+00:00",
+        "etag": "\"463b7571cdbde213f791c30b2274139c\"",
+        "last_modified": "Fri, 10 Nov 2023 09:18:11 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083312.0.0",
+        "sha256": "f14e87cd5e0bbfb0087de7144617acacd62f6bdca5d5760cd534c586ca0c7a3b",
+        "bytes": 3341716,
+        "retrieved_at": "2026-11-21T13:37:38.855842+00:00",
+        "etag": "\"50c2ab0e61d10db4f725470271d9f444\"",
+        "last_modified": "Fri, 10 Nov 2023 09:11:18 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083336.0.0",
+        "sha256": "4671e826848a8e0b0518191c22a4c7883963a10c84a66ec56b33636cb24064e2",
+        "bytes": 3339574,
+        "retrieved_at": "2026-11-21T13:37:38.831769+00:00",
+        "etag": "\"50c5dd2d5014c0d281c9b050585fd675\"",
+        "last_modified": "Fri, 10 Nov 2023 09:48:01 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083360.0.0",
+        "sha256": "8f25ab764124172f92f540b35a6261518139daaaace0052f76c820fa54bd041f",
+        "bytes": 3344004,
+        "retrieved_at": "2026-11-21T13:37:38.879043+00:00",
+        "etag": "\"61daba2f80a41957b4d5a3c51c796080\"",
+        "last_modified": "Fri, 10 Nov 2023 08:09:31 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083384.0.0",
+        "sha256": "d6555e83c742eb8d256612096528c80adec6bd7f7a283fe9f0d3cd5f822b0ba5",
+        "bytes": 3344283,
+        "retrieved_at": "2026-11-21T13:37:39.016780+00:00",
+        "etag": "\"094bb811656e38f3f3231bf521bf84ad\"",
+        "last_modified": "Fri, 10 Nov 2023 07:57:45 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083408.0.0",
+        "sha256": "a299bf76de7183c8e38725ec123e8b2fbe207527b1d92987d32ed71a78131a88",
+        "bytes": 3344484,
+        "retrieved_at": "2026-11-21T13:37:39.177142+00:00",
+        "etag": "\"d863ce3f6b675cb8675eadb667241c37\"",
+        "last_modified": "Fri, 10 Nov 2023 08:04:06 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083432.0.0",
+        "sha256": "b659593aa1ad2a4fb2c74ffdb055e8e438bc477a3c7df057fa4dd442a9361f99",
+        "bytes": 3342189,
+        "retrieved_at": "2026-11-21T13:37:39.214009+00:00",
+        "etag": "\"89e5b0c6f89b67755a15789acf7db9a3\"",
+        "last_modified": "Fri, 10 Nov 2023 08:59:46 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083456.0.0",
+        "sha256": "ce12599dee85a77f27c2785770c7d079332827096136fe15ed686e17b9dc008d",
+        "bytes": 3340126,
+        "retrieved_at": "2026-11-21T13:37:39.328007+00:00",
+        "etag": "\"eeb092929aed58e63ec51c4a2634317f\"",
+        "last_modified": "Fri, 10 Nov 2023 08:34:43 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083480.0.0",
+        "sha256": "4eb372aafab30f560fd60191b7fdd3db455f8366df35182ac7d096d4537d3c20",
+        "bytes": 3346626,
+        "retrieved_at": "2026-11-21T13:37:40.489111+00:00",
+        "etag": "\"fb3b62e1e1f0f94ab11580d39808e91d\"",
+        "last_modified": "Fri, 10 Nov 2023 08:28:28 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083504.0.0",
+        "sha256": "487f3bbb66930c21c07892c9e64f2231e95988e8ef93e79de598cf9bfc92a100",
+        "bytes": 3346469,
+        "retrieved_at": "2026-11-21T13:37:40.022638+00:00",
+        "etag": "\"fe394802bc9596137e4a52d83048358a\"",
+        "last_modified": "Fri, 10 Nov 2023 09:50:06 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083528.0.0",
+        "sha256": "ce782973002f0600841db350e8bbd670f0da0ad8b49c5e570fabaa73952bf448",
+        "bytes": 3351506,
+        "retrieved_at": "2026-11-21T13:37:40.407745+00:00",
+        "etag": "\"42cec72f82f4a516f687717bc8596f8c\"",
+        "last_modified": "Fri, 10 Nov 2023 10:07:14 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083552.0.0",
+        "sha256": "28d4d763734b6e8db2bb1134fdad72ad778c4051af5ab5ba9c1693f75af3f365",
+        "bytes": 3343111,
+        "retrieved_at": "2026-11-21T13:37:40.506553+00:00",
+        "etag": "\"64dfebd7430c689c89a545ff3bf03d71\"",
+        "last_modified": "Fri, 10 Nov 2023 09:42:41 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083576.0.0",
+        "sha256": "e41d32274dccfd80dd0236a9fc47c8608fcb956483b348c3649a207875f178a8",
+        "bytes": 3339056,
+        "retrieved_at": "2026-11-21T13:37:40.072699+00:00",
+        "etag": "\"466b5e464248e4afc43d32e8af902c8e\"",
+        "last_modified": "Fri, 10 Nov 2023 10:01:15 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083600.0.0",
+        "sha256": "2281249d15a38e3db358bfd8d07d1694cc0d668c0de8fd2e4873695bd1fc0645",
+        "bytes": 3342653,
+        "retrieved_at": "2026-11-21T13:37:40.629531+00:00",
+        "etag": "\"1f16b296ba8519895a2744db76a8f0d8\"",
+        "last_modified": "Fri, 10 Nov 2023 08:22:15 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083624.0.0",
+        "sha256": "bc3fe7303fa7b583f5573301f4838eea430ab1e3a9c4d472cdf6ff3380627181",
+        "bytes": 3346741,
+        "retrieved_at": "2026-11-21T13:37:40.453300+00:00",
+        "etag": "\"01363b8a3397c179b1db6756d744822c\"",
+        "last_modified": "Fri, 10 Nov 2023 07:18:31 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083648.0.0",
+        "sha256": "cb59fd7c5b9256eaa585968439a6076147e6c45a7be4a401512fec63a6cb1743",
+        "bytes": 3344584,
+        "retrieved_at": "2026-11-21T13:37:40.930186+00:00",
+        "etag": "\"16f75f63f435fca83ea1278791c2fda0\"",
+        "last_modified": "Fri, 10 Nov 2023 07:20:29 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083672.0.0",
+        "sha256": "4f709b1535375a899b2c56856896aa9b1f4364d2035e37bec9c32a557b963160",
+        "bytes": 3341400,
+        "retrieved_at": "2026-11-21T13:37:40.683440+00:00",
+        "etag": "\"a34c86352ded9602bfb8d11be4a39961\"",
+        "last_modified": "Fri, 10 Nov 2023 08:52:46 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083696.0.0",
+        "sha256": "ea83ef69e625a868cbd996b3cb8fd739fdccfda24bc374de22598613b80d1443",
+        "bytes": 3343223,
+        "retrieved_at": "2026-11-21T13:37:40.916186+00:00",
+        "etag": "\"0c9dbd946713a06649673deb1c64d2c0\"",
+        "last_modified": "Fri, 10 Nov 2023 07:39:19 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083720.0.0",
+        "sha256": "d4f27aad975487bb1299eaf2c163676fea0d0f85e92c149ac60d08f4bdf8d413",
+        "bytes": 3341233,
+        "retrieved_at": "2026-11-21T13:37:41.482086+00:00",
+        "etag": "\"0f3216f852425d6b18f9a685846b78c8\"",
+        "last_modified": "Fri, 10 Nov 2023 07:32:52 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083744.0.0",
+        "sha256": "0f02a913c9f5a7de0902b0a4fda4f953d4d9cde22e3ec2226843ffbb0e567a02",
+        "bytes": 3336106,
+        "retrieved_at": "2026-11-21T13:37:41.054887+00:00",
+        "etag": "\"7daaa1d3817c7a954ee0b7d358f2ced0\"",
+        "last_modified": "Fri, 10 Nov 2023 07:06:49 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083768.0.0",
+        "sha256": "92a7b37c654156d9d6527075f094d74dc74d5fa0dc7b190dca1d9ad613fde6f2",
+        "bytes": 3335679,
+        "retrieved_at": "2026-11-21T13:37:41.938335+00:00",
+        "etag": "\"89eb5e205cd974f4979ad91c6af83cdd\"",
+        "last_modified": "Fri, 10 Nov 2023 07:44:16 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083792.0.0",
+        "sha256": "0b906f3c90acddca8b34aadba4daae9b4b69e907718ffc44f0988758aee9d83b",
+        "bytes": 3340694,
+        "retrieved_at": "2026-11-21T13:37:41.723233+00:00",
+        "etag": "\"56aae8f3c4222a1c93edda0ed5c2e93d\"",
+        "last_modified": "Fri, 10 Nov 2023 08:58:19 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083816.0.0",
+        "sha256": "e08351c9226b1546ffd342044156b508de4f7db0a15d6a0701ac0e575e666525",
+        "bytes": 3341685,
+        "retrieved_at": "2026-11-21T13:37:41.655819+00:00",
+        "etag": "\"ba1828d1c8eb7bb8afe4ea4629ea7abb\"",
+        "last_modified": "Fri, 10 Nov 2023 08:34:21 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083840.0.0",
+        "sha256": "5fd59b5b28645eb4b6ebf43d2c52e2bbfad11b735d480042a6d492371f351cb8",
+        "bytes": 3343189,
+        "retrieved_at": "2026-11-21T13:37:41.983644+00:00",
+        "etag": "\"14105371cd78eebd52761b931ce88ebe\"",
+        "last_modified": "Fri, 10 Nov 2023 08:09:56 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083864.0.0",
+        "sha256": "99c8e6ec422a3e36d321bbea8f475f52e280c02b7a63bf47d50559218105b885",
+        "bytes": 3345889,
+        "retrieved_at": "2026-11-21T13:37:41.827351+00:00",
+        "etag": "\"42f97c52e68937529a15823439f4fd07\"",
+        "last_modified": "Fri, 10 Nov 2023 08:46:49 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083888.0.0",
+        "sha256": "43481c89ddde5fb91375f322e78a0de732e5c2095fa8fa54c6bdad44c2d2880b",
+        "bytes": 3346122,
+        "retrieved_at": "2026-11-21T13:37:42.272733+00:00",
+        "etag": "\"baabb8351bf5e5600eb2a25f7790ee07\"",
+        "last_modified": "Fri, 10 Nov 2023 09:24:58 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083912.0.0",
+        "sha256": "54889774b15ed6c91de4dad272b54d894eb581b64a21d25e4e7c7ea937dd848e",
+        "bytes": 3347995,
+        "retrieved_at": "2026-11-21T13:37:42.407055+00:00",
+        "etag": "\"9d3e2f85a8624ebfd18b0e0eb840796b\"",
+        "last_modified": "Fri, 10 Nov 2023 07:14:02 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083936.0.0",
+        "sha256": "455b09c8e4ab241229a3946bdd87846c65fd2d9dd54fef3555e041c841ca8beb",
+        "bytes": 3344706,
+        "retrieved_at": "2026-11-21T13:37:42.497385+00:00",
+        "etag": "\"28a669efdaa5b6e65f07d0388340879a\"",
+        "last_modified": "Fri, 10 Nov 2023 09:36:20 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083960.0.0",
+        "sha256": "12e84e3a44c74ca76aba21fec95a225863429c07ff2182d54adb6d44c2b20724",
+        "bytes": 3351169,
+        "retrieved_at": "2026-11-21T13:37:42.486892+00:00",
+        "etag": "\"fd437ee36978f0c9a65ba54990015656\"",
+        "last_modified": "Fri, 10 Nov 2023 09:23:00 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1083984.0.0",
+        "sha256": "5fbf35bb80a8b9163715ed11993489b037bc3f010bdfd18ffd54936ab61f683b",
+        "bytes": 3348279,
+        "retrieved_at": "2026-11-21T13:37:42.751768+00:00",
+        "etag": "\"ff2993ba5d38b2892572485f9bd1c377\"",
+        "last_modified": "Fri, 10 Nov 2023 07:45:29 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084008.0.0",
+        "sha256": "ee16323e950362ebe0b49b1023440c8203a44b50be7c413d94b37a2e3ebf7cb1",
+        "bytes": 3345228,
+        "retrieved_at": "2026-11-21T13:37:42.738126+00:00",
+        "etag": "\"301647d98b15bfd7b3ba7d61b7267d95\"",
+        "last_modified": "Wed, 10 Jul 2024 10:45:06 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084032.0.0",
+        "sha256": "27c0bed2c4daeaa290423945dc8d953b69eac3607f463f37da1fa4871987aaee",
+        "bytes": 3346771,
+        "retrieved_at": "2026-11-21T13:37:42.762935+00:00",
+        "etag": "\"80ee0cdf127ae491a800211462351906\"",
+        "last_modified": "Sun, 10 Dec 2023 14:51:14 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084056.0.0",
+        "sha256": "17af91915ca1e3d57b9c273ab74fd1f5eb3cdcc6358ed69a6b980b23a5baa85d",
+        "bytes": 3343563,
+        "retrieved_at": "2026-11-21T13:37:42.830035+00:00",
+        "etag": "\"3c7ff4f2f62aa631bf095252e0343815\"",
+        "last_modified": "Sun, 10 Dec 2023 09:52:06 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084080.0.0",
+        "sha256": "65cb57a7349f3d2521c4c26244251aab764c7279dcd92e1bfa081ddf2e466e8b",
+        "bytes": 3340752,
+        "retrieved_at": "2026-11-21T13:37:43.394026+00:00",
+        "etag": "\"2fc542886e3a2c7508e0c8c36f7cb3bd\"",
+        "last_modified": "Sat, 09 Dec 2023 15:45:15 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084104.0.0",
+        "sha256": "46b703cb1327280bc8b8055f6e4f10c6cd08cfa7d81c552fff0e35e0e046168e",
+        "bytes": 3346385,
+        "retrieved_at": "2026-11-21T13:37:42.980540+00:00",
+        "etag": "\"c7a3eb1cdc92d1c8429bacce2bc25ae4\"",
+        "last_modified": "Sun, 10 Dec 2023 13:12:44 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084128.0.0",
+        "sha256": "43aa5a5da65466bba17b8549d4c5b2911498d55c58ffc2f254b8a5658a687533",
+        "bytes": 3347766,
+        "retrieved_at": "2026-11-21T13:37:43.601509+00:00",
+        "etag": "\"8086ceeb90384b5d9bfa148750a15deb\"",
+        "last_modified": "Sun, 10 Dec 2023 11:55:55 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084152.0.0",
+        "sha256": "c0e45cb6d3ca220c9c09ee75d06eb82df5fcda16bcb1e50dc4c9eb54b6a958cc",
+        "bytes": 3345624,
+        "retrieved_at": "2026-11-21T13:37:43.808442+00:00",
+        "etag": "\"704127f16e66d9f70432c7d3208c2dce\"",
+        "last_modified": "Sun, 10 Dec 2023 15:16:23 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084176.0.0",
+        "sha256": "18bfc08837226682d4876b6f65c1bd9b87fc558802d1567d4b37a5be4e09f74c",
+        "bytes": 3343062,
+        "retrieved_at": "2026-11-21T13:37:43.804928+00:00",
+        "etag": "\"a18e511a5f2be7cbbe7f6cbea044044b\"",
+        "last_modified": "Sun, 10 Dec 2023 10:40:43 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084200.0.0",
+        "sha256": "35eaf8a2807f6fa7c5c36fb1d4ea774494bad55886bf943f67aa3527e8c54891",
+        "bytes": 3343814,
+        "retrieved_at": "2026-11-21T13:37:44.043027+00:00",
+        "etag": "\"1cb73ee82a208a30c969064447077d3c\"",
+        "last_modified": "Sun, 10 Dec 2023 16:07:51 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084224.0.0",
+        "sha256": "b02742b57ea4154a5b6f48fbc758294a900358e4617fbdab45fb3610f9613fdd",
+        "bytes": 3346895,
+        "retrieved_at": "2026-11-21T13:37:43.837371+00:00",
+        "etag": "\"e69aa4c568b29dd0141708b112b27112\"",
+        "last_modified": "Sun, 10 Dec 2023 13:36:57 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084248.0.0",
+        "sha256": "c68bb9d72122deae5072795f5285c5f044994091e55903047160946617a436e9",
+        "bytes": 3346000,
+        "retrieved_at": "2026-11-21T13:37:44.050180+00:00",
+        "etag": "\"92411b782b7edc814232c613ea526165\"",
+        "last_modified": "Sun, 10 Dec 2023 10:16:23 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084272.0.0",
+        "sha256": "8462314862f664b1998eb077a573ca406d81b3f54daa3c468835db0a590456b1",
+        "bytes": 3348642,
+        "retrieved_at": "2026-11-21T13:37:44.129613+00:00",
+        "etag": "\"4433a04d5835cb9993e34c35ac4a99a9\"",
+        "last_modified": "Sat, 09 Dec 2023 14:57:10 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084296.0.0",
+        "sha256": "39e3cf17c24fe37822145f02a43e9f07355b6d3ac0e0d3a7302917757bce13fe",
+        "bytes": 3344124,
+        "retrieved_at": "2026-11-21T13:37:43.994405+00:00",
+        "etag": "\"87d7fd9b5de6aa00c833515f6e58fa17\"",
+        "last_modified": "Sun, 10 Dec 2023 12:21:11 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084320.0.0",
+        "sha256": "c05e9f90a6e7996bfaed786a4d2033ed2316ff58fa83425daec297723c01d3ca",
+        "bytes": 3336208,
+        "retrieved_at": "2026-11-21T13:37:44.217345+00:00",
+        "etag": "\"d8ddf02daa02061bfcd3fc6fab3af3ec\"",
+        "last_modified": "Sun, 10 Dec 2023 09:26:26 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084344.0.0",
+        "sha256": "be78078c5ff8bd046f6c7de8d53a4e11e913ff7282063ec500266aef05b2c3de",
+        "bytes": 3339187,
+        "retrieved_at": "2026-11-21T13:37:45.056087+00:00",
+        "etag": "\"8f2fc9d143d60276d5eefb0c9cc7f532\"",
+        "last_modified": "Sat, 09 Dec 2023 14:34:14 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084368.0.0",
+        "sha256": "ed6cecd409352a65b438c696734b750d2f7a20ecf2f9362ddbfc7a7cf35f8682",
+        "bytes": 3345748,
+        "retrieved_at": "2026-11-21T13:37:45.367060+00:00",
+        "etag": "\"b97dcc23da4b1c2668f3b2fddd64c8fe\"",
+        "last_modified": "Sun, 10 Dec 2023 16:57:30 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084392.0.0",
+        "sha256": "f8edea6f3cd86d804bbeb88f098478e70d4dd8ea8d739f4972987bc7dacd9371",
+        "bytes": 3346344,
+        "retrieved_at": "2026-11-21T13:37:45.340741+00:00",
+        "etag": "\"7af3ed367af86c47f8a8a6fc83ff2fa0\"",
+        "last_modified": "Sun, 10 Dec 2023 14:26:09 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084416.0.0",
+        "sha256": "6371a1b94b8ffbecedeeb7119ce933ad2d097cbe47d1c45bbf7d2330ed448a68",
+        "bytes": 3343536,
+        "retrieved_at": "2026-11-21T13:37:45.251036+00:00",
+        "etag": "\"1e091e20525b3c2bac56710b95f39bb1\"",
+        "last_modified": "Sat, 09 Dec 2023 14:58:43 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084440.0.0",
+        "sha256": "b610124eb36dd856479abd7a807bc37713fc19e9a10e0a587d321909ac18d346",
+        "bytes": 3335015,
+        "retrieved_at": "2026-11-21T13:37:45.323200+00:00",
+        "etag": "\"63100d8f8eb76e390eb36ba4f38b444c\"",
+        "last_modified": "Sat, 09 Dec 2023 16:09:20 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084464.0.0",
+        "sha256": "1677ba823b9438e97b469ec5c9259a8cff529123e4d79f7f582d7de9a7241e57",
+        "bytes": 3336469,
+        "retrieved_at": "2026-11-21T13:37:45.327116+00:00",
+        "etag": "\"224b23610eeb10d978e249eb3a349c5e\"",
+        "last_modified": "Sun, 10 Dec 2023 11:05:23 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084488.0.0",
+        "sha256": "4c4b0bfb37c5ecad3472decad2b82c27949e1973674d7ac79363ba9dcfc1e680",
+        "bytes": 3346055,
+        "retrieved_at": "2026-11-21T13:37:45.684945+00:00",
+        "etag": "\"f4855dcc16fb4fba51f5a126dd1a3820\"",
+        "last_modified": "Sat, 09 Dec 2023 15:37:27 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084512.0.0",
+        "sha256": "3fd155aa05d67c8751669f037e0dcbb7553cbfa08c4fb604c9fa4de96308a193",
+        "bytes": 3341108,
+        "retrieved_at": "2026-11-21T13:37:45.459068+00:00",
+        "etag": "\"2cad7aa8148ca159954418815348d617\"",
+        "last_modified": "Sun, 10 Dec 2023 14:01:41 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084536.0.0",
+        "sha256": "afa93798851341c6a20ccb9066db1ac61b65b52eb0ed4b66c6874e962b8f43e4",
+        "bytes": 3344144,
+        "retrieved_at": "2026-11-21T13:37:45.664780+00:00",
+        "etag": "\"600e5294141e3810cc267854a525eca4\"",
+        "last_modified": "Sat, 09 Dec 2023 16:02:11 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084560.0.0",
+        "sha256": "b098296d35971da859e8c44d4956e6498f48863b7a7773c8bdbed0a511bb7efc",
+        "bytes": 3340334,
+        "retrieved_at": "2026-11-21T13:37:45.678928+00:00",
+        "etag": "\"812a38b1b94aff41dd963a30f6f015b5\"",
+        "last_modified": "Sun, 10 Dec 2023 08:34:33 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084584.0.0",
+        "sha256": "0fa45f0b9d16a702a3ed4e9eb1279086a9b9f572cc13455f1ff4c684b092716a",
+        "bytes": 3340076,
+        "retrieved_at": "2026-11-21T13:37:45.968002+00:00",
+        "etag": "\"d5c721801eb42b1ddadec8c9b0aa377f\"",
+        "last_modified": "Sun, 10 Dec 2023 15:42:47 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084608.0.0",
+        "sha256": "339755d7180936a4b6240e112d02296efcb3f10b9bdf54aad7ec111e4d996c04",
+        "bytes": 3337113,
+        "retrieved_at": "2026-11-21T13:37:46.207259+00:00",
+        "etag": "\"278a05189a4a659d7a31e5c4b6fdf23d\"",
+        "last_modified": "Sun, 10 Dec 2023 09:01:13 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084632.0.0",
+        "sha256": "8dce0e0c3acacfb676bfbd128de1a017376b5e04f423f8bac0845ce2b1a2eda2",
+        "bytes": 3336125,
+        "retrieved_at": "2026-11-21T13:37:46.667819+00:00",
+        "etag": "\"5c28b8a9837a0f239936b51e3909d085\"",
+        "last_modified": "Sun, 10 Dec 2023 11:30:38 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084656.0.0",
+        "sha256": "c7a1deea1f54fecd404edf59a07dbdb4d9894780562653ec3532c195e6aee4bf",
+        "bytes": 3337124,
+        "retrieved_at": "2026-11-21T13:37:46.751237+00:00",
+        "etag": "\"92260f19111203e49b87595ff61a5c7c\"",
+        "last_modified": "Sun, 10 Dec 2023 12:46:54 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084680.0.0",
+        "sha256": "15ad3c0b407253ffd1dc8e3952929a1d7bfa9671ebba74b46629efc8dc74161e",
+        "bytes": 3336698,
+        "retrieved_at": "2026-11-21T13:37:47.238228+00:00",
+        "etag": "\"bcbdfaa817cde0f5392dfbdc9c2f5d31\"",
+        "last_modified": "Sun, 10 Dec 2023 16:32:04 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084704.0.0",
+        "sha256": "cf4a926c0705cbee992a2ee754ea9b51331ae9d046b738b724d6c2a8a16e1522",
+        "bytes": 3339380,
+        "retrieved_at": "2026-11-21T13:37:47.239382+00:00",
+        "etag": "\"35f2a9b222bff9d5abeb5b16a11ecb45\"",
+        "last_modified": "Sat, 09 Dec 2023 16:41:17 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084728.0.0",
+        "sha256": "bcded1ec057e46b9d7878248def7032295e93947e00a4062bcc7004b9d25e1ad",
+        "bytes": 3332494,
+        "retrieved_at": "2026-11-21T13:37:47.260227+00:00",
+        "etag": "\"780b0d05b61ce561ede88c043711f9a3\"",
+        "last_modified": "Wed, 10 Jul 2024 09:09:37 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084752.0.0",
+        "sha256": "5f570cafe47692d51c99eeaef6452c880aeaa25086275b72a14188af15a139b9",
+        "bytes": 3330415,
+        "retrieved_at": "2026-11-21T13:37:47.219346+00:00",
+        "etag": "\"4c5f955ed850fb74adde57d1772c3f40\"",
+        "last_modified": "Sun, 14 Jan 2024 16:16:28 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084776.0.0",
+        "sha256": "067f04a4c1c60f7711c57c1fccc540b35eb625198aa5a181468c807051d2fbe1",
+        "bytes": 3337240,
+        "retrieved_at": "2026-11-21T13:37:47.305096+00:00",
+        "etag": "\"b8089a5b65e72e0814a1649de539e9bb\"",
+        "last_modified": "Sun, 14 Jan 2024 17:04:43 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084800.0.0",
+        "sha256": "28a41ac6b25143f8d7f857d04f06d98e2e60a78167b5bfa685a3506c32bf445c",
+        "bytes": 3333623,
+        "retrieved_at": "2026-11-21T13:37:47.495259+00:00",
+        "etag": "\"77af588e616ef23e7f484823588b7f19\"",
+        "last_modified": "Sun, 14 Jan 2024 17:28:36 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084824.0.0",
+        "sha256": "8d48f72e4846dd01c33419cf75a5663d629cb927de584c3a4d3ad922daeb4879",
+        "bytes": 3340892,
+        "retrieved_at": "2026-11-21T13:37:47.426898+00:00",
+        "etag": "\"4634c4c142f1320615f7d935daae0d94\"",
+        "last_modified": "Sun, 14 Jan 2024 20:51:08 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084848.0.0",
+        "sha256": "cc692dc466f4ce3c99105bfa641b49ec40a921c704fba1c39a3bbf400e592445",
+        "bytes": 3339887,
+        "retrieved_at": "2026-11-21T13:37:47.478620+00:00",
+        "etag": "\"eb20299f54cfc7b8f75117202ba004ef\"",
+        "last_modified": "Sun, 14 Jan 2024 21:33:29 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084872.0.0",
+        "sha256": "809e23ee44910f9d864eb88f3cec51f5ae1f6df8a61578515c5838241d7ccfaf",
+        "bytes": 3341395,
+        "retrieved_at": "2026-11-21T13:37:47.583843+00:00",
+        "etag": "\"90fc16a135f60ba0fc5c975e5244922b\"",
+        "last_modified": "Sun, 14 Jan 2024 16:56:59 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084896.0.0",
+        "sha256": "634488e0ef8f100b874b818658162ab82d6463912386f983685120497a3de72b",
+        "bytes": 3338931,
+        "retrieved_at": "2026-11-21T13:37:47.978529+00:00",
+        "etag": "\"3ee33b3449d34ac4f0da0c533a60641d\"",
+        "last_modified": "Sun, 14 Jan 2024 20:42:58 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084920.0.0",
+        "sha256": "ddcb8cb548a17c7b89cd7f12c0e17a3c374745307907d7e21ad813d27e669084",
+        "bytes": 3338541,
+        "retrieved_at": "2026-11-21T13:37:48.582197+00:00",
+        "etag": "\"f6327485885722e5fa65347b015ebbf3\"",
+        "last_modified": "Sun, 14 Jan 2024 18:35:17 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084944.0.0",
+        "sha256": "f06d612621593bee2f2917c1ad2ca8305c709463817fa343deb71255f3dcb420",
+        "bytes": 3339888,
+        "retrieved_at": "2026-11-21T13:37:48.605990+00:00",
+        "etag": "\"aab81f42b417085ee6e4c4fc124d0165\"",
+        "last_modified": "Sun, 14 Jan 2024 16:08:36 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084968.0.0",
+        "sha256": "bd7d3fe128a6f2b65c053d58f292040b8e78f38d93fec68afb5d959364c505ad",
+        "bytes": 3337970,
+        "retrieved_at": "2026-11-21T13:37:48.539426+00:00",
+        "etag": "\"4c79a48bff66849e3f9d8cfa3c1b8e0a\"",
+        "last_modified": "Sun, 14 Jan 2024 21:15:55 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1084992.0.0",
+        "sha256": "93d5735aaa587edf9df5bfd02ac22fb3a935eb8e26303cf998311c7a4cc4ac1b",
+        "bytes": 3345600,
+        "retrieved_at": "2026-11-21T13:37:48.323545+00:00",
+        "etag": "\"09c16aa48e90e17f18ebe326e30fa6e6\"",
+        "last_modified": "Sun, 14 Jan 2024 18:17:41 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1085016.0.0",
+        "sha256": "107f8675c0124c76b3c86c2078efdebd338047960532d3a7edae157ea80aae72",
+        "bytes": 3346257,
+        "retrieved_at": "2026-11-21T13:37:48.873516+00:00",
+        "etag": "\"ed3e08638ba2311c47bcfd3915aa909a\"",
+        "last_modified": "Sun, 14 Jan 2024 18:43:43 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1085040.0.0",
+        "sha256": "59f49d71a9e989c8d215ee57d814f6dafa9e2ae759cf9ca36454a9722ebee260",
+        "bytes": 3348199,
+        "retrieved_at": "2026-11-21T13:37:48.964830+00:00",
+        "etag": "\"7705875e0b9889f4fb04b70ebd6db21a\"",
+        "last_modified": "Sun, 14 Jan 2024 19:01:13 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1085064.0.0",
+        "sha256": "39b18e8b42625271a533c022e2faa897512980e3a5be678acbde567cae3c9e02",
+        "bytes": 3351204,
+        "retrieved_at": "2026-11-21T13:37:48.926410+00:00",
+        "etag": "\"c0c42ef7625047e04250c8f093baa536\"",
+        "last_modified": "Sun, 14 Jan 2024 19:09:34 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_v_component_of_wind/1085088.0.0",
+        "sha256": "9769101fc662fc8071e0a11204a19e31e8b1b845cb6b919c621f43dd2b32a484",
+        "bytes": 3350357,
+        "retrieved_at": "2026-11-21T13:37:48.942539+00:00",
+        "etag": "\"e19afd9aaba103deb1e49fdc70ea3849\"",
+        "last_modified": "Sun, 14 Jan 2024 20:25:34 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/latitude/.zarray",
+        "sha256": "aad0eee7c8a71375b715bf39cc2372e6e5f329ce0199f39ae82571a383aea41d",
+        "bytes": 317,
+        "retrieved_at": "2026-11-21T13:37:28.967773+00:00",
+        "etag": "\"623586115d5c37e85a0a0ad5c320fd46\"",
+        "last_modified": "Tue, 19 Sep 2023 06:48:09 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/latitude/.zattrs",
+        "sha256": "a2fdfd5ffee6de34b664b9f1a83b053d362388553e93060b747cf8da872ccdfb",
+        "bytes": 114,
+        "retrieved_at": "2026-11-21T13:37:29.087661+00:00",
+        "etag": "\"d7ba760afd5e4e07965aae7bca426772\"",
+        "last_modified": "Tue, 19 Sep 2023 06:48:10 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/latitude/0",
+        "sha256": "ad2559188f8603a7a136eb4b81c1e96a4a78549a184b6e09def2a60a78631c25",
+        "bytes": 844,
+        "retrieved_at": "2026-11-21T13:37:29.152816+00:00",
+        "etag": "\"257e9f46cc602109e9bf8b5cf23b7a7c\"",
+        "last_modified": "Tue, 19 Sep 2023 06:48:10 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/longitude/.zarray",
+        "sha256": "c5337a85069fa0fc78a930ecd2c9596325fabaa4df4b291f9b387639198baf56",
+        "bytes": 319,
+        "retrieved_at": "2026-11-21T13:37:28.545231+00:00",
+        "etag": "\"705863d7afd14171562de95839f4e635\"",
+        "last_modified": "Tue, 19 Sep 2023 07:05:30 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/longitude/.zattrs",
+        "sha256": "52e4e24692ad6658e99892bb3f46aabbfde9e035fccf78ecd5e4270361a89f4f",
+        "bytes": 115,
+        "retrieved_at": "2026-11-21T13:37:28.656058+00:00",
+        "etag": "\"2fb9942fc2c15144a93eb0779dc1d952\"",
+        "last_modified": "Tue, 19 Sep 2023 07:05:31 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/longitude/0",
+        "sha256": "7942ebac63ba4e69e05575019aaebe2b2ebb927b316590cac1dcfc7eb08f09ee",
+        "bytes": 1587,
+        "retrieved_at": "2026-11-21T13:37:28.809804+00:00",
+        "etag": "\"901e23559c0d9ea8de7e60ac380c7924\"",
+        "last_modified": "Tue, 19 Sep 2023 07:05:31 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/.zarray",
+        "sha256": "78fbb0c14db1c7084fe8572fcb75de5f26457df949b66c4b825d0ca63f27d8e8",
+        "bytes": 322,
+        "retrieved_at": "2026-11-21T13:37:27.615792+00:00",
+        "etag": "\"9d1871befc11019184ccfaeae14983fd\"",
+        "last_modified": "Wed, 21 Aug 2024 06:15:34 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/.zattrs",
+        "sha256": "4eabfc6fc738ca3b3a2fb72aa93ec42e18746a98e063bc72aa18a721a93c1fd6",
+        "bytes": 138,
+        "retrieved_at": "2026-11-21T13:37:27.655959+00:00",
+        "etag": "\"e2ed903e16a6e6881140aca6644523b0\"",
+        "last_modified": "Tue, 19 Sep 2023 07:07:40 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/0",
+        "sha256": "533fae2fa054bdbe47344c72eb6680f0d2d833c57f5a5cd0e818c08c652e5fb4",
+        "bytes": 3573,
+        "retrieved_at": "2026-11-21T13:37:27.890333+00:00",
+        "etag": "\"b41261a1b9577ad9c9e14aa7728d7340\"",
+        "last_modified": "Tue, 19 Sep 2023 07:07:40 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/1",
+        "sha256": "44b0a8ca8d3f69101a15559402af5daaf50c2750cb32738d0fdf35687e7de38a",
+        "bytes": 3576,
+        "retrieved_at": "2026-11-21T13:37:27.892023+00:00",
+        "etag": "\"74edddfd3bdceea334facd138f5e51e4\"",
+        "last_modified": "Tue, 19 Sep 2023 07:07:41 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/10",
+        "sha256": "b059c547738d47e39dd27d48b3850be5d1034ab248c02d3893d9b721e999aa69",
+        "bytes": 3581,
+        "retrieved_at": "2026-11-21T13:37:27.993048+00:00",
+        "etag": "\"571631a8b77229305199f5dcc96f2689\"",
+        "last_modified": "Tue, 19 Sep 2023 07:07:41 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/11",
+        "sha256": "6e5a9ac9e2877fc12d3a6ea7558e34fac5e78ecaa1328d34386039924c4b9558",
+        "bytes": 3577,
+        "retrieved_at": "2026-11-21T13:37:28.044248+00:00",
+        "etag": "\"41e9180cc2b27454ce1ebc521211a6d5\"",
+        "last_modified": "Tue, 19 Sep 2023 07:07:42 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/12",
+        "sha256": "0da3c3796d29218bd7d5f93d33b8af2c5b9787bbfcd9f25fc0b6f5ee0c49b61f",
+        "bytes": 3581,
+        "retrieved_at": "2026-11-21T13:37:28.061645+00:00",
+        "etag": "\"7b566a2813e6314583faecb3f3a6a550\"",
+        "last_modified": "Tue, 19 Sep 2023 07:07:40 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/13",
+        "sha256": "3dd210c64a17f75efa559afd70b013fe17d3b6a8ef438f6c51804b436bb7bf87",
+        "bytes": 3577,
+        "retrieved_at": "2026-11-21T13:37:28.231021+00:00",
+        "etag": "\"a8265b3abe24a80d4f41ad053964b252\"",
+        "last_modified": "Tue, 19 Sep 2023 07:07:41 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/14",
+        "sha256": "6be6247cc11861ebd05cc24c1d74c1f4f95f6463ce634d196fa2c051cb16cbe7",
+        "bytes": 3581,
+        "retrieved_at": "2026-11-21T13:37:28.168762+00:00",
+        "etag": "\"049d6db58eb5c18a5ceeec8dca9b1be6\"",
+        "last_modified": "Tue, 19 Sep 2023 07:07:42 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/15",
+        "sha256": "253cab9fea3ca06ae53e47ebb0b4bc23f8d94f50525b5730585e3a2e31f16daf",
+        "bytes": 3577,
+        "retrieved_at": "2026-11-21T13:37:28.278295+00:00",
+        "etag": "\"b1446e2df81233fe6ff205b52a1c254e\"",
+        "last_modified": "Fri, 10 Nov 2023 06:42:10 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/16",
+        "sha256": "c36f63e9bd0eeb9248494981bce06637366f25e6e16010235596b2a2516b05d8",
+        "bytes": 3581,
+        "retrieved_at": "2026-11-21T13:37:28.235134+00:00",
+        "etag": "\"92c6f7ec596a5722e9795bcf29ea9a58\"",
+        "last_modified": "Wed, 21 Aug 2024 06:15:35 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/17",
+        "sha256": "7b0db42e9e9a691058cbcb01969143b58f3b8e1229edac9ee87cf29ebb032043",
+        "bytes": 3577,
+        "retrieved_at": "2026-11-21T13:37:28.185237+00:00",
+        "etag": "\"a4b4b0a716664e5f524cac24c6cdc666\"",
+        "last_modified": "Wed, 21 Aug 2024 06:15:35 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/18",
+        "sha256": "48c64aac44ebcebbf1879875047e9d842d84edd9a687321ce153647dda38d281",
+        "bytes": 3580,
+        "retrieved_at": "2026-11-21T13:37:28.296032+00:00",
+        "etag": "\"d08e1eb88666f3268e3c04e9db34af91\"",
+        "last_modified": "Wed, 21 Aug 2024 06:15:36 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/19",
+        "sha256": "53fdf9c3998113f9f3c91e7f425698c62ab9357278dcf0ffa1debfe8c13ddf82",
+        "bytes": 3114,
+        "retrieved_at": "2026-11-21T13:37:28.270626+00:00",
+        "etag": "\"63de908134b78d112d1699d71ab50e3f\"",
+        "last_modified": "Wed, 21 Aug 2024 06:15:35 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/2",
+        "sha256": "56d5b5568ab188aa9d1a519de9bc9ed58e8a69088d723b266eda0e11f0fe2248",
+        "bytes": 3579,
+        "retrieved_at": "2026-11-21T13:37:27.786561+00:00",
+        "etag": "\"e49cf860fe3abea4a7515a561b10edf7\"",
+        "last_modified": "Tue, 19 Sep 2023 07:07:41 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/3",
+        "sha256": "1332f4770a63cf9c0ad12a856fb42ca5e178d7615f8880b9729a3a77c1fe4140",
+        "bytes": 3576,
+        "retrieved_at": "2026-11-21T13:37:27.940440+00:00",
+        "etag": "\"2bbc48b04c3ef1a85aef41a9319fc86e\"",
+        "last_modified": "Tue, 19 Sep 2023 07:07:41 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/4",
+        "sha256": "f2226581df8184aa7cd73e56da4beef8142b5fcefbdb4000a7d105143cde4f0f",
+        "bytes": 3581,
+        "retrieved_at": "2026-11-21T13:37:27.995795+00:00",
+        "etag": "\"481f75af5ca4626f476ce04fab4a3e8f\"",
+        "last_modified": "Tue, 19 Sep 2023 07:07:40 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/5",
+        "sha256": "99079a6422ca1fc4df5182fda798ae84c022b3c69d0f844c0aaaad08ab605b0a",
+        "bytes": 3576,
+        "retrieved_at": "2026-11-21T13:37:27.938161+00:00",
+        "etag": "\"c05bc4514118c1c30c25cbcea9a47f1d\"",
+        "last_modified": "Tue, 19 Sep 2023 07:07:40 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/6",
+        "sha256": "351b52dbbc51b7b4fe7bf8b347ff03c895add0ca9d12d66fce4c834e2f4e2ba2",
+        "bytes": 3581,
+        "retrieved_at": "2026-11-21T13:37:27.979559+00:00",
+        "etag": "\"c1fbb273a8dc646e807e1d144acc5997\"",
+        "last_modified": "Tue, 19 Sep 2023 07:07:41 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/7",
+        "sha256": "d0a58824586f1d17f10fdf8a12cb725f58ca1b9732ad917bd10d5e72e6247cac",
+        "bytes": 3576,
+        "retrieved_at": "2026-11-21T13:37:27.993589+00:00",
+        "etag": "\"09d0fd41a96d1006b5d09b1dea667a45\"",
+        "last_modified": "Tue, 19 Sep 2023 07:07:41 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/8",
+        "sha256": "a50a29043bf9cd7a3664516a433572dd4b4924a0e72c27bfbb57389fb24f8b48",
+        "bytes": 3581,
+        "retrieved_at": "2026-11-21T13:37:27.994221+00:00",
+        "etag": "\"15c9387fce89854a303d390040e1f012\"",
+        "last_modified": "Tue, 19 Sep 2023 07:07:41 GMT"
+      },
+      {
+        "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/time/9",
+        "sha256": "5d77379e45f3536784dc6d8996700a200ccb89be465f9505f205de7d33ff9463",
+        "bytes": 3577,
+        "retrieved_at": "2026-11-21T13:37:28.099069+00:00",
+        "etag": "\"5a1d1e0e7d2289f747de7137571e6029\"",
+        "last_modified": "Tue, 19 Sep 2023 07:07:41 GMT"
+      }
+    ],
+    "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr": [
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/.zattrs",
+        "sha256": "09a8bb3c9f1d7ffa24ac65c179e1447a83c67a266fe8afd3d8eaf0a6ca898fff",
+        "bytes": 910,
+        "retrieved_at": "2026-11-21T13:37:26.651482+00:00",
+        "etag": "\"95848711a0155ad4af47a7ff0903bd57\"",
+        "last_modified": "Sun, 07 Jan 2024 18:05:38 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/elevation/.zarray",
+        "sha256": "f096b357e01f8e1585fd55ca02e74f38c6028e791c746084b6deec1b1291860d",
+        "bytes": 315,
+        "retrieved_at": "2026-11-21T13:37:32.935563+00:00",
+        "etag": "\"4bf37aa07340287784c11cfabfb1785d\"",
+        "last_modified": "Sun, 07 Jan 2024 18:42:00 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/elevation/.zattrs",
+        "sha256": "560cc7a3bd596ca100be7c082d51cd31ba65c11d5d580ef2bf50b47cd2daffef",
+        "bytes": 270,
+        "retrieved_at": "2026-11-21T13:37:33.562545+00:00",
+        "etag": "\"3cd8dbad257727cc18e74dfe76e2831d\"",
+        "last_modified": "Sun, 07 Jan 2024 18:37:44 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/elevation/0",
+        "sha256": "69a247146cdfd6e493a459d0559776a2672a973c6252e24848a39b7515fd433a",
+        "bytes": 216,
+        "retrieved_at": "2026-11-21T13:37:34.306486+00:00",
+        "etag": "\"877d3c0f32ff0a90da9f5c92a694db6c\"",
+        "last_modified": "Tue, 17 Nov 2026 06:50:02 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/latitude/.zarray",
+        "sha256": "af90e633c96900ef2197c0bdf9fa9d5ab5dbb3f5814dc4e2060b20ae3607ae54",
+        "bytes": 319,
+        "retrieved_at": "2026-11-21T13:37:29.411112+00:00",
+        "etag": "\"deea18d4e75d78f88df0eb7df21d5c3e\"",
+        "last_modified": "Sun, 07 Jan 2024 18:37:07 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/latitude/.zattrs",
+        "sha256": "07c86445ffa8583fe651475fb526d4c41f8648cef4ae65f684a4e80eb6a2262c",
+        "bytes": 278,
+        "retrieved_at": "2026-11-21T13:37:29.631140+00:00",
+        "etag": "\"3be5e57939d58426bcff64cea569ec10\"",
+        "last_modified": "Sun, 07 Jan 2024 18:42:09 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/latitude/0",
+        "sha256": "3a3e83d0a779203b360c5ea8c1e4c44798fea6d18109a0cf8cd0a3c1cf8915c1",
+        "bytes": 2227,
+        "retrieved_at": "2026-11-21T13:37:30.067436+00:00",
+        "etag": "\"4f1118e4ec08aefa771c43929d2400a7\"",
+        "last_modified": "Tue, 17 Nov 2026 06:50:02 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/longitude/.zarray",
+        "sha256": "6d12dfd8af42fe73ac5b4b76870fa9b65b7ce508d0436555f13f846b92c3e200",
+        "bytes": 319,
+        "retrieved_at": "2026-11-21T13:37:28.724962+00:00",
+        "etag": "\"eaca8b2014bbc1c4f7a991d57128fe23\"",
+        "last_modified": "Sun, 07 Jan 2024 18:39:31 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/longitude/.zattrs",
+        "sha256": "3beb0241b3493e1ebc34ee08cd222660cc601977d50273ff0e09ec12ed6e5b31",
+        "bytes": 292,
+        "retrieved_at": "2026-11-21T13:37:28.938529+00:00",
+        "etag": "\"72975d3bbd97e995d52ff9e72369df61\"",
+        "last_modified": "Sun, 07 Jan 2024 18:38:20 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/longitude/0",
+        "sha256": "35ed36f6041cb392550dfcbeb7f3094d57099184c05f39f14dc48908918e5e3d",
+        "bytes": 3326,
+        "retrieved_at": "2026-11-21T13:37:29.158228+00:00",
+        "etag": "\"ed3991d81a865b3f5c369dd6d2cf7dca\"",
+        "last_modified": "Tue, 17 Nov 2026 06:50:02 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/time/.zarray",
+        "sha256": "4493d0652e6617b44ec7b65520e507fcaba28a4417efab194fb6c303c25cb583",
+        "bytes": 321,
+        "retrieved_at": "2026-11-21T13:37:26.891174+00:00",
+        "etag": "\"f6fd125e3e8ca6923e79b189a04f9179\"",
+        "last_modified": "Tue, 17 Nov 2026 06:37:32 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/time/.zattrs",
+        "sha256": "bb2133da9d9442b87edc5d8bd5269075f52811566dc5ebb526528d47386c7dfa",
+        "bytes": 119,
+        "retrieved_at": "2026-11-21T13:37:27.166234+00:00",
+        "etag": "\"88f7d93117aacf8c49fc7b70de10f522\"",
+        "last_modified": "Tue, 17 Nov 2026 06:37:32 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/time/0",
+        "sha256": "90117828228ea3c56da154a29d89dddfb7974b98816028fd3a086c5054439403",
+        "bytes": 1460,
+        "retrieved_at": "2026-11-21T13:37:27.370308+00:00",
+        "etag": "\"ae7250d6d6e3096d921106897b72762e\"",
+        "last_modified": "Tue, 17 Nov 2026 06:37:32 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/time/1",
+        "sha256": "33eb7ae9a2aa4fa1ec214259821986ad10473ca9ea43d9c53097fbb034afac0a",
+        "bytes": 819,
+        "retrieved_at": "2026-11-21T13:37:27.543592+00:00",
+        "etag": "\"72ed9c901cbeda87b8c83ab4ffcf6608\"",
+        "last_modified": "Tue, 17 Nov 2026 06:50:02 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/.zarray",
+        "sha256": "91ed0ce6bce0d85b7d63d1561a58225ac684bea5d845360b434f72cf12a6f2fe",
+        "bytes": 396,
+        "retrieved_at": "2026-11-21T13:37:30.704436+00:00",
+        "etag": "\"346938a9b7829d17f4f0077abf106509\"",
+        "last_modified": "Tue, 17 Nov 2026 06:37:32 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/.zattrs",
+        "sha256": "4301fdf4dcf0eee91aafaa8a5aaa841cbd523dce65cfa98e6cb6a373692ccf8c",
+        "bytes": 410,
+        "retrieved_at": "2026-11-21T13:37:31.275875+00:00",
+        "etag": "\"185581e04f196e5f8311fe47d7d2a6ff\"",
+        "last_modified": "Wed, 10 Jan 2024 03:36:28 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11169.49.0.0",
+        "sha256": "4ba3df609f7b88c09bd33bd6400aa8ff0f1f1ebd3956041b393118a5673f5009",
+        "bytes": 1079815,
+        "retrieved_at": "2026-11-21T13:37:35.641505+00:00",
+        "etag": "\"2813891b51a606401d4656fc899ee615\"",
+        "last_modified": "Tue, 21 Oct 2025 06:34:25 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11170.49.0.0",
+        "sha256": "fedad9ab4d2c787297803e5965b5630e07bd027271fd4f9466864bcb61e26ed3",
+        "bytes": 1084940,
+        "retrieved_at": "2026-11-21T13:37:35.937512+00:00",
+        "etag": "\"604876fd9254061e5eb69d1aa1e1a623\"",
+        "last_modified": "Tue, 21 Oct 2025 06:34:29 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11171.49.0.0",
+        "sha256": "32ff6e244d44343f3f93c7b944cefa7ee4b38654356c54f9f5dba8a992397984",
+        "bytes": 1085195,
+        "retrieved_at": "2026-11-21T13:37:36.242603+00:00",
+        "etag": "\"b9b019304bf4a14f109b7a67d092f6aa\"",
+        "last_modified": "Tue, 21 Oct 2025 06:34:32 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11172.49.0.0",
+        "sha256": "bc1238165c833a2d9947243681fdf08291496347ff300d505f563e9d49375699",
+        "bytes": 1086261,
+        "retrieved_at": "2026-11-21T13:37:36.019838+00:00",
+        "etag": "\"bd84e070d8e63233a9ff9025f123c073\"",
+        "last_modified": "Tue, 21 Oct 2025 06:34:35 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11173.49.0.0",
+        "sha256": "2064ece07736795aef478a39450d5b5b841a99f6cdb3795581987d61d3f398c7",
+        "bytes": 1084251,
+        "retrieved_at": "2026-11-21T13:37:36.012228+00:00",
+        "etag": "\"a4dbdb5e5ee2d8524a8af1872beee6f4\"",
+        "last_modified": "Tue, 21 Oct 2025 06:34:38 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11174.49.0.0",
+        "sha256": "66b9f0bbfd2676d1adf5cc3666aae44981691c8f59f67e1df094c0759ca8c09f",
+        "bytes": 1083405,
+        "retrieved_at": "2026-11-21T13:37:36.271468+00:00",
+        "etag": "\"7c0c03304779214973199a4678ee2da2\"",
+        "last_modified": "Tue, 21 Oct 2025 06:34:40 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11175.49.0.0",
+        "sha256": "2500bf6e4b378ba814d3a76997dedc036c884fa34af73b46e697e6a3c77fbc5e",
+        "bytes": 1087846,
+        "retrieved_at": "2026-11-21T13:37:35.664857+00:00",
+        "etag": "\"4a98e7dc1cc480c6fd871ca8838a27d7\"",
+        "last_modified": "Tue, 21 Oct 2025 06:34:43 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11176.49.0.0",
+        "sha256": "247382d2cb1e1f154a1c5817a51befcb5da221bafe9b114d5fe2a7ad28a24100",
+        "bytes": 1087093,
+        "retrieved_at": "2026-11-21T13:37:36.637742+00:00",
+        "etag": "\"0ea691da550551003245b2eb5b81d80a\"",
+        "last_modified": "Tue, 21 Oct 2025 07:03:46 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11177.49.0.0",
+        "sha256": "53b7bb08814d4e90ccba60cbc775828d01847db8d607158d2d956b3074466e68",
+        "bytes": 1088993,
+        "retrieved_at": "2026-11-21T13:37:36.246898+00:00",
+        "etag": "\"073f924378bbe3728146c8ebb788ef82\"",
+        "last_modified": "Tue, 21 Oct 2025 07:03:49 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11178.49.0.0",
+        "sha256": "fc6c0b6722d2ad31bf4d98bc5b8ca2092b051e5a0dd6841c6bc936102fb54983",
+        "bytes": 1087278,
+        "retrieved_at": "2026-11-21T13:37:36.321593+00:00",
+        "etag": "\"e8a6e749390a6dbf27cd8f43165f4645\"",
+        "last_modified": "Tue, 21 Oct 2025 07:03:52 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11179.49.0.0",
+        "sha256": "f42ac72a87b10c035d4ee1903b176d0eda5dd26f97c31f717ff38e90b9fd0528",
+        "bytes": 1082568,
+        "retrieved_at": "2026-11-21T13:37:36.796841+00:00",
+        "etag": "\"0a5bbe35dde52bb2be81720acc40f70b\"",
+        "last_modified": "Tue, 21 Oct 2025 07:03:55 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11180.49.0.0",
+        "sha256": "f5c45c07ecc6ff35a679ba2e08bc9605773bfdc2efa3f8223c0d2ebae75d223a",
+        "bytes": 1080227,
+        "retrieved_at": "2026-11-21T13:37:36.876013+00:00",
+        "etag": "\"ddd958b1fd4e1d2646fc87e04a8f4125\"",
+        "last_modified": "Tue, 21 Oct 2025 07:03:59 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11181.49.0.0",
+        "sha256": "c682cb3a2b298160a7dd4d58f4d71cec72b123c4f7069594bcb7fb07917d7379",
+        "bytes": 1079064,
+        "retrieved_at": "2026-11-21T13:37:37.022076+00:00",
+        "etag": "\"54fe48dea6c0c2ebbba944e4413a0618\"",
+        "last_modified": "Tue, 21 Oct 2025 07:04:02 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11182.49.0.0",
+        "sha256": "4c893dcb25eee586c4279c01fce515d1a0aff41a85548b89b9649e6c44458e06",
+        "bytes": 1083864,
+        "retrieved_at": "2026-11-21T13:37:37.200822+00:00",
+        "etag": "\"31ba56083d13c35db79c3720164729bf\"",
+        "last_modified": "Tue, 21 Oct 2025 07:04:05 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11183.49.0.0",
+        "sha256": "5c48eacb31fd23f970521aee1ad858377787bce56a27044b8916a1fa728cb9ac",
+        "bytes": 1089240,
+        "retrieved_at": "2026-11-21T13:37:37.217334+00:00",
+        "etag": "\"9911cb2e779e9640c6abcacaff407096\"",
+        "last_modified": "Tue, 21 Oct 2025 07:04:08 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11184.49.0.0",
+        "sha256": "0e0c0d903b630933421951db00c4ab4adaf91efc48ce4b69580fca3a7438e866",
+        "bytes": 1090147,
+        "retrieved_at": "2026-11-21T13:37:37.235494+00:00",
+        "etag": "\"61fae6533c410a8cb16be817b40d0fcb\"",
+        "last_modified": "Tue, 21 Oct 2025 06:37:23 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11185.49.0.0",
+        "sha256": "7567feb1e68f144b691899c8b287e701861606cfab45f5bc263095864d308374",
+        "bytes": 1083960,
+        "retrieved_at": "2026-11-21T13:37:37.329004+00:00",
+        "etag": "\"81a7d4fc559f610200108b6605a5e9a5\"",
+        "last_modified": "Tue, 21 Oct 2025 06:37:26 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11186.49.0.0",
+        "sha256": "86c061bd4cdeb5abcd4672ef4651d411b871396254dbf2b031b87f89974bbfcb",
+        "bytes": 1084489,
+        "retrieved_at": "2026-11-21T13:37:37.500008+00:00",
+        "etag": "\"7019f3b1ef34862b7ce7231b443a1bb3\"",
+        "last_modified": "Tue, 21 Oct 2025 06:37:29 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11187.49.0.0",
+        "sha256": "97d57fd3494043cafe5bb98cf2212bbe8b42145a57e71de4877e8fc16ab48adc",
+        "bytes": 1085864,
+        "retrieved_at": "2026-11-21T13:37:37.476477+00:00",
+        "etag": "\"37d4fc1d2a7355fd51a51179a72e3d92\"",
+        "last_modified": "Tue, 21 Oct 2025 06:37:32 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11188.49.0.0",
+        "sha256": "a5d38a6cd7afd6b0388317e7d7af0a36a59cc27105165376dfa3aff9f2775601",
+        "bytes": 1083757,
+        "retrieved_at": "2026-11-21T13:37:37.894067+00:00",
+        "etag": "\"bf3846a31787bbae132993f1cce1e377\"",
+        "last_modified": "Tue, 21 Oct 2025 06:37:35 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11189.49.0.0",
+        "sha256": "fbef44dd4d26afaa1b9412b44ea56ed0628099f9121c66f34eef04b289dcf973",
+        "bytes": 1089216,
+        "retrieved_at": "2026-11-21T13:37:38.229475+00:00",
+        "etag": "\"4c88d70751b01585f4c9d6a910d88622\"",
+        "last_modified": "Tue, 21 Oct 2025 06:37:38 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11190.49.0.0",
+        "sha256": "15305c855225210f86715816b29336fc3431ec65bc0f71017cdeb98480228712",
+        "bytes": 1090106,
+        "retrieved_at": "2026-11-21T13:37:38.201356+00:00",
+        "etag": "\"0f81339eed09120191c37095a10c78d9\"",
+        "last_modified": "Tue, 21 Oct 2025 06:37:41 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11191.49.0.0",
+        "sha256": "14e426182e5785c2234ee25f8b4cba53cb907dc4efc8049fd889b7f91f51fae0",
+        "bytes": 1088907,
+        "retrieved_at": "2026-11-21T13:37:38.216381+00:00",
+        "etag": "\"4fe667619b51601cdcad87f66c235a72\"",
+        "last_modified": "Tue, 21 Oct 2025 06:37:44 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11192.49.0.0",
+        "sha256": "5da6629195abe4e8a85013e4c0a8dea5a1475cb02a57d1ee5a1f78976b020dc0",
+        "bytes": 1091438,
+        "retrieved_at": "2026-11-21T13:37:38.452637+00:00",
+        "etag": "\"ef011adb2c710c9c8a8d209942e8c42e\"",
+        "last_modified": "Tue, 21 Oct 2025 07:36:01 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11193.49.0.0",
+        "sha256": "95d3bb1082e0ee5ff674e1655b37b2ed8c14c9eb59ff59bb4a8361e27fcd09dd",
+        "bytes": 1085967,
+        "retrieved_at": "2026-11-21T13:37:38.435483+00:00",
+        "etag": "\"6d181bf7a3a0c61c9f25e7d40e725269\"",
+        "last_modified": "Tue, 21 Oct 2025 07:36:04 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11194.49.0.0",
+        "sha256": "a6ef4f30aedc3f910be621d8bcd22c561d3e108e511d75f0511d8e80fba9c3e7",
+        "bytes": 1084478,
+        "retrieved_at": "2026-11-21T13:37:39.078252+00:00",
+        "etag": "\"02a1742cf38e340dad9803a40fe93faa\"",
+        "last_modified": "Tue, 21 Oct 2025 07:36:07 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11195.49.0.0",
+        "sha256": "f099d73bff92a59ae837b4a610fd72562e1a82d995e6dbf6c7139a937834b7e6",
+        "bytes": 1082939,
+        "retrieved_at": "2026-11-21T13:37:38.947885+00:00",
+        "etag": "\"f53332ca1e5eef19611ec6e102e462b3\"",
+        "last_modified": "Tue, 21 Oct 2025 07:36:10 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11196.49.0.0",
+        "sha256": "ece9e1d58fab82e9984c2fce852bad223ac9b6a6b2daec348c4d8a420ca06f8c",
+        "bytes": 1087142,
+        "retrieved_at": "2026-11-21T13:37:38.970705+00:00",
+        "etag": "\"4b66d4ae4744abf9873b80c51e4109d0\"",
+        "last_modified": "Tue, 21 Oct 2025 07:36:13 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11197.49.0.0",
+        "sha256": "777ae92a9bc74013ac5f44761680f717802c2a20a0746edd5c4000dcf194df36",
+        "bytes": 1090946,
+        "retrieved_at": "2026-11-21T13:37:39.117169+00:00",
+        "etag": "\"9b31986be7b0bbf58a95bcc4c59e9945\"",
+        "last_modified": "Tue, 21 Oct 2025 07:36:16 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11198.49.0.0",
+        "sha256": "44caeded7d0582b3509dcab0755cb791b9f9bc8fe3ef50e7845fd0d64a0b62ef",
+        "bytes": 1088264,
+        "retrieved_at": "2026-11-21T13:37:39.216964+00:00",
+        "etag": "\"1f29f66178e90395ed80a279307cb236\"",
+        "last_modified": "Tue, 21 Oct 2025 07:36:19 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11199.49.0.0",
+        "sha256": "d5078b3b4aa604196ea76f524a06f491b2de7c3b38883b36f3432f2a4c4af0b2",
+        "bytes": 1085176,
+        "retrieved_at": "2026-11-21T13:37:39.528559+00:00",
+        "etag": "\"5034f8bf80eab5267a482bf8c403ec7e\"",
+        "last_modified": "Tue, 21 Oct 2025 07:36:22 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11200.49.0.0",
+        "sha256": "28886e606d81b4342748003ad3ed5b8e04ffecaceb081cc4974b5569e5851c68",
+        "bytes": 1086592,
+        "retrieved_at": "2026-11-21T13:37:39.388080+00:00",
+        "etag": "\"68a97a358986ae66a2b457f8d793add8\"",
+        "last_modified": "Tue, 21 Oct 2025 07:19:53 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11201.49.0.0",
+        "sha256": "6811b71775df6e5cbfc93d12ced8e40e1cee4806aaec8aca06e283b325276af4",
+        "bytes": 1084732,
+        "retrieved_at": "2026-11-21T13:37:39.368594+00:00",
+        "etag": "\"9d63a4a9421b624fa10f9c8068407e4d\"",
+        "last_modified": "Tue, 21 Oct 2025 07:19:56 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11202.49.0.0",
+        "sha256": "189034b0700813ce1d8e36d349773685c561bd47cd1846fe64d86e1c3fcaa04e",
+        "bytes": 1085233,
+        "retrieved_at": "2026-11-21T13:37:39.669797+00:00",
+        "etag": "\"8c0c42ec83c425fe6553b52cfc5abcf3\"",
+        "last_modified": "Tue, 21 Oct 2025 07:19:59 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11203.49.0.0",
+        "sha256": "0ac73462b34533809405b0682406ee9abce0b336d8efc50dfbb0e5cc81d61cf8",
+        "bytes": 1086534,
+        "retrieved_at": "2026-11-21T13:37:39.708442+00:00",
+        "etag": "\"f28b80bdb969090a9a707186106b0586\"",
+        "last_modified": "Tue, 21 Oct 2025 07:20:01 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11204.49.0.0",
+        "sha256": "3cf6f0a754523391f80b182416e7f804a7ec6db5b2484befb0922da396e82b60",
+        "bytes": 1089532,
+        "retrieved_at": "2026-11-21T13:37:40.283889+00:00",
+        "etag": "\"257aee64ff4dc97762c8a99831600afb\"",
+        "last_modified": "Tue, 21 Oct 2025 07:20:04 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11205.49.0.0",
+        "sha256": "36ef31c29835d34638e2810ad04f545b5e64f7f29e92ad8b77f336ebb8a0ae9a",
+        "bytes": 1090263,
+        "retrieved_at": "2026-11-21T13:37:40.294016+00:00",
+        "etag": "\"b2bd6061aad1bf52d4a8e154ae0ed02d\"",
+        "last_modified": "Tue, 21 Oct 2025 07:20:07 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11206.49.0.0",
+        "sha256": "c2ebc3845673b3c66e08ce1a8c15426fcf617b33fe91857c04616d3b0eef93b0",
+        "bytes": 1089650,
+        "retrieved_at": "2026-11-21T13:37:40.338091+00:00",
+        "etag": "\"cfc14383ea42133eccf86287a5a52e5e\"",
+        "last_modified": "Tue, 21 Oct 2025 07:20:10 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11207.49.0.0",
+        "sha256": "167009234cb5d2e8274222016604588705a1fe9b709bca7fa0de2c78813b6d5c",
+        "bytes": 1086896,
+        "retrieved_at": "2026-11-21T13:37:40.623796+00:00",
+        "etag": "\"11f5fee07caadc8c0393172f21f496b2\"",
+        "last_modified": "Tue, 21 Oct 2025 07:20:13 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11208.49.0.0",
+        "sha256": "9c50052d41573ae5364e2b56307832884158b5f7d8395022615648d7f73ebec8",
+        "bytes": 1085449,
+        "retrieved_at": "2026-11-21T13:37:40.536105+00:00",
+        "etag": "\"95801ab683c041aaf820e2cd556a4890\"",
+        "last_modified": "Tue, 21 Oct 2025 07:27:37 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11209.49.0.0",
+        "sha256": "a71d09e7393c0f6c467fbf41631e70e6dc090e54cd23151744f4f56c56269913",
+        "bytes": 1086538,
+        "retrieved_at": "2026-11-21T13:37:40.653649+00:00",
+        "etag": "\"8723e3531f7b982840886e20cb9ab858\"",
+        "last_modified": "Tue, 21 Oct 2025 07:27:40 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11210.49.0.0",
+        "sha256": "24c4c68bddac257413b6b55a17e36263ac082f2c66629dcf4f90696fa9eef346",
+        "bytes": 1086475,
+        "retrieved_at": "2026-11-21T13:37:40.742912+00:00",
+        "etag": "\"7245190d0ec54fe050c7b2e91a6cd457\"",
+        "last_modified": "Tue, 21 Oct 2025 07:27:43 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11211.49.0.0",
+        "sha256": "1a1553800279b12e8b7acb6ac50a847ff331ec140186c9b4adba3d2c8ea75cf2",
+        "bytes": 1087444,
+        "retrieved_at": "2026-11-21T13:37:40.729857+00:00",
+        "etag": "\"7a33bb18f0a8b0f4364bcbbf229652b4\"",
+        "last_modified": "Tue, 21 Oct 2025 07:27:46 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11212.49.0.0",
+        "sha256": "ab6a5242facc493ce4fdb913570e010017265509ce86593ae7a420f5569b88c4",
+        "bytes": 1088339,
+        "retrieved_at": "2026-11-21T13:37:40.934635+00:00",
+        "etag": "\"6d34f3240d3e54573dce17c681a00cf4\"",
+        "last_modified": "Tue, 21 Oct 2025 07:27:49 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11213.49.0.0",
+        "sha256": "19e5078004f17ba019316bd193e18a8f8106110fad5641d5cd53528dfe893d30",
+        "bytes": 1084874,
+        "retrieved_at": "2026-11-21T13:37:40.996590+00:00",
+        "etag": "\"e2fd140877d9bf3a007ab34ea84a127f\"",
+        "last_modified": "Tue, 21 Oct 2025 07:27:52 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11214.49.0.0",
+        "sha256": "8fdec3f4d4a11d1d08a0576a3d62524b5378593ce8b2757768cba6f802d04bf8",
+        "bytes": 1083726,
+        "retrieved_at": "2026-11-21T13:37:41.541367+00:00",
+        "etag": "\"02b3eeeab13966926dc141cdd3cac047\"",
+        "last_modified": "Tue, 21 Oct 2025 07:27:55 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11215.49.0.0",
+        "sha256": "bd650c33a93bd500311e71d36bf559f66cffd7fba654b7161c00101a7a7535fe",
+        "bytes": 1085000,
+        "retrieved_at": "2026-11-21T13:37:41.276410+00:00",
+        "etag": "\"980a21470340fa15cff2ff75fc571e08\"",
+        "last_modified": "Tue, 21 Oct 2025 07:27:58 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11216.49.0.0",
+        "sha256": "c963ddedf97a085ed2b447c56aae83986a72544bc509a5f754b94e1dc9ccd07d",
+        "bytes": 1089181,
+        "retrieved_at": "2026-11-21T13:37:41.442487+00:00",
+        "etag": "\"2a58c9c77bf13781c5147c3adb1116d4\"",
+        "last_modified": "Tue, 21 Oct 2025 06:35:54 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11217.49.0.0",
+        "sha256": "0e6d933a1d6588948fde70cbe14ba310ee31b0ae3627e458b4ea94b1619ed1f5",
+        "bytes": 1087483,
+        "retrieved_at": "2026-11-21T13:37:41.785895+00:00",
+        "etag": "\"4cc86838eed1447d74573ddede571d1c\"",
+        "last_modified": "Tue, 21 Oct 2025 06:35:57 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11218.49.0.0",
+        "sha256": "ec6ebe5677a6c5f909fe9e11fd88868adfd71c787a91de4ba16ed21c023ef820",
+        "bytes": 1087556,
+        "retrieved_at": "2026-11-21T13:37:41.832802+00:00",
+        "etag": "\"2d2e90937b9b84bbb1faf180e83b976e\"",
+        "last_modified": "Tue, 21 Oct 2025 06:36:00 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11219.49.0.0",
+        "sha256": "b4d4c473b2bccc854f08e8b3754eaf4b6b51b2bca47f79f755332baf7602d059",
+        "bytes": 1087123,
+        "retrieved_at": "2026-11-21T13:37:42.046823+00:00",
+        "etag": "\"b593d7efc812f03af868350cbfd119a1\"",
+        "last_modified": "Tue, 21 Oct 2025 06:36:03 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11220.49.0.0",
+        "sha256": "5d900b8d82b4c3241e0ccc4787707f60bf456aaa40a2cc03f212f5c2d7a0a171",
+        "bytes": 1091388,
+        "retrieved_at": "2026-11-21T13:37:42.042944+00:00",
+        "etag": "\"dc47265a01c1ca3bbb23b1cc2f09bf68\"",
+        "last_modified": "Tue, 21 Oct 2025 06:36:05 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11221.49.0.0",
+        "sha256": "202b042a1b67a9e8b2f68f374dfffbcc8adc0d4a959a6698e0983d9bc3403de0",
+        "bytes": 1092998,
+        "retrieved_at": "2026-11-21T13:37:42.053780+00:00",
+        "etag": "\"d7164fb27960eb004161a274381810ab\"",
+        "last_modified": "Tue, 21 Oct 2025 06:36:08 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11222.49.0.0",
+        "sha256": "e0fd6e2163df5265a8261a17b132fbcc80b09d32d2c71986a9d039f6363281d0",
+        "bytes": 1089284,
+        "retrieved_at": "2026-11-21T13:37:42.227409+00:00",
+        "etag": "\"69821c8413dff1887477c2b0b9e372d2\"",
+        "last_modified": "Tue, 21 Oct 2025 06:36:11 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11223.49.0.0",
+        "sha256": "bc20d44176d6bce2f83eb51b55bee2c34587c4243948c8ef25f9f2a8ad4136ab",
+        "bytes": 1089581,
+        "retrieved_at": "2026-11-21T13:37:42.229902+00:00",
+        "etag": "\"33eb57be7a1c87c2c134378b05a628dd\"",
+        "last_modified": "Tue, 21 Oct 2025 06:36:14 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11224.49.0.0",
+        "sha256": "dd53fa3a9f31952d9ebf99dedc360bf7c2046688534147fa557c8e95eae5b30b",
+        "bytes": 1086954,
+        "retrieved_at": "2026-11-21T13:37:42.432387+00:00",
+        "etag": "\"dff8844deeb74111a5c63bfb34ea8ede\"",
+        "last_modified": "Tue, 21 Oct 2025 07:23:45 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11225.49.0.0",
+        "sha256": "bbf12459a6e88d0b8f375e5c5d0f7abe273799c4aeb7e16a95c28632efd7a11f",
+        "bytes": 1089987,
+        "retrieved_at": "2026-11-21T13:37:42.433833+00:00",
+        "etag": "\"4d8e457628407dafabf914e1dcdde37a\"",
+        "last_modified": "Tue, 21 Oct 2025 07:23:48 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11226.49.0.0",
+        "sha256": "c7d2134c3e12f7cea527a130aea78414f4456184e147938a1a0a16ad9855baa6",
+        "bytes": 1091689,
+        "retrieved_at": "2026-11-21T13:37:42.530424+00:00",
+        "etag": "\"be9045faaadf4f438761f3cb77f54ec3\"",
+        "last_modified": "Tue, 21 Oct 2025 07:23:51 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11227.49.0.0",
+        "sha256": "4cda8ddb0285f120c0a4fe8ebbdc7d47f8108002281b3e29942d40a970ad7e33",
+        "bytes": 1087539,
+        "retrieved_at": "2026-11-21T13:37:42.861574+00:00",
+        "etag": "\"a2ee9b3ce2dc17748d75f6928abd0c75\"",
+        "last_modified": "Tue, 21 Oct 2025 07:23:54 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11228.49.0.0",
+        "sha256": "40e89507b94fe6c3a483bb6e12ef951cd09beacc503a6ce7447f9223383ecc39",
+        "bytes": 1090568,
+        "retrieved_at": "2026-11-21T13:37:42.929029+00:00",
+        "etag": "\"823fe6b5c075af1aa4daa614e28d0299\"",
+        "last_modified": "Tue, 21 Oct 2025 07:23:57 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11229.49.0.0",
+        "sha256": "a197749443cfa88180c3f4832837af25338a4bf046ac4a95defea1407839e732",
+        "bytes": 1090599,
+        "retrieved_at": "2026-11-21T13:37:43.270087+00:00",
+        "etag": "\"2685738fee3bd55efe1aef2b0390c968\"",
+        "last_modified": "Tue, 21 Oct 2025 07:24:00 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11230.49.0.0",
+        "sha256": "940c6fd74737fac0e82a59dc14bfcb247b49a4c5e3459c35d6ef287a02aad9d4",
+        "bytes": 1089043,
+        "retrieved_at": "2026-11-21T13:37:43.129882+00:00",
+        "etag": "\"973263d506bd7121767bc7b9f1045af9\"",
+        "last_modified": "Tue, 21 Oct 2025 07:24:03 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11231.49.0.0",
+        "sha256": "1de2bc4dc49a6f9f0d3be6e04acb3f1c106fd35ac789635e83bd69721403cdb1",
+        "bytes": 1092258,
+        "retrieved_at": "2026-11-21T13:37:43.347956+00:00",
+        "etag": "\"195fbb6a9d4e40339d2d35b0a91edc02\"",
+        "last_modified": "Tue, 21 Oct 2025 07:24:06 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11232.49.0.0",
+        "sha256": "6c36e5545bbbdc1c873e3cafd69d8fe1bba60e9bb0ca7cf07429e6fbec584419",
+        "bytes": 1096834,
+        "retrieved_at": "2026-11-21T13:37:43.353324+00:00",
+        "etag": "\"4d0908c91ded1da90b98e3c226f7f2ae\"",
+        "last_modified": "Tue, 21 Oct 2025 07:38:27 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11233.49.0.0",
+        "sha256": "5c839dcbc48b4ca8a14c4e57ae30080d1ea329c5cb44f35f369ce8e3e0fdefdf",
+        "bytes": 1093793,
+        "retrieved_at": "2026-11-21T13:37:43.353853+00:00",
+        "etag": "\"869a71404858bc6a9b1dac766a1460a1\"",
+        "last_modified": "Tue, 21 Oct 2025 07:38:30 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11234.49.0.0",
+        "sha256": "59448fc02bb6dae1f1eebe7f533af8d57b5c97a4a16489a0d771380127aba179",
+        "bytes": 1096017,
+        "retrieved_at": "2026-11-21T13:37:43.574590+00:00",
+        "etag": "\"b27cde89f01f243876697e3ede9316dd\"",
+        "last_modified": "Tue, 21 Oct 2025 07:38:33 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11235.49.0.0",
+        "sha256": "3aaa43136493f3840dfca3e4c6588d547b32677aa5ca884a70fc984bbe4550ca",
+        "bytes": 1092505,
+        "retrieved_at": "2026-11-21T13:37:43.581953+00:00",
+        "etag": "\"93f5fbd6a4d6381a42685ea68af7f68a\"",
+        "last_modified": "Tue, 21 Oct 2025 07:38:36 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11236.49.0.0",
+        "sha256": "faebe50c4981572f4a3465d63b1a3052b658b8e8f0e1b514b4a4dbc9b3278a59",
+        "bytes": 1092517,
+        "retrieved_at": "2026-11-21T13:37:43.786964+00:00",
+        "etag": "\"1bea08ad3f90e1d203f732f9f215584c\"",
+        "last_modified": "Tue, 21 Oct 2025 07:38:39 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11237.49.0.0",
+        "sha256": "98b91acc6a2fa33bbc969ff625129230a4de07e7917422868eed571c01b5a2a7",
+        "bytes": 1090899,
+        "retrieved_at": "2026-11-21T13:37:44.067723+00:00",
+        "etag": "\"88d56302d1ca88a68b09f930d84f35ce\"",
+        "last_modified": "Tue, 21 Oct 2025 07:38:42 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11238.49.0.0",
+        "sha256": "839f8060a97aafad59e884546cd8d87f4390c1f7376500281c40b14c9b1297f9",
+        "bytes": 1090789,
+        "retrieved_at": "2026-11-21T13:37:44.003565+00:00",
+        "etag": "\"dc342f9cf590c21ab523e90cdfb1420f\"",
+        "last_modified": "Tue, 21 Oct 2025 07:38:45 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11239.49.0.0",
+        "sha256": "5b39fd1d793349ceef5ebc5b3e9192bb2cf7f5b6e49d3dce72da6baf495f333b",
+        "bytes": 1092433,
+        "retrieved_at": "2026-11-21T13:37:44.307216+00:00",
+        "etag": "\"fd77d9ff408df33f93d86e1c87e9c225\"",
+        "last_modified": "Tue, 21 Oct 2025 07:38:48 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11240.49.0.0",
+        "sha256": "c5527757bc5b2c2e69db6a434b3a4995eb662b9e8e45990d18e164fad79ea783",
+        "bytes": 1096088,
+        "retrieved_at": "2026-11-21T13:37:44.424900+00:00",
+        "etag": "\"cbfc8e5db7c115b096312ffcf4898cb1\"",
+        "last_modified": "Tue, 21 Oct 2025 07:41:43 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11241.49.0.0",
+        "sha256": "4397573bb04b1f50e54c2c6c58303689b77c171ed574229cc79de0abdd47c4b8",
+        "bytes": 1095603,
+        "retrieved_at": "2026-11-21T13:37:44.481563+00:00",
+        "etag": "\"90e3b2270b26b0a3c85bdd547a3e4ab4\"",
+        "last_modified": "Tue, 21 Oct 2025 07:41:47 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11242.49.0.0",
+        "sha256": "a8ddcf6c6753dc3a7d043afe9f96095886fbaedb22e37bc2908b0359d3a1baa4",
+        "bytes": 1091070,
+        "retrieved_at": "2026-11-21T13:37:44.496310+00:00",
+        "etag": "\"ad3cb376f9272ffd101a78ab6d446435\"",
+        "last_modified": "Tue, 21 Oct 2025 07:41:49 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11243.49.0.0",
+        "sha256": "0e77de7fb1e530210ea58fc5b0e7a4363deaf4ef1a9071359672452f62a3bc22",
+        "bytes": 1092085,
+        "retrieved_at": "2026-11-21T13:37:44.797189+00:00",
+        "etag": "\"7056766afde63ffeccbbc5f64544d545\"",
+        "last_modified": "Tue, 21 Oct 2025 07:41:52 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/uo/11244.49.0.0",
+        "sha256": "83e33bead1c73a9cefb1d2b885cec24b2eaf3b083143910b89939e95e10301f8",
+        "bytes": 1091832,
+        "retrieved_at": "2026-11-21T13:37:44.717592+00:00",
+        "etag": "\"1464ee3fdf6197f2c3f0f287e82ad388\"",
+        "last_modified": "Tue, 21 Oct 2025 07:41:55 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/.zarray",
+        "sha256": "91ed0ce6bce0d85b7d63d1561a58225ac684bea5d845360b434f72cf12a6f2fe",
+        "bytes": 396,
+        "retrieved_at": "2026-11-21T13:37:31.888466+00:00",
+        "etag": "\"346938a9b7829d17f4f0077abf106509\"",
+        "last_modified": "Tue, 17 Nov 2026 06:37:32 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/.zattrs",
+        "sha256": "f666eaae360bacdde71baa60b832e4379c2b4723ea543a2dc43b42f3eb48ac95",
+        "bytes": 412,
+        "retrieved_at": "2026-11-21T13:37:32.384055+00:00",
+        "etag": "\"275d53bd19a41d4a5e75d69e93f2ec5b\"",
+        "last_modified": "Thu, 11 Jan 2024 11:06:53 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11169.49.0.0",
+        "sha256": "4b9d669053a7c7157a12f2dbbf81d987f33b139d60af4a210d6c5329bf08c771",
+        "bytes": 1143104,
+        "retrieved_at": "2026-11-21T13:37:44.766720+00:00",
+        "etag": "\"0619502bea4fee892669cac91a435002\"",
+        "last_modified": "Tue, 21 Oct 2025 07:04:51 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11170.49.0.0",
+        "sha256": "f10348f332c7fbeed8a7d21f6de813a86e08345bfdc87efe52043e99334193be",
+        "bytes": 1146504,
+        "retrieved_at": "2026-11-21T13:37:44.801038+00:00",
+        "etag": "\"439bb0bbb4e1f211b825e411c7f2d969\"",
+        "last_modified": "Tue, 21 Oct 2025 07:04:54 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11171.49.0.0",
+        "sha256": "1f012a920404028fc166330387e444d91481f6074f263563993573bc086409cb",
+        "bytes": 1141852,
+        "retrieved_at": "2026-11-21T13:37:45.177557+00:00",
+        "etag": "\"96a29e7077ab9f84213aafdb3b4c5ad6\"",
+        "last_modified": "Tue, 21 Oct 2025 07:04:57 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11172.49.0.0",
+        "sha256": "ce9be4ece610421e8541325de357e2f6646c0d6ef27159aa1fa30a114c02d1cb",
+        "bytes": 1153278,
+        "retrieved_at": "2026-11-21T13:37:45.382966+00:00",
+        "etag": "\"c0d6d079353c68f3238449c866e89bcb\"",
+        "last_modified": "Tue, 21 Oct 2025 07:05:00 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11173.49.0.0",
+        "sha256": "c850c63d32fab17c78c6d2b60beb5f2134a50287a4f1ddcd55388a9a73718a0b",
+        "bytes": 1154635,
+        "retrieved_at": "2026-11-21T13:37:45.495632+00:00",
+        "etag": "\"7fa06a2240559ae6e914ba8d4fbf1a55\"",
+        "last_modified": "Tue, 21 Oct 2025 07:05:03 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11174.49.0.0",
+        "sha256": "b288f3c666bfb49ec5df455ba39804f57bd8d76902b018d63759248f7b5b1f9f",
+        "bytes": 1149276,
+        "retrieved_at": "2026-11-21T13:37:45.623957+00:00",
+        "etag": "\"f576c152d84fa76541e06fce453a8618\"",
+        "last_modified": "Tue, 21 Oct 2025 07:05:07 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11175.49.0.0",
+        "sha256": "84204801e69a9b5d487e34ad1ad28e96e3e77391f0a6ab32c33f134a1a33ad8f",
+        "bytes": 1147597,
+        "retrieved_at": "2026-11-21T13:37:45.678823+00:00",
+        "etag": "\"3cd0a3e074b9c818739fcd5ca2209159\"",
+        "last_modified": "Tue, 21 Oct 2025 07:05:10 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11176.49.0.0",
+        "sha256": "8626edaccc6244d41970bdc841f0eeb19099a08bb029cb8a237e8f4db06f9ecb",
+        "bytes": 1152580,
+        "retrieved_at": "2026-11-21T13:37:45.630491+00:00",
+        "etag": "\"33d85dba5603c0ede35a5b1e52da6845\"",
+        "last_modified": "Tue, 21 Oct 2025 06:53:35 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11177.49.0.0",
+        "sha256": "2208610fc3b2f4c88d1ceb68fa4256dc17fe82e52f2e7ab3990732f48abf9b1b",
+        "bytes": 1143574,
+        "retrieved_at": "2026-11-21T13:37:45.737906+00:00",
+        "etag": "\"6e78e19521fc4ca913597030b1f8c07e\"",
+        "last_modified": "Tue, 21 Oct 2025 06:53:39 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11178.49.0.0",
+        "sha256": "0ea1bc7542d34e909d84eee6a377cebe2514369383fda1ab644cc14e89514744",
+        "bytes": 1145431,
+        "retrieved_at": "2026-11-21T13:37:45.780571+00:00",
+        "etag": "\"4571f6f888f05a258ffd5cc348393465\"",
+        "last_modified": "Tue, 21 Oct 2025 06:53:43 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11179.49.0.0",
+        "sha256": "669c4d45785e77d47b8650d81d34de1c72d6aa0930a708234da188970e6e28ea",
+        "bytes": 1142339,
+        "retrieved_at": "2026-11-21T13:37:45.743577+00:00",
+        "etag": "\"806034f8eb6441768ed9c09cc04c25f8\"",
+        "last_modified": "Tue, 21 Oct 2025 06:53:46 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11180.49.0.0",
+        "sha256": "80620dce6228826d645de93d5c0b6a675bcbb2d18256a65ddd2e3c64b77faaa6",
+        "bytes": 1148063,
+        "retrieved_at": "2026-11-21T13:37:45.740831+00:00",
+        "etag": "\"6accae2641a76efe92e3e0b0ce2ed4ed\"",
+        "last_modified": "Tue, 21 Oct 2025 06:53:49 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11181.49.0.0",
+        "sha256": "13ceb502da12ec8a3647303824acecead4bbf89282c2951e34d4220ea4703b27",
+        "bytes": 1145703,
+        "retrieved_at": "2026-11-21T13:37:46.099991+00:00",
+        "etag": "\"2d7106c05021c8a5397c09881374a0c5\"",
+        "last_modified": "Tue, 21 Oct 2025 06:53:53 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11182.49.0.0",
+        "sha256": "aa8b12faf0abfe80fcb394231f2ec9231ddec18600c8e3f3aa4d21d898369792",
+        "bytes": 1149077,
+        "retrieved_at": "2026-11-21T13:37:46.564049+00:00",
+        "etag": "\"5d68e233d82ab66a8b8846e4066bb2eb\"",
+        "last_modified": "Tue, 21 Oct 2025 06:53:56 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11183.49.0.0",
+        "sha256": "58b983d45b7f0744562c80ba277adab4bd32072d3e2730b76bbf8dbf77260b85",
+        "bytes": 1143126,
+        "retrieved_at": "2026-11-21T13:37:46.865993+00:00",
+        "etag": "\"751c026f5f229a96ebb4e6703dad9f0d\"",
+        "last_modified": "Tue, 21 Oct 2025 06:53:59 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11184.49.0.0",
+        "sha256": "77ac407aa8152d21276ea9d5203cb34af8d7d8dab9d227e2d35363b0f2cba2a6",
+        "bytes": 1144533,
+        "retrieved_at": "2026-11-21T13:37:46.845428+00:00",
+        "etag": "\"79dd6dde576e364b15320ae3a1cd7e69\"",
+        "last_modified": "Tue, 21 Oct 2025 07:18:33 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11185.49.0.0",
+        "sha256": "ec2902db5484a28f86cf15df8ef97e7072a6051803b44676e0747ce57c02dadc",
+        "bytes": 1147656,
+        "retrieved_at": "2026-11-21T13:37:46.777432+00:00",
+        "etag": "\"df74f52ec216bea7f22195a53da6ad23\"",
+        "last_modified": "Tue, 21 Oct 2025 07:18:35 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11186.49.0.0",
+        "sha256": "439d8158fd3932afd9c7adaf1ab3333790570b359ea4105583c752929897d81e",
+        "bytes": 1148863,
+        "retrieved_at": "2026-11-21T13:37:46.801332+00:00",
+        "etag": "\"990e46eff5645ac1fdc2b035ee42e0cb\"",
+        "last_modified": "Tue, 21 Oct 2025 07:18:39 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11187.49.0.0",
+        "sha256": "a1a28f9fc21e8338d0803bba0e176097217f868944faef52f699b042c4db82f5",
+        "bytes": 1153443,
+        "retrieved_at": "2026-11-21T13:37:47.265650+00:00",
+        "etag": "\"ed6a943a6efebae57115743cc77e9930\"",
+        "last_modified": "Tue, 21 Oct 2025 07:18:42 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11188.49.0.0",
+        "sha256": "fe8a8d3e4a26efae2fce179a6b31a2cc84aa652fb7a43fdd4ab6ac88ba800ed3",
+        "bytes": 1147521,
+        "retrieved_at": "2026-11-21T13:37:47.246575+00:00",
+        "etag": "\"86e7525368ba9f84288c8ee83bdfd119\"",
+        "last_modified": "Tue, 21 Oct 2025 07:18:45 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11189.49.0.0",
+        "sha256": "21c7e6c2ddd70b6eff7320b8a9b52e0943d9bbb632bd94693f343b876dd2e70d",
+        "bytes": 1144594,
+        "retrieved_at": "2026-11-21T13:37:47.187217+00:00",
+        "etag": "\"c8b6ddf5866ee6abe4aabe7adaf950b4\"",
+        "last_modified": "Tue, 21 Oct 2025 07:18:48 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11190.49.0.0",
+        "sha256": "b255fd98b6e8bc947a3fbc2ee2b30ca71edb82020e4f8dbc9bf0dc1ec98f588e",
+        "bytes": 1144687,
+        "retrieved_at": "2026-11-21T13:37:47.320412+00:00",
+        "etag": "\"d3403838682225ec0305dd928a31e877\"",
+        "last_modified": "Tue, 21 Oct 2025 07:18:51 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11191.49.0.0",
+        "sha256": "2c7d4cc4abfb250a7e6d9d397f75734272cdfff126205d42e6c2ab0032ce83d7",
+        "bytes": 1139162,
+        "retrieved_at": "2026-11-21T13:37:47.417330+00:00",
+        "etag": "\"2cdfe54f65f82e35a537e395bcae6dcb\"",
+        "last_modified": "Tue, 21 Oct 2025 07:18:54 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11192.49.0.0",
+        "sha256": "8d24e6e2a0bb6e6ae9995ffbf4e064a6c0f0724a087194e571732fdc5e0331e6",
+        "bytes": 1143670,
+        "retrieved_at": "2026-11-21T13:37:47.522831+00:00",
+        "etag": "\"c994af44dc0848cc12f93c3cdb39a866\"",
+        "last_modified": "Tue, 21 Oct 2025 05:47:46 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11193.49.0.0",
+        "sha256": "45caf3dcaeefbcaf8a3623a35c36b30b9fe9dd5df22357626775f8092360de30",
+        "bytes": 1142712,
+        "retrieved_at": "2026-11-21T13:37:47.727459+00:00",
+        "etag": "\"bc7a04551b27ccf06dfc239ee9226e26\"",
+        "last_modified": "Tue, 21 Oct 2025 05:47:49 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11194.49.0.0",
+        "sha256": "34fd61e807eebdba9653058ab0002814ee49efd29c1fab964c3267672842dc68",
+        "bytes": 1146288,
+        "retrieved_at": "2026-11-21T13:37:48.476269+00:00",
+        "etag": "\"21fe116dc2675cc555f6d5b80bee2f05\"",
+        "last_modified": "Tue, 21 Oct 2025 05:47:51 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11195.49.0.0",
+        "sha256": "dd611b626713f10f84f423eae7ea3b1c90e7387adff1c27d4ce16c2d76e00f63",
+        "bytes": 1152690,
+        "retrieved_at": "2026-11-21T13:37:47.784956+00:00",
+        "etag": "\"5e2707eb7abdc55489284e3adee603c1\"",
+        "last_modified": "Tue, 21 Oct 2025 05:47:54 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11196.49.0.0",
+        "sha256": "2f9ee9bb264a3e24384a2b93f27457e725c34e6082c04f2242918c239b3440b7",
+        "bytes": 1148311,
+        "retrieved_at": "2026-11-21T13:37:47.816855+00:00",
+        "etag": "\"bdce7882a3b7a923fa86f8bd5de20bf4\"",
+        "last_modified": "Tue, 21 Oct 2025 05:47:57 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11197.49.0.0",
+        "sha256": "822951a539f6dfde4b015f59eaf77fe1ab0008a211764424cde54e14b6804b5d",
+        "bytes": 1152729,
+        "retrieved_at": "2026-11-21T13:37:48.030342+00:00",
+        "etag": "\"adc495d1c84b8c6d9b424a55ea7ee480\"",
+        "last_modified": "Tue, 21 Oct 2025 05:48:00 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11198.49.0.0",
+        "sha256": "def00cd253889fdb1adbf0d6cdb9c5dd643672ed4d01c0c623e7c8f9f80621a3",
+        "bytes": 1151665,
+        "retrieved_at": "2026-11-21T13:37:48.480215+00:00",
+        "etag": "\"d063501829c4bc272641441081635ad8\"",
+        "last_modified": "Tue, 21 Oct 2025 05:48:03 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11199.49.0.0",
+        "sha256": "7335185c7283dc8bbbb67459525c777e3176a1fb7c13516c4b193e643c975245",
+        "bytes": 1144146,
+        "retrieved_at": "2026-11-21T13:37:48.511130+00:00",
+        "etag": "\"b43494e7e67f29b68f38fcaef1078b43\"",
+        "last_modified": "Tue, 21 Oct 2025 05:48:06 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11200.49.0.0",
+        "sha256": "a78a820a34a2f9d034217a5a806399a9c951f717f69703aa426d9f045b17a6f1",
+        "bytes": 1144765,
+        "retrieved_at": "2026-11-21T13:37:48.560896+00:00",
+        "etag": "\"1f97d11bbbd88c841b841b2a71c3a8a9\"",
+        "last_modified": "Tue, 21 Oct 2025 06:37:40 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11201.49.0.0",
+        "sha256": "2e9d158f139263acc1e89c5dd46dabca67652eac8045d0d3f1640a9c39db8f78",
+        "bytes": 1141337,
+        "retrieved_at": "2026-11-21T13:37:48.753144+00:00",
+        "etag": "\"dfa61e7415f91f3f541758a823d15819\"",
+        "last_modified": "Tue, 21 Oct 2025 06:37:43 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11202.49.0.0",
+        "sha256": "eb56a2a76bb9aaebd4f920829141e04355681810df538996f200930db704bc2f",
+        "bytes": 1137896,
+        "retrieved_at": "2026-11-21T13:37:48.740126+00:00",
+        "etag": "\"361f1c129f10cf06da81afb076bf82a1\"",
+        "last_modified": "Tue, 21 Oct 2025 06:37:46 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11203.49.0.0",
+        "sha256": "238bd2dd51753207ed95b57b6a3319e9a756518d41efae4653bddd5c1358c5fd",
+        "bytes": 1133018,
+        "retrieved_at": "2026-11-21T13:37:48.956211+00:00",
+        "etag": "\"100507ffb43126f7e89d62c89d2d7ea3\"",
+        "last_modified": "Tue, 21 Oct 2025 06:37:49 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11204.49.0.0",
+        "sha256": "d7db9bd79c02bd80dcaf1dc3928ac9b00100518e7748f90be6324386892beb6d",
+        "bytes": 1129876,
+        "retrieved_at": "2026-11-21T13:37:49.037903+00:00",
+        "etag": "\"0fb84df5f5131abce908a73bfbaf3824\"",
+        "last_modified": "Tue, 21 Oct 2025 06:37:53 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11205.49.0.0",
+        "sha256": "6891164fd991f03c28422788b67261aa12403fcd8a07cba49a583e0442d84fcf",
+        "bytes": 1138301,
+        "retrieved_at": "2026-11-21T13:37:48.988244+00:00",
+        "etag": "\"e1b672d5b9463afc091757c52c34d0d5\"",
+        "last_modified": "Tue, 21 Oct 2025 06:37:56 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11206.49.0.0",
+        "sha256": "457e2b2458f8ee21466d5a04c1641b516086f46182a7574b0c72d2db168eeace",
+        "bytes": 1144442,
+        "retrieved_at": "2026-11-21T13:37:49.029607+00:00",
+        "etag": "\"f73571cc0401d42c593a67a7ece9d745\"",
+        "last_modified": "Tue, 21 Oct 2025 06:37:59 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11207.49.0.0",
+        "sha256": "246906fd17926c01cd34a456dda8cafcc8b3c567db07386e275cb89bdb1a257b",
+        "bytes": 1137186,
+        "retrieved_at": "2026-11-21T13:37:49.279314+00:00",
+        "etag": "\"065d4a56c83d69848c058a86fddfdca6\"",
+        "last_modified": "Tue, 21 Oct 2025 06:38:03 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11208.49.0.0",
+        "sha256": "fc34422e73514a4c6393b80ebc636f31c463996077182d1398ae4a9503921f65",
+        "bytes": 1134949,
+        "retrieved_at": "2026-11-21T13:37:49.265782+00:00",
+        "etag": "\"2ab0a774bbaef742f38aabaad43f65f5\"",
+        "last_modified": "Tue, 21 Oct 2025 07:02:50 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11209.49.0.0",
+        "sha256": "416e9c587d9c1b07b571c1caad3b42a5db77a1f5fc40024e757d2943f6cbe3f8",
+        "bytes": 1141603,
+        "retrieved_at": "2026-11-21T13:37:49.170977+00:00",
+        "etag": "\"926ff11aa8a8602c088b964da6899040\"",
+        "last_modified": "Tue, 21 Oct 2025 07:02:53 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11210.49.0.0",
+        "sha256": "e7b8ed006e6010b16425cbda59bfb51f1ed98f651f695d528f004d0dce944653",
+        "bytes": 1146288,
+        "retrieved_at": "2026-11-21T13:37:49.285346+00:00",
+        "etag": "\"6e104a5a86e2c35b82f25bf14ea3cf1e\"",
+        "last_modified": "Tue, 21 Oct 2025 07:02:56 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11211.49.0.0",
+        "sha256": "d0dee564eba82281794b1f06a7fde1d83f65db7a9089c8ad188578c3147bff49",
+        "bytes": 1143701,
+        "retrieved_at": "2026-11-21T13:37:49.309027+00:00",
+        "etag": "\"b796b7b778a2f0fced89f67c03a0dab5\"",
+        "last_modified": "Tue, 21 Oct 2025 07:02:59 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11212.49.0.0",
+        "sha256": "e7b1fdd174a339b9629f3f7a5d6a68ada39b38201be6a96236aa0d36b02a55ef",
+        "bytes": 1148954,
+        "retrieved_at": "2026-11-21T13:37:49.518902+00:00",
+        "etag": "\"ad61174151143aee800c837a67be3978\"",
+        "last_modified": "Tue, 21 Oct 2025 07:03:02 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11213.49.0.0",
+        "sha256": "7da3681e4800a28cac22b063a0e13da78ea784c344482a24341f7d64c09bbc71",
+        "bytes": 1146316,
+        "retrieved_at": "2026-11-21T13:37:49.405001+00:00",
+        "etag": "\"64ce8b13d5d38da9ef2cee544a98f901\"",
+        "last_modified": "Tue, 21 Oct 2025 07:03:05 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11214.49.0.0",
+        "sha256": "8782353d129ebc73e0bd870dee529aa0cdf3a590e097cf31cdbb6a71611167f3",
+        "bytes": 1142335,
+        "retrieved_at": "2026-11-21T13:37:49.402707+00:00",
+        "etag": "\"37223ed2439dcb5ca9b74271f174cdff\"",
+        "last_modified": "Tue, 21 Oct 2025 07:03:08 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11215.49.0.0",
+        "sha256": "27dc28a2a4b4a1e3834fd88470af7e72f70aa50bbb86feec3670d1f6f4fb50c7",
+        "bytes": 1142910,
+        "retrieved_at": "2026-11-21T13:37:49.552470+00:00",
+        "etag": "\"3e50418001615e35347c8e8c97c62138\"",
+        "last_modified": "Tue, 21 Oct 2025 07:03:11 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11216.49.0.0",
+        "sha256": "834a485089acf86f82298134ba6de01703773c89dc329f91648287fec5512cb1",
+        "bytes": 1144220,
+        "retrieved_at": "2026-11-21T13:37:49.550459+00:00",
+        "etag": "\"6ad158bceef452b56e11cd21b36150e6\"",
+        "last_modified": "Tue, 21 Oct 2025 05:55:57 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11217.49.0.0",
+        "sha256": "0711fd269771bf2d2194efef4d46fa901e7f5d390981c79eb8e58ada22016d17",
+        "bytes": 1145305,
+        "retrieved_at": "2026-11-21T13:37:49.582064+00:00",
+        "etag": "\"9d6ac704a4eb1dd0a9bc31355c07f3d0\"",
+        "last_modified": "Tue, 21 Oct 2025 05:56:00 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11218.49.0.0",
+        "sha256": "84bed5a3151277ee6af866f77350a9aae31f6ba6a9b031da64c01249eefad69c",
+        "bytes": 1140641,
+        "retrieved_at": "2026-11-21T13:37:49.674904+00:00",
+        "etag": "\"cddd612ff4e0169879d93140ff4b9f5b\"",
+        "last_modified": "Tue, 21 Oct 2025 05:56:04 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11219.49.0.0",
+        "sha256": "4d4c6c8bcc5996567e80f7211fb6f6cff606092acb0a22a0db38c152138531d7",
+        "bytes": 1144878,
+        "retrieved_at": "2026-11-21T13:37:49.691256+00:00",
+        "etag": "\"ad760d7c397b247bc18e21fd862e0f56\"",
+        "last_modified": "Tue, 21 Oct 2025 05:56:08 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11220.49.0.0",
+        "sha256": "f65d154db16da502d614ccab0dcdb6699fbf8e1191be3e173be48cd71911458f",
+        "bytes": 1148676,
+        "retrieved_at": "2026-11-21T13:37:49.742624+00:00",
+        "etag": "\"fff6a62471ecca1c0b85b33dfb88fc94\"",
+        "last_modified": "Tue, 21 Oct 2025 05:56:11 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11221.49.0.0",
+        "sha256": "43b222761414de573386c98c1ccad4859614f586ffe9965c813f4df997703aca",
+        "bytes": 1149870,
+        "retrieved_at": "2026-11-21T13:37:49.741955+00:00",
+        "etag": "\"5d8ee9633e6ea2409134cd891f471a97\"",
+        "last_modified": "Tue, 21 Oct 2025 05:56:15 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11222.49.0.0",
+        "sha256": "ecc47b446a6dce7f571fabcdf5ece80102505e6b56cde9df5662160c02b90e00",
+        "bytes": 1146564,
+        "retrieved_at": "2026-11-21T13:37:49.797248+00:00",
+        "etag": "\"e8fa02cc2c4e8ee279fbeaf2c898e8a0\"",
+        "last_modified": "Tue, 21 Oct 2025 05:56:19 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11223.49.0.0",
+        "sha256": "cdbdeaf5d33bde42d76a600cba668a545ec4773cb12c310e8f3473113d5c1ea7",
+        "bytes": 1150966,
+        "retrieved_at": "2026-11-21T13:37:50.553432+00:00",
+        "etag": "\"6b8e0597a98669c1bbbd32561c6ebd08\"",
+        "last_modified": "Tue, 21 Oct 2025 05:56:23 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11224.49.0.0",
+        "sha256": "6fe06bd39c9af696504aac95f1970799cf575db0262f403d922fb1ce2994fb7a",
+        "bytes": 1154200,
+        "retrieved_at": "2026-11-21T13:37:50.097054+00:00",
+        "etag": "\"1f4da35acb8c687c4efe5b5d32f62506\"",
+        "last_modified": "Tue, 21 Oct 2025 06:07:22 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11225.49.0.0",
+        "sha256": "39abddd4a2482635a8cf62786d4f4e6e6b85f94423302355ed846fca55cfc9f0",
+        "bytes": 1154189,
+        "retrieved_at": "2026-11-21T13:37:50.090698+00:00",
+        "etag": "\"b96c2ff838744763f22bd2ac001d7a45\"",
+        "last_modified": "Tue, 21 Oct 2025 06:07:25 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11226.49.0.0",
+        "sha256": "e612a64c77d88add9bea8340dd9d615548c2381fdb333acf982c7306ab539a10",
+        "bytes": 1143117,
+        "retrieved_at": "2026-11-21T13:37:50.095222+00:00",
+        "etag": "\"a74ccc97397d07dc8ff95cd70e15717f\"",
+        "last_modified": "Tue, 21 Oct 2025 06:07:27 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11227.49.0.0",
+        "sha256": "7d655bcd31894dfad6077a4dd326b22405e7b6e308df324a2b46483997601907",
+        "bytes": 1147818,
+        "retrieved_at": "2026-11-21T13:37:50.104319+00:00",
+        "etag": "\"75a6b2901a27da8d59567ac960129ebd\"",
+        "last_modified": "Tue, 21 Oct 2025 06:07:30 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11228.49.0.0",
+        "sha256": "d3133b22c5911c18f2e219692383ea08a3e9d152de4e380ff625b4b64e664502",
+        "bytes": 1148076,
+        "retrieved_at": "2026-11-21T13:37:50.142476+00:00",
+        "etag": "\"d898ff48316b03bce8768e9b8e8b7e50\"",
+        "last_modified": "Tue, 21 Oct 2025 06:07:33 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11229.49.0.0",
+        "sha256": "b4a70d98259bd6d7c212834df9400f11157ecc7717d16b4d94edaad0607233a0",
+        "bytes": 1150529,
+        "retrieved_at": "2026-11-21T13:37:50.135971+00:00",
+        "etag": "\"01398e7cb7c7781df44b680564ff8ddd\"",
+        "last_modified": "Tue, 21 Oct 2025 06:07:35 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11230.49.0.0",
+        "sha256": "b22f903c2208fc608e41a541f49b22bd1a4edae6983dc122a584dd7d00c75110",
+        "bytes": 1149177,
+        "retrieved_at": "2026-11-21T13:37:50.209688+00:00",
+        "etag": "\"21d2c2134a325261c26b76576f29b90a\"",
+        "last_modified": "Tue, 21 Oct 2025 06:07:39 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11231.49.0.0",
+        "sha256": "fd328919e3fb104bbde66e517e58cef048e5b70c4df7929c737b56ecb641cb59",
+        "bytes": 1147784,
+        "retrieved_at": "2026-11-21T13:37:50.292476+00:00",
+        "etag": "\"55ea306c1554e9161e5b5c93651978c7\"",
+        "last_modified": "Tue, 21 Oct 2025 06:07:42 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11232.49.0.0",
+        "sha256": "ba2eee300a8c8e2a5d110977c6ddf675c8e5b22d38a8e492f0db95cf142b1f09",
+        "bytes": 1150713,
+        "retrieved_at": "2026-11-21T13:37:50.336157+00:00",
+        "etag": "\"eae34a6429c73edf5d599e07b0856988\"",
+        "last_modified": "Tue, 21 Oct 2025 07:06:22 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11233.49.0.0",
+        "sha256": "c011e42c2ebec6237b9a5bb4ac4012fb247628fc921820d970911dfd3f204d4e",
+        "bytes": 1158457,
+        "retrieved_at": "2026-11-21T13:37:50.528872+00:00",
+        "etag": "\"b63e2d90b39c8a6a669c1b79499305ca\"",
+        "last_modified": "Tue, 21 Oct 2025 07:06:25 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11234.49.0.0",
+        "sha256": "687c53d38b8fbf62b78f729e8a3d9bcb17334fec0c85c834443d939ece386713",
+        "bytes": 1148493,
+        "retrieved_at": "2026-11-21T13:37:50.609891+00:00",
+        "etag": "\"a521f6bccc2efd81e9086f2a5052fcbd\"",
+        "last_modified": "Tue, 21 Oct 2025 07:06:28 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11235.49.0.0",
+        "sha256": "b4eaf9fdf6f601ea605e892da43bffb9f7921f44079977a2931153edf387bbe4",
+        "bytes": 1151518,
+        "retrieved_at": "2026-11-21T13:37:50.543698+00:00",
+        "etag": "\"3ac344a45434a82a8c285f7a73118639\"",
+        "last_modified": "Tue, 21 Oct 2025 07:06:30 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11236.49.0.0",
+        "sha256": "18a42a0e6481f2352093e29fd1679fb210887444805c4ec8deb535f1d20f6fef",
+        "bytes": 1155732,
+        "retrieved_at": "2026-11-21T13:37:51.271614+00:00",
+        "etag": "\"b64d5a0fb8eed8a7ff4047f1e7e903cc\"",
+        "last_modified": "Tue, 21 Oct 2025 07:06:33 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11237.49.0.0",
+        "sha256": "0584fd45af102efb99ce1957d9ddf5af25a777d184ed06f3fabc5d60b2fbe8aa",
+        "bytes": 1147211,
+        "retrieved_at": "2026-11-21T13:37:50.621643+00:00",
+        "etag": "\"b2d65b6e12838464b0402257bb1289fb\"",
+        "last_modified": "Tue, 21 Oct 2025 07:06:36 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11238.49.0.0",
+        "sha256": "289946fbbbfb6f85b5d67ac2b4adcbfbbab90af52ea5c7f59c433687d965d864",
+        "bytes": 1157756,
+        "retrieved_at": "2026-11-21T13:37:50.668721+00:00",
+        "etag": "\"7f2038fd7168a812acfd1072e4f9d590\"",
+        "last_modified": "Tue, 21 Oct 2025 07:06:40 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11239.49.0.0",
+        "sha256": "9a07c40d68dcea3fb89ceea2d99c4b9f23a9974a9eff768c18077ea7cd27b56a",
+        "bytes": 1144522,
+        "retrieved_at": "2026-11-21T13:37:50.637168+00:00",
+        "etag": "\"5f665b036acc31f372b555002ff2ea00\"",
+        "last_modified": "Tue, 21 Oct 2025 07:06:43 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11240.49.0.0",
+        "sha256": "f512d45ece3b1b2b93a746831a5b9de71eb225f39ce992c9e89e327e6ec4ed5e",
+        "bytes": 1151291,
+        "retrieved_at": "2026-11-21T13:37:50.677144+00:00",
+        "etag": "\"fc548e3f162955214220fbd3c0ff0746\"",
+        "last_modified": "Tue, 21 Oct 2025 06:09:13 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11241.49.0.0",
+        "sha256": "96e326283baac9d7c24cf8849eca61e17f7b3c052cf93e1916b25ab7f73450be",
+        "bytes": 1148419,
+        "retrieved_at": "2026-11-21T13:37:50.771270+00:00",
+        "etag": "\"5d394ad68760afbfb3f0ddff456a1780\"",
+        "last_modified": "Tue, 21 Oct 2025 06:09:16 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11242.49.0.0",
+        "sha256": "ae22e958f265d14fa540cd0d6501c0d3080644945127d5315be23bfcaed8f63a",
+        "bytes": 1152451,
+        "retrieved_at": "2026-11-21T13:37:51.661711+00:00",
+        "etag": "\"ded0c313ee2e5a3e638597a9245c7667\"",
+        "last_modified": "Tue, 21 Oct 2025 06:09:19 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11243.49.0.0",
+        "sha256": "5fd979ba03a8703b607ee7385ef44a87c91f68d9bd337e4a4266ee8d79f4ce6c",
+        "bytes": 1149238,
+        "retrieved_at": "2026-11-21T13:37:50.990583+00:00",
+        "etag": "\"1af5272e9757319879c4e7612ee6372c\"",
+        "last_modified": "Tue, 21 Oct 2025 06:09:21 GMT"
+      },
+      {
+        "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1D-m_202311/timeChunked.zarr/vo/11244.49.0.0",
+        "sha256": "431bfb4ab1cf5aa9cbf9cd8e975e71ec0e63d557e8484d25c7218367839219a2",
+        "bytes": 1145990,
+        "retrieved_at": "2026-11-21T13:37:50.996492+00:00",
+        "etag": "\"0292f188377e40350ad81b7200feff01\"",
+        "last_modified": "Tue, 21 Oct 2025 06:09:24 GMT"
+      }
+    ]
+  },
+  "availability": "Unknown for every historic time. Prescribed forcing only."
+}

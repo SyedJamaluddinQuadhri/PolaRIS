@@ -25,3 +25,10 @@ VOI is exploratory and local to the candidate routes. It integrates the best exp
 ## Interpretation
 
 The frozen historical pilot tests forecasts only. The fixture checks algorithm behavior and generates controlled ablation metrics. An issue-time historical reconstruction, real coupled scenario calibration, historical route outcomes, and geographically independent evaluation are required to test the main applied claims. A null or worse result is retained in the reports. Vessel characteristics, safety buffers, and relative fuel coefficients are illustrative.
+
+
+## Prescribed iceberg forcing and near-real-time replays
+
+The 2023 drift hindcast retains only BYU scatterometer rows flagged as original observations. It requires an exact target day and a preceding fix no older than 96 h for paired comparison. Archived GLORYS surface currents and ERA5 winds are projected to EPSG:3031 at the sampled position. The integrator takes daily predictor/corrector steps and rejects missing or out-of-domain forcing. Endpoint errors are WGS84 geodesic kilometres. Windage is fixed at 2% for this comparison. Two to three validation cases per horizon limit interpretation of interval diagnostics.
+
+The 2026 SIC benchmark uses the latest retained vintage whose coverage end, creation time and server modification timestamp are all at or before the issue. Future daily observations are targets. The SIC-only routing benchmark uses this same audited input for planning, then scores the original route/time schedule against later daily SIC. Both prespecified corridor failures are reported, alongside a control chosen strictly from the training inputs under the same threshold. The SIC-only severity term and exploratory vessel limits do not represent navigational or joint-hazard validation.

@@ -35,6 +35,9 @@ test('offline replay, map layers, update and scientific reports', async ({ page,
   await page.getByRole('button', {name: 'Research'}).click();
   await expect(page.getByRole('heading', {name: 'Historical forecast baselines'})).toBeVisible();
   await expect(page.getByRole('heading', {name: 'Controlled route ablations'})).toBeVisible();
+  await expect(page.getByRole('heading', {name: 'Iceberg drift hindcast'})).toBeVisible();
+  await expect(page.getByRole('heading', {name: 'Issue-time sea-ice benchmark'})).toBeVisible();
+  await expect(page.getByRole('heading', {name: 'Historical sea-ice route replay'})).toBeVisible();
   expect(failures).toEqual([]);
   expect(external).toEqual([]);
 });

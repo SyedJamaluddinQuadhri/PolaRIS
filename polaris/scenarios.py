@@ -2,13 +2,14 @@
 
 import hashlib
 from dataclasses import dataclass, replace
+from dataclasses import field as default_field
 from datetime import UTC, datetime, timedelta
 from functools import lru_cache
 from typing import Literal
 
 import numpy as np
 
-from polaris.data import ROOT, config
+from polaris.data import ROOT, Mode, config
 from polaris.forecast import constant_velocity, persistence, physics_drift
 
 Case = Literal["initial", "update", "withheld", "stale"]
@@ -45,8 +46,12 @@ class ScenarioSet:
     restricted: np.ndarray
     missing: np.ndarray
     sic_age_h: np.ndarray
-    iceberg_age_h: float
+    iceberg_age_h: float | None
     calibration: str
+    x_m: np.ndarray = default_field(default_factory=lambda: X_M)
+    y_m: np.ndarray = default_field(default_factory=lambda: Y_M)
+    provenance: Mode = Mode.SYNTHETIC
+    assess_icebergs: bool = True
 
 
 def reserve_fixture() -> dict[str, np.ndarray]:

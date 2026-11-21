@@ -24,6 +24,16 @@
 - Browser: TypeScript/Vite build and two Playwright workflows on desktop and mobile. Out-of-origin requests were blocked for the navigation, update, and research flow.
 - The managed Docker build needed its HTTPS proxy CA mounted as a temporary BuildKit secret. No proxy certificate was included in the source or image.
 
+## Historical validation extension
+
+- Retrieved 76 days of public ERA5 and GLORYS12V1 fields and created a separate prescribed-forcing cube. Forecast comparisons used 95 original scatterometer observations to assemble 11, 7, and 5 paired held-out endpoints at 24, 48, and 72 h. Current alone had endpoint errors of 5.13, 6.51, and 3.75 km. Adding fixed 2% windage raised the errors to 12.31, 21.90, and 32.91 km. Only two named icebergs contributed paired held-out cases, and interval fitting used two to three cases per lead.
+- The 79-file G10016 near-real-time SIC replay uses the latest file whose conservative metadata timestamp meets the cutoff. Thirteen held-out issues have input ages of 6–11 days. SIC persistence MAE was 6.61, 7.70, and 9.51 percentage points at 24, 72, and 168 h.
+- The historical sea-ice route replay abstained across all 13 issues in both originally fixed corridors. A supplementary control selected solely from training vintages yielded 13 paired paths. Both objectives produced zero observed SIC exposure in that control. The control confirms the archive-to-route workflow and gives no evidence of an exposure improvement.
+- Corrected BYU archive size metadata to nautical miles based on the provider's bundled documentation. The size fields are unused by the benchmark models.
+
+- Verification ran 28 Python tests, static checks, and both desktop and mobile browser workflows.
+- A public archive audit found 39 of 39 eligible NOAA GFS forecast objects and 36 of 39 NOAA RTOFS candidate objects for the 13 held-out issues at 24–72 h. Eleven official USNIC report vintages covered two in-region named icebergs and yielded zero exact pairs at those horizons. The forecast audit checked object metadata. Regional forecast payload values were outside the audit's scope.
+
 ## Remaining validation
 
-Obtain authenticated ERA5 and GLORYS12V1 subsets and an archived issue-time availability record. Select additional periods with denser tracked positions for matched short-lead error. Evaluate physics drift on archived forcing and calibrate coupled scenarios using independent regions and times. Real-world H1–H5 claims require held-out navigation-decision evaluations beyond this pilot. The exploratory VOI and adaptive implementations have separate controlled fixture checks, and the full layered historical B4/B5 experiment is pending.
+Joint issue-time replay still needs matched iceberg observations with defensible availability timestamps and regional decoding of the audited GFS/RTOFS payloads. The current paired scatterometer sample is too small for a defensible historical joint uncertainty calibration. Real-world H1–H5 claims require held-out navigation-decision evaluations beyond this pilot. The exploratory VOI and adaptive implementations retain separate fixture checks.

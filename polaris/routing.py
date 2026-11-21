@@ -12,7 +12,7 @@ import numpy as np
 from polaris.data import config
 from polaris.hazard import HazardField
 from polaris.quality import Quality, assess
-from polaris.scenarios import COLS, LEADS, ROWS, STEP_KM, X_M, Y_M
+from polaris.scenarios import LEADS
 
 Cell = tuple[int, int]
 State = tuple[int, int, int]
@@ -76,20 +76,20 @@ class Route:
             "departs_at": self.depart.isoformat(),
             "arrives_at": (self.depart + timedelta(hours=self.eta)).isoformat(),
             "path": [
-                {"row": y, "column": x, "x_m": float(X_M[x]), "y_m": float(Y_M[y]),
+                {"row": y, "column": x, "x_m": float(grid.scenario.x_m[x]), "y_m": float(grid.scenario.y_m[y]),
                  "arrival_hours": int(LEADS[t]), "valid_time": (
                      grid.scenario.issue_time + timedelta(hours=int(LEADS[t]))).isoformat()}
                 for y, x, t in self.path
             ],
             "distance_km": round(self.distance, 3), "eta_hours": self.eta,
-            "fuel_index": round(self.fuel, 4),
+            "fuel_index": round(float(self.fuel), 4),
             "expected_exposure": float(self.loss.mean()) if known else None,
             "tail_exposure": cvar(self.loss, Q) if known else None,
             "tail_level": Q,
             "losses_by_member": dict(zip(grid.scenario.member_ids, self.loss.tolist())) if known else None,
             "objective_score": self.score(mode, grid.vessel.risk_preference) if known else None,
             "warnings": list(self.warnings), "constraints_violated": [],
-            "provenance": "synthetic-fixture",
+            "provenance": grid.scenario.provenance.value,
         }
 
 
@@ -104,6 +104,8 @@ class RouteGraph:
         self.grid = grid
         self.strict = strict
         self.static = static
+        self.x_m, self.y_m = grid.scenario.x_m, grid.scenario.y_m
+        self.rows, self.columns = len(self.y_m), len(self.x_m)
         self.edge = lru_cache(maxsize=None)(self._edge)
 
     def _hazard_time(self, index: int) -> int:
@@ -111,7 +113,7 @@ class RouteGraph:
 
     def valid(self, cell: Cell, time: int) -> bool:
         r, c = cell
-        if not (0 <= r < ROWS and 0 <= c < COLS):
+        if not (0 <= r < self.rows and 0 <= c < self.columns):
             return False
         idx = (self._hazard_time(time), r, c)
         return not (
@@ -122,9 +124,9 @@ class RouteGraph:
     def _edge(self, state: State, dest: Cell) -> Edge | None:
         y, x, time = state
         dy, dx = dest
-        if not self.valid((y, x), time) or not (0 <= dy < ROWS and 0 <= dx < COLS):
+        if not self.valid((y, x), time) or not (0 <= dy < self.rows and 0 <= dx < self.columns):
             return None
-        distance = STEP_KM * hypot(dy - y, dx - x)
+        distance = hypot(self.y_m[dy] - self.y_m[y], self.x_m[dx] - self.x_m[x]) / 1000
         start = self._hazard_time(time)
         # Anticipate arrival using two fixed-point updates; conservative round-up gives
         # one common discrete schedule for all members and a reproducible ETA.
@@ -145,14 +147,15 @@ class RouteGraph:
             not self.valid((y, dx), midpoint) or not self.valid((dy, x), midpoint)
         ):
             return None
-        path_ends = np.array([[X_M[x], Y_M[y]], [X_M[dx], Y_M[dy]]])
-        positions = self.grid.scenario.iceberg_m[:, [start, end], :].mean(axis=0)
-        offset, end_offset = path_ends - positions
-        change = end_offset - offset
-        squared = float(change @ change)
-        closest = float(np.clip(-(offset @ change) / squared, 0, 1)) if squared else 0
-        if np.linalg.norm(offset + closest * change) <= self.grid.vessel.clearance_km * 1000:
-            return None
+        if self.grid.scenario.assess_icebergs:
+            path_ends = np.array([[self.x_m[x], self.y_m[y]], [self.x_m[dx], self.y_m[dy]]])
+            positions = self.grid.scenario.iceberg_m[:, [start, end], :].mean(axis=0)
+            offset, end_offset = path_ends - positions
+            change = end_offset - offset
+            squared = float(change @ change)
+            closest = float(np.clip(-(offset @ change) / squared, 0, 1)) if squared else 0
+            if np.linalg.norm(offset + closest * change) <= self.grid.vessel.clearance_km * 1000:
+                return None
         hours = float(bins * STEP_H)
         loss = hours * .5 * (self.grid.severity[:, start, y, x] + self.grid.severity[:, end, dy, dx])
         fuel = distance * self.grid.vessel.fuel_per_km * (
@@ -202,7 +205,9 @@ class RouteGraph:
         parents: dict[State, State] = {}
 
         def lower_bound(y: int, x: int) -> float:
-            distance = STEP_KM * hypot(goal[0] - y, goal[1] - x)
+            distance = hypot(
+                self.y_m[goal[0]] - self.y_m[y], self.x_m[goal[1]] - self.x_m[x],
+            ) / 1000
             return distance * (w[0] + w[1] / self.grid.vessel.speed_kmh +
                                w[2] * self.grid.vessel.fuel_per_km) if heuristic else 0.
 
@@ -225,7 +230,7 @@ class RouteGraph:
                 exposure = float(edge.loss[member] if member is not None else edge.loss.mean())
                 step = w[0] * edge.km + w[1] * edge.hours + w[2] * edge.fuel + w[3] * exposure
                 if north_bias:
-                    row_fraction = (y + dr) / (ROWS - 1)
+                    row_fraction = (y + dr) / (self.rows - 1)
                     step += abs(north_bias) * (1 - row_fraction if north_bias > 0 else row_fraction)
                 total = cost + step
                 if total < costs.get(edge.arrival, float("inf")):

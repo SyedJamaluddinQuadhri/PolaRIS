@@ -36,11 +36,16 @@ Install Playwright Chromium before browser tests with `npx --prefix frontend pla
 ```sh
 python -m scripts.build_archive
 python -m scripts.evaluate_demo
+python -m scripts.fetch_public_forcing
+python -m scripts.evaluate_prescribed
+python -m scripts.evaluate_issued_sic
+python -m scripts.evaluate_nrt_routes
+python -m scripts.audit_operational_archive
 # Optional CPU PyTorch training, with PyTorch installed separately
 python -m scripts.train_seaice
 ```
 
-`data/archive` contains the frozen NetCDF feature cube, position reports, temporal splits, spatial error map, checksummed manifests, baseline metrics, and the compact optional CNN checkpoint. The NOAA/NSIDC and BYU raw archives are downloaded on demand and verified by checksum on reuse. Use the included source manifest to audit exact revisions.
+`data/archive` contains the frozen NetCDF feature cube, position reports, temporal splits, spatial error map, checksummed manifests, baseline metrics, and the compact optional CNN checkpoint. The NOAA/NSIDC and BYU raw archives are downloaded on demand and verified by checksum on reuse. The research tab also includes a 2023 ERA5/GLORYS iceberg hindcast and an availability-gated 2026 SIC replay. The source, product and case manifests record the vintages, digests and exclusions. The public forcing download uses bounded regional output and may transfer several hundred megabytes of native chunks.
 
 | Workstream | Implementation |
 |---|---|

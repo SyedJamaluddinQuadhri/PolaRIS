@@ -31,3 +31,8 @@ PolaRIS is a regional Antarctic navigation research prototype for SIH26059. The 
 ## Development order
 
 Freeze assumptions → retrieve/QC data → run historical baselines → certify the fixture's data-to-route path → build ensemble, quality and whole-route risk → integrate updates and the UI → review experimental gates.
+
+
+## Historical validation extension
+
+The 2023 prescribed-forcing cube uses public ERA5 10 m winds and GLORYS12V1 surface currents. The forecast benchmark uses direct BYU scatterometer fixes, keeps the original USNIC-only results, and scores identical test cases across four drift models. A separate 2026 NOAA/NSIDC near-real-time pilot enforces file vintage cutoffs for SIC persistence and feeds a research-only SIC route replay. The joint historical scenario and route-validation gate still requires contemporaneous inputs and denser held-out observations.
