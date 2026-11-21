@@ -1,0 +1,4 @@
+[
+  {"id":"research","label":"Research vessel","speed_kmh":23,"ice_limit":0.73,"clearance_km":27,"fuel_per_km":1.0,"ice_fuel_coefficient":2.0,"risk_preference":1.0},
+  {"id":"ice-capable","label":"Ice-capable vessel","speed_kmh":25,"ice_limit":0.87,"clearance_km":20,"fuel_per_km":1.22,"ice_fuel_coefficient":1.35,"risk_preference":0.85}
+]

@@ -1,0 +1,48 @@
+import { expect, test } from '@playwright/test';
+
+test('offline replay, map layers, update and scientific reports', async ({ page, baseURL }) => {
+  const failures: string[] = [];
+  const external: string[] = [];
+  page.on('pageerror', (error) => failures.push(error.message));
+  await page.route('**/*', (route) => {
+    if (!route.request().url().startsWith(baseURL!)) {
+      external.push(route.request().url());
+      return route.abort();
+    }
+    return route.continue();
+  });
+  await page.goto('/');
+  await expect(page.getByRole('heading', {name: 'Navigation command center'})).toBeVisible();
+  await expect(page.getByLabel('Polar-stereographic forecast grid with selected navigation routes')).toBeVisible();
+  await expect(page.getByRole('row').filter({hasText: 'Balanced'})).toContainText('km');
+  await expect(page.getByRole('row')).toHaveCount(5);
+  await page.getByLabel('Map layer').selectOption('hazard');
+  await expect(page.getByText('Threshold frequency', {exact: false})).toBeVisible();
+  await page.getByLabel('Forecast timeline').fill('24');
+  await expect(page.getByText('+24 h', {exact: true}).first()).toBeVisible();
+  await page.getByLabel('Vessel profile').selectOption('ice-capable');
+  await expect(page.getByRole('row').filter({hasText: 'Balanced'})).toContainText('km');
+  await page.getByLabel('Vessel profile').selectOption('research');
+  await page.getByLabel('Scenarios').selectOption('independent');
+  await expect(page.getByRole('row').filter({hasText: 'Balanced'})).toContainText('km');
+  await page.getByLabel('Scenarios').selectOption('coupled');
+  await page.getByLabel('Replay event').selectOption('withheld');
+  await page.getByRole('button', {name: 'Apply simulated update'}).click();
+  await expect(page.getByText('ROUTE SWITCHED')).toBeVisible();
+  await expect(page.getByText('Hold evidence fixed', {exact: true})).toBeVisible();
+  await page.getByRole('button', {name: 'Reset replay'}).click();
+  await expect(page.getByRole('button', {name: 'Apply simulated update'})).toBeVisible();
+  await page.getByRole('button', {name: 'Research'}).click();
+  await expect(page.getByRole('heading', {name: 'Historical forecast baselines'})).toBeVisible();
+  await expect(page.getByRole('heading', {name: 'Controlled route ablations'})).toBeVisible();
+  expect(failures).toEqual([]);
+  expect(external).toEqual([]);
+});
+
+test('mobile controls and route table fit the viewport', async ({ page }) => {
+  await page.setViewportSize({width: 390, height: 844});
+  await page.goto('/');
+  await expect(page.getByRole('button', {name: 'Apply simulated update'})).toBeVisible();
+  const fits = await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
+  expect(fits).toBe(true);
+});

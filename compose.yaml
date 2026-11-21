@@ -1,0 +1,8 @@
+services:
+  polaris:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: polaris-demo:local
+    ports:
+      - "127.0.0.1:8765:8765"

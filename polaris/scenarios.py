@@ -1,0 +1,173 @@
+"""Joint member construction for the frozen demonstration and ablations."""
+
+import hashlib
+from dataclasses import dataclass, replace
+from datetime import UTC, datetime, timedelta
+from functools import lru_cache
+from typing import Literal
+
+import numpy as np
+
+from polaris.data import ROOT, config
+from polaris.forecast import constant_velocity, persistence, physics_drift
+
+Case = Literal["initial", "update", "withheld", "stale"]
+Pairing = Literal["deterministic", "independent", "coupled"]
+ISSUE = datetime(2024, 9, 15, 12, tzinfo=UTC)
+ORIGIN_CASES = {
+    "initial": ISSUE,
+    "update": ISSUE + timedelta(hours=2),
+    "withheld": ISSUE,
+    "stale": ISSUE,
+}
+REGION = config("region")
+STEP_KM = REGION["step_m"] / 1000
+LEADS = np.arange(0, REGION["route_lead_hours"] + 1, REGION["step_hours"])
+ROWS, COLS = REGION["demo_shape"]
+Y, X = np.indices((ROWS, COLS))
+X_M = REGION["demo_origin_m"][0] + STEP_KM * 1000 * np.arange(COLS)
+Y_M = REGION["demo_origin_m"][1] + STEP_KM * 1000 * np.arange(ROWS)
+
+
+@dataclass(frozen=True)
+class ScenarioSet:
+    id: str
+    issue_time: datetime
+    case: Case
+    method: Pairing
+    member_ids: tuple[str, ...]
+    sic: np.ndarray
+    iceberg_m: np.ndarray
+    wind_m_s: np.ndarray
+    current_m_s: np.ndarray
+    observed_sic: np.ndarray
+    land: np.ndarray
+    restricted: np.ndarray
+    missing: np.ndarray
+    sic_age_h: np.ndarray
+    iceberg_age_h: float
+    calibration: str
+
+
+def reserve_fixture() -> dict[str, np.ndarray]:
+    """Generate whole validation/test blocks from a separate controlled simulator."""
+    rng = np.random.default_rng(26059)
+    shape = (96, len(LEADS))
+    innovations = rng.normal(size=(3, *shape))
+    processes = np.zeros_like(innovations)
+    for t in range(1, len(LEADS)):
+        processes[..., t] = .89 * processes[..., t - 1] + .456 * innovations[..., t]
+    return {
+        "common": processes[0],
+        "sic_residual": processes[1],
+        "berg_residual": processes[2],
+        # 24 days between sample issues. All 72 h targets fit within one block.
+        "issue_day": np.arange(shape[0]) * 24,
+    }
+
+
+def write_fixture() -> None:
+    (ROOT / "data").mkdir(exist_ok=True)
+    blocks = reserve_fixture()
+    np.savez_compressed(ROOT / "data" / "demo_validation_blocks.npz",
+                        common=blocks["common"], sic_residual=blocks["sic_residual"],
+                        berg_residual=blocks["berg_residual"], issue_day=blocks["issue_day"])
+
+
+@lru_cache(maxsize=1)
+def fixture() -> dict[str, np.ndarray]:
+    path = ROOT / "data" / "demo_validation_blocks.npz"
+    if not path.exists():
+        return reserve_fixture()
+    with np.load(path, allow_pickle=False) as blocks:
+        return {name: blocks[name] for name in blocks.files}
+
+
+def observed_grid() -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+    peninsula = (X <= (1.7 + 0.42 * Y)) & (Y >= 8)
+    island = ((X - 20) ** 2 + (Y - 13) ** 2) <= 1.3
+    land = peninsula | island
+    restricted = ((X - 10) ** 2 + (Y - 3) ** 2) <= 1.1
+    gradient = 0.055 + .23 * np.exp(-((Y - 9.5) / 5.0) ** 2)
+    ice_belt = .29 * np.exp(-(((X - 12.5) / 4.0) ** 2 + ((Y - 7.2) / 2.1) ** 2))
+    observed = np.where(land, np.nan, gradient + ice_belt + .018 * np.sin(X * .85 + Y * .5))
+    return observed, land, restricted
+
+
+def baseline_berg(case: Case) -> np.ndarray:
+    px, py = (X_M[14], Y_M[9])
+    if case == "update":
+        px, py = (X_M[14], Y_M[5])
+    return np.array([px, py], dtype=float)
+
+
+def simulated_environment(blocks: np.ndarray, case: Case) -> tuple[np.ndarray, ...]:
+    data = fixture()
+    observed, _, _ = observed_grid()
+    common = data["common"][blocks]
+    ice_noise = data["sic_residual"][blocks]
+    berg_noise = data["berg_residual"][blocks]
+    progress = np.sqrt(LEADS / 72)
+    # Shared ice convergence / drift driver, plus contiguous variable-specific residuals.
+    wind = np.stack([2.8 + .95 * common, 2.1 + 1.7 * common], axis=-1)
+    current = np.stack([.05 + .022 * common, -.23 - .095 * common], axis=-1)
+    sensitivity = .35 + .65 * np.exp(-(((X - 13) / 8.0) ** 2 + ((Y - 7.5) / 4.5) ** 2))
+    anomaly = (.103 * common + .041 * ice_noise) * progress[None]
+    sic = persistence(observed, LEADS)[None] + anomaly[..., None, None] * sensitivity
+    sic = np.clip(sic, 0, 1)
+    iceberg = np.stack([physics_drift(baseline_berg(case), LEADS, w, c) for w, c in zip(wind, current)])
+    iceberg[:, :, 0] += berg_noise * progress * 9_000
+    iceberg[:, :, 1] -= berg_noise * progress * 13_000
+    return sic, iceberg, wind, current
+
+
+@lru_cache(maxsize=24)
+def build(case: Case = "initial", method: Pairing = "coupled", seed: int = 59,
+          members: int = 24) -> ScenarioSet:
+    if not 8 <= members <= 48:
+        raise ValueError("Request between 8 and 48 members.")
+    observed, land, restricted = observed_grid()
+    rng = np.random.default_rng(seed)
+    # Fixed time split [0,48) is reserved for training, [48,72) fits residuals,
+    # and [72,96) is only evaluated as realized truth.
+    indices = rng.choice(np.arange(48, 72), size=members, replace=members > 24)
+    sic, berg, wind, current = simulated_environment(indices, case)
+    if method == "independent":
+        berg = berg[rng.permutation(members)]
+    if method == "deterministic":
+        sic = persistence(observed, LEADS)[None]
+        base = baseline_berg(case)
+        berg = constant_velocity(np.stack([base - np.array([5_000, -14_000]), base]),
+                                 np.array([-24, 0]), LEADS)[None]
+        wind = wind.mean(axis=0, keepdims=True)
+        current = current.mean(axis=0, keepdims=True)
+    missing = np.zeros_like(land)
+    if case == "withheld":
+        missing[4:10, 9:18] = True
+    ages = np.where((Y >= 12) & ~land, 37.0, 7.0)
+    iceberg_age = 59.0 if case == "stale" else 4.0 if case == "update" else 10.0
+    key = f"v1|{case}|{method}|{seed}|{len(sic)}"
+    scenario_id = hashlib.sha256(key.encode()).hexdigest()[:16]
+    calibration = "deterministic" if method == "deterministic" else "synthetic-validation-only"
+    return ScenarioSet(scenario_id, ORIGIN_CASES[case], case, method,
+                       tuple(f"{scenario_id}:{i:02}" for i in range(len(sic))),
+                       sic, berg, wind, current, np.where(missing, np.nan, observed), land, restricted,
+                       missing, ages, iceberg_age, calibration)
+
+
+def counterfactual(updated: ScenarioSet, previous: ScenarioSet, component: str) -> ScenarioSet:
+    if updated.method != previous.method or len(updated.member_ids) != len(previous.member_ids):
+        raise ValueError("Counterfactual requires paired model and member positions.")
+    # Compare forecast blocks on a common relative lead grid at the update decision,
+    # holding the previous initial track state fixed as an explicit intervention.
+    scenario_id = f"{updated.id}-{component}-held"
+    member_ids = tuple(f"{scenario_id}:{i:02}" for i in range(len(updated.member_ids)))
+    if component == "iceberg":
+        return replace(updated, id=scenario_id, member_ids=member_ids, iceberg_m=previous.iceberg_m)
+    if component == "sea_ice":
+        return replace(updated, id=scenario_id, member_ids=member_ids, sic=previous.sic)
+    if component != "evidence":
+        raise ValueError(f"Unknown counterfactual component: {component}")
+    return replace(updated, id=scenario_id, member_ids=member_ids, missing=previous.missing,
+                   sic_age_h=previous.sic_age_h, iceberg_age_h=previous.iceberg_age_h,
+                   observed_sic=previous.observed_sic)

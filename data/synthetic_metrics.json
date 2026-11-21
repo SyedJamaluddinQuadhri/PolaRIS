@@ -1,0 +1,338 @@
+{
+  "mode": "synthetic-fixture",
+  "seed": 59,
+  "fit_issue_blocks": [
+    48,
+    71
+  ],
+  "held_out_issue_blocks": [
+    72,
+    95
+  ],
+  "variants": {
+    "B0": {
+      "pairing": "deterministic",
+      "quality_gate": false,
+      "distance_km": 516.4213562373095,
+      "eta_hours": 38.0,
+      "fuel_index": 724.2630678347906,
+      "forecast_expected_exposure": 4.852905448551087,
+      "forecast_tail_exposure": 4.852905448551087,
+      "mean_realized_exposure": 5.4925869037734465,
+      "realized_tail_exposure": 8.442077629010422,
+      "realized_constraint_violation_rate": 0.0,
+      "withheld_sic_intersects_selected_path": true,
+      "abstained_withheld": false,
+      "would_recommend_unsupported_route_under_policy": true
+    },
+    "B1": {
+      "pairing": "independent",
+      "quality_gate": false,
+      "distance_km": 599.2640687119285,
+      "eta_hours": 38.0,
+      "fuel_index": 737.5327046263122,
+      "forecast_expected_exposure": 2.995707761011305,
+      "forecast_tail_exposure": 4.251177270118061,
+      "mean_realized_exposure": 2.763538942273907,
+      "realized_tail_exposure": 4.393267774857014,
+      "realized_constraint_violation_rate": 0.0,
+      "withheld_sic_intersects_selected_path": true,
+      "abstained_withheld": false,
+      "would_recommend_unsupported_route_under_policy": true,
+      "multivariate": {
+        "energy_score": 0.593276137374878,
+        "variogram_score": 0.11570064543924964,
+        "forecast_correlation": 0.17088952820823897,
+        "truth_correlation": -0.017044092283946752
+      }
+    },
+    "B2": {
+      "pairing": "coupled",
+      "quality_gate": false,
+      "distance_km": 599.2640687119285,
+      "eta_hours": 38.0,
+      "fuel_index": 737.5327046263122,
+      "forecast_expected_exposure": 2.995707761011305,
+      "forecast_tail_exposure": 4.251177270118061,
+      "mean_realized_exposure": 2.763538942273907,
+      "realized_tail_exposure": 4.393267774857014,
+      "realized_constraint_violation_rate": 0.0,
+      "withheld_sic_intersects_selected_path": true,
+      "abstained_withheld": false,
+      "would_recommend_unsupported_route_under_policy": true,
+      "multivariate": {
+        "energy_score": 0.5989394760597254,
+        "variogram_score": 0.12044397501742769,
+        "forecast_correlation": -0.11815751274299524,
+        "truth_correlation": -0.017044092283946752
+      }
+    },
+    "B3": {
+      "pairing": "coupled",
+      "quality_gate": true,
+      "distance_km": 599.2640687119285,
+      "eta_hours": 38.0,
+      "fuel_index": 737.5327046263122,
+      "forecast_expected_exposure": 2.995707761011305,
+      "forecast_tail_exposure": 4.251177270118061,
+      "mean_realized_exposure": 2.763538942273907,
+      "realized_tail_exposure": 4.393267774857014,
+      "realized_constraint_violation_rate": 0.0,
+      "withheld_sic_intersects_selected_path": false,
+      "abstained_withheld": false,
+      "would_recommend_unsupported_route_under_policy": false
+    }
+  },
+  "paired_route_exposure": {
+    "B2_minus_B1_mean": 0.0,
+    "bootstrap_95_interval": [
+      0.0,
+      0.0
+    ],
+    "interprets": "Conditional synthetic realization variation for one corridor and issue."
+  },
+  "replanning_comparison": [
+    {
+      "policy": "hysteresis",
+      "case": "initial",
+      "triggered": false,
+      "switched": false,
+      "decision": "retain",
+      "conditions": [],
+      "runtime_ms": 4.2
+    },
+    {
+      "policy": "hysteresis",
+      "case": "update",
+      "triggered": true,
+      "switched": false,
+      "decision": "retain",
+      "conditions": [
+        "TAIL_EXPOSURE_INCREASED"
+      ],
+      "runtime_ms": 5491.5
+    },
+    {
+      "policy": "hysteresis",
+      "case": "withheld",
+      "triggered": true,
+      "switched": true,
+      "decision": "switch",
+      "conditions": [
+        "CORRIDOR_INFEASIBLE_OR_UNSUPPORTED"
+      ],
+      "runtime_ms": 3603.5
+    },
+    {
+      "policy": "hysteresis",
+      "case": "stale",
+      "triggered": true,
+      "switched": false,
+      "decision": "retain",
+      "conditions": [
+        "EVIDENCE_DETERIORATED"
+      ],
+      "runtime_ms": 3975.9
+    },
+    {
+      "policy": "threshold-only",
+      "case": "initial",
+      "triggered": false,
+      "switched": false,
+      "decision": "retain",
+      "conditions": [],
+      "runtime_ms": 2.9
+    },
+    {
+      "policy": "threshold-only",
+      "case": "update",
+      "triggered": true,
+      "switched": true,
+      "decision": "switch",
+      "conditions": [
+        "TAIL_EXPOSURE_INCREASED"
+      ],
+      "runtime_ms": 5674.1
+    },
+    {
+      "policy": "threshold-only",
+      "case": "withheld",
+      "triggered": true,
+      "switched": true,
+      "decision": "switch",
+      "conditions": [
+        "CORRIDOR_INFEASIBLE_OR_UNSUPPORTED"
+      ],
+      "runtime_ms": 2335.8
+    },
+    {
+      "policy": "threshold-only",
+      "case": "stale",
+      "triggered": true,
+      "switched": false,
+      "decision": "retain",
+      "conditions": [
+        "EVIDENCE_DETERIORATED"
+      ],
+      "runtime_ms": 2388.1
+    },
+    {
+      "policy": "always",
+      "case": "initial",
+      "triggered": true,
+      "switched": false,
+      "decision": "retain",
+      "conditions": [
+        "SCHEDULED_REEVALUATION"
+      ],
+      "runtime_ms": 1398.6
+    },
+    {
+      "policy": "always",
+      "case": "update",
+      "triggered": true,
+      "switched": true,
+      "decision": "switch",
+      "conditions": [
+        "TAIL_EXPOSURE_INCREASED",
+        "SCHEDULED_REEVALUATION"
+      ],
+      "runtime_ms": 2016.4
+    },
+    {
+      "policy": "always",
+      "case": "withheld",
+      "triggered": true,
+      "switched": true,
+      "decision": "switch",
+      "conditions": [
+        "CORRIDOR_INFEASIBLE_OR_UNSUPPORTED",
+        "SCHEDULED_REEVALUATION"
+      ],
+      "runtime_ms": 940.9
+    },
+    {
+      "policy": "always",
+      "case": "stale",
+      "triggered": true,
+      "switched": false,
+      "decision": "retain",
+      "conditions": [
+        "EVIDENCE_DETERIORATED",
+        "SCHEDULED_REEVALUATION"
+      ],
+      "runtime_ms": 1264.4
+    }
+  ],
+  "ensemble_coverage": {
+    "24": {
+      "80": {
+        "sic": {
+          "n": 7728,
+          "coverage": 0.7916666666666666,
+          "mean_width": 0.07778696617804386
+        },
+        "iceberg": {
+          "test_coverage": 0.9166666666666666,
+          "radius_km": 8.98167719264608,
+          "n": 24
+        }
+      },
+      "95": {
+        "sic": {
+          "n": 7728,
+          "coverage": 0.9583333333333334,
+          "mean_width": 0.1190427731704982
+        },
+        "iceberg": {
+          "test_coverage": 1.0,
+          "radius_km": 12.437605611720855,
+          "n": 24
+        }
+      }
+    },
+    "48": {
+      "80": {
+        "sic": {
+          "n": 7728,
+          "coverage": 0.5833333333333334,
+          "mean_width": 0.09298574148220984
+        },
+        "iceberg": {
+          "test_coverage": 0.8333333333333334,
+          "radius_km": 20.035891477181796,
+          "n": 24
+        }
+      },
+      "95": {
+        "sic": {
+          "n": 7728,
+          "coverage": 0.7083333333333334,
+          "mean_width": 0.11679763907681429
+        },
+        "iceberg": {
+          "test_coverage": 0.8333333333333334,
+          "radius_km": 23.001534114743258,
+          "n": 24
+        }
+      }
+    },
+    "72": {
+      "80": {
+        "sic": {
+          "n": 7728,
+          "coverage": 0.7916666666666666,
+          "mean_width": 0.10079655156095521
+        },
+        "iceberg": {
+          "test_coverage": 0.5833333333333334,
+          "radius_km": 20.3101038201123,
+          "n": 24
+        }
+      },
+      "95": {
+        "sic": {
+          "n": 7728,
+          "coverage": 0.9583333333333334,
+          "mean_width": 0.2254738659408205
+        },
+        "iceberg": {
+          "test_coverage": 0.8333333333333334,
+          "radius_km": 28.786475079024093,
+          "n": 24
+        }
+      }
+    }
+  },
+  "exploratory_voi": {
+    "none": {
+      "mean_regret": 0.0,
+      "observations": 0,
+      "total_acquisition_cost": 0.0,
+      "regret_reduction_per_observation": null
+    },
+    "random": {
+      "mean_regret": 0.0,
+      "observations": 24,
+      "total_acquisition_cost": 2.2,
+      "regret_reduction_per_observation": 0.0
+    },
+    "maximum_uncertainty": {
+      "mean_regret": 0.0,
+      "observations": 24,
+      "total_acquisition_cost": 2.4000000000000004,
+      "regret_reduction_per_observation": 0.0
+    },
+    "decision_aware": {
+      "mean_regret": 0.0,
+      "observations": 0,
+      "total_acquisition_cost": 0.0,
+      "regret_reduction_per_observation": null
+    }
+  },
+  "limitations": [
+    "Synthetic single-region replay with generated conditional dependence.",
+    "Held-out realizations share the same initial demo snapshot.",
+    "No incident-based hazard calibration or historical decision benefit demonstrated."
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "mode": "archival-observation-date",
+  "model": "SIC-1 masked temporal CNN with persistence residual",
+  "torch_version": "2.10.0+cpu",
+  "seed": 26059,
+  "epochs": 70,
+  "issues": {
+    "train": 29,
+    "validation": 12,
+    "test": 12
+  },
+  "sic_by_lead_hours": {
+    "24": {
+      "n": 13548,
+      "mae": 0.016570400446653366,
+      "rmse": 0.043328434228897095,
+      "ssim": {
+        "windows": 6624,
+        "mean": 0.8891513347625732
+      },
+      "interval_80": {
+        "validation_radius": 0.02323085069656372,
+        "n": 13548,
+        "coverage": 0.7976085031000886,
+        "mean_width": 0.031390152871608734
+      },
+      "interval_95": {
+        "validation_radius": 0.07391810417175293,
+        "n": 13548,
+        "coverage": 0.9589607322113965,
+        "mean_width": 0.09140350669622421
+      }
+    },
+    "72": {
+      "n": 13548,
+      "mae": 0.03185784071683884,
+      "rmse": 0.07146511226892471,
+      "ssim": {
+        "windows": 6624,
+        "mean": 0.8476333022117615
+      },
+      "interval_80": {
+        "validation_radius": 0.038114845752716064,
+        "n": 13548,
+        "coverage": 0.7759078830823738,
+        "mean_width": 0.052888646721839905
+      },
+      "interval_95": {
+        "validation_radius": 0.11977356672286987,
+        "n": 13548,
+        "coverage": 0.933348095659876,
+        "mean_width": 0.14898309111595154
+      }
+    },
+    "168": {
+      "n": 13548,
+      "mae": 0.04594294726848602,
+      "rmse": 0.09297869354486465,
+      "ssim": {
+        "windows": 6624,
+        "mean": 0.8296803832054138
+      },
+      "interval_80": {
+        "validation_radius": 0.053884804248809814,
+        "n": 13548,
+        "coverage": 0.7709625036905816,
+        "mean_width": 0.07651824504137039
+      },
+      "interval_95": {
+        "validation_radius": 0.15989673137664795,
+        "n": 13548,
+        "coverage": 0.9150428107469737,
+        "mean_width": 0.20229937136173248
+      }
+    }
+  },
+  "limitations": [
+    "One retrospective regional window. No forcing channels.",
+    "No verified original publication dates. Research model only."
+  ]
+}

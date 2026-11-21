@@ -1,0 +1,7 @@
+{
+  "q":0.9,
+  "scales":{"distance_km":500,"eta_hours":30,"fuel_index":800,"expected_exposure":20,"tail_exposure":35},
+  "weights":{"fast":[0.05,1,0,0,0],"safer":[0.1,0.05,0.05,0.85,1.5],"fuel":[0,0.05,1,0.12,0],"balanced":[0.15,0.35,0.2,0.45,0.65]},
+  "triggers":{"expected_delta":2.5,"tail_delta":3.5,"switch_margin":0.035},
+  "provenance":"Prototype engineering assumptions, fixed for the fixture before evaluation."
+}
