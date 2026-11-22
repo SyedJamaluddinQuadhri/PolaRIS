@@ -1,0 +1,3356 @@
+[
+  {
+    "corridor": "outer-peninsula",
+    "objective": "fast",
+    "issued_at": "2026-10-16T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-16T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-10T23:59:59+00:00",
+    "input_available_at": "2026-10-15T12:12:31+00:00",
+    "input_observation_day": "2026-10-10",
+    "input_sha256": "8a9a6e9fcc36f7f406aaae865e71d8157a88e6e7ab3c43db99312d803ec461e8",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "safer",
+    "issued_at": "2026-10-16T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-16T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-10T23:59:59+00:00",
+    "input_available_at": "2026-10-15T12:12:31+00:00",
+    "input_observation_day": "2026-10-10",
+    "input_sha256": "8a9a6e9fcc36f7f406aaae865e71d8157a88e6e7ab3c43db99312d803ec461e8",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "fast",
+    "issued_at": "2026-10-16T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-16T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-10T23:59:59+00:00",
+    "input_available_at": "2026-10-15T12:12:31+00:00",
+    "input_observation_day": "2026-10-10",
+    "input_sha256": "8a9a6e9fcc36f7f406aaae865e71d8157a88e6e7ab3c43db99312d803ec461e8",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "safer",
+    "issued_at": "2026-10-16T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-16T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-10T23:59:59+00:00",
+    "input_available_at": "2026-10-15T12:12:31+00:00",
+    "input_observation_day": "2026-10-10",
+    "input_sha256": "8a9a6e9fcc36f7f406aaae865e71d8157a88e6e7ab3c43db99312d803ec461e8",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "fast",
+    "issued_at": "2026-10-16T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-16T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-10T23:59:59+00:00",
+    "input_available_at": "2026-10-15T12:12:31+00:00",
+    "input_observation_day": "2026-10-10",
+    "input_sha256": "8a9a6e9fcc36f7f406aaae865e71d8157a88e6e7ab3c43db99312d803ec461e8",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "safer",
+    "issued_at": "2026-10-16T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-16T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-10T23:59:59+00:00",
+    "input_available_at": "2026-10-15T12:12:31+00:00",
+    "input_observation_day": "2026-10-10",
+    "input_sha256": "8a9a6e9fcc36f7f406aaae865e71d8157a88e6e7ab3c43db99312d803ec461e8",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "fast",
+    "issued_at": "2026-10-17T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-17T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-11T23:59:59+00:00",
+    "input_available_at": "2026-10-16T12:12:32+00:00",
+    "input_observation_day": "2026-10-11",
+    "input_sha256": "d8ed4818fe2e9a8906a103d152770cbf00aa92aec484a0d887fe664bd9c16ea6",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "safer",
+    "issued_at": "2026-10-17T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-17T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-11T23:59:59+00:00",
+    "input_available_at": "2026-10-16T12:12:32+00:00",
+    "input_observation_day": "2026-10-11",
+    "input_sha256": "d8ed4818fe2e9a8906a103d152770cbf00aa92aec484a0d887fe664bd9c16ea6",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "fast",
+    "issued_at": "2026-10-17T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-17T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-11T23:59:59+00:00",
+    "input_available_at": "2026-10-16T12:12:32+00:00",
+    "input_observation_day": "2026-10-11",
+    "input_sha256": "d8ed4818fe2e9a8906a103d152770cbf00aa92aec484a0d887fe664bd9c16ea6",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "safer",
+    "issued_at": "2026-10-17T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-17T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-11T23:59:59+00:00",
+    "input_available_at": "2026-10-16T12:12:32+00:00",
+    "input_observation_day": "2026-10-11",
+    "input_sha256": "d8ed4818fe2e9a8906a103d152770cbf00aa92aec484a0d887fe664bd9c16ea6",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "fast",
+    "issued_at": "2026-10-17T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-17T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-11T23:59:59+00:00",
+    "input_available_at": "2026-10-16T12:12:32+00:00",
+    "input_observation_day": "2026-10-11",
+    "input_sha256": "d8ed4818fe2e9a8906a103d152770cbf00aa92aec484a0d887fe664bd9c16ea6",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "safer",
+    "issued_at": "2026-10-17T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-17T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-11T23:59:59+00:00",
+    "input_available_at": "2026-10-16T12:12:32+00:00",
+    "input_observation_day": "2026-10-11",
+    "input_sha256": "d8ed4818fe2e9a8906a103d152770cbf00aa92aec484a0d887fe664bd9c16ea6",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "fast",
+    "issued_at": "2026-10-18T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-18T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-12T23:59:59+00:00",
+    "input_available_at": "2026-10-17T12:12:32+00:00",
+    "input_observation_day": "2026-10-12",
+    "input_sha256": "262c1b167b77be24386ccea4acc84b27111b131949b296692d308537e0b16600",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "safer",
+    "issued_at": "2026-10-18T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-18T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-12T23:59:59+00:00",
+    "input_available_at": "2026-10-17T12:12:32+00:00",
+    "input_observation_day": "2026-10-12",
+    "input_sha256": "262c1b167b77be24386ccea4acc84b27111b131949b296692d308537e0b16600",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "fast",
+    "issued_at": "2026-10-18T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-18T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-12T23:59:59+00:00",
+    "input_available_at": "2026-10-17T12:12:32+00:00",
+    "input_observation_day": "2026-10-12",
+    "input_sha256": "262c1b167b77be24386ccea4acc84b27111b131949b296692d308537e0b16600",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "safer",
+    "issued_at": "2026-10-18T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-18T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-12T23:59:59+00:00",
+    "input_available_at": "2026-10-17T12:12:32+00:00",
+    "input_observation_day": "2026-10-12",
+    "input_sha256": "262c1b167b77be24386ccea4acc84b27111b131949b296692d308537e0b16600",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "fast",
+    "issued_at": "2026-10-18T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-18T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-12T23:59:59+00:00",
+    "input_available_at": "2026-10-17T12:12:32+00:00",
+    "input_observation_day": "2026-10-12",
+    "input_sha256": "262c1b167b77be24386ccea4acc84b27111b131949b296692d308537e0b16600",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "safer",
+    "issued_at": "2026-10-18T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-18T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-12T23:59:59+00:00",
+    "input_available_at": "2026-10-17T12:12:32+00:00",
+    "input_observation_day": "2026-10-12",
+    "input_sha256": "262c1b167b77be24386ccea4acc84b27111b131949b296692d308537e0b16600",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "fast",
+    "issued_at": "2026-10-19T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-19T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-13T23:59:59+00:00",
+    "input_available_at": "2026-10-18T12:12:31+00:00",
+    "input_observation_day": "2026-10-13",
+    "input_sha256": "1811f7f278aba78dbc2871547c1ec88db1a8104dde7460a5100aaf304c5d4519",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "safer",
+    "issued_at": "2026-10-19T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-19T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-13T23:59:59+00:00",
+    "input_available_at": "2026-10-18T12:12:31+00:00",
+    "input_observation_day": "2026-10-13",
+    "input_sha256": "1811f7f278aba78dbc2871547c1ec88db1a8104dde7460a5100aaf304c5d4519",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "fast",
+    "issued_at": "2026-10-19T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-19T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-13T23:59:59+00:00",
+    "input_available_at": "2026-10-18T12:12:31+00:00",
+    "input_observation_day": "2026-10-13",
+    "input_sha256": "1811f7f278aba78dbc2871547c1ec88db1a8104dde7460a5100aaf304c5d4519",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "safer",
+    "issued_at": "2026-10-19T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-19T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-13T23:59:59+00:00",
+    "input_available_at": "2026-10-18T12:12:31+00:00",
+    "input_observation_day": "2026-10-13",
+    "input_sha256": "1811f7f278aba78dbc2871547c1ec88db1a8104dde7460a5100aaf304c5d4519",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "fast",
+    "issued_at": "2026-10-19T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-19T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-13T23:59:59+00:00",
+    "input_available_at": "2026-10-18T12:12:31+00:00",
+    "input_observation_day": "2026-10-13",
+    "input_sha256": "1811f7f278aba78dbc2871547c1ec88db1a8104dde7460a5100aaf304c5d4519",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "safer",
+    "issued_at": "2026-10-19T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-19T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-13T23:59:59+00:00",
+    "input_available_at": "2026-10-18T12:12:31+00:00",
+    "input_observation_day": "2026-10-13",
+    "input_sha256": "1811f7f278aba78dbc2871547c1ec88db1a8104dde7460a5100aaf304c5d4519",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "fast",
+    "issued_at": "2026-10-20T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-20T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-14T23:59:59+00:00",
+    "input_available_at": "2026-10-19T12:12:32+00:00",
+    "input_observation_day": "2026-10-14",
+    "input_sha256": "22b481bd19023c9f2e1470532983e5946fbd5b5916d90230167b1c2173029691",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "safer",
+    "issued_at": "2026-10-20T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-20T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-14T23:59:59+00:00",
+    "input_available_at": "2026-10-19T12:12:32+00:00",
+    "input_observation_day": "2026-10-14",
+    "input_sha256": "22b481bd19023c9f2e1470532983e5946fbd5b5916d90230167b1c2173029691",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "fast",
+    "issued_at": "2026-10-20T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-20T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-14T23:59:59+00:00",
+    "input_available_at": "2026-10-19T12:12:32+00:00",
+    "input_observation_day": "2026-10-14",
+    "input_sha256": "22b481bd19023c9f2e1470532983e5946fbd5b5916d90230167b1c2173029691",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "safer",
+    "issued_at": "2026-10-20T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-20T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-14T23:59:59+00:00",
+    "input_available_at": "2026-10-19T12:12:32+00:00",
+    "input_observation_day": "2026-10-14",
+    "input_sha256": "22b481bd19023c9f2e1470532983e5946fbd5b5916d90230167b1c2173029691",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "fast",
+    "issued_at": "2026-10-20T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-20T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-14T23:59:59+00:00",
+    "input_available_at": "2026-10-19T12:12:32+00:00",
+    "input_observation_day": "2026-10-14",
+    "input_sha256": "22b481bd19023c9f2e1470532983e5946fbd5b5916d90230167b1c2173029691",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "safer",
+    "issued_at": "2026-10-20T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-20T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-14T23:59:59+00:00",
+    "input_available_at": "2026-10-19T12:12:32+00:00",
+    "input_observation_day": "2026-10-14",
+    "input_sha256": "22b481bd19023c9f2e1470532983e5946fbd5b5916d90230167b1c2173029691",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "fast",
+    "issued_at": "2026-10-21T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-21T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-15T23:59:59+00:00",
+    "input_available_at": "2026-10-20T12:12:31+00:00",
+    "input_observation_day": "2026-10-15",
+    "input_sha256": "eb08b96aa9d918bdb8d9a02b0ced205140f795a87463b7528fbdd64144b9fd38",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "safer",
+    "issued_at": "2026-10-21T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-21T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-15T23:59:59+00:00",
+    "input_available_at": "2026-10-20T12:12:31+00:00",
+    "input_observation_day": "2026-10-15",
+    "input_sha256": "eb08b96aa9d918bdb8d9a02b0ced205140f795a87463b7528fbdd64144b9fd38",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "fast",
+    "issued_at": "2026-10-21T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-21T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-15T23:59:59+00:00",
+    "input_available_at": "2026-10-20T12:12:31+00:00",
+    "input_observation_day": "2026-10-15",
+    "input_sha256": "eb08b96aa9d918bdb8d9a02b0ced205140f795a87463b7528fbdd64144b9fd38",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "safer",
+    "issued_at": "2026-10-21T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-21T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-15T23:59:59+00:00",
+    "input_available_at": "2026-10-20T12:12:31+00:00",
+    "input_observation_day": "2026-10-15",
+    "input_sha256": "eb08b96aa9d918bdb8d9a02b0ced205140f795a87463b7528fbdd64144b9fd38",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "fast",
+    "issued_at": "2026-10-21T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-21T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-15T23:59:59+00:00",
+    "input_available_at": "2026-10-20T12:12:31+00:00",
+    "input_observation_day": "2026-10-15",
+    "input_sha256": "eb08b96aa9d918bdb8d9a02b0ced205140f795a87463b7528fbdd64144b9fd38",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "safer",
+    "issued_at": "2026-10-21T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-21T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-15T23:59:59+00:00",
+    "input_available_at": "2026-10-20T12:12:31+00:00",
+    "input_observation_day": "2026-10-15",
+    "input_sha256": "eb08b96aa9d918bdb8d9a02b0ced205140f795a87463b7528fbdd64144b9fd38",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "fast",
+    "issued_at": "2026-10-22T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-22T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-16T23:59:59+00:00",
+    "input_available_at": "2026-10-21T12:12:31+00:00",
+    "input_observation_day": "2026-10-16",
+    "input_sha256": "d190988086c5ef59500f0e5e6b0a60047b676a7d5e0e1329079a7fd07495b084",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "safer",
+    "issued_at": "2026-10-22T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-22T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-16T23:59:59+00:00",
+    "input_available_at": "2026-10-21T12:12:31+00:00",
+    "input_observation_day": "2026-10-16",
+    "input_sha256": "d190988086c5ef59500f0e5e6b0a60047b676a7d5e0e1329079a7fd07495b084",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "fast",
+    "issued_at": "2026-10-22T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-22T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-16T23:59:59+00:00",
+    "input_available_at": "2026-10-21T12:12:31+00:00",
+    "input_observation_day": "2026-10-16",
+    "input_sha256": "d190988086c5ef59500f0e5e6b0a60047b676a7d5e0e1329079a7fd07495b084",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "safer",
+    "issued_at": "2026-10-22T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-22T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-16T23:59:59+00:00",
+    "input_available_at": "2026-10-21T12:12:31+00:00",
+    "input_observation_day": "2026-10-16",
+    "input_sha256": "d190988086c5ef59500f0e5e6b0a60047b676a7d5e0e1329079a7fd07495b084",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "fast",
+    "issued_at": "2026-10-22T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-22T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-16T23:59:59+00:00",
+    "input_available_at": "2026-10-21T12:12:31+00:00",
+    "input_observation_day": "2026-10-16",
+    "input_sha256": "d190988086c5ef59500f0e5e6b0a60047b676a7d5e0e1329079a7fd07495b084",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "safer",
+    "issued_at": "2026-10-22T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-22T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-16T23:59:59+00:00",
+    "input_available_at": "2026-10-21T12:12:31+00:00",
+    "input_observation_day": "2026-10-16",
+    "input_sha256": "d190988086c5ef59500f0e5e6b0a60047b676a7d5e0e1329079a7fd07495b084",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "fast",
+    "issued_at": "2026-10-23T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-23T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "safer",
+    "issued_at": "2026-10-23T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-23T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "fast",
+    "issued_at": "2026-10-23T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-23T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "safer",
+    "issued_at": "2026-10-23T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-23T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "fast",
+    "issued_at": "2026-10-23T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-23T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "safer",
+    "issued_at": "2026-10-23T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-23T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "fast",
+    "issued_at": "2026-10-24T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-24T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "safer",
+    "issued_at": "2026-10-24T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-24T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "fast",
+    "issued_at": "2026-10-24T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-24T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "safer",
+    "issued_at": "2026-10-24T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-24T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "fast",
+    "issued_at": "2026-10-24T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-24T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "safer",
+    "issued_at": "2026-10-24T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-24T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "fast",
+    "issued_at": "2026-10-25T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-25T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "safer",
+    "issued_at": "2026-10-25T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-25T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "fast",
+    "issued_at": "2026-10-25T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-25T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "safer",
+    "issued_at": "2026-10-25T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-25T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "fast",
+    "issued_at": "2026-10-25T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-25T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "safer",
+    "issued_at": "2026-10-25T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-25T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "fast",
+    "issued_at": "2026-10-26T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-26T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "safer",
+    "issued_at": "2026-10-26T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-26T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "fast",
+    "issued_at": "2026-10-26T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-26T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "safer",
+    "issued_at": "2026-10-26T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-26T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "fast",
+    "issued_at": "2026-10-26T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-26T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "safer",
+    "issued_at": "2026-10-26T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-26T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "fast",
+    "issued_at": "2026-10-27T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-27T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "safer",
+    "issued_at": "2026-10-27T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-27T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "fast",
+    "issued_at": "2026-10-27T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-27T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "safer",
+    "issued_at": "2026-10-27T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-27T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "fast",
+    "issued_at": "2026-10-27T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-27T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "safer",
+    "issued_at": "2026-10-27T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-27T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "fast",
+    "issued_at": "2026-10-28T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-28T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "outer-peninsula",
+    "objective": "safer",
+    "issued_at": "2026-10-28T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-28T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          27,
+          5
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          15
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "fast",
+    "issued_at": "2026-10-28T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-28T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "weddell-crossing",
+    "objective": "safer",
+    "issued_at": "2026-10-28T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-28T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          26,
+          10
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          26,
+          28
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": true,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "fast",
+    "issued_at": "2026-10-28T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-28T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  },
+  {
+    "corridor": "training-selected-control",
+    "objective": "safer",
+    "issued_at": "2026-10-28T00:00:00+00:00",
+    "data_availability_cutoff": "2026-10-28T00:00:00+00:00",
+    "split": "test",
+    "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+    "input_valid_at": "2026-10-17T23:59:59+00:00",
+    "input_available_at": "2026-10-22T12:12:30+00:00",
+    "input_observation_day": "2026-10-17",
+    "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+    "status": "endpoint_blocked_or_unassessed",
+    "endpoint_checks": [
+      {
+        "cell": [
+          17,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      },
+      {
+        "cell": [
+          31,
+          2
+        ],
+        "land": false,
+        "missing_sic": false,
+        "sic_limit": false,
+        "reason_codes": [
+          "ICEBERGS_NOT_ASSESSED",
+          "SIC_OBSERVATION_TOO_OLD",
+          "FORECAST_UNCALIBRATED"
+        ]
+      }
+    ]
+  }
+]

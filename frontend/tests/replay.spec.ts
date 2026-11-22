@@ -27,7 +27,9 @@ test('offline replay, map layers, update and scientific reports', async ({ page,
   await expect(page.getByRole('row').filter({hasText: 'Balanced'})).toContainText('km');
   await page.getByLabel('Scenarios').selectOption('coupled');
   await page.getByLabel('Replay event').selectOption('withheld');
+  const replan = page.waitForResponse((response) => response.url().endsWith('/route/replan'));
   await page.getByRole('button', {name: 'Apply simulated update'}).click();
+  expect((await replan).ok()).toBeTruthy();
   await expect(page.getByText('ROUTE SWITCHED')).toBeVisible();
   await expect(page.getByText('Hold evidence fixed', {exact: true})).toBeVisible();
   await page.getByRole('button', {name: 'Reset replay'}).click();
@@ -38,6 +40,7 @@ test('offline replay, map layers, update and scientific reports', async ({ page,
   await expect(page.getByRole('heading', {name: 'Iceberg drift hindcast'})).toBeVisible();
   await expect(page.getByRole('heading', {name: 'Issue-time sea-ice benchmark'})).toBeVisible();
   await expect(page.getByRole('heading', {name: 'Historical sea-ice route replay'})).toBeVisible();
+  await expect(page.getByRole('heading', {name: 'Route sensitivity and exact benchmark'})).toBeVisible();
   expect(failures).toEqual([]);
   expect(external).toEqual([]);
 });
@@ -57,7 +60,9 @@ test('observation correction keeps the selected absolute UTC departure', async (
   const departure = response.request().postDataJSON().departure_time;
   const selected = page.getByLabel('Departure (UTC)', {exact: true});
   await expect(selected).toHaveValue(departure);
+  const replan = page.waitForResponse((response) => response.url().endsWith('/route/replan'));
   await page.getByRole('button', {name: 'Apply simulated update'}).click();
+  expect((await replan).ok()).toBeTruthy();
   await expect(page.getByText('This simulated observation corrects a 100 km track initialization error.')).toBeVisible();
   await expect(selected).toHaveValue(departure);
 });

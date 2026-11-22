@@ -1,0 +1,72 @@
+{
+  "scope": "Simulated two-action mechanism check. Hidden regimes are independently drawn for fit and test.",
+  "costs": {
+    "regime_signal": 0.12,
+    "weak_proxy": 0.08,
+    "high_variance_noise": 0.08
+  },
+  "policies": {
+    "none": {
+      "mean_regret": 1.8281250000000002,
+      "observations": 0,
+      "total_acquisition_cost": 0.0,
+      "mean_regret_including_cost": 1.8281250000000002,
+      "observation_counts": {
+        "regime_signal": 0,
+        "weak_proxy": 0,
+        "high_variance_noise": 0
+      },
+      "regret_reduction_per_observation": null
+    },
+    "random": {
+      "mean_regret": 1.209375,
+      "observations": 128,
+      "total_acquisition_cost": 11.84,
+      "mean_regret_including_cost": 1.3018750000000001,
+      "observation_counts": {
+        "regime_signal": 40,
+        "weak_proxy": 41,
+        "high_variance_noise": 47
+      },
+      "regret_reduction_per_observation": 0.6187500000000004
+    },
+    "maximum_uncertainty": {
+      "mean_regret": 1.6875000000000002,
+      "observations": 128,
+      "total_acquisition_cost": 10.24,
+      "mean_regret_including_cost": 1.7675000000000003,
+      "observation_counts": {
+        "regime_signal": 0,
+        "weak_proxy": 0,
+        "high_variance_noise": 128
+      },
+      "regret_reduction_per_observation": 0.14062500000000044
+    },
+    "decision_aware": {
+      "mean_regret": 0.253125,
+      "observations": 128,
+      "total_acquisition_cost": 15.36,
+      "mean_regret_including_cost": 0.37312500000000004,
+      "observation_counts": {
+        "regime_signal": 128,
+        "weak_proxy": 0,
+        "high_variance_noise": 0
+      },
+      "regret_reduction_per_observation": 1.5750000000000002
+    }
+  },
+  "mode": "synthetic-fixture",
+  "dataset_id": "polaris-two-action-voi-control-v2",
+  "model_version": "0.2.0",
+  "fit_and_test": {
+    "seed": 52059,
+    "fit_episodes": 64,
+    "test_episodes": 128
+  },
+  "run": {
+    "version": "v2",
+    "code_version": "baa4a2fe88392e9b5050099ad596f600e013efd4",
+    "elapsed_seconds": 0.001,
+    "input_digests": {}
+  }
+}

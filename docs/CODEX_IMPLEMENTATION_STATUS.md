@@ -171,3 +171,67 @@ The route model approximates vessel travel at two-hour resolution. Full-resoluti
 ### Next priority
 
 Verify the integrated dashboard, offline API and published evaluation files.
+
+## Phase 5
+
+### Phase completed
+
+Integrated the repaired FastAPI engine with the existing React dashboard and its offline workflow. Forecasts and route results identify the dataset, model version, issue time and availability cutoff. The dashboard shows UTC departure, the observation correction, evidence status, route exposure and the revised research comparisons.
+
+### Root cause
+
+The UI previously sent a relative departure with an implicit epoch, and the historical and synthetic report views lacked the revised evidence and exact-routing outcomes. The browser replay test also needed to synchronize its result assertion with a completed replan request under concurrent evaluation load.
+
+### Code changes
+
+`frontend/src/main.tsx` submits absolute departures and identifies the iceberg observation correction. `Research.tsx` shows evidence and coupling sensitivity, including abstention and comparison gaps. The API emits structured abstention and replan events. The browser checks keep the decision and explanation assertions after verifying the real replan response.
+
+### Verification
+
+- `/workspace/work/venv/bin/pytest -q` → 58 passed with one upstream TestClient deprecation warning.
+- `/workspace/work/venv/bin/ruff check .` and `/workspace/work/venv/bin/mypy polaris scripts/evaluate_revision.py --ignore-missing-imports` → passed.
+- `npm --prefix frontend run build` → TypeScript check and production build passed.
+- Mounted the built dashboard using `scripts/demo.sh` and tested the real environment, masked hazard, absolute departure, replan trace and exact benchmark endpoints over HTTP on port 8767.
+- `POLARIS_URL=http://127.0.0.1:8767 POLARIS_CHROMIUM=/usr/bin/chromium npm --prefix frontend test` → 5 passed, covering offline navigation and research, mobile layout, correction with an unchanged UTC departure, local API docs, and the download control.
+
+### Scientific implications
+
+The visual map distinguishes modeled environmental values and evidence status. Route timing stays fixed in UTC when forecast lead changes. The Research view labels which results use simulated, prescribed, archival or availability-gated data.
+
+### Remaining issues
+
+The application remains a regional, pre-departure research prototype. The available data do not support claims about operational route safety.
+
+### Next priority
+
+Publish the verified reports and deliver the revised source package.
+
+## Phase 6
+
+### Phase completed
+
+Created the offline versioned pipeline and saved its artifacts under `data/evaluation/v2`. Preserved the archived baseline reports and the original synthetic report byte-for-byte.
+
+### Root cause
+
+The project had several independently runnable scripts but lacked a common manifest tying the output metrics to source digests, configuration and code version.
+
+### Code changes
+
+`scripts/evaluate_revision.py` stages outputs and writes its manifest after the recorded experiments finish. `configs/evaluation.json` records seeds, spans and comparison settings. The manifest captures configuration values and hashes, code version, split definitions, runtimes and checksums for 12 produced files.
+
+### Verification
+
+Executed `/workspace/work/venv/bin/python -m scripts.evaluate_revision` and repeated it with `--output /tmp/polaris-reference/repeat-v2`. The two runs matched in scientific JSON fields after excluding runtimes and file digests derived from them. CSV files matched byte-for-byte and the NetCDF datasets matched in coordinates, data and metadata. All 12 published artifact digests matched the manifest. The code used for computation is recorded as `baa4a2fe88392e9b5050099ad596f600e013efd4`.
+
+### Scientific implications
+
+The conclusions remain bounded by the test sets. Across three dependence settings the search generated three or four distinct candidate paths per method and selected identical balanced geometries. The archival CNN inference and prescribed drift metrics are reproducible from frozen inputs. The main corridor VOI result remains inconclusive.
+
+### Remaining issues
+
+Joint historical evaluation requires timestamped matched iceberg targets and eligible forcing at the study resolution. Availability is documented in the existing operational archive audit.
+
+### Next priority
+
+For a subsequent field-validation study, collect the missing issue-time data and evaluate geographically separate held-out corridors.

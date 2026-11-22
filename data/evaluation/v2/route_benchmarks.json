@@ -1,0 +1,645 @@
+{
+  "mode": "synthetic-fixture",
+  "dataset_id": "polaris-weddell-fixture-v2",
+  "model_version": "0.2.0",
+  "forecast_issue_time": "2024-09-15T12:00:00+00:00",
+  "data_availability_cutoff": "2024-09-15T12:00:00+00:00",
+  "coupling": [
+    {
+      "seed": 59,
+      "members": 24,
+      "departure_lead_hours": 4,
+      "departure_time": "2024-09-15T16:00:00+00:00",
+      "methods": {
+        "independent": {
+          "scenario_set_id": "b18b32ef4237057f",
+          "sic_iceberg_northing_correlation_72h": 0.04314201559067784,
+          "distinct_candidate_paths": 4,
+          "balanced_runner_up_objective_gap": 0.0032612610303760503,
+          "balanced": {
+            "realized": {
+              "mean_exposure": 2.763538942273907,
+              "tail_exposure": 4.393267774857014,
+              "constraint_violation_rate": 0.0
+            },
+            "forecast_mean_exposure": 2.995707761011305,
+            "forecast_tail_exposure": 4.251177270118061
+          }
+        },
+        "coupled": {
+          "scenario_set_id": "6ef90bb4d9e5bcbc",
+          "sic_iceberg_northing_correlation_72h": -0.5338330316267437,
+          "distinct_candidate_paths": 4,
+          "balanced_runner_up_objective_gap": 0.0032612610303760503,
+          "balanced": {
+            "realized": {
+              "mean_exposure": 2.763538942273907,
+              "tail_exposure": 4.393267774857014,
+              "constraint_violation_rate": 0.0
+            },
+            "forecast_mean_exposure": 2.995707761011305,
+            "forecast_tail_exposure": 4.251177270118061
+          }
+        }
+      },
+      "paired": {
+        "same_selected_schedule": true,
+        "same_selected_geometry": true,
+        "B2_minus_B1_mean_realized_exposure": 0.0,
+        "coupling_tail_delta_on_B1_path": 0.0
+      }
+    },
+    {
+      "seed": 173,
+      "members": 12,
+      "departure_lead_hours": 8,
+      "departure_time": "2024-09-15T20:00:00+00:00",
+      "methods": {
+        "independent": {
+          "scenario_set_id": "7887eb392a32d6b6",
+          "sic_iceberg_northing_correlation_72h": -0.09024284640774546,
+          "distinct_candidate_paths": 3,
+          "balanced_runner_up_objective_gap": 0.026835124904583507,
+          "balanced": {
+            "realized": {
+              "mean_exposure": 2.846532337602938,
+              "tail_exposure": 4.765365859821695,
+              "constraint_violation_rate": 0.0
+            },
+            "forecast_mean_exposure": 2.6454813576200684,
+            "forecast_tail_exposure": 3.6765293486502615
+          }
+        },
+        "coupled": {
+          "scenario_set_id": "f7a4ea71fcac22b6",
+          "sic_iceberg_northing_correlation_72h": -0.44502867167599747,
+          "distinct_candidate_paths": 3,
+          "balanced_runner_up_objective_gap": 0.028287904499173844,
+          "balanced": {
+            "realized": {
+              "mean_exposure": 2.846532337602938,
+              "tail_exposure": 4.765365859821695,
+              "constraint_violation_rate": 0.0
+            },
+            "forecast_mean_exposure": 2.6454813576200684,
+            "forecast_tail_exposure": 3.6765293486502615
+          }
+        }
+      },
+      "paired": {
+        "same_selected_schedule": true,
+        "same_selected_geometry": true,
+        "B2_minus_B1_mean_realized_exposure": 0.0,
+        "coupling_tail_delta_on_B1_path": 0.0
+      }
+    },
+    {
+      "seed": 341,
+      "members": 48,
+      "departure_lead_hours": 18,
+      "departure_time": "2024-09-16T06:00:00+00:00",
+      "methods": {
+        "independent": {
+          "scenario_set_id": "4ba27087daaf7ff2",
+          "sic_iceberg_northing_correlation_72h": 0.09764052181702505,
+          "distinct_candidate_paths": 4,
+          "balanced_runner_up_objective_gap": 0.004190725764590786,
+          "balanced": {
+            "realized": {
+              "mean_exposure": 3.1115793693724547,
+              "tail_exposure": 5.254975698446033,
+              "constraint_violation_rate": 0.0
+            },
+            "forecast_mean_exposure": 3.1536472971750737,
+            "forecast_tail_exposure": 4.330193587772973
+          }
+        },
+        "coupled": {
+          "scenario_set_id": "d931f09ef3039a52",
+          "sic_iceberg_northing_correlation_72h": -0.8503710917332352,
+          "distinct_candidate_paths": 4,
+          "balanced_runner_up_objective_gap": 0.004190725764590786,
+          "balanced": {
+            "realized": {
+              "mean_exposure": 3.1115793693724547,
+              "tail_exposure": 5.254975698446033,
+              "constraint_violation_rate": 0.0
+            },
+            "forecast_mean_exposure": 3.1536472971750737,
+            "forecast_tail_exposure": 4.3342569360126175
+          }
+        }
+      },
+      "paired": {
+        "same_selected_schedule": true,
+        "same_selected_geometry": true,
+        "B2_minus_B1_mean_realized_exposure": 0.0,
+        "coupling_tail_delta_on_B1_path": 0.004063348239644604
+      }
+    }
+  ],
+  "evidence": {
+    "policy_comparison": {
+      "hazard_only": {
+        "runs": {
+          "fresh": {
+            "issued_at": "2024-09-15T12:00:00+00:00",
+            "scenario_set_id": "6ef90bb4d9e5bcbc",
+            "departure_time": "2024-09-15T16:00:00+00:00",
+            "abstained": false,
+            "selected_unsupported_route": false,
+            "warnings": [
+              "LARGE_TRACKED_ICEBERGS_ONLY"
+            ],
+            "modeled_mean_exposure": 2.995707761011305,
+            "modeled_tail_exposure": 4.251177270118061,
+            "realized_on_common_fixture": {
+              "mean_exposure": 2.763538942273907,
+              "tail_exposure": 4.393267774857014,
+              "constraint_violation_rate": 0.0
+            }
+          },
+          "withheld_observations": {
+            "issued_at": "2024-09-15T12:00:00+00:00",
+            "scenario_set_id": "15152c127ee62117",
+            "departure_time": "2024-09-15T16:00:00+00:00",
+            "abstained": false,
+            "selected_unsupported_route": true,
+            "warnings": [
+              "LARGE_TRACKED_ICEBERGS_ONLY",
+              "SIC_MISSING"
+            ],
+            "modeled_mean_exposure": null,
+            "modeled_tail_exposure": null,
+            "realized_on_common_fixture": {
+              "mean_exposure": 2.763538942273907,
+              "tail_exposure": 4.393267774857014,
+              "constraint_violation_rate": 0.0
+            }
+          },
+          "numerical_sic_gap": {
+            "issued_at": "2024-09-15T12:00:00+00:00",
+            "scenario_set_id": "6ef90bb4d9e5bcbc-sic-gap",
+            "departure_time": "2024-09-15T16:00:00+00:00",
+            "abstained": false,
+            "selected_unsupported_route": false,
+            "warnings": [
+              "LARGE_TRACKED_ICEBERGS_ONLY"
+            ],
+            "modeled_mean_exposure": 3.125220229309417,
+            "modeled_tail_exposure": 4.4440833761535234,
+            "realized_on_common_fixture": {
+              "mean_exposure": 2.9082093258741453,
+              "tail_exposure": 4.6394455727606765,
+              "constraint_violation_rate": 0.0
+            }
+          },
+          "moderately_stale_iceberg": {
+            "issued_at": "2024-09-15T12:00:00+00:00",
+            "scenario_set_id": "7797263c20a2557c",
+            "departure_time": "2024-09-15T16:00:00+00:00",
+            "abstained": false,
+            "selected_unsupported_route": false,
+            "warnings": [
+              "LARGE_TRACKED_ICEBERGS_ONLY",
+              "LOW_CONFIDENCE",
+              "STALE_ICEBERG"
+            ],
+            "modeled_mean_exposure": 2.995707761011305,
+            "modeled_tail_exposure": 4.251177270118061,
+            "realized_on_common_fixture": {
+              "mean_exposure": 2.763538942273907,
+              "tail_exposure": 4.393267774857014,
+              "constraint_violation_rate": 0.0
+            }
+          },
+          "severely_stale_iceberg": {
+            "issued_at": "2024-09-15T12:00:00+00:00",
+            "scenario_set_id": "6ef90bb4d9e5bcbc-severe-age",
+            "departure_time": "2024-09-15T16:00:00+00:00",
+            "abstained": false,
+            "selected_unsupported_route": true,
+            "warnings": [
+              "ICEBERG_OBSERVATION_TOO_OLD",
+              "LARGE_TRACKED_ICEBERGS_ONLY"
+            ],
+            "modeled_mean_exposure": null,
+            "modeled_tail_exposure": null,
+            "realized_on_common_fixture": {
+              "mean_exposure": 2.763538942273907,
+              "tail_exposure": 4.393267774857014,
+              "constraint_violation_rate": 0.0
+            }
+          },
+          "missing_iceberg_age": {
+            "issued_at": "2024-09-15T12:00:00+00:00",
+            "scenario_set_id": "6ef90bb4d9e5bcbc-missing-age",
+            "departure_time": "2024-09-15T16:00:00+00:00",
+            "abstained": false,
+            "selected_unsupported_route": true,
+            "warnings": [
+              "ICEBERG_OBSERVATION_UNAVAILABLE",
+              "LARGE_TRACKED_ICEBERGS_ONLY"
+            ],
+            "modeled_mean_exposure": null,
+            "modeled_tail_exposure": null,
+            "realized_on_common_fixture": {
+              "mean_exposure": 2.763538942273907,
+              "tail_exposure": 4.393267774857014,
+              "constraint_violation_rate": 0.0
+            }
+          },
+          "no_travel_horizon": {
+            "issued_at": "2024-09-15T12:00:00+00:00",
+            "scenario_set_id": "6ef90bb4d9e5bcbc",
+            "departure_time": "2024-09-18T12:00:00+00:00",
+            "abstained": true,
+            "selected_unsupported_route": false,
+            "warnings": [],
+            "modeled_mean_exposure": null,
+            "modeled_tail_exposure": null,
+            "realized_on_common_fixture": null
+          }
+        },
+        "scenario_count": 7,
+        "abstention_rate": 0.14285714285714285,
+        "false_reassurance_rate": 0.42857142857142855
+      },
+      "evidence_aware": {
+        "runs": {
+          "fresh": {
+            "issued_at": "2024-09-15T12:00:00+00:00",
+            "scenario_set_id": "6ef90bb4d9e5bcbc",
+            "departure_time": "2024-09-15T16:00:00+00:00",
+            "abstained": false,
+            "selected_unsupported_route": false,
+            "warnings": [
+              "LARGE_TRACKED_ICEBERGS_ONLY"
+            ],
+            "modeled_mean_exposure": 2.995707761011305,
+            "modeled_tail_exposure": 4.251177270118061,
+            "realized_on_common_fixture": {
+              "mean_exposure": 2.763538942273907,
+              "tail_exposure": 4.393267774857014,
+              "constraint_violation_rate": 0.0
+            }
+          },
+          "withheld_observations": {
+            "issued_at": "2024-09-15T12:00:00+00:00",
+            "scenario_set_id": "15152c127ee62117",
+            "departure_time": "2024-09-15T16:00:00+00:00",
+            "abstained": false,
+            "selected_unsupported_route": false,
+            "warnings": [
+              "LARGE_TRACKED_ICEBERGS_ONLY"
+            ],
+            "modeled_mean_exposure": 3.125220229309417,
+            "modeled_tail_exposure": 4.4440833761535234,
+            "realized_on_common_fixture": {
+              "mean_exposure": 2.9082093258741453,
+              "tail_exposure": 4.6394455727606765,
+              "constraint_violation_rate": 0.0
+            }
+          },
+          "numerical_sic_gap": {
+            "issued_at": "2024-09-15T12:00:00+00:00",
+            "scenario_set_id": "6ef90bb4d9e5bcbc-sic-gap",
+            "departure_time": "2024-09-15T16:00:00+00:00",
+            "abstained": false,
+            "selected_unsupported_route": false,
+            "warnings": [
+              "LARGE_TRACKED_ICEBERGS_ONLY"
+            ],
+            "modeled_mean_exposure": 3.125220229309417,
+            "modeled_tail_exposure": 4.4440833761535234,
+            "realized_on_common_fixture": {
+              "mean_exposure": 2.9082093258741453,
+              "tail_exposure": 4.6394455727606765,
+              "constraint_violation_rate": 0.0
+            }
+          },
+          "moderately_stale_iceberg": {
+            "issued_at": "2024-09-15T12:00:00+00:00",
+            "scenario_set_id": "7797263c20a2557c",
+            "departure_time": "2024-09-15T16:00:00+00:00",
+            "abstained": false,
+            "selected_unsupported_route": false,
+            "warnings": [
+              "LARGE_TRACKED_ICEBERGS_ONLY",
+              "LOW_CONFIDENCE",
+              "STALE_ICEBERG"
+            ],
+            "modeled_mean_exposure": 2.995707761011305,
+            "modeled_tail_exposure": 4.251177270118061,
+            "realized_on_common_fixture": {
+              "mean_exposure": 2.763538942273907,
+              "tail_exposure": 4.393267774857014,
+              "constraint_violation_rate": 0.0
+            }
+          },
+          "severely_stale_iceberg": {
+            "issued_at": "2024-09-15T12:00:00+00:00",
+            "scenario_set_id": "6ef90bb4d9e5bcbc-severe-age",
+            "departure_time": "2024-09-15T16:00:00+00:00",
+            "abstained": true,
+            "selected_unsupported_route": false,
+            "warnings": [],
+            "modeled_mean_exposure": null,
+            "modeled_tail_exposure": null,
+            "realized_on_common_fixture": null
+          },
+          "missing_iceberg_age": {
+            "issued_at": "2024-09-15T12:00:00+00:00",
+            "scenario_set_id": "6ef90bb4d9e5bcbc-missing-age",
+            "departure_time": "2024-09-15T16:00:00+00:00",
+            "abstained": true,
+            "selected_unsupported_route": false,
+            "warnings": [],
+            "modeled_mean_exposure": null,
+            "modeled_tail_exposure": null,
+            "realized_on_common_fixture": null
+          },
+          "no_travel_horizon": {
+            "issued_at": "2024-09-15T12:00:00+00:00",
+            "scenario_set_id": "6ef90bb4d9e5bcbc",
+            "departure_time": "2024-09-18T12:00:00+00:00",
+            "abstained": true,
+            "selected_unsupported_route": false,
+            "warnings": [],
+            "modeled_mean_exposure": null,
+            "modeled_tail_exposure": null,
+            "realized_on_common_fixture": null
+          }
+        },
+        "scenario_count": 7,
+        "abstention_rate": 0.42857142857142855,
+        "false_reassurance_rate": 0.0
+      }
+    },
+    "false_reassurance_definition": "Fraction of specified stress cases in which a policy selects an evidence-ineligible route. This measures unsupported recommendations."
+  },
+  "exact_optimizer": {
+    "scope": "Tiny artificial discrete graph. The bound is exact for its shared edge model and horizon.",
+    "shape": [
+      3,
+      5
+    ],
+    "last_arrival_bin": 5,
+    "feasible_terminal_paths": 137,
+    "objectives": {
+      "fast": {
+        "exact_score": 0.27066666666666667,
+        "approximate_score": 0.27066666666666667,
+        "absolute_gap": 0.0,
+        "relative_gap": 0.0,
+        "exact_path": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ]
+        ],
+        "approximate_path": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ]
+        ]
+      },
+      "safer": {
+        "exact_score": 0.21889114344237484,
+        "approximate_score": 0.21889114344237484,
+        "absolute_gap": 0.0,
+        "relative_gap": 0.0,
+        "exact_path": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ]
+        ],
+        "approximate_path": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ]
+        ]
+      },
+      "fuel": {
+        "exact_score": 0.10745476319890536,
+        "approximate_score": 0.10745476319890536,
+        "absolute_gap": 0.0,
+        "relative_gap": 0.0,
+        "exact_path": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ]
+        ],
+        "approximate_path": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ]
+        ]
+      },
+      "balanced": {
+        "exact_score": 0.21879786468949092,
+        "approximate_score": 0.21879786468949092,
+        "absolute_gap": 0.0,
+        "relative_gap": 0.0,
+        "exact_path": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ]
+        ],
+        "approximate_path": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ]
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Pairing tests preserve SIC and iceberg marginals. Independent pairing shuffles whole iceberg tracks.",
+    "All paired routes are assessed on identical held-out simulated trajectories and SIC.",
+    "The exact benchmark shares the prototype's discrete edge model and uses an artificial SIC field."
+  ],
+  "run": {
+    "version": "v2",
+    "code_version": "baa4a2fe88392e9b5050099ad596f600e013efd4",
+    "elapsed_seconds": 14.063,
+    "input_digests": {
+      "demo_validation_blocks.npz": "72d8a13c61f91662399b947cc8f58b2bcc7606dc5a35d9b05b706e864315d562"
+    }
+  }
+}

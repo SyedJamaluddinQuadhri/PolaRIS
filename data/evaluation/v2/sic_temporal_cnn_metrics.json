@@ -1,0 +1,109 @@
+{
+  "mode": "archival-observation-date",
+  "model": "SIC-1 masked temporal CNN with persistence residual",
+  "torch_version": "2.10.0+cpu",
+  "seed": 26059,
+  "epochs": 70,
+  "issues": {
+    "train": 29,
+    "validation": 12,
+    "test": 12
+  },
+  "sic_by_lead_hours": {
+    "24": {
+      "n": 13548,
+      "mae": 0.016570400446653366,
+      "rmse": 0.043328434228897095,
+      "ssim": {
+        "windows": 6624,
+        "mean": 0.8891513347625732
+      },
+      "interval_80": {
+        "validation_radius": 0.02323085069656372,
+        "n": 13548,
+        "coverage": 0.7976085031000886,
+        "mean_width": 0.031390152871608734,
+        "nominal_coverage": 0.8,
+        "absolute_coverage_error": 0.0023914968999114716
+      },
+      "interval_95": {
+        "validation_radius": 0.07391810417175293,
+        "n": 13548,
+        "coverage": 0.9589607322113965,
+        "mean_width": 0.09140350669622421,
+        "nominal_coverage": 0.95,
+        "absolute_coverage_error": 0.008960732211396594
+      }
+    },
+    "72": {
+      "n": 13548,
+      "mae": 0.03185784071683884,
+      "rmse": 0.07146511226892471,
+      "ssim": {
+        "windows": 6624,
+        "mean": 0.8476333022117615
+      },
+      "interval_80": {
+        "validation_radius": 0.038114845752716064,
+        "n": 13548,
+        "coverage": 0.7759078830823738,
+        "mean_width": 0.052888646721839905,
+        "nominal_coverage": 0.8,
+        "absolute_coverage_error": 0.02409211691762625
+      },
+      "interval_95": {
+        "validation_radius": 0.11977356672286987,
+        "n": 13548,
+        "coverage": 0.933348095659876,
+        "mean_width": 0.14898309111595154,
+        "nominal_coverage": 0.95,
+        "absolute_coverage_error": 0.01665190434012398
+      }
+    },
+    "168": {
+      "n": 13548,
+      "mae": 0.04594294726848602,
+      "rmse": 0.09297869354486465,
+      "ssim": {
+        "windows": 6624,
+        "mean": 0.8296803832054138
+      },
+      "interval_80": {
+        "validation_radius": 0.053884804248809814,
+        "n": 13548,
+        "coverage": 0.7709625036905816,
+        "mean_width": 0.07651824504137039,
+        "nominal_coverage": 0.8,
+        "absolute_coverage_error": 0.02903749630941843
+      },
+      "interval_95": {
+        "validation_radius": 0.15989673137664795,
+        "n": 13548,
+        "coverage": 0.9150428107469737,
+        "mean_width": 0.20229937136173248,
+        "nominal_coverage": 0.95,
+        "absolute_coverage_error": 0.034957189253026266
+      }
+    }
+  },
+  "limitations": [
+    "One retrospective regional window. No forcing channels.",
+    "No verified original publication dates. Research model only."
+  ],
+  "dataset_id": "nsidc-g02202-v6-and-byu-v8-archival-2023",
+  "model_version": "0.2.0",
+  "evaluation_period": [
+    "2023-09-27",
+    "2023-10-15"
+  ],
+  "run": {
+    "version": "v2",
+    "code_version": "baa4a2fe88392e9b5050099ad596f600e013efd4",
+    "elapsed_seconds": 0.127,
+    "input_digests": {
+      "feature_cube.nc": "8c8aa6efeea09bc881dd3433e4ebeb8ddf0e27c4a2e4a69cfbf0a6eb3cdc4130",
+      "split_manifest.json": "9033964e1537ced4bacbaeefa57266aae5844eaa17aebbe30f81a7b1bcafbe7f",
+      "sic_temporal_cnn.pt": "acfd9dfd3ff1ffd3731cb8dae056eeb8b145c99c02f5caab6c9c72d2ea317dd5"
+    }
+  }
+}

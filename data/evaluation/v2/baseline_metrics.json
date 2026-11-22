@@ -1,0 +1,192 @@
+{
+  "mode": "archival-observation-date",
+  "models": {
+    "sea_ice": "SIC-0 persistence",
+    "iceberg": "IB-0 constant velocity"
+  },
+  "sic_by_lead_hours": {
+    "24": {
+      "n": 13548,
+      "mae": 0.015532918943129073,
+      "rmse": 0.045041397342882754,
+      "issue_count": 12,
+      "ssim": {
+        "windows": 6624,
+        "mean": 0.8819925757846596
+      },
+      "interval_80": {
+        "validation_radius": 0.019999980926513672,
+        "n": 13548,
+        "coverage": 0.8046206082078535,
+        "mean_width": 0.026507208260738078,
+        "nominal_coverage": 0.8,
+        "absolute_coverage_error": 0.004620608207853483
+      },
+      "interval_95": {
+        "validation_radius": 0.06999999284744263,
+        "n": 13548,
+        "coverage": 0.9585178624151166,
+        "mean_width": 0.08623412049094731,
+        "nominal_coverage": 0.95,
+        "absolute_coverage_error": 0.00851786241511665
+      }
+    },
+    "72": {
+      "n": 13548,
+      "mae": 0.02791703436749151,
+      "rmse": 0.07471034480236377,
+      "issue_count": 12,
+      "ssim": {
+        "windows": 6624,
+        "mean": 0.8485485926022003
+      },
+      "interval_80": {
+        "validation_radius": 0.029999971389770508,
+        "n": 13548,
+        "coverage": 0.7970918216710954,
+        "mean_width": 0.038991695911721705,
+        "nominal_coverage": 0.8,
+        "absolute_coverage_error": 0.0029081783289046648
+      },
+      "interval_95": {
+        "validation_radius": 0.10999999940395355,
+        "n": 13548,
+        "coverage": 0.9286979627989371,
+        "mean_width": 0.13210289090308672,
+        "nominal_coverage": 0.95,
+        "absolute_coverage_error": 0.02130203720106283
+      }
+    },
+    "168": {
+      "n": 13548,
+      "mae": 0.03810008690927034,
+      "rmse": 0.09758963962927149,
+      "issue_count": 12,
+      "ssim": {
+        "windows": 6624,
+        "mean": 0.8383727767349173
+      },
+      "interval_80": {
+        "validation_radius": 0.030000030994415283,
+        "n": 13548,
+        "coverage": 0.7925893120755831,
+        "mean_width": 0.03899176814297782,
+        "nominal_coverage": 0.8,
+        "absolute_coverage_error": 0.007410687924416903
+      },
+      "interval_95": {
+        "validation_radius": 0.14000004529953003,
+        "n": 13548,
+        "coverage": 0.9105403011514615,
+        "mean_width": 0.16629249127188508,
+        "nominal_coverage": 0.95,
+        "absolute_coverage_error": 0.039459698848538505
+      }
+    }
+  },
+  "iceberg_by_lead_hours": {
+    "24": {
+      "n": 0,
+      "fitting_n": 0,
+      "fde_km": null,
+      "region_80": {
+        "radius_km": null,
+        "test_coverage": null,
+        "absolute_coverage_error": null
+      },
+      "region_95": {
+        "radius_km": null,
+        "test_coverage": null,
+        "absolute_coverage_error": null
+      }
+    },
+    "48": {
+      "n": 0,
+      "fitting_n": 0,
+      "fde_km": null,
+      "region_80": {
+        "radius_km": null,
+        "test_coverage": null,
+        "absolute_coverage_error": null
+      },
+      "region_95": {
+        "radius_km": null,
+        "test_coverage": null,
+        "absolute_coverage_error": null
+      }
+    },
+    "72": {
+      "n": 0,
+      "fitting_n": 0,
+      "fde_km": null,
+      "region_80": {
+        "radius_km": null,
+        "test_coverage": null,
+        "absolute_coverage_error": null
+      },
+      "region_95": {
+        "radius_km": null,
+        "test_coverage": null,
+        "absolute_coverage_error": null
+      }
+    },
+    "168": {
+      "n": 3,
+      "fitting_n": 0,
+      "fde_km": 6.271803899489714,
+      "region_80": {
+        "radius_km": null,
+        "test_coverage": null,
+        "absolute_coverage_error": null
+      },
+      "region_95": {
+        "radius_km": null,
+        "test_coverage": null,
+        "absolute_coverage_error": null
+      }
+    }
+  },
+  "iceberg_ade_km": null,
+  "iceberg_ade_complete_episodes": 0,
+  "iceberg_support": "Exact subsequent USNIC reports only; no filled dates. Includes 168 h as a cadence-aligned diagnostic.",
+  "calibration": "Empirical validation quantiles without coverage guarantees. Pixel samples depend spatially.",
+  "limitations": [
+    "Reprocessed final CDR and delayed archive publication.",
+    "No verified historical issue-time input archive.",
+    "No environmental forcing for held-out physics drift.",
+    "One regional season; no route validation on real observations."
+  ],
+  "split_manifest": {
+    "train": {
+      "start": "2023-08-01",
+      "target_end": "2023-09-07",
+      "issue_count": 31
+    },
+    "validation": {
+      "start": "2023-09-08",
+      "target_end": "2023-09-26",
+      "issue_count": 12
+    },
+    "test": {
+      "start": "2023-09-27",
+      "target_end": "2023-10-15",
+      "issue_count": 12
+    }
+  },
+  "dataset_id": "nsidc-g02202-v6-and-byu-v8-archival-2023",
+  "model_version": "0.2.0",
+  "evaluation_period": [
+    "2023-09-27",
+    "2023-10-15"
+  ],
+  "run": {
+    "version": "v2",
+    "code_version": "baa4a2fe88392e9b5050099ad596f600e013efd4",
+    "elapsed_seconds": 0.206,
+    "input_digests": {
+      "feature_cube.nc": "8c8aa6efeea09bc881dd3433e4ebeb8ddf0e27c4a2e4a69cfbf0a6eb3cdc4130",
+      "split_manifest.json": "9033964e1537ced4bacbaeefa57266aae5844eaa17aebbe30f81a7b1bcafbe7f",
+      "iceberg_tracks.csv": "5bf4c046b437f51ce2491d8723bfcbbf89ef3e1e35c2fe5e7c065a3358c1f8b9"
+    }
+  }
+}
