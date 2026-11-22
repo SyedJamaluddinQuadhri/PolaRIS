@@ -49,3 +49,27 @@ test('mobile controls and route table fit the viewport', async ({ page }) => {
   const fits = await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
   expect(fits).toBe(true);
 });
+
+test('API documentation loads entirely offline', async ({ page, baseURL }) => {
+  const external: string[] = [];
+  await page.route('**/*', (route) => {
+    if (new URL(route.request().url()).origin !== new URL(baseURL!).origin) {
+      external.push(route.request().url());
+      return route.abort();
+    }
+    return route.continue();
+  });
+  await page.goto('/docs');
+  await expect(page.getByText('/forecast/iceberg', {exact:true})).toBeVisible();
+  expect(external).toEqual([]);
+});
+
+test('project bundle link is visible on mobile when enabled', async ({ page }) => {
+  await page.setViewportSize({width:390, height:844});
+  await page.route('**/health', (route) => route.fulfill({
+    json: {status:'ok', source_bundle:true},
+  }));
+  await page.goto('/');
+  await expect(page.getByRole('link', {name:'Download source bundle'})).toHaveAttribute('href','/source-bundle');
+  await expect(page.getByRole('link', {name:'Download source bundle'})).toBeVisible();
+});

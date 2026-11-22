@@ -19,7 +19,7 @@
       "forecast_expected_exposure": 4.852905448551087,
       "forecast_tail_exposure": 4.852905448551087,
       "mean_realized_exposure": 5.4925869037734465,
-      "realized_tail_exposure": 8.442077629010422,
+      "realized_tail_exposure": 8.442077629010424,
       "realized_constraint_violation_rate": 0.0,
       "withheld_sic_intersects_selected_path": true,
       "abstained_withheld": false,
@@ -99,7 +99,7 @@
       "switched": false,
       "decision": "retain",
       "conditions": [],
-      "runtime_ms": 4.2
+      "runtime_ms": 1.3
     },
     {
       "policy": "hysteresis",
@@ -110,7 +110,7 @@
       "conditions": [
         "TAIL_EXPOSURE_INCREASED"
       ],
-      "runtime_ms": 5491.5
+      "runtime_ms": 1041.9
     },
     {
       "policy": "hysteresis",
@@ -121,7 +121,7 @@
       "conditions": [
         "CORRIDOR_INFEASIBLE_OR_UNSUPPORTED"
       ],
-      "runtime_ms": 3603.5
+      "runtime_ms": 745.0
     },
     {
       "policy": "hysteresis",
@@ -132,7 +132,7 @@
       "conditions": [
         "EVIDENCE_DETERIORATED"
       ],
-      "runtime_ms": 3975.9
+      "runtime_ms": 881.0
     },
     {
       "policy": "threshold-only",
@@ -141,7 +141,7 @@
       "switched": false,
       "decision": "retain",
       "conditions": [],
-      "runtime_ms": 2.9
+      "runtime_ms": 1.3
     },
     {
       "policy": "threshold-only",
@@ -152,7 +152,7 @@
       "conditions": [
         "TAIL_EXPOSURE_INCREASED"
       ],
-      "runtime_ms": 5674.1
+      "runtime_ms": 1101.9
     },
     {
       "policy": "threshold-only",
@@ -163,7 +163,7 @@
       "conditions": [
         "CORRIDOR_INFEASIBLE_OR_UNSUPPORTED"
       ],
-      "runtime_ms": 2335.8
+      "runtime_ms": 829.1
     },
     {
       "policy": "threshold-only",
@@ -174,7 +174,7 @@
       "conditions": [
         "EVIDENCE_DETERIORATED"
       ],
-      "runtime_ms": 2388.1
+      "runtime_ms": 895.4
     },
     {
       "policy": "always",
@@ -185,7 +185,7 @@
       "conditions": [
         "SCHEDULED_REEVALUATION"
       ],
-      "runtime_ms": 1398.6
+      "runtime_ms": 983.0
     },
     {
       "policy": "always",
@@ -197,7 +197,7 @@
         "TAIL_EXPOSURE_INCREASED",
         "SCHEDULED_REEVALUATION"
       ],
-      "runtime_ms": 2016.4
+      "runtime_ms": 1162.2
     },
     {
       "policy": "always",
@@ -209,7 +209,7 @@
         "CORRIDOR_INFEASIBLE_OR_UNSUPPORTED",
         "SCHEDULED_REEVALUATION"
       ],
-      "runtime_ms": 940.9
+      "runtime_ms": 872.9
     },
     {
       "policy": "always",
@@ -221,7 +221,7 @@
         "EVIDENCE_DETERIORATED",
         "SCHEDULED_REEVALUATION"
       ],
-      "runtime_ms": 1264.4
+      "runtime_ms": 936.3
     }
   ],
   "ensemble_coverage": {

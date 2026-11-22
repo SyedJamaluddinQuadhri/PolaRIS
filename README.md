@@ -6,7 +6,7 @@ The command center runs a clearly labeled synthetic Weddell Sea corridor. The Re
 
 ## Run the offline demonstration
 
-Install once with Python 3.12 and Node.js 22 or later.
+Install once with Python 3.12 and Node.js 22.12 or later.
 
 ```sh
 python -m venv .venv
@@ -17,7 +17,7 @@ npm --prefix frontend run build
 ./scripts/demo.sh
 ```
 
-Open http://127.0.0.1:8765 for the dashboard or http://127.0.0.1:8765/docs for the typed API. After installation and the frontend build, the dashboard, data, scenario blocks, and metric reports require no external network calls. A source bundle may already include the built frontend.
+Open http://127.0.0.1:8765 for the dashboard or http://127.0.0.1:8765/docs for the typed API. After installation and the frontend build, the dashboard, API documentation, data, scenario blocks, and metric reports run without external network calls. A source bundle may already include the built frontend.
 
 Docker is an alternative. Build once with `docker compose build` and start with `docker compose up`. The service is bound to the host loopback interface.
 

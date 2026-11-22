@@ -13,6 +13,7 @@ from typing import Annotated, Literal
 
 import numpy as np
 from fastapi import FastAPI, HTTPException, Query
+from fastapi.openapi.docs import get_swagger_ui_html
 from fastapi.responses import FileResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, model_validator
@@ -285,7 +286,7 @@ class StoredRoute:
 
 routes: OrderedDict[str, StoredRoute] = OrderedDict()
 registry_lock = Lock()
-app = FastAPI(title="PolaRIS Navigation Research API", version="0.1.0",
+app = FastAPI(title="PolaRIS Navigation Research API", version="0.1.0", docs_url=None, redoc_url=None,
               description="Synthetic route demonstration and retrospective forecast baselines for SIH26059.")
 
 
@@ -528,6 +529,25 @@ def source_bundle():
     if path is not None:
         return FileResponse(path, filename="PolaRIS-SIH26059.zip", media_type="application/zip")
     raise HTTPException(404, "The local source package is not configured for this instance.")
+
+
+@app.get("/docs", include_in_schema=False, response_model=None)
+def docs():
+    if not (assets / "swagger-ui-bundle.js").is_file():
+        return RedirectResponse("/openapi.json")
+    return get_swagger_ui_html(
+        openapi_url="/openapi.json",
+        title="PolaRIS API documentation",
+        swagger_js_url="/assets/swagger-ui-bundle.js",
+        swagger_css_url="/assets/swagger-ui.css",
+        swagger_favicon_url="/assets/favicon-32x32.png",
+        swagger_ui_parameters={"validatorUrl": None},
+    )
+
+
+@app.get("/redoc", include_in_schema=False, response_model=None)
+def alternate_docs():
+    return RedirectResponse("/docs")
 
 
 @app.get("/", include_in_schema=False, response_model=None)

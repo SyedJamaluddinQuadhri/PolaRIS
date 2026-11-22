@@ -34,6 +34,13 @@
 - Verification ran 28 Python tests, static checks, and both desktop and mobile browser workflows.
 - A public archive audit found 39 of 39 eligible NOAA GFS forecast objects and 36 of 39 NOAA RTOFS candidate objects for the 13 held-out issues at 24–72 h. Eleven official USNIC report vintages covered two in-region named icebergs and yielded zero exact pairs at those horizons. The forecast audit checked object metadata. Regional forecast payload values were outside the audit's scope.
 
+## Release audit
+
+- A clean extraction matched the source bundle to the repository, installed the Python and JavaScript dependencies, and ran the application. The archived sea-ice, prescribed drift, issue-time, route replay, and CPU CNN reports reproduced. The synthetic decision reports were regenerated after the routing corrections.
+- Multi-bin routes now check iceberg clearance along each forecast interval. Held-out feasibility checks use the published route times. Regression tests cover the midpoint crossing and replay retiming cases.
+- The API reference uses bundled Swagger assets. The source download control is visible at mobile widths. Vite and esbuild were updated to patched versions.
+- The updated ZIP passed 30 Python tests, four browser workflows, and the type and lint checks. The audit exercised 72 forecast combinations, 24 route configurations, and five malformed or infeasible requests. A live ERA5/GLORYS retrieval matched the archived grid values and the NOAA/USNIC availability counts reproduced. The existing Docker image ran the audited application with networking disabled. A fresh image build reached the workspace storage limit.
+
 ## Remaining validation
 
 Joint issue-time replay still needs matched iceberg observations with defensible availability timestamps and regional decoding of the audited GFS/RTOFS payloads. The current paired scatterometer sample is too small for a defensible historical joint uncertainty calibration. Real-world H1–H5 claims require held-out navigation-decision evaluations beyond this pilot. The exploratory VOI and adaptive implementations retain separate fixture checks.

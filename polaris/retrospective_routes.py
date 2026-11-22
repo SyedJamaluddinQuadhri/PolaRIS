@@ -43,21 +43,19 @@ def observe_path(route: Route, cube: xr.Dataset, ice_limit: float) -> dict:
     ice_limit_exceeded = False
     unsupported = 0
     for a, b in zip(route.path, route.path[1:]):
-        support = [a, b]
-        if a[0] != b[0] and a[1] != b[1]:
-            midpoint = (a[2] + b[2]) // 2
-            support.extend([(a[0], b[1], midpoint), (b[0], a[1], midpoint)])
-        samples = []
-        for y, x, t in support:
-            valid_day = pd.Timestamp(route.depart + timedelta(hours=int(LEADS[t] - LEADS[route.path[0][2]]))).tz_localize(None).normalize()
+        samples = {}
+        for y, x, t in RouteGraph.edge_samples(a, b):
+            hours_from_departure = int(LEADS[t] - LEADS[route.path[0][2]])
+            valid_day = pd.Timestamp(route.depart + timedelta(hours=hours_from_departure)).tz_localize(None).normalize()
             index = dates.get(valid_day)
-            samples.append(values[index, y, x] if index is not None else np.nan)
-        if not np.isfinite(samples).all():
+            samples[y, x, t] = values[index, y, x] if index is not None else np.nan
+        concentrations = np.asarray(list(samples.values()))
+        if not np.isfinite(concentrations).all():
             unsupported += 1
             continue
-        ice_limit_exceeded |= bool(np.asanyarray(samples).max() >= ice_limit)
+        ice_limit_exceeded |= bool(concentrations.max() >= ice_limit)
         hours = int(LEADS[b[2]] - LEADS[a[2]])
-        exposures.append(float(hours * .5 * sum((item / ice_limit) ** 2 for item in samples[:2])))
+        exposures.append(float(hours * .5 * ((samples[a] / ice_limit) ** 2 + (samples[b] / ice_limit) ** 2)))
     return {"realized_sic_exposure_index_hours": sum(exposures) if not unsupported else None,
             "observed_sic_limit_reached": ice_limit_exceeded if not unsupported else None,
             "edges_with_missing_truth": unsupported}

@@ -135,7 +135,7 @@ tr.selected button {color: var(--mint); font-weight: 700;}
   .layout {grid-template-columns: 1fr;}
   .top {padding: 0 12px; gap: 6px; min-height: 56px; grid-template-columns: 1fr auto;}
   nav {gap: 7px;}
-  .top-status {display: none;}
+  .top-status {grid-column: 1 / -1; justify-content: flex-start; padding-bottom: 8px;}
   .map {height: clamp(290px, 65vw, 415px);}
   .map-head {padding-inline: 11px;}
   .map-head p, .issue strong {font-size: .64rem;}

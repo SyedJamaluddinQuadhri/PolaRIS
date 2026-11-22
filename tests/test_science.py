@@ -7,6 +7,7 @@ import pytest
 import xarray as xr
 
 from polaris.data import ROOT, Mode, SourceTime, chronological_splits, eligible, load_forcing, sha256
+from polaris.evaluate import realize
 from polaris.forecast import (
     constant_velocity,
     empirical_radius,
@@ -14,8 +15,8 @@ from polaris.forecast import (
     persistence,
     physics_drift,
 )
-from polaris.hazard import cached_field, query
-from polaris.routing import Q, RouteGraph, cvar, optimize
+from polaris.hazard import VESSELS, cached_field, field, query
+from polaris.routing import Q, Route, RouteGraph, cvar, optimize
 from polaris.scenarios import ISSUE, LEADS, REGION, X_M, Y_M, build, fixture
 
 
@@ -212,3 +213,38 @@ def test_forcing_regrid_preserves_spatial_and_time_gaps(tmp_path):
     field.to_netcdf(path, engine="h5netcdf")
     grid = provider_grid(path, {"wind_east": "u10"}, np.array([[-60., -58.]]), np.array([[-65., -65.]]))
     np.testing.assert_equal(grid.wind_east.values, np.array([[[3., np.nan]]]))
+
+
+def test_multibin_edge_checks_piecewise_iceberg_track_and_intermediate_sic():
+    vessel = VESSELS["research"]
+    base = build(method="deterministic")
+    sic = np.full_like(base.sic, .729)
+    berg = base.iceberg_m.copy()
+    berg[0, :, 0] = (X_M[2] + X_M[3]) / 2
+    berg[0, :, 1] = Y_M[7] + 28_000
+    clear = field(replace(base, sic=sic, iceberg_m=berg), vessel)
+    edge = RouteGraph(clear).edge((7, 2, 0), (7, 3))
+    assert edge is not None and edge.arrival == (7, 3, 2)
+
+    berg[0, 1, 1] = Y_M[7] + 26_000
+    crossing = field(replace(base, sic=sic, iceberg_m=berg), vessel)
+    assert RouteGraph(crossing).edge((7, 2, 0), (7, 3)) is None
+
+    sic[0, 1, 7, 2] = .8
+    berg[0, 1, 1] = Y_M[7] + 28_000
+    intermediate_ice = field(replace(base, sic=sic, iceberg_m=berg), vessel)
+    assert RouteGraph(intermediate_ice).edge((7, 2, 0), (7, 3)) is None
+
+
+def test_replay_checks_the_published_edge_times_without_retiming():
+    vessel = VESSELS["research"]
+    base = build(method="deterministic")
+    sic = np.full_like(base.sic, .729)
+    berg = base.iceberg_m.copy()
+    berg[..., 0] = X_M[3]
+    berg[..., 1] = Y_M[7] + 29_000
+    berg[0, 2:, 1] = Y_M[7] + 26_000
+    truth = field(replace(base, sic=sic, iceberg_m=berg), vessel)
+    published = Route(((7, 2, 0), (7, 3, 1)), ISSUE, 25., 2., 25., np.zeros(1), ())
+    assert RouteGraph(truth).edge((7, 2, 0), (7, 3)) is None
+    assert realize(published, truth)[1] is False

@@ -142,7 +142,7 @@ def realize(route: Route, grid) -> tuple[float, bool]:
         total += .5 * (losses[start, y, x] + losses[end, dy, dx]) * (LEADS[end] - LEADS[start])
     graph = RouteGraph(grid)
     for state, dest in zip(path, path[1:]):
-        if graph.edge(state, dest[:2]) is None or not graph.valid(dest[:2], dest[2]):
+        if not graph.timed_edge_is_feasible(state, dest):
             blocked = True
             break
     return float(total), blocked

@@ -106,6 +106,7 @@ class RouteGraph:
         self.static = static
         self.x_m, self.y_m = grid.scenario.x_m, grid.scenario.y_m
         self.rows, self.columns = len(self.y_m), len(self.x_m)
+        self.iceberg_center = grid.scenario.iceberg_m.mean(axis=0) if grid.scenario.assess_icebergs else None
         self.edge = lru_cache(maxsize=None)(self._edge)
 
     def _hazard_time(self, index: int) -> int:
@@ -113,13 +114,64 @@ class RouteGraph:
 
     def valid(self, cell: Cell, time: int) -> bool:
         r, c = cell
-        if not (0 <= r < self.rows and 0 <= c < self.columns):
+        if not (0 <= r < self.rows and 0 <= c < self.columns and 0 <= time < len(LEADS)):
             return False
         idx = (self._hazard_time(time), r, c)
         return not (
             self.grid.blocked_land[r, c] or self.grid.blocked_ice[idx] or self.grid.blocked_berg[idx]
             or (self.strict and self.grid.scenario.missing[r, c])
         )
+
+    @staticmethod
+    def edge_samples(origin: State, destination: State) -> tuple[State, ...]:
+        y, x, start = origin
+        dy, dx, end = destination
+        duration = end - start
+        samples = []
+        for time in range(start, end + 1):
+            elapsed_twice = 2 * (time - start)
+            if elapsed_twice <= duration:
+                samples.append((y, x, time))
+            if elapsed_twice >= duration:
+                samples.append((dy, dx, time))
+        if y != dy and x != dx:
+            # A diagonal also touches both orthogonal cells at the midpoint.
+            for time in range(start + duration // 2, start + (duration + 1) // 2 + 1):
+                samples.extend(((y, dx, time), (dy, x, time)))
+        return tuple(samples)
+
+    def timed_edge_is_feasible(self, origin: State, destination: State) -> bool:
+        """Check exclusions and nominal iceberg clearance on a fixed timed edge."""
+        y, x, start = origin
+        dy, dx, end = destination
+        if not (0 <= start < end < len(LEADS)) or (dy - y, dx - x) not in NEIGHBORS:
+            return False
+        if any(not self.valid((r, c), t) for r, c, t in self.edge_samples(origin, destination)):
+            return False
+        iceberg_center = self.iceberg_center
+        if iceberg_center is None:
+            return True
+        start_xy = np.array([self.x_m[x], self.y_m[y]])
+        delta_xy = np.array([self.x_m[dx], self.y_m[dy]]) - start_xy
+        duration = end - start
+        # Both the vessel and the modeled iceberg move linearly within a forecast interval.
+
+        def offset(time: int) -> np.ndarray:
+            fraction = (time - start) / duration
+            return start_xy + fraction * delta_xy - iceberg_center[self._hazard_time(time)]
+
+        initial = offset(start)
+        clearance_sq = (self.grid.vessel.clearance_km * 1000) ** 2
+        for time in range(start + 1, end + 1):
+            final = offset(time)
+            change = final - initial
+            squared = float(change @ change)
+            closest = float(np.clip(-(initial @ change) / squared, 0, 1)) if squared else 0
+            separation = initial + closest * change
+            if float(separation @ separation) <= clearance_sq:
+                return False
+            initial = final
+        return True
 
     def _edge(self, state: State, dest: Cell) -> Edge | None:
         y, x, time = state
@@ -137,35 +189,19 @@ class RouteGraph:
             speed = self.grid.vessel.speed_kmh * (1 - .63 * concentration)
             bins = max(bins, int(ceil(distance / (speed * STEP_H))))
         arrival = time + bins
-        if arrival >= len(LEADS) or not self.valid(dest, arrival):
+        endpoint = (dy, dx, arrival)
+        if not self.timed_edge_is_feasible(state, endpoint):
             return None
         end = self._hazard_time(arrival)
-        # No land corner cutting. Edge contact at the cell corner includes both
-        # orthogonal cells as support and exclusion checks.
-        midpoint = time + bins // 2
-        if y != dy and x != dx and (
-            not self.valid((y, dx), midpoint) or not self.valid((dy, x), midpoint)
-        ):
-            return None
-        if self.grid.scenario.assess_icebergs:
-            path_ends = np.array([[self.x_m[x], self.y_m[y]], [self.x_m[dx], self.y_m[dy]]])
-            positions = self.grid.scenario.iceberg_m[:, [start, end], :].mean(axis=0)
-            offset, end_offset = path_ends - positions
-            change = end_offset - offset
-            squared = float(change @ change)
-            closest = float(np.clip(-(offset @ change) / squared, 0, 1)) if squared else 0
-            if np.linalg.norm(offset + closest * change) <= self.grid.vessel.clearance_km * 1000:
-                return None
+        concentration = .5 * (self.grid.mean_sic[start, y, x] + self.grid.mean_sic[end, dy, dx])
         hours = float(bins * STEP_H)
         loss = hours * .5 * (self.grid.severity[:, start, y, x] + self.grid.severity[:, end, dy, dx])
         fuel = distance * self.grid.vessel.fuel_per_km * (
             1 + self.grid.vessel.ice_fuel_coefficient * concentration
         )
-        samples = [(y, x, start), (dy, dx, end)]
-        if y != dy and x != dx:
-            samples.extend([(y, dx, self._hazard_time(midpoint)), (dy, x, self._hazard_time(midpoint))])
         warning_set = set()
-        for row, column, t in samples:
+        for row, column, time_index in self.edge_samples(state, endpoint):
+            t = self._hazard_time(time_index)
             evidence = assess(self.grid.scenario, row, column, t, float(self.grid.disagreement[t, row, column]))
             warning_set.update(evidence["reason_codes"])
             if evidence["status"] == Quality.LOW:

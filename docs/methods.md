@@ -14,7 +14,7 @@ The model reports the fraction of members reaching the vessel SIC limit or icebe
 
 ## Route and adaptation
 
-Reference travel time uses vessel speed reduced by expected SIC and rounded up on the two-hour grid. Each member uses that reference schedule. Land/restricted cells, the nominal moving-iceberg buffer, and the illustrative robust SIC threshold are hard exclusions. The last threshold excludes a cell when 60% of members exceed the vessel limit. Diagonal traversal checks both touched orthogonal cells. A continuous segment check covers the closest approach of endpoint-linear nominal iceberg movement along each edge.
+Reference travel time uses vessel speed reduced by expected SIC and rounded up on the two-hour grid. Each member uses that reference schedule. Land/restricted cells, the nominal moving-iceberg buffer, and the illustrative robust SIC threshold are hard exclusions. The last threshold excludes a cell when 60% of members exceed the vessel limit. Traversal checks occupied cells at each forecast bin. At a diagonal crossing it also checks both touched orthogonal cells at the bins bracketing the midpoint. Iceberg clearance uses piecewise-linear vessel and nominal iceberg positions within each interval. Realized feasibility uses the published edge times.
 
 Scalar A* generates candidates with different route objectives, directional biases and an adverse member. Final comparison uses weighted distance, ETA, relative fuel, expected exposure and the exact empirical upper-tail mean at q=0.90. The tail is evaluated on a whole path's coherent member losses. Search remains limited to the generated paths. Four modes can share a geometry and a two-hour bin can tie ETAs.
 
