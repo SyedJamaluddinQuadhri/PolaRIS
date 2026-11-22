@@ -31,6 +31,7 @@ def sic_only_grid(cube: xr.Dataset, observed_day: pd.Timestamp, issued: datetime
         restricted=np.zeros_like(concentration, dtype=bool), missing=~np.isfinite(concentration),
         sic_age_h=np.full_like(concentration, elapsed), iceberg_age_h=None, calibration="deterministic",
         x_m=cube.x.values, y_m=cube.y.values, provenance=Mode.REALISTIC, assess_icebergs=False,
+        assess_wind=False, assess_current=False,
     )
     return field(scenario, VESSELS["ice-capable"])
 

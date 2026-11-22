@@ -5,7 +5,7 @@ import json
 import os
 from collections import OrderedDict
 from dataclasses import dataclass
-from datetime import datetime, timedelta
+from datetime import UTC, datetime, timedelta
 from functools import lru_cache
 from pathlib import Path
 from threading import Lock
@@ -16,14 +16,36 @@ from fastapi import FastAPI, HTTPException, Query
 from fastapi.openapi.docs import get_swagger_ui_html
 from fastapi.responses import FileResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
-from pydantic import BaseModel, Field, model_validator
+from pydantic import AwareDatetime, BaseModel, Field, field_validator, model_validator
 
 from polaris.data import ROOT
 from polaris.decision import Policy, evaluate
-from polaris.hazard import VESSELS, HazardField, VesselProfile, cached_field, field, query
-from polaris.quality import Quality, assess
-from polaris.routing import Route, RouteMode, optimize
-from polaris.scenarios import COLS, ISSUE, LEADS, REGION, ROWS, X_M, Y_M, Case, Pairing, build
+from polaris.hazard import (
+    MIN_MEMBER_FRACTION,
+    VESSELS,
+    HazardField,
+    VesselProfile,
+    cached_field,
+    field,
+    member_mean,
+    query,
+    valid_sic,
+)
+from polaris.quality import Quality
+from polaris.routing import Route, RouteMode, optimize, time_bin
+from polaris.scenarios import (
+    COLS,
+    ISSUE,
+    LEADS,
+    REGION,
+    ROWS,
+    X_M,
+    Y_M,
+    Case,
+    Pairing,
+    ScenarioEvent,
+    build,
+)
 from polaris.voi import score_candidates
 
 VesselId = Literal["research", "ice-capable"]
@@ -46,6 +68,7 @@ class ForecastMeta(BaseModel):
     valid_time: datetime
     source_cutoff: datetime
     lead_hours: int
+    scenario_event: ScenarioEvent
     horizon_hours: int
     model_id: str
     model_version: str
@@ -89,7 +112,7 @@ class QualityState(BaseModel):
     reason_codes: list[str]
     last_observed_at: datetime | None
     sic_age_hours: float | None
-    iceberg_age_hours: float
+    iceberg_age_hours: float | None
     missing_fraction: float
     lead_hours: int
     row: int
@@ -152,13 +175,42 @@ class OptimizeRequest(BaseModel):
     vessel: VesselId = "research"
     start: tuple[Row, Column] = tuple(REGION["start"])
     goal: tuple[Row, Column] = tuple(REGION["goal"])
-    departure_hour: Lead = 4
+    departure_time: AwareDatetime | None = Field(
+        default=None, description="Absolute vessel departure in ISO 8601 with a timezone offset."
+    )
+    departure_hour: Lead | None = Field(
+        default=None, json_schema_extra={"deprecated": True},
+        description="Legacy hours after the initial demonstration issue (2024-09-15T12:00:00Z).",
+    )
+
+    @field_validator("departure_time", mode="before")
+    @classmethod
+    def absolute_time_format(cls, value):
+        if value is not None and not isinstance(value, datetime) and (
+            not isinstance(value, str) or "T" not in value.upper()
+        ):
+            raise ValueError("Use an ISO 8601 departure timestamp with a timezone offset.")
+        return value
 
     @model_validator(mode="after")
     def distinct_endpoints(self):
         if self.start == self.goal:
             raise ValueError("Origin and destination must be different.")
+        if self.departure_time is not None and self.departure_hour is not None:
+            raise ValueError("Supply one departure field.")
         return self
+
+    def departure_at(self, grid: HazardField) -> datetime:
+        if self.departure_time is None:
+            hour = self.departure_hour if self.departure_hour is not None else 4
+            departure = ISSUE + timedelta(hours=hour)
+        else:
+            departure = self.departure_time.astimezone(UTC)
+        try:
+            time_bin(grid, departure)
+        except ValueError as error:
+            raise HTTPException(422, str(error)) from error
+        return departure
 
 
 class TimedPoint(BaseModel):
@@ -175,6 +227,7 @@ class RouteDecision(BaseModel):
     mode: RouteMode
     vessel_id: str
     scenario_set_id: str
+    forecast_issue_time: datetime
     departs_at: datetime
     arrives_at: datetime
     path: list[TimedPoint]
@@ -225,6 +278,7 @@ class ReplanTrace(BaseModel):
     new_scenario_set: str
     previous_issue_time: datetime
     new_issue_time: datetime
+    scenario_event: ScenarioEvent
     policy: Policy
     triggered: bool
     trigger_conditions: list[str]
@@ -295,6 +349,7 @@ def meta(case: Case, method: Pairing, hour: int, model_id: str, units: str) -> F
     return ForecastMeta(
         issue_time=scenario.issue_time, valid_time=scenario.issue_time + timedelta(hours=hour),
         source_cutoff=scenario.issue_time, lead_hours=hour, horizon_hours=int(LEADS[-1]),
+        scenario_event=scenario.event,
         model_id=model_id, model_version="0.1.0", region_id=REGION["id"], crs=REGION["crs"],
         units=units, scenario_set_id=scenario.id, calibration=scenario.calibration,
     )
@@ -302,7 +357,7 @@ def meta(case: Case, method: Pairing, hour: int, model_id: str, units: str) -> F
 
 def matrix(values: np.ndarray, mask: np.ndarray) -> Matrix:
     return [[None if hidden else float(value) for value, hidden in zip(row, mask_row)]
-            for row, mask_row in zip(values, mask)]
+            for row, mask_row in zip(values, mask | ~np.isfinite(values))]
 
 
 def store(route: Route, grid: HazardField, mode: RouteMode) -> dict:
@@ -334,13 +389,17 @@ def sea_ice(request: ForecastRequest):
     """Return a masked slice and central empirical scenario interval."""
     scenario = build(request.case, request.method)
     values = scenario.sic[:, request.hour // 2]
-    missing = scenario.land | scenario.missing
-    finite = np.nan_to_num(values, nan=0)
-    lower, upper = np.quantile(finite, [.10, .90], axis=0)
+    valid = valid_sic(values)
+    missing = scenario.land | scenario.missing | (valid.sum(axis=0) < MIN_MEMBER_FRACTION * len(values))
+    finite = np.where(valid, values, np.nan)
+    lower = np.full(missing.shape, np.nan)
+    upper = lower.copy()
+    if (~missing).any():
+        lower[~missing], upper[~missing] = np.nanquantile(finite[:, ~missing], [.10, .90], axis=0)
     model_id = "sic-persistence" if request.method == "deterministic" else "sic-block-ensemble"
     return SeaIceResponse(
         meta=meta(request.case, request.method, request.hour, model_id, "fraction"),
-        mean=matrix(finite.mean(axis=0), missing),
+        mean=matrix(member_mean(finite, valid), missing),
         interval_80_lower=matrix(lower, missing), interval_80_upper=matrix(upper, missing),
         members={k: matrix(value, missing) for k, value in zip(scenario.member_ids, finite)}
         if request.include_members else None,
@@ -355,7 +414,9 @@ def get_icebergs(case: Case = "initial", method: Pairing = "coupled",
     model_id = "iceberg-constant" if method == "deterministic" else "iceberg-physics-ensemble"
     return IcebergResponse(
         meta=meta(case, method, hour, model_id, "projected meters"), iceberg_id="SIM-01",
-        scope="Synthetic tracked iceberg; small icebergs are outside tracking scope.",
+        scope=("Synthetic correction of a 100 km iceberg initialization error. "
+               if scenario.event == "iceberg_position_correction" else "Synthetic tracked large iceberg. ")
+        + "Small icebergs are outside tracking scope.",
         tracks_m=dict(zip(scenario.member_ids, scenario.iceberg_m.tolist())),
         selected_positions_m=dict(zip(scenario.member_ids, scenario.iceberg_m[:, hour // 2].tolist())),
         lead_hours=LEADS.tolist(),
@@ -385,9 +446,7 @@ def build_scenarios(request: ForecastRequest):
 def quality(row: Annotated[int, Query(ge=0, lt=ROWS)], column: Annotated[int, Query(ge=0, lt=COLS)],
             hour: Annotated[int, Query(ge=0, le=72, multiple_of=2)] = 0,
             case: Case = "initial", method: Pairing = "coupled"):
-    scenario = build(case, method)
-    values = np.nan_to_num(scenario.sic[:, hour // 2, row, column], nan=0)
-    return assess(scenario, row, column, hour // 2, float(values.std()))
+    return cached_field(case, method, "research").evidence(row, column, hour // 2)
 
 
 @app.post("/hazard/build", response_model=HazardResult)
@@ -406,13 +465,14 @@ def environment(case: Case = "initial", method: Pairing = "coupled", vessel: Ves
     cells = []
     for row in range(ROWS):
         for column in range(COLS):
-            evidence = assess(scenario, row, column, idx, float(grid.disagreement[idx, row, column]))
-            known = evidence["status"] != Quality.INSUFFICIENT
+            evidence = grid.evidence(row, column, idx)
+            known = grid.estimate_available(row, column, idx)
+            observation = scenario.observed_sic[row, column]
             cells.append(EnvironmentCell(
                 row=row, column=column, quality=evidence["status"],
                 sic_age_hours=evidence["sic_age_hours"], land=bool(scenario.land[row, column]),
                 restricted=bool(scenario.restricted[row, column]),
-                observed_sic=float(scenario.observed_sic[row, column]) if known else None,
+                observed_sic=float(observation) if known and np.isfinite(observation) else None,
                 forecast_sic=float(grid.mean_sic[idx, row, column]) if known else None,
                 sic_spread=float(grid.disagreement[idx, row, column]) if known else None,
                 hazard_frequency=float(grid.frequency[idx, row, column]) if known else None,
@@ -425,19 +485,19 @@ def environment(case: Case = "initial", method: Pairing = "coupled", vessel: Ves
 
 @lru_cache(maxsize=48)
 def plan(case: Case, method: Pairing, vessel: VesselId, start: tuple[int, int],
-         goal: tuple[int, int], departure_hour: int) -> dict[RouteMode, Route]:
+         goal: tuple[int, int], departure: datetime) -> dict[RouteMode, Route]:
     grid = cached_field(case, method, vessel)
-    return optimize(grid, start, goal, ISSUE + timedelta(hours=departure_hour))
+    return optimize(grid, start, goal, departure)
 
 
 @app.post("/observations/value", response_model=ObservationValueResponse)
 def observation_value(request: OptimizeRequest):
     """Score hypothetical observations with synthetic posterior scenario partitions."""
     grid = cached_field(request.case, request.method, request.vessel)
-    depart = ISSUE + timedelta(hours=request.departure_hour)
-    if depart < grid.scenario.issue_time or request.method == "deterministic":
+    depart = request.departure_at(grid)
+    if request.method == "deterministic":
         raise HTTPException(422, "VOI needs a valid departure and probabilistic scenarios.")
-    found = plan(request.case, request.method, request.vessel, request.start, request.goal, request.departure_hour)
+    found = plan(request.case, request.method, request.vessel, request.start, request.goal, depart)
     if not found:
         raise HTTPException(409, "No feasible candidate routes for observation valuation.")
     unique = list({route.path: route for route in found.values()}.values())
@@ -448,10 +508,8 @@ def observation_value(request: OptimizeRequest):
 @app.post("/route/optimize", response_model=OptimizeResponse)
 def route_optimize(request: OptimizeRequest):
     grid = cached_field(request.case, request.method, request.vessel)
-    departure = ISSUE + timedelta(hours=request.departure_hour)
-    if departure < grid.scenario.issue_time:
-        raise HTTPException(422, "Departure precedes the selected forecast issue.")
-    found = plan(request.case, request.method, request.vessel, request.start, request.goal, request.departure_hour)
+    departure = request.departure_at(grid)
+    found = plan(request.case, request.method, request.vessel, request.start, request.goal, departure)
     if not found:
         raise HTTPException(409, "No feasible assessed corridor within the available forecast horizon.")
     return {"routes": {mode: store(route, grid, mode) for mode, route in found.items()},

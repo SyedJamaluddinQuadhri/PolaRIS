@@ -1,0 +1,5 @@
+{
+  "version": "evidence-v2",
+  "sic": {"review_after_hours": 24, "exclude_after_hours": 120},
+  "iceberg": {"review_after_hours": 48, "exclude_after_hours": 96}
+}

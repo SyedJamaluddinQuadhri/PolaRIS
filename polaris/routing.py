@@ -11,7 +11,7 @@ import numpy as np
 
 from polaris.data import config
 from polaris.hazard import HazardField
-from polaris.quality import Quality, assess
+from polaris.quality import EXCLUDED_EVIDENCE_REASONS, Quality, excluded_observation_cells
 from polaris.scenarios import LEADS
 
 Cell = tuple[int, int]
@@ -37,11 +37,12 @@ def cvar(losses: np.ndarray, q: float) -> float:
 
 
 def time_bin(grid: HazardField, when: datetime) -> int:
-    elapsed = (when - grid.scenario.issue_time).total_seconds() / 3600
-    position = elapsed / STEP_H
-    if not 0 <= elapsed <= LEADS[-1] or not np.isclose(position, round(position)):
+    if when.utcoffset() is None:
+        raise ValueError("Departure must include a timezone offset.")
+    position, remainder = divmod(when - grid.scenario.issue_time, timedelta(hours=STEP_H))
+    if remainder or not 0 <= position < len(LEADS):
         raise ValueError("Departure must align with the two-hour forecast grid and available horizon.")
-    return int(round(position))
+    return position
 
 
 @dataclass(frozen=True)
@@ -70,9 +71,10 @@ class Route:
         return float((metrics / SCALES) @ weights)
 
     def public(self, grid: HazardField, mode: RouteMode) -> dict:
-        known = "SIC_MISSING" not in self.warnings and "OUTSIDE_SENSOR_SCOPE" not in self.warnings
+        known = not EXCLUDED_EVIDENCE_REASONS.intersection(self.warnings)
         return {
             "mode": mode, "scenario_set_id": grid.scenario.id, "vessel_id": grid.vessel.id,
+            "forecast_issue_time": grid.scenario.issue_time.isoformat(),
             "departs_at": self.depart.isoformat(),
             "arrives_at": (self.depart + timedelta(hours=self.eta)).isoformat(),
             "path": [
@@ -106,8 +108,10 @@ class RouteGraph:
         self.static = static
         self.x_m, self.y_m = grid.scenario.x_m, grid.scenario.y_m
         self.rows, self.columns = len(self.y_m), len(self.x_m)
+        self.unassessed = excluded_observation_cells(grid.scenario)
         self.iceberg_center = grid.scenario.iceberg_m.mean(axis=0) if grid.scenario.assess_icebergs else None
         self.edge = lru_cache(maxsize=None)(self._edge)
+        self.evidence = lru_cache(maxsize=None)(grid.evidence)
 
     def _hazard_time(self, index: int) -> int:
         return 0 if self.static else index
@@ -119,7 +123,8 @@ class RouteGraph:
         idx = (self._hazard_time(time), r, c)
         return not (
             self.grid.blocked_land[r, c] or self.grid.blocked_ice[idx] or self.grid.blocked_berg[idx]
-            or (self.strict and self.grid.scenario.missing[r, c])
+            or not self.grid.complete[idx]
+            or (self.strict and self.unassessed[r, c])
         )
 
     @staticmethod
@@ -185,6 +190,8 @@ class RouteGraph:
         bins = int(ceil(distance / (self.grid.vessel.speed_kmh * STEP_H)))
         for _ in range(2):
             end = self._hazard_time(min(time + bins, len(LEADS) - 1))
+            if not self.grid.complete[end, dy, dx]:
+                return None
             concentration = .5 * (self.grid.mean_sic[start, y, x] + self.grid.mean_sic[end, dy, dx])
             speed = self.grid.vessel.speed_kmh * (1 - .63 * concentration)
             bins = max(bins, int(ceil(distance / (speed * STEP_H))))
@@ -202,7 +209,7 @@ class RouteGraph:
         warning_set = set()
         for row, column, time_index in self.edge_samples(state, endpoint):
             t = self._hazard_time(time_index)
-            evidence = assess(self.grid.scenario, row, column, t, float(self.grid.disagreement[t, row, column]))
+            evidence = self.evidence(row, column, t)
             warning_set.update(evidence["reason_codes"])
             if evidence["status"] == Quality.LOW:
                 warning_set.add(Quality.LOW.value)

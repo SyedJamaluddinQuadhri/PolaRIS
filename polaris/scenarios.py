@@ -14,6 +14,15 @@ from polaris.forecast import constant_velocity, persistence, physics_drift
 
 Case = Literal["initial", "update", "withheld", "stale"]
 Pairing = Literal["deterministic", "independent", "coupled"]
+ScenarioEvent = Literal[
+    "initial_snapshot", "iceberg_position_correction", "sic_observations_withheld", "iceberg_observation_aged"
+]
+EVENTS: dict[Case, ScenarioEvent] = {
+    "initial": "initial_snapshot",
+    "update": "iceberg_position_correction",
+    "withheld": "sic_observations_withheld",
+    "stale": "iceberg_observation_aged",
+}
 ISSUE = datetime(2024, 9, 15, 12, tzinfo=UTC)
 ORIGIN_CASES = {
     "initial": ISSUE,
@@ -52,6 +61,12 @@ class ScenarioSet:
     y_m: np.ndarray = default_field(default_factory=lambda: Y_M)
     provenance: Mode = Mode.SYNTHETIC
     assess_icebergs: bool = True
+    assess_wind: bool = True
+    assess_current: bool = True
+
+    @property
+    def event(self) -> ScenarioEvent:
+        return EVENTS[self.case]
 
 
 def reserve_fixture() -> dict[str, np.ndarray]:
@@ -99,11 +114,12 @@ def observed_grid() -> tuple[np.ndarray, np.ndarray, np.ndarray]:
     return observed, land, restricted
 
 
-def baseline_berg(case: Case) -> np.ndarray:
-    px, py = (X_M[14], Y_M[9])
+def initial_iceberg_position(case: Case) -> np.ndarray:
+    position = np.array([X_M[14], Y_M[9]])
     if case == "update":
-        px, py = (X_M[14], Y_M[5])
-    return np.array([px, py], dtype=float)
+        # The issue-time observation corrects an intentional 100 km initialization error.
+        position[1] -= 100_000
+    return position
 
 
 def simulated_environment(blocks: np.ndarray, case: Case) -> tuple[np.ndarray, ...]:
@@ -120,9 +136,13 @@ def simulated_environment(blocks: np.ndarray, case: Case) -> tuple[np.ndarray, .
     anomaly = (.103 * common + .041 * ice_noise) * progress[None]
     sic = persistence(observed, LEADS)[None] + anomaly[..., None, None] * sensitivity
     sic = np.clip(sic, 0, 1)
-    iceberg = np.stack([physics_drift(baseline_berg(case), LEADS, w, c) for w, c in zip(wind, current)])
-    iceberg[:, :, 0] += berg_noise * progress * 9_000
-    iceberg[:, :, 1] -= berg_noise * progress * 13_000
+    # Projected m/s residual drift. Integrating it keeps adjacent positions consistent
+    # with the velocity model and preserves the shared forcing dependence.
+    drift_residual = berg_noise[..., None] * np.array([.06, -.085])
+    iceberg = np.stack([
+        physics_drift(initial_iceberg_position(case), LEADS, w, velocity)
+        for w, velocity in zip(wind, current + drift_residual)
+    ])
     return sic, iceberg, wind, current
 
 
@@ -141,7 +161,7 @@ def build(case: Case = "initial", method: Pairing = "coupled", seed: int = 59,
         berg = berg[rng.permutation(members)]
     if method == "deterministic":
         sic = persistence(observed, LEADS)[None]
-        base = baseline_berg(case)
+        base = initial_iceberg_position(case)
         berg = constant_velocity(np.stack([base - np.array([5_000, -14_000]), base]),
                                  np.array([-24, 0]), LEADS)[None]
         wind = wind.mean(axis=0, keepdims=True)
@@ -151,7 +171,7 @@ def build(case: Case = "initial", method: Pairing = "coupled", seed: int = 59,
         missing[4:10, 9:18] = True
     ages = np.where((Y >= 12) & ~land, 37.0, 7.0)
     iceberg_age = 59.0 if case == "stale" else 4.0 if case == "update" else 10.0
-    key = f"v1|{case}|{method}|{seed}|{len(sic)}"
+    key = f"v2|{case}|{method}|{seed}|{len(sic)}"
     scenario_id = hashlib.sha256(key.encode()).hexdigest()[:16]
     calibration = "deterministic" if method == "deterministic" else "synthetic-validation-only"
     return ScenarioSet(scenario_id, ORIGIN_CASES[case], case, method,

@@ -86,3 +86,31 @@ def test_exploratory_voi_endpoint():
     assert result["provenance"] == "experimental-synthetic-voi"
     assert {c["id"] for c in result["candidates"]} == {"berg-northing", "sic-central", "sic-south"}
     assert all(c["gross_voi"] >= 0 for c in result["candidates"])
+
+
+def test_absolute_departure_is_stable_across_issue_updates(route_plan):
+    original = route_plan["safer"]
+    absolute = "2024-09-15T21:30:00+05:30"
+    for case, lead in (("initial", 4), ("update", 2)):
+        response = client.post("/route/optimize", json={"case": case, "departure_time": absolute})
+        assert response.status_code == 200, response.text
+        selected = response.json()["routes"]["safer"]
+        assert selected["departs_at"] == original["departs_at"]
+        assert selected["forecast_issue_time"] == client.get(f"/environment?case={case}").json()["meta"]["issue_time"]
+        assert selected["path"][0]["valid_time"] == selected["departs_at"]
+        assert selected["path"][0]["arrival_hours"] == lead
+    replay = client.post("/route/replan", json={"route_id": original["route_id"], "case": "update"}).json()
+    assert replay["route"]["departs_at"] == original["departs_at"]
+    assert replay["route"]["path"][0]["arrival_hours"] == 2
+
+
+@pytest.mark.parametrize("body", [
+    {"departure_time": "2024-09-15T16:00:00"},
+    {"departure_time": "2024-09-15T16:01:00Z"},
+    {"departure_time": "2024-09-18T16:00:00Z"},
+    {"case": "update", "departure_time": "2024-09-15T12:00:00Z"},
+    {"departure_time": "2024-09-15T16:00:00Z", "departure_hour": 4},
+])
+def test_invalid_departure_contract_is_rejected(body):
+    assert client.post("/route/optimize", json=body).status_code == 422
+    assert client.post("/observations/value", json=body).status_code == 422

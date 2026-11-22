@@ -25,9 +25,10 @@ const reasonNames: Record<string, string> = {
   EVIDENCE_DETERIORATED: 'Evidence deteriorated',
 };
 const cases: Record<Exclude<Case, 'initial'>, string> = {
-  update: 'New iceberg position', withheld: 'Withhold sea-ice observations', stale: 'Age iceberg observations',
+  update: 'Correct iceberg position', withheld: 'Withhold sea-ice observations', stale: 'Age iceberg observations',
 };
 const percent = (value: number | null) => value === null ? 'Unavailable' : number(value * 100) + '%';
+const departureHours = [2, 4, 8, 12, 18, 24];
 
 function App() {
   const [sourceBundle, setSourceBundle] = useState(false);
@@ -45,7 +46,8 @@ function App() {
   const [selected, setSelected] = useState<RouteMode>('balanced');
   const [start, setStart] = useState<CellId>([7, 2]);
   const [goal, setGoal] = useState<CellId>([7, 21]);
-  const [departure, setDeparture] = useState(4);
+  const [initialIssue, setInitialIssue] = useState<string>();
+  const [departure, setDeparture] = useState<string>();
   const [inspected, setInspected] = useState<CellId | null>(null);
   const [pick, setPick] = useState<'start' | 'goal' | null>(null);
   const [scenario, setScenario] = useState<Case>('initial');
@@ -55,6 +57,10 @@ function App() {
   const [requestId, setRequestId] = useState(0);
   const [mapError, setMapError] = useState('');
   const [routeError, setRouteError] = useState('');
+  const departures = initialIssue ? departureHours.map((h) => (
+    new Date(Date.parse(initialIssue) + h * 3_600_000).toISOString()
+  )) : [];
+  const departureTime = departure ?? departures[1];
 
   useEffect(() => {
     const controller = new AbortController();
@@ -76,19 +82,23 @@ function App() {
     Promise.all([
       api<Environment>('/environment?' + params, undefined, controller.signal),
       api<Icebergs>('/icebergs?' + params, undefined, controller.signal),
-    ]).then(([e, i]) => {setEnv(e); setIcebergs(i); setMapError('');})
+    ]).then(([e, i]) => {
+      setEnv(e); setIcebergs(i); setMapError('');
+      if (scenario === 'initial') setInitialIssue(e.meta.issue_time);
+    })
       .catch((error: Error) => {if (!controller.signal.aborted) setMapError(error.message);});
     return () => controller.abort();
   }, [scenario, method, hour, vessel]);
 
   useEffect(() => {
+    if (!departureTime) return;
     const controller = new AbortController();
     setRoutePending(true);
     setRouteError('');
     setTrace(null);
     setScenario('initial');
     api<{routes: Record<RouteMode, Route>}>('/route/optimize', {
-      start, goal, vessel, method, departure_hour: departure,
+      start, goal, vessel, method, departure_time: departureTime,
     }, controller.signal).then((result) => {
       setRoutes(result.routes); setRoutePending(false);
     }).catch((error: Error) => {
@@ -97,7 +107,7 @@ function App() {
       }
     });
     return () => controller.abort();
-  }, [start, goal, vessel, method, departure, requestId]);
+  }, [start, goal, vessel, method, departureTime, requestId]);
 
   const active = routes[selected];
   const displayed = trace ? trace.route : active;
@@ -214,10 +224,10 @@ function App() {
                   <option value="coupled">Coupled</option><option value="independent">Independent</option>
                 </select>
               </div>
-              <div><label htmlFor="departure">Departure lead</label>
-                <select id="departure" value={departure} disabled={inputsDisabled}
-                  onChange={(e) => setDeparture(Number(e.target.value))}>
-                  {[2, 4, 8, 12, 18, 24].map((h) => <option value={h} key={h}>+{h} h</option>)}
+              <div><label htmlFor="departure">Departure (UTC)</label>
+                <select id="departure" value={departureTime ?? ''} disabled={inputsDisabled || !initialIssue}
+                  onChange={(e) => setDeparture(e.target.value)}>
+                  {departures.map((time) => <option value={time} key={time}>{displayDate(time)}</option>)}
                 </select>
               </div>
             </div>
@@ -246,6 +256,9 @@ function App() {
                 {trace.decision === 'switch' ? 'ROUTE SWITCHED' : trace.decision === 'retain' ? 'ROUTE RETAINED' : 'ABSTAINED'}
               </span><span>{trace.triggered ? 'Triggered' : 'Below threshold'}</span></div>
               <p className="notice">{trace.reason}</p>
+              {trace.scenario_event === 'iceberg_position_correction' && <p className="notice">
+                This simulated observation corrects a 100 km track initialization error.
+              </p>}
               {trace.tail_delta !== null && <p className="notice">
                 Original corridor CVaR change <b>{trace.tail_delta >= 0 ? '+' : ''}{number(trace.tail_delta)}</b>
               </p>}

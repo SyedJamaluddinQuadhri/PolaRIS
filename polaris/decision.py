@@ -69,6 +69,7 @@ def evaluate(old: Route, previous: HazardField, updated: HazardField, mode: Rout
         "previous_scenario_set": previous.scenario.id, "new_scenario_set": updated.scenario.id,
         "previous_issue_time": previous.scenario.issue_time.isoformat(),
         "new_issue_time": updated.scenario.issue_time.isoformat(),
+        "scenario_event": updated.scenario.event,
         "triggered": bool(reasons), "trigger_conditions": reasons, "switched": switched,
         "decision": "switch" if switched else "retain" if selected else "abstain",
         "reason": ("A feasible alternative cleared the switching threshold." if switched else

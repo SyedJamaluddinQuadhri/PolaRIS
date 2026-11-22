@@ -26,6 +26,7 @@ export interface Route {
   tail_exposure: number | null; warnings: string[]; departs_at: string; arrives_at: string;
 }
 export interface Trace {
+  scenario_event: string;
   triggered: boolean; decision: 'retain' | 'switch' | 'abstain'; reason: string;
   trigger_conditions: string[]; route: Route | null; expected_delta: number | null;
   tail_delta: number | null;
