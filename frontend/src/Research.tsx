@@ -32,6 +32,7 @@ interface RoutePolicy {
 }
 interface IssueTimeRoutes {
   held_out_issues: number;
+  sic_age_exclusion_hours?: number;
   summary: Record<string, {
     fast: RoutePolicy; safer: RoutePolicy;
     paired_exposure_first_minus_fast: {n: number; mean_exposure_delta_index_hours: number | null};
@@ -39,6 +40,7 @@ interface IssueTimeRoutes {
   limitations: string[];
 }
 interface Synthetic {
+  held_out_issue_blocks?: [number, number];
   variants: Record<string, {pairing: string; mean_realized_exposure: number; realized_tail_exposure: number;
     would_recommend_unsupported_route_under_policy: boolean;
     multivariate?: {energy_score: number; variogram_score: number; forecast_correlation: number}}>;
@@ -49,6 +51,14 @@ interface Synthetic {
   exploratory_voi?: Record<string, {mean_regret: number; observations: number}>;
   limitations: string[];
 }
+interface RouteBenchmarks {
+  coupling: {members: number; departure_lead_hours: number; paired: {
+    same_selected_geometry: boolean; B2_minus_B1_mean_realized_exposure: number;
+    coupling_tail_delta_on_B1_path: number | null;
+  } | null}[];
+  evidence: {policy_comparison: Record<string, {abstention_rate: number; false_reassurance_rate: number}>};
+  exact_optimizer: {feasible_terminal_paths: number; objectives: Record<string, {relative_gap: number}>};
+}
 const pct = (value: number | null) => value === null ? '—' : number(value * 100, 1) + '%';
 
 export function Research() {
@@ -58,6 +68,7 @@ export function Research() {
   const [issuedSic, setIssuedSic] = useState<IssueTimeSic | null>(null);
   const [issuedRoutes, setIssuedRoutes] = useState<IssueTimeRoutes | null>(null);
   const [synthetic, setSynthetic] = useState<Synthetic | null>(null);
+  const [benchmarks, setBenchmarks] = useState<RouteBenchmarks | null>(null);
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(true);
   useEffect(() => {
@@ -69,9 +80,11 @@ export function Research() {
       api<ModelReport<Prescribed>>('/model/prescribed-iceberg-drift', undefined, controller.signal),
       api<ModelReport<IssueTimeSic>>('/model/issue-time-sic', undefined, controller.signal),
       api<ModelReport<IssueTimeRoutes>>('/model/issue-time-sic-routes', undefined, controller.signal),
-    ]).then(([h, s, t, p, i, r]) => {
+      api<ModelReport<RouteBenchmarks>>('/model/route-benchmarks', undefined, controller.signal),
+    ]).then(([h, s, t, p, i, r, b]) => {
       setHistorical(h.report); setSynthetic(s.report); setTrained(t.report);
-      setPrescribed(p.report); setIssuedSic(i.report); setIssuedRoutes(r.report); setLoading(false);
+      setPrescribed(p.report); setIssuedSic(i.report); setIssuedRoutes(r.report);
+      setBenchmarks(b.report); setLoading(false);
     }).catch((reason: Error) => {
       if (!controller.signal.aborted) { setError(reason.message); setLoading(false); }
     });
@@ -137,6 +150,9 @@ export function Research() {
       <header><h2>Historical sea-ice route replay</h2><span className="badge">SEA ICE ONLY</span></header>
       <p>{issuedRoutes.held_out_issues} held-out issue dates. Routes use the issue-time SIC forecast and are scored
         against later observed SIC on their original schedules.</p>
+      {issuedRoutes.sic_age_exclusion_hours && <p>
+        The evidence policy excludes SIC inputs older than {issuedRoutes.sic_age_exclusion_hours} hours.
+      </p>}
       <div className="table-scroll"><table><thead><tr><th>Corridor</th><th>Objective</th><th>Planned</th>
         <th>Verified SIC</th><th>Mean SIC exposure index-hours</th></tr></thead><tbody>
         {Object.entries(issuedRoutes.summary).flatMap(([key, item]) =>
@@ -150,7 +166,8 @@ export function Research() {
     </section>}
     {!loading && synthetic && <section className="panel report">
       <header><h2>Controlled route ablations</h2><span className="badge amber">SYNTHETIC FIXTURE</span></header>
-      <p>Each variant is evaluated against the same 24 held-out simulated realizations.</p>
+      <p>Each variant uses the same {synthetic.held_out_issue_blocks
+        ? synthetic.held_out_issue_blocks[1] - synthetic.held_out_issue_blocks[0] + 1 : 24} held-out simulated realizations.</p>
       <div className="table-scroll"><table><thead><tr><th>Variant</th><th>Pairing</th><th>Mean exposure</th>
         <th>Tail exposure</th><th>Energy score</th><th>Unsupported decision with withheld SIC</th></tr></thead><tbody>
         {Object.entries(synthetic.variants).map(([variant, item]) => <tr key={variant}>
@@ -179,6 +196,27 @@ export function Research() {
       </>}
       <ul>{synthetic.limitations.map((item) => <li key={item}>{item}</li>)}</ul>
     </section>}
-    {!loading && !error && !historical && !synthetic && !prescribed && !issuedSic && !issuedRoutes && <p>Evaluation reports are unavailable.</p>}
+    {!loading && benchmarks && <section className="panel report">
+      <header><h2>Route sensitivity and exact benchmark</h2><span className="badge amber">SYNTHETIC FIXTURE</span></header>
+      <h3>Scenario coupling</h3>
+      <div className="table-scroll"><table><thead><tr><th>Members</th><th>Departure lead</th><th>Same route</th>
+        <th>B2 minus B1 realized exposure</th><th>Tail change on the B1 path</th></tr></thead><tbody>
+        {benchmarks.coupling.map((item) => <tr key={item.departure_lead_hours}>
+          <td>{item.members}</td><td>{item.departure_lead_hours} h</td>
+          <td>{item.paired ? (item.paired.same_selected_geometry ? 'Yes' : 'No') : '—'}</td>
+          <td>{number(item.paired?.B2_minus_B1_mean_realized_exposure, 3)}</td>
+          <td>{number(item.paired?.coupling_tail_delta_on_B1_path, 3)}</td>
+        </tr>)}</tbody></table></div>
+      <h3>Observation quality</h3>
+      <div className="table-scroll"><table><thead><tr><th>Policy</th><th>Unsupported routes</th><th>Abstentions</th></tr></thead><tbody>
+        {Object.entries(benchmarks.evidence.policy_comparison).map(([name, policy]) => <tr key={name}>
+          <td>{name.replaceAll('_', ' ')}</td><td>{pct(policy.false_reassurance_rate)}</td><td>{pct(policy.abstention_rate)}</td>
+        </tr>)}</tbody></table></div>
+      <p>The optimizer was compared against {benchmarks.exact_optimizer.feasible_terminal_paths} feasible timed paths on a
+        small artificial grid. Relative objective gaps {Object.entries(benchmarks.exact_optimizer.objectives)
+          .map(([name, score]) => `${name} ${pct(score.relative_gap)}`).join(', ')}.</p>
+    </section>}
+    {!loading && !error && !historical && !synthetic && !prescribed && !issuedSic && !issuedRoutes && !benchmarks &&
+      <p>Evaluation reports are unavailable.</p>}
   </main>;
 }

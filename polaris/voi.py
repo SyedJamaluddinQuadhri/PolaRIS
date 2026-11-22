@@ -18,6 +18,14 @@ class Candidate:
     acquisition_cost: float  # severity-hours equivalent
 
 
+@dataclass(frozen=True)
+class ObservationTrial:
+    forecast: np.ndarray
+    held_out: np.ndarray
+    cost: float
+    reference_scale: float
+
+
 CANDIDATES = (
     Candidate("berg-northing", "Tracked iceberg projected northing", None, None, 2, .08),
     Candidate("sic-central", "Sea-ice concentration near central corridor", 7, 13, 2, .10),
@@ -33,7 +41,8 @@ def samples(candidate: Candidate, sic: np.ndarray, iceberg: np.ndarray) -> np.nd
 
 
 def condition(losses: np.ndarray, values: np.ndarray, cost: float) -> tuple[dict, float, tuple[int, int]]:
-    if losses.ndim != 2 or losses.shape[1] != len(values) or not np.isfinite(losses).all():
+    if (losses.ndim != 2 or losses.shape[1] != len(values) or not losses.size
+            or not np.isfinite(losses).all() or not np.isfinite(values).all() or not np.isfinite(cost) or cost < 0):
         raise ValueError("VOI requires a route × scenario loss matrix aligned to possible observations.")
     median = float(np.median(values))
     low, high = values <= median, values > median
@@ -61,6 +70,8 @@ def score_candidates(scenario: ScenarioSet, routes: list[Route], departure_hour:
         if candidate.row is not None and candidate.column is not None:
             feasible = feasible and not bool(scenario.missing[candidate.row, candidate.column])
         values = samples(candidate, scenario.sic, scenario.iceberg_m)
+        if not np.isfinite(values).all():
+            continue
         report, median, _ = condition(losses, values, candidate.acquisition_cost)
         results.append({
             **report, "id": candidate.id, "observation": candidate.observation,
@@ -74,24 +85,32 @@ def score_candidates(scenario: ScenarioSet, routes: list[Route], departure_hour:
 
 def evaluate_strategies(scenario: ScenarioSet, routes: list[Route], truth_arrays: tuple, realized: np.ndarray) -> dict:
     forecast_losses = np.stack([r.loss for r in routes])
+    trials = {
+        item.id: ObservationTrial(samples(item, scenario.sic, scenario.iceberg_m),
+                                  samples(item, truth_arrays[0], truth_arrays[1]), item.acquisition_cost,
+                                  30_000 if item.row is None else .10)
+        for item in CANDIDATES
+    }
+    return compare_strategies(forecast_losses, realized, trials, seed=390)
+
+
+def compare_strategies(forecast_losses: np.ndarray, realized: np.ndarray,
+                       trials: dict[str, ObservationTrial], seed: int) -> dict:
     prior = int(np.argmin(forecast_losses.mean(axis=1)))
     conditions, scores = {}, {}
-    for candidate in CANDIDATES:
-        values = samples(candidate, scenario.sic, scenario.iceberg_m)
-        report, median, actions = condition(forecast_losses, values, candidate.acquisition_cost)
-        conditions[candidate.id] = (median, actions)
-        scores[candidate.id] = report["net_voi"]
-    chosen = max(CANDIDATES, key=lambda c: scores[c.id])
-    rng = np.random.default_rng(390)
-    # Compare forecast standard deviation in predeclared reference units.
-    uncertainties = [float(samples(c, scenario.sic, scenario.iceberg_m).std()) / (
-        30_000 if c.row is None else .10) for c in CANDIDATES]
-    widest = CANDIDATES[int(np.argmax(uncertainties))]
-    policies: dict[str, list[Candidate | None]] = {
+    for name, trial in trials.items():
+        report, median, actions = condition(forecast_losses, trial.forecast, trial.cost)
+        conditions[name] = (median, actions)
+        scores[name] = report["net_voi"]
+    names = list(trials)
+    chosen = max(names, key=lambda name: scores[name])
+    rng = np.random.default_rng(seed)
+    widest = max(names, key=lambda name: trials[name].forecast.std() / trials[name].reference_scale)
+    policies: dict[str, list[str | None]] = {
         "none": [None] * realized.shape[1],
-        "random": [CANDIDATES[i] for i in rng.integers(0, len(CANDIDATES), size=(realized.shape[1],)).tolist()],
+        "random": [names[i] for i in rng.integers(0, len(names), size=(realized.shape[1],)).tolist()],
         "maximum_uncertainty": [widest] * realized.shape[1],
-        "decision_aware": [chosen if scores[chosen.id] > 0 else None] * realized.shape[1],
+        "decision_aware": [chosen if scores[chosen] > 0 else None] * realized.shape[1],
     }
     oracle = realized.min(axis=0)
     baseline = realized[prior] - oracle
@@ -103,12 +122,39 @@ def evaluate_strategies(scenario: ScenarioSet, routes: list[Route], truth_arrays
                 regret.append(float(baseline[i]))
                 costs.append(0.)
                 continue
-            median, decisions = conditions[item.id]
-            value = samples(item, truth_arrays[0][i:i + 1], truth_arrays[1][i:i + 1])[0]
+            median, decisions = conditions[item]
+            value = trials[item].held_out[i]
             regret.append(float(realized[decisions[int(value > median)], i] - oracle[i]))
-            costs.append(item.acquisition_cost)
+            costs.append(trials[item].cost)
         n = sum(item is not None for item in observations)
         results[name] = {"mean_regret": float(np.mean(regret)), "observations": n,
                          "total_acquisition_cost": sum(costs),
+                         "mean_regret_including_cost": float(np.mean(regret) + np.mean(costs)),
+                         "observation_counts": {key: observations.count(key) for key in names},
                          "regret_reduction_per_observation": float((baseline.sum() - sum(regret)) / n) if n else None}
     return results
+
+
+def decision_control(settings: dict) -> dict:
+    """Two route actions in a simulator with one hidden regime and three observation channels."""
+    rng = np.random.default_rng(settings["seed"])
+
+    def simulate(size: int):
+        regime = rng.choice([-1., 1.], size=size)
+        losses = np.stack([3. + 1.8 * regime, 3. - 1.8 * regime])
+        observations = {
+            "regime_signal": regime + rng.normal(0, .24, size),
+            "weak_proxy": .25 * regime + rng.normal(0, .8, size),
+            "high_variance_noise": rng.normal(0, 4, size),
+        }
+        return losses, observations
+
+    forecast, signals = simulate(settings["fit_episodes"])
+    truth, withheld = simulate(settings["test_episodes"])
+    costs = {"regime_signal": .12, "weak_proxy": .08, "high_variance_noise": .08}
+    trials = {name: ObservationTrial(signal, withheld[name], costs[name], 1.) for name, signal in signals.items()}
+    return {
+        "scope": "Simulated two-action mechanism check. Hidden regimes are independently drawn for fit and test.",
+        "costs": costs,
+        "policies": compare_strategies(forecast, truth, trials, seed=settings["seed"] + 1),
+    }

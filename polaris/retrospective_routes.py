@@ -1,5 +1,6 @@
 """A limited SIC-only route replay with archived NOAA/NSIDC issue cutoffs."""
 
+import json
 from datetime import datetime, timedelta
 from pathlib import Path
 
@@ -10,16 +11,18 @@ import xarray as xr
 from polaris.data import Mode, config, sha256, write_json
 from polaris.forecast import persistence
 from polaris.hazard import VESSELS, HazardField, field
+from polaris.quality import FRESHNESS
 from polaris.routing import SCALES, Q, Route, RouteGraph, RouteMode, objective_weights
 from polaris.scenarios import LEADS, ScenarioSet
 
 OBJECTIVES: tuple[RouteMode, ...] = ("fast", "safer")
+DATASET_ID = "noaa-nsidc-g10016-v4-retained-vintages"
 
 
-def sic_only_grid(cube: xr.Dataset, observed_day: pd.Timestamp, issued: datetime,
-                  source_hash: str) -> HazardField:
+def sic_only_grid(cube: xr.Dataset, observed_day: pd.Timestamp, observed_at: datetime,
+                  issued: datetime, source_hash: str) -> HazardField:
     concentration = cube.sic.sel(time=observed_day).values
-    elapsed = (pd.Timestamp(issued).tz_localize(None) - observed_day).total_seconds() / 3600
+    elapsed = (issued - observed_at).total_seconds() / 3600
     member_id = f"nrt-sic-persistence-{source_hash[:12]}"
     field_shape = (1, len(LEADS), 2)
     scenario = ScenarioSet(
@@ -32,6 +35,7 @@ def sic_only_grid(cube: xr.Dataset, observed_day: pd.Timestamp, issued: datetime
         sic_age_h=np.full_like(concentration, elapsed), iceberg_age_h=None, calibration="deterministic",
         x_m=cube.x.values, y_m=cube.y.values, provenance=Mode.REALISTIC, assess_icebergs=False,
         assess_wind=False, assess_current=False,
+        dataset_id=DATASET_ID,
     )
     return field(scenario, VESSELS["ice-capable"])
 
@@ -55,8 +59,8 @@ def observe_path(route: Route, cube: xr.Dataset, ice_limit: float) -> dict:
             unsupported += 1
             continue
         ice_limit_exceeded |= bool(concentrations.max() >= ice_limit)
-        hours = int(LEADS[b[2]] - LEADS[a[2]])
-        exposures.append(float(hours * .5 * ((samples[a] / ice_limit) ** 2 + (samples[b] / ice_limit) ** 2)))
+        exposures.append(sum(float(hours * (samples[state] / ice_limit) ** 2)
+                             for state, hours in RouteGraph.exposure_samples(a, b)))
     return {"realized_sic_exposure_index_hours": sum(exposures) if not unsupported else None,
             "observed_sic_limit_reached": ice_limit_exceeded if not unsupported else None,
             "edges_with_missing_truth": unsupported}
@@ -86,10 +90,15 @@ def training_corridor(cube: xr.Dataset, issued: pd.DataFrame) -> dict | None:
             "training_straight_line_distance_km": distance, "selection": "training SIC vintages only"}
 
 
-def score_routes(archive: Path) -> dict:
+def score_routes(archive: Path, output: Path | None = None) -> dict:
     region = config("region")
     cube_file = archive / "nrt_sic_cube.nc"
     index_file = archive / "nrt_issue_index.csv"
+    source_file = archive / "nrt_source_manifest.json"
+    manifest = json.loads(source_file.read_text())
+    if sha256(cube_file) != manifest["cube"]["sha256"]:
+        raise ValueError("The historical SIC cube digest differs from the retained source manifest.")
+    sources = {item["observation_date"]: item for item in manifest["products"] if "observation_date" in item}
     with xr.open_dataset(cube_file, engine="h5netcdf") as source:
         cube = source.load()
     index = pd.read_csv(index_file)
@@ -104,23 +113,34 @@ def score_routes(archive: Path) -> dict:
             continue
         issue = datetime.fromisoformat(record["issued_at"])
         observed_day = pd.Timestamp(record["input_observation_day"])
-        if datetime.fromisoformat(record["input_available_at"]) > issue:
-            raise ValueError("Route input was not available by the forecast issue.")
-        if pd.Timestamp(cube.available_at.sel(time=observed_day).values).tz_localize("UTC") > issue:
+        source = sources[record["input_observation_day"]]
+        published = pd.Timestamp(cube.available_at.sel(time=observed_day).values).tz_localize("UTC")
+        available = datetime.fromisoformat(record["input_available_at"])
+        observed_at = datetime.fromisoformat(source["coverage_end"])
+        if (pd.isna(published) or published != available or available > issue
+                or observed_at > issue
+                or source["sha256"] != record["input_sha256"]
+                or not source["used_available_at"]
+                or datetime.fromisoformat(source["used_available_at"]) != available):
             raise ValueError("Route input vintage disagrees with the checked issue cutoff.")
-        grid = sic_only_grid(cube, observed_day, issue, record["input_sha256"])
+        grid = sic_only_grid(cube, observed_day, observed_at, issue, record["input_sha256"])
         graph = RouteGraph(grid)
         for name, endpoints in corridors.items():
-            start, goal = tuple(endpoints["start"]), tuple(endpoints["goal"])
+            start = (endpoints["start"][0], endpoints["start"][1])
+            goal = (endpoints["goal"][0], endpoints["goal"][1])
             for objective in OBJECTIVES:
                 detail = {"corridor": name, "objective": objective, "issued_at": issue.isoformat(),
+                          "data_availability_cutoff": issue.isoformat(), "split": "test",
+                          "dataset_id": DATASET_ID,
+                          "input_valid_at": observed_at.isoformat(),
                           "input_available_at": record["input_available_at"], "input_observation_day":
                               record["input_observation_day"], "input_sha256": record["input_sha256"]}
                 if not graph.valid(start, 0) or not graph.valid(goal, 0):
                     endpoint_flags = [
                         {"cell": at, "land": bool(grid.blocked_land[at]),
                          "missing_sic": bool(grid.scenario.missing[at]),
-                         "sic_limit": bool(grid.blocked_ice[(0, *at)])}
+                         "sic_limit": bool(grid.blocked_ice[(0, *at)]),
+                         "reason_codes": grid.evidence(*at, 0)["reason_codes"]}
                         for at in (start, goal)
                     ]
                     rows.append({**detail, "status": "endpoint_blocked_or_unassessed",
@@ -135,7 +155,9 @@ def score_routes(archive: Path) -> dict:
                     continue
                 rows.append({**detail, "status": "planned_sic_only", "forecast": route.public(grid, objective),
                              "realized": observe_path(route, cube, grid.vessel.ice_limit)})
-    route_file = archive / "nrt_route_cases.json"
+    target = output if output is not None else archive
+    target.mkdir(parents=True, exist_ok=True)
+    route_file = target / "nrt_route_cases.json"
     write_json(route_file, rows)
     overview = {}
     for corridor in corridors:
@@ -166,10 +188,13 @@ def score_routes(archive: Path) -> dict:
         overview[corridor] = results
     report = {
         "mode": Mode.REALISTIC.value, "scope": "sea-ice-only route benchmark",
+        "dataset_id": DATASET_ID, "model_version": "0.2.0", "split": "test",
+        "evaluation_period": [test.issued_at.min(), test.issued_at.max()],
+        "sic_age_exclusion_hours": FRESHNESS["sic"]["exclude_after_hours"],
         "corridors": corridors, "vessel": VESSELS["ice-capable"].model_dump(),
         "tail_level": Q, "summary": overview, "held_out_issues": len(test),
         "case_file": {"name": route_file.name, "sha256": sha256(route_file)},
-        "inputs": {file.name: sha256(file) for file in (cube_file, index_file)},
+        "inputs": {file.name: sha256(file) for file in (cube_file, index_file, source_file)},
         "limitations": [
             "The route exposure index only uses SIC. Icebergs, wind, current, and bathymetry were not assessed.",
             "Endpoints are fixed research grid cells. Vessel capabilities are illustrative.",
@@ -179,5 +204,5 @@ def score_routes(archive: Path) -> dict:
             "The experiment tests aging SIC and exposure trade-offs on real grids without joint hazard validation.",
         ],
     }
-    write_json(archive / "nrt_route_metrics.json", report)
+    write_json(target / "nrt_route_metrics.json", report)
     return report

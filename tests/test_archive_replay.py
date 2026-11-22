@@ -11,7 +11,7 @@ from numcodecs import Blosc
 
 from polaris.api import app
 from polaris.data import ROOT, Mode, SourceTime, load_forcing, sha256
-from polaris.issued_sic import choose_record, release_time
+from polaris.issued_sic import choose_record, release_time, replay_cached
 from polaris.public_forcing import Array, PublicStore
 from polaris.retrospective_routes import observe_path, training_corridor
 from polaris.routing import Route
@@ -79,6 +79,14 @@ def test_nrt_publication_audit_and_training_only_control_selection():
         changed = audit.copy()
         changed.loc[changed["split"] != "train", "input_observation_day"] = "2000-01-01"
         assert training_corridor(cube, changed) == choice
+
+
+def test_cached_issue_reconstruction_reproduces_original_cutoff_index(tmp_path):
+    result = replay_cached(ARCHIVE, tmp_path)
+    assert result["replay_index"]["sha256"] == sha256(ARCHIVE / "nrt_issue_index.csv")
+    assert result["mode"] == "issue-time-realistic"
+    assert all({"coverage", "absolute_coverage_error", "mean_width"} <= set(lead["interval_80"])
+               for lead in result["sic_by_lead_hours"].values())
 
 
 def test_route_exposure_abstains_if_realized_grid_is_missing():

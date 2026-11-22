@@ -1,5 +1,6 @@
 """SIC persistence with retrospective cutoffs on NOAA/NSIDC near-real-time file vintages."""
 
+import json
 from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, date, datetime
 from email.utils import parsedate_to_datetime
@@ -22,7 +23,7 @@ from polaris.data import (
     write_json,
 )
 from polaris.evaluate import sample_metrics
-from polaris.forecast import empirical_radius, interval_metrics
+from polaris.forecast import calibration_metrics, empirical_radius
 
 NRT = "https://noaadata.apps.nsidc.org/NOAA/G10016_V4/"
 MASK_NAME = "G02202-ancillary-pss25-v06r00.nc"
@@ -89,7 +90,9 @@ def report_for(values: np.ndarray, days: list[date], sources: list[SourceTime],
             width = empirical_radius(validate_truth - validate, level)
             output[f"interval_{int(100 * level)}"] = {
                 "validation_radius": width,
-                **interval_metrics(actual, np.maximum(prediction - width, 0), np.minimum(prediction + width, 1)),
+                **calibration_metrics(
+                    actual, np.maximum(prediction - width, 0), np.minimum(prediction + width, 1), level
+                ),
             }
         metrics[str(lead)] = output
 
@@ -111,6 +114,31 @@ def report_for(values: np.ndarray, days: list[date], sources: list[SourceTime],
             "No contemporaneous iceberg or wind/current forecasts are used in this benchmark.",
         ],
     }
+
+
+def replay_cached(archive: Path, output: Path) -> dict:
+    """Reproduce cutoff selection and SIC forecast verification without downloading inputs."""
+    manifest = json.loads((archive / "nrt_source_manifest.json").read_text())
+    cube = archive / manifest["cube"]["name"]
+    if sha256(cube) != manifest["cube"]["sha256"]:
+        raise ValueError("Cached SIC cube differs from the retained source manifest.")
+    records = {item["observation_date"]: item for item in manifest["products"] if "observation_date" in item}
+    with xr.open_dataset(cube, engine="h5netcdf") as data:
+        days = list(pd.DatetimeIndex(data.time.values).date)
+        inputs = [records[day.isoformat()] for day in days]
+        available = [
+            release_time(row["built_at"], row["coverage_end"], row["http_last_modified"]) for row in inputs
+        ]
+        expected = pd.to_datetime(available, utc=True).tz_localize(None).as_unit("ns")
+        actual = pd.DatetimeIndex(data.available_at.values).as_unit("ns")
+        if not actual.equals(expected):
+            raise ValueError("Cached SIC availability timestamps disagree with the release audit.")
+        sources = [
+            SourceTime(datetime.fromisoformat(row["coverage_end"]), ready, "observation")
+            for row, ready in zip(inputs, available, strict=True)
+        ]
+        output.mkdir(parents=True, exist_ok=True)
+        return report_for(data.sic.values, days, sources, inputs, output)
 
 
 def run(raw: Path, target: Path) -> dict:

@@ -141,7 +141,12 @@ def query(grid: HazardField, row: int, column: int, bin_index: int) -> dict:
     return {
         "row": row, "column": column, "x_m": float(scenario.x_m[column]), "y_m": float(scenario.y_m[row]),
         "valid_time": (scenario.issue_time + timedelta(hours=int(LEADS[bin_index]))).isoformat(),
+        "forecast_issue_time": scenario.issue_time.isoformat(),
+        "source_cutoff": scenario.issue_time.isoformat(),
+        "dataset_id": scenario.dataset_id, "model_version": scenario.model_version,
         "vessel_id": grid.vessel.id, "scenario_set_id": scenario.id,
+        "valid_member_count": int(grid.valid_members[:, bin_index, row, column].sum()),
+        "total_member_count": len(scenario.member_ids),
         "event_definition": ("Scenario SIC reaches vessel limit or tracked iceberg enters clearance buffer."
                              if scenario.assess_icebergs else "Scenario SIC reaches the illustrative vessel limit."),
         "event_frequency": float(grid.frequency[idx]) if known else None,

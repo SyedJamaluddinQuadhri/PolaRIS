@@ -10,11 +10,12 @@ from torch import nn
 
 from polaris.data import write_json
 from polaris.evaluate import sample_metrics
-from polaris.forecast import empirical_radius, interval_metrics, masked_ssim
+from polaris.forecast import calibration_metrics, empirical_radius, masked_ssim
 
 HORIZONS = (24, 72, 168)
 HISTORY = 3
 SEED = 26059
+EPOCHS = 70
 
 
 class TemporalCNN(nn.Module):
@@ -49,24 +50,29 @@ def cases(sic: np.ndarray, indices: list[int]) -> tuple[torch.Tensor, torch.Tens
     return torch.from_numpy(inputs), torch.from_numpy(np.nan_to_num(targets)), torch.from_numpy(mask)
 
 
-def train_archive_cnn(archive: Path) -> dict:
-    """Train fixed epochs on the train split, calibrate on validation, evaluate once on test."""
-    torch.set_num_threads(2)
-    torch.manual_seed(SEED)
-    torch.use_deterministic_algorithms(True)
+def archive_inputs(archive: Path) -> tuple[np.ndarray, dict[str, list[int]]]:
     splits = json.loads((archive / "split_manifest.json").read_text())
     with xr.open_dataset(archive / "feature_cube.nc", engine="h5netcdf") as cube:
         date_index = {str(day)[:10]: i for i, day in enumerate(cube.time.values)}
         sic = cube.feature_cube.sel(feature="sic").values
     indices = {name: [date_index[day] for day in split["issue_dates"] if date_index[day] >= HISTORY - 1]
                for name, split in splits.items()}
+    return sic, indices
+
+
+def train_archive_cnn(archive: Path) -> dict:
+    """Train fixed epochs on the train split, calibrate on validation, evaluate once on test."""
+    torch.set_num_threads(2)
+    torch.manual_seed(SEED)
+    torch.use_deterministic_algorithms(True)
+    sic, indices = archive_inputs(archive)
     train = cases(sic, indices["train"])
     model = TemporalCNN()
     optimizer = torch.optim.AdamW(model.parameters(), lr=.001)
-    batch_size, epochs = 8, 70
+    batch_size = 8
     generator = torch.Generator().manual_seed(SEED)
     model.train()
-    for _ in range(epochs):
+    for _ in range(EPOCHS):
         for idx in torch.randperm(len(train[0]), generator=generator).split(batch_size):
             inputs, targets, valid = (array[idx] for array in train)
             prediction = model(inputs)
@@ -74,7 +80,21 @@ def train_archive_cnn(archive: Path) -> dict:
             optimizer.zero_grad()
             loss.backward()
             optimizer.step()
+    report = cnn_metrics(model, sic, indices)
+    torch.save(model.state_dict(), archive / "sic_temporal_cnn.pt")
+    write_json(archive / "sic_temporal_cnn_metrics.json", report)
+    return report
 
+
+def replay_cached(archive: Path) -> dict:
+    torch.set_num_threads(2)
+    sic, indices = archive_inputs(archive)
+    model = TemporalCNN()
+    model.load_state_dict(torch.load(archive / "sic_temporal_cnn.pt", map_location="cpu", weights_only=True))
+    return cnn_metrics(model, sic, indices)
+
+
+def cnn_metrics(model: TemporalCNN, sic: np.ndarray, indices: dict[str, list[int]]) -> dict:
     model.eval()
 
     def predict(name: str) -> tuple[np.ndarray, np.ndarray]:
@@ -95,7 +115,8 @@ def train_archive_cnn(archive: Path) -> dict:
             radius = empirical_radius(validation[:, i] - val_prediction[:, i], nominal)
             metrics[f"interval_{int(nominal * 100)}"] = {
                 "validation_radius": radius,
-                **interval_metrics(target, np.maximum(0, estimate - radius), np.minimum(1, estimate + radius)),
+                **calibration_metrics(target, np.maximum(0, estimate - radius),
+                                      np.minimum(1, estimate + radius), nominal),
             }
         results[str(lead)] = metrics
     report = {
@@ -103,12 +124,10 @@ def train_archive_cnn(archive: Path) -> dict:
         "model": "SIC-1 masked temporal CNN with persistence residual",
         "torch_version": str(torch.__version__),
         "seed": SEED,
-        "epochs": epochs,
+        "epochs": EPOCHS,
         "issues": {name: len(case_indices) for name, case_indices in indices.items()},
         "sic_by_lead_hours": results,
         "limitations": ["One retrospective regional window. No forcing channels.",
                         "No verified original publication dates. Research model only."],
     }
-    torch.save(model.state_dict(), archive / "sic_temporal_cnn.pt")
-    write_json(archive / "sic_temporal_cnn_metrics.json", report)
     return report

@@ -31,6 +31,7 @@ ORIGIN_CASES = {
     "stale": ISSUE,
 }
 REGION = config("region")
+FIT_BLOCK_SPAN = tuple(config("evaluation")["synthetic"]["fit_block_span"])
 STEP_KM = REGION["step_m"] / 1000
 LEADS = np.arange(0, REGION["route_lead_hours"] + 1, REGION["step_hours"])
 ROWS, COLS = REGION["demo_shape"]
@@ -63,6 +64,8 @@ class ScenarioSet:
     assess_icebergs: bool = True
     assess_wind: bool = True
     assess_current: bool = True
+    dataset_id: str = "polaris-weddell-fixture-v2"
+    model_version: str = "0.2.0"
 
     @property
     def event(self) -> ScenarioEvent:
@@ -155,7 +158,8 @@ def build(case: Case = "initial", method: Pairing = "coupled", seed: int = 59,
     rng = np.random.default_rng(seed)
     # Fixed time split [0,48) is reserved for training, [48,72) fits residuals,
     # and [72,96) is only evaluated as realized truth.
-    indices = rng.choice(np.arange(48, 72), size=members, replace=members > 24)
+    fit_indices = np.arange(*FIT_BLOCK_SPAN)
+    indices = rng.choice(fit_indices, size=members, replace=members > len(fit_indices))
     sic, berg, wind, current = simulated_environment(indices, case)
     if method == "independent":
         berg = berg[rng.permutation(members)]
@@ -171,7 +175,7 @@ def build(case: Case = "initial", method: Pairing = "coupled", seed: int = 59,
         missing[4:10, 9:18] = True
     ages = np.where((Y >= 12) & ~land, 37.0, 7.0)
     iceberg_age = 59.0 if case == "stale" else 4.0 if case == "update" else 10.0
-    key = f"v2|{case}|{method}|{seed}|{len(sic)}"
+    key = f"v2|{case}|{method}|{seed}|{members}|{FIT_BLOCK_SPAN}"
     scenario_id = hashlib.sha256(key.encode()).hexdigest()[:16]
     calibration = "deterministic" if method == "deterministic" else "synthetic-validation-only"
     return ScenarioSet(scenario_id, ORIGIN_CASES[case], case, method,

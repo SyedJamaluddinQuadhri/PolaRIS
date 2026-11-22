@@ -144,9 +144,11 @@ def summarized(cases: pd.DataFrame) -> dict:
             }
             for coverage in (.8, .95):
                 radius = empirical_radius(fit, coverage) if fit.size else None
+                achieved = float(np.mean(errors <= radius)) if radius is not None and errors.size else None
                 by_model[model]["regions"][str(int(coverage * 100))] = {
                     "radius_km": radius,
-                    "test_coverage": float(np.mean(errors <= radius)) if radius is not None and errors.size else None,
+                    "test_coverage": achieved,
+                    "absolute_coverage_error": abs(achieved - coverage) if achieved is not None else None,
                 }
         outputs[str(lead)] = {"n": len(test), "test_icebergs": sorted(test.iceberg_id.unique().tolist()),
                               "models": by_model}
@@ -176,28 +178,16 @@ def merge_prescribed_cube(archive_cube: Path, forcing: xr.Dataset, output: Path)
                    encoding={"feature_cube": {"compression": "gzip", "compression_opts": 4}})
 
 
-def run(archive: Path, source_tracks: Path) -> dict:
-    region = config("region")
-    days = [t.date() for t in pd.date_range(region["historical_start"], region["historical_end"])]
-    splits = json.loads((archive / "split_manifest.json").read_text())
-    tracks = sensor_tracks(source_tracks, days, region["historical_bounds_m"], "ascat")
-    tracks_file = archive / "scatterometer_tracks.csv"
-    tracks.to_csv(tracks_file, index=False)
-    paths_file = archive / "prescribed_iceberg_cases.csv"
-    feature_file = archive / "prescribed_feature_cube.nc"
-    forcing_path = archive / "prescribed_forcing.nc"
-    with xr.open_dataset(forcing_path, engine="h5netcdf") as forcing:
-        grid = Field(forcing)
-        cases, attrition = compute_cases(tracks, grid, splits)
-        merge_prescribed_cube(archive / "feature_cube.nc", forcing, feature_file)
+def benchmark(tracks: pd.DataFrame, grid: Field, splits: dict) -> tuple[dict, pd.DataFrame]:
+    cases, attrition = compute_cases(tracks, grid, splits)
     if cases.empty:
         raise ValueError("No paired archive cases survive observation and forcing QA.")
-    cases.to_csv(paths_file, index=False)
     test_episodes = cases[cases["split"] == "test"].groupby(["iceberg_id", "observation_day"]).filter(
         lambda group: len(group) == len(LEADS))
+    region = config("region")
     report = {
         "mode": Mode.PRESCRIBED.value,
-        "period": [days[0].isoformat(), days[-1].isoformat()],
+        "period": [region["historical_start"], region["historical_end"]],
         "tracks_source": "BYU consolidated v8.0 ASCAT/OSCAT-2 original observation flags only",
         "observation_rows": len(tracks), "named_icebergs": sorted(tracks.iceberg_id.unique().tolist()),
         "forecast_coordinate_convention": "EPSG:3031 integrated positions. WGS84 geodesic error in km.",
@@ -210,11 +200,6 @@ def run(archive: Path, source_tracks: Path) -> dict:
             for model in MODELS
         },
         "attrition": attrition,
-        "input_digests": {name: sha256(path) for name, path in (
-            ("byu_consolidated_archive", source_tracks), ("forcing", forcing_path),
-            ("archival_feature_cube", archive / "feature_cube.nc"),
-        )},
-        "output_digests": {path.name: sha256(path) for path in (tracks_file, paths_file, feature_file)},
         "limitations": [
             "Original within-day observation and publication times are unknown. Leads are date-matched.",
             "Later reanalysis forcing is supplied explicitly. The results are prescribed hindcast scores.",
@@ -222,5 +207,37 @@ def run(archive: Path, source_tracks: Path) -> dict:
             "No independent navigation outcomes, operational issue-time validation or route safety certification.",
         ],
     }
+    return report, cases
+
+
+def replay_cached(archive: Path, output: Path) -> dict:
+    splits = json.loads((archive / "split_manifest.json").read_text())
+    tracks = pd.read_csv(archive / "scatterometer_tracks.csv")
+    with xr.open_dataset(archive / "prescribed_forcing.nc", engine="h5netcdf") as forcing:
+        report, cases = benchmark(tracks, Field(forcing), splits)
+    output.mkdir(parents=True, exist_ok=True)
+    cases.to_csv(output / "prescribed_iceberg_cases.csv", index=False)
+    return report
+
+
+def run(archive: Path, source_tracks: Path) -> dict:
+    region = config("region")
+    days = [t.date() for t in pd.date_range(region["historical_start"], region["historical_end"])]
+    splits = json.loads((archive / "split_manifest.json").read_text())
+    tracks = sensor_tracks(source_tracks, days, region["historical_bounds_m"], "ascat")
+    tracks_file = archive / "scatterometer_tracks.csv"
+    tracks.to_csv(tracks_file, index=False)
+    paths_file = archive / "prescribed_iceberg_cases.csv"
+    feature_file = archive / "prescribed_feature_cube.nc"
+    forcing_path = archive / "prescribed_forcing.nc"
+    with xr.open_dataset(forcing_path, engine="h5netcdf") as forcing:
+        report, cases = benchmark(tracks, Field(forcing), splits)
+        merge_prescribed_cube(archive / "feature_cube.nc", forcing, feature_file)
+    cases.to_csv(paths_file, index=False)
+    report["input_digests"] = {name: sha256(path) for name, path in (
+        ("byu_consolidated_archive", source_tracks), ("forcing", forcing_path),
+        ("archival_feature_cube", archive / "feature_cube.nc"),
+    )}
+    report["output_digests"] = {path.name: sha256(path) for path in (tracks_file, paths_file, feature_file)}
     write_json(archive / "prescribed_iceberg_metrics.json", report)
     return report

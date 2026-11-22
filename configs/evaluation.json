@@ -1,0 +1,19 @@
+{
+  "version": "v2",
+  "synthetic": {
+    "scenario_seed": 59,
+    "members": 24,
+    "departure_lead_hours": 4,
+    "fit_block_span": [48, 72],
+    "test_block_span": [72, 96],
+    "resampling_seed": 390,
+    "bootstrap_replicates": 2000
+  },
+  "coupling_sensitivity": [
+    {"seed": 59, "members": 24, "departure_lead_hours": 4},
+    {"seed": 173, "members": 12, "departure_lead_hours": 8},
+    {"seed": 341, "members": 48, "departure_lead_hours": 18}
+  ],
+  "exact_routing": {"seed": 26059, "last_arrival_bin": 5},
+  "voi_control": {"seed": 52059, "fit_episodes": 64, "test_episodes": 128}
+}

@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+import logging
 import os
 from collections import OrderedDict
 from dataclasses import dataclass
@@ -18,7 +19,7 @@ from fastapi.responses import FileResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import AwareDatetime, BaseModel, Field, field_validator, model_validator
 
-from polaris.data import ROOT
+from polaris.data import ROOT, config
 from polaris.decision import Policy, evaluate
 from polaris.hazard import (
     MIN_MEMBER_FRACTION,
@@ -72,6 +73,7 @@ class ForecastMeta(BaseModel):
     horizon_hours: int
     model_id: str
     model_version: str
+    dataset_id: str
     region_id: str
     crs: str
     units: str
@@ -100,6 +102,10 @@ class IcebergResponse(BaseModel):
 class ScenarioSummary(BaseModel):
     scenario_set_id: str
     issue_time: datetime
+    source_cutoff: datetime
+    dataset_id: str
+    model_version: str
+    scenario_event: ScenarioEvent
     generation_method: Pairing
     member_ids: list[str]
     member_weights: dict[str, float]
@@ -136,8 +142,14 @@ class HazardResult(BaseModel):
     x_m: float
     y_m: float
     valid_time: datetime
+    forecast_issue_time: datetime
+    source_cutoff: datetime
+    dataset_id: str
+    model_version: str
     vessel_id: str
     scenario_set_id: str
+    valid_member_count: int
+    total_member_count: int
     event_definition: str
     event_frequency: float | None
     severity_by_member: dict[str, float] | None
@@ -228,6 +240,9 @@ class RouteDecision(BaseModel):
     vessel_id: str
     scenario_set_id: str
     forecast_issue_time: datetime
+    source_cutoff: datetime
+    dataset_id: str
+    model_version: str
     departs_at: datetime
     arrives_at: datetime
     path: list[TimedPoint]
@@ -340,6 +355,7 @@ class StoredRoute:
 
 routes: OrderedDict[str, StoredRoute] = OrderedDict()
 registry_lock = Lock()
+logger = logging.getLogger("uvicorn.error")
 app = FastAPI(title="PolaRIS Navigation Research API", version="0.1.0", docs_url=None, redoc_url=None,
               description="Synthetic route demonstration and retrospective forecast baselines for SIH26059.")
 
@@ -350,7 +366,8 @@ def meta(case: Case, method: Pairing, hour: int, model_id: str, units: str) -> F
         issue_time=scenario.issue_time, valid_time=scenario.issue_time + timedelta(hours=hour),
         source_cutoff=scenario.issue_time, lead_hours=hour, horizon_hours=int(LEADS[-1]),
         scenario_event=scenario.event,
-        model_id=model_id, model_version="0.1.0", region_id=REGION["id"], crs=REGION["crs"],
+        model_id=model_id, model_version=scenario.model_version, dataset_id=scenario.dataset_id,
+        region_id=REGION["id"], crs=REGION["crs"],
         units=units, scenario_set_id=scenario.id, calibration=scenario.calibration,
     )
 
@@ -436,6 +453,8 @@ def build_scenarios(request: ForecastRequest):
     corr = float(np.corrcoef(a, b)[0, 1]) if np.std(a) and np.std(b) else None
     return ScenarioSummary(
         scenario_set_id=scenario.id, issue_time=scenario.issue_time, generation_method=scenario.method,
+        source_cutoff=scenario.issue_time, dataset_id=scenario.dataset_id, model_version=scenario.model_version,
+        scenario_event=scenario.event,
         member_ids=list(scenario.member_ids),
         member_weights=dict.fromkeys(scenario.member_ids, 1 / len(scenario.member_ids)),
         diagnostics={"sic_iceberg_northing_correlation_72h": corr},
@@ -466,16 +485,20 @@ def environment(case: Case = "initial", method: Pairing = "coupled", vessel: Ves
     for row in range(ROWS):
         for column in range(COLS):
             evidence = grid.evidence(row, column, idx)
-            known = grid.estimate_available(row, column, idx)
+            hazard_known = grid.estimate_available(row, column, idx)
+            source_in_scope = not (scenario.land[row, column] or scenario.missing[row, column])
+            sic_known = source_in_scope and (
+                grid.sic_valid[:, idx, row, column].sum() >= MIN_MEMBER_FRACTION * len(scenario.member_ids)
+            )
             observation = scenario.observed_sic[row, column]
             cells.append(EnvironmentCell(
                 row=row, column=column, quality=evidence["status"],
                 sic_age_hours=evidence["sic_age_hours"], land=bool(scenario.land[row, column]),
                 restricted=bool(scenario.restricted[row, column]),
-                observed_sic=float(observation) if known and np.isfinite(observation) else None,
-                forecast_sic=float(grid.mean_sic[idx, row, column]) if known else None,
-                sic_spread=float(grid.disagreement[idx, row, column]) if known else None,
-                hazard_frequency=float(grid.frequency[idx, row, column]) if known else None,
+                observed_sic=float(observation) if source_in_scope and 0 <= observation <= 1 else None,
+                forecast_sic=float(grid.mean_sic[idx, row, column]) if sic_known else None,
+                sic_spread=float(grid.disagreement[idx, row, column]) if sic_known else None,
+                hazard_frequency=float(grid.frequency[idx, row, column]) if hazard_known else None,
             ))
     return EnvironmentResponse(meta=meta(case, method, hour, "joint-hazard-v1", "fraction"),
                                cells=cells, x_m=X_M.tolist(), y_m=Y_M.tolist(),
@@ -511,6 +534,8 @@ def route_optimize(request: OptimizeRequest):
     departure = request.departure_at(grid)
     found = plan(request.case, request.method, request.vessel, request.start, request.goal, departure)
     if not found:
+        logger.info("%s", json.dumps({"event": "route_abstention", "scenario_set_id": grid.scenario.id,
+                                      "departure_time": departure.isoformat(), "vessel": request.vessel}))
         raise HTTPException(409, "No feasible assessed corridor within the available forecast horizon.")
     return {"routes": {mode: store(route, grid, mode) for mode, route in found.items()},
             "case": request.case, "method": request.method}
@@ -526,8 +551,16 @@ def route_replan(request: ReplanRequest):
         raise HTTPException(409, "Selected update predates the route's forecast issue.")
     if item.route.depart < updated.scenario.issue_time:
         raise HTTPException(409, "This replay supports updates through planned departure.")
+    try:
+        time_bin(updated, item.route.depart)
+    except ValueError as error:
+        raise HTTPException(409, str(error)) from error
     trace, selected = evaluate(item.route, item.grid, updated, item.mode, request.policy)
     route = store(selected, updated, item.mode) if selected else None
+    logger.info("%s", json.dumps({
+        "event": "route_replan", "route_id": request.route_id, "scenario_set_id": updated.scenario.id,
+        "decision": trace["decision"], "triggers": trace["trigger_conditions"],
+    }))
     return {**trace, "old_route_id": request.route_id,
             "new_route_id": route["route_id"] if route else None, "route": route}
 
@@ -563,7 +596,16 @@ MODEL_FILES: dict[str, tuple[str, Path, list[str]]] = {
         "synthetic-fixture", ROOT / "data/synthetic_metrics.json",
         ["Controlled fixture evaluation. Limitations and negative results accompany metrics."],
     ),
+    "route-benchmarks": (
+        "synthetic-fixture", ROOT / "data/route_benchmarks.json",
+        ["Coupling and observation-quality sensitivity, plus exhaustive small-grid routing."],
+    ),
+    "voi-control": (
+        "synthetic-fixture", ROOT / "data/voi_control.json",
+        ["Exploratory controlled decision mechanism."],
+    ),
 }
+EVALUATION_DIR = ROOT / "data" / "evaluation" / config("evaluation")["version"]
 
 
 @app.get("/model/{model_id}", response_model=ModelResponse)
@@ -571,9 +613,11 @@ def model(model_id: str):
     if model_id not in MODEL_FILES:
         raise HTTPException(404, "Unknown model report.")
     provenance, path, limitations = MODEL_FILES[model_id]
-    return ModelResponse(id=model_id, version="0.1.0", provenance=provenance,
-                         report=json.loads(path.read_text()) if path.is_file() else None,
-                         limitations=limitations)
+    updated = EVALUATION_DIR / path.name
+    selected = updated if updated.is_file() else path
+    report = json.loads(selected.read_text()) if selected.is_file() else None
+    version = report.get("model_version", "0.1.0") if report else "0.1.0"
+    return ModelResponse(id=model_id, version=version, provenance=provenance, report=report, limitations=limitations)
 
 
 def bundle_path() -> Path | None:
@@ -585,7 +629,7 @@ def bundle_path() -> Path | None:
 def source_bundle():
     path = bundle_path()
     if path is not None:
-        return FileResponse(path, filename="PolaRIS-SIH26059.zip", media_type="application/zip")
+        return FileResponse(path, filename=path.name, media_type="application/zip")
     raise HTTPException(404, "The local source package is not configured for this instance.")
 
 

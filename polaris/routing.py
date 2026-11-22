@@ -75,6 +75,8 @@ class Route:
         return {
             "mode": mode, "scenario_set_id": grid.scenario.id, "vessel_id": grid.vessel.id,
             "forecast_issue_time": grid.scenario.issue_time.isoformat(),
+            "source_cutoff": grid.scenario.issue_time.isoformat(),
+            "dataset_id": grid.scenario.dataset_id, "model_version": grid.scenario.model_version,
             "departs_at": self.depart.isoformat(),
             "arrives_at": (self.depart + timedelta(hours=self.eta)).isoformat(),
             "path": [
@@ -145,6 +147,29 @@ class RouteGraph:
                 samples.extend(((y, dx, time), (dy, x, time)))
         return tuple(samples)
 
+    @staticmethod
+    def exposure_samples(origin: State, destination: State) -> tuple[tuple[State, float], ...]:
+        """Trapezoidal weights on occupied cells of the fixed forecast-bin schedule."""
+        y, x, start = origin
+        dy, dx, end = destination
+        duration = end - start
+        samples = [(origin, STEP_H / 2)]
+        for t in range(start + 1, end):
+            elapsed_twice = 2 * (t - start)
+            if elapsed_twice == duration:
+                samples.extend((((y, x, t), STEP_H / 2), ((dy, dx, t), STEP_H / 2)))
+            else:
+                cell = (y, x) if elapsed_twice < duration else (dy, dx)
+                samples.append(((*cell, t), float(STEP_H)))
+        samples.append((destination, STEP_H / 2))
+        return tuple(samples)
+
+    def edge_loss(self, origin: State, destination: State) -> np.ndarray:
+        total = np.zeros(len(self.grid.scenario.member_ids))
+        for (row, column, t), hours in self.exposure_samples(origin, destination):
+            total += hours * self.grid.severity[:, self._hazard_time(t), row, column]
+        return total
+
     def timed_edge_is_feasible(self, origin: State, destination: State) -> bool:
         """Check exclusions and nominal iceberg clearance on a fixed timed edge."""
         y, x, start = origin
@@ -185,24 +210,27 @@ class RouteGraph:
             return None
         distance = hypot(self.y_m[dy] - self.y_m[y], self.x_m[dx] - self.x_m[x]) / 1000
         start = self._hazard_time(time)
-        # Anticipate arrival using two fixed-point updates; conservative round-up gives
-        # one common discrete schedule for all members and a reproducible ETA.
+        # Increase the rounded travel time until the arrival field supports it.
+        # The finite horizon bounds the number of iterations.
         bins = int(ceil(distance / (self.grid.vessel.speed_kmh * STEP_H)))
-        for _ in range(2):
-            end = self._hazard_time(min(time + bins, len(LEADS) - 1))
+        while time + bins < len(LEADS):
+            end = self._hazard_time(time + bins)
             if not self.grid.complete[end, dy, dx]:
                 return None
             concentration = .5 * (self.grid.mean_sic[start, y, x] + self.grid.mean_sic[end, dy, dx])
             speed = self.grid.vessel.speed_kmh * (1 - .63 * concentration)
-            bins = max(bins, int(ceil(distance / (speed * STEP_H))))
+            required = int(ceil(distance / (speed * STEP_H)))
+            if required <= bins:
+                break
+            bins = required
+        else:
+            return None
         arrival = time + bins
         endpoint = (dy, dx, arrival)
         if not self.timed_edge_is_feasible(state, endpoint):
             return None
-        end = self._hazard_time(arrival)
-        concentration = .5 * (self.grid.mean_sic[start, y, x] + self.grid.mean_sic[end, dy, dx])
         hours = float(bins * STEP_H)
-        loss = hours * .5 * (self.grid.severity[:, start, y, x] + self.grid.severity[:, end, dy, dx])
+        loss = self.edge_loss(state, endpoint)
         fuel = distance * self.grid.vessel.fuel_per_km * (
             1 + self.grid.vessel.ice_fuel_coefficient * concentration
         )
@@ -273,7 +301,7 @@ class RouteGraph:
                 exposure = float(edge.loss[member] if member is not None else edge.loss.mean())
                 step = w[0] * edge.km + w[1] * edge.hours + w[2] * edge.fuel + w[3] * exposure
                 if north_bias:
-                    row_fraction = (y + dr) / (self.rows - 1)
+                    row_fraction = (y + dr) / max(self.rows - 1, 1)
                     step += abs(north_bias) * (1 - row_fraction if north_bias > 0 else row_fraction)
                 total = cost + step
                 if total < costs.get(edge.arrival, float("inf")):
@@ -283,29 +311,37 @@ class RouteGraph:
         return None
 
 
+def route_candidates(graph: RouteGraph, start: Cell, goal: Cell, depart: datetime) -> tuple[Route, ...]:
+    preference = graph.grid.vessel.risk_preference
+    candidates: dict[tuple[State, ...], Route] = {}
+    for mode in MODES:
+        weight = objective_weights(mode, preference) / SCALES
+        route = graph.shortest(start, goal, depart, weight)
+        if route:
+            candidates[route.path] = route
+    if not candidates:
+        return ()
+    baseline = next(iter(candidates.values()))
+    stress = int(np.argmax(baseline.loss))
+    weights = objective_weights("balanced", preference) / SCALES
+    weights[3] += weights[4]
+    for member, bias in [(stress, 0.), (None, .011), (None, -.011), (None, 0.)]:
+        route = graph.shortest(start, goal, depart, weights, member=member, north_bias=bias)
+        if route:
+            candidates[route.path] = route
+    return tuple(candidates.values())
+
+
 def optimize(grid: HazardField, start: Cell, goal: Cell, depart: datetime,
              strict: bool = True, static: bool = False) -> dict[RouteMode, Route]:
     graph = RouteGraph(grid, strict, static)
     if static:
         route = graph.shortest(start, goal, depart, np.array([1., 0., 0., 5.]))
         return dict.fromkeys(MODES, route) if route else {}
-    candidates: dict[tuple[State, ...], Route] = {}
-    for mode in MODES:
-        weight = objective_weights(mode, grid.vessel.risk_preference) / SCALES
-        route = graph.shortest(start, goal, depart, weight)
-        if route:
-            candidates[route.path] = route
+    candidates = route_candidates(graph, start, goal, depart)
     if not candidates:
         return {}
-    baseline = next(iter(candidates.values()))
-    stress = int(np.argmax(baseline.loss))
-    weights = objective_weights("balanced", grid.vessel.risk_preference) / SCALES
-    weights[3] += weights[4]
-    for member, bias in [(stress, 0.), (None, .011), (None, -.011), (None, 0.)]:
-        route = graph.shortest(start, goal, depart, weights, member=member, north_bias=bias)
-        if route:
-            candidates[route.path] = route
     return {
-        mode: min(candidates.values(), key=lambda route: route.score(mode, grid.vessel.risk_preference))
+        mode: min(candidates, key=lambda route: route.score(mode, grid.vessel.risk_preference))
         for mode in MODES
     }

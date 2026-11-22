@@ -68,6 +68,13 @@ def interval_metrics(actual: np.ndarray, lower: np.ndarray, upper: np.ndarray) -
             "coverage": float(((actual[keep] >= lower[keep]) & (actual[keep] <= upper[keep])).mean()),
             "mean_width": float((upper[keep] - lower[keep]).mean())}
 
+
+def calibration_metrics(actual: np.ndarray, lower: np.ndarray, upper: np.ndarray, nominal: float) -> dict:
+    metrics = interval_metrics(actual, lower, upper)
+    coverage = metrics["coverage"]
+    return {**metrics, "nominal_coverage": nominal,
+            "absolute_coverage_error": abs(coverage - nominal) if coverage is not None else None}
+
 def masked_ssim(actual: np.ndarray, predicted: np.ndarray, window: int = 7) -> dict:
     """Local structural similarity on windows whose pixels are all valid."""
     keep = np.isfinite(actual) & np.isfinite(predicted)

@@ -50,6 +50,18 @@ test('mobile controls and route table fit the viewport', async ({ page }) => {
   expect(fits).toBe(true);
 });
 
+test('observation correction keeps the selected absolute UTC departure', async ({page}) => {
+  const initial = page.waitForResponse((response) => response.url().endsWith('/route/optimize') && response.ok());
+  await page.goto('/');
+  const response = await initial;
+  const departure = response.request().postDataJSON().departure_time;
+  const selected = page.getByLabel('Departure (UTC)', {exact: true});
+  await expect(selected).toHaveValue(departure);
+  await page.getByRole('button', {name: 'Apply simulated update'}).click();
+  await expect(page.getByText('This simulated observation corrects a 100 km track initialization error.')).toBeVisible();
+  await expect(selected).toHaveValue(departure);
+});
+
 test('API documentation loads entirely offline', async ({ page, baseURL }) => {
   const external: string[] = [];
   await page.route('**/*', (route) => {

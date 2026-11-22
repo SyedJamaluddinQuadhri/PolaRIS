@@ -11,21 +11,29 @@ import pandas as pd
 import xarray as xr
 from scipy.spatial.distance import cdist, pdist
 
-from polaris.data import ROOT, Mode, write_json
+from polaris.data import ROOT, Mode, config, write_json
 from polaris.decision import evaluate
 from polaris.forecast import (
+    calibration_metrics,
     constant_velocity,
     empirical_radius,
-    interval_metrics,
     masked_ssim,
     persistence,
 )
-from polaris.hazard import VESSELS, field
+from polaris.hazard import VESSELS, HazardField, VesselProfile, field
 from polaris.routing import Q, Route, RouteGraph, cvar, optimize
-from polaris.scenarios import ISSUE, LEADS, REGION, build, simulated_environment
+from polaris.scenarios import (
+    FIT_BLOCK_SPAN,
+    ISSUE,
+    LEADS,
+    REGION,
+    ScenarioSet,
+    build,
+    simulated_environment,
+)
 from polaris.voi import evaluate_strategies
 
-DATA = ROOT / "data"
+DEMO_OUTPUT = ROOT / "data" / "evaluation" / "demo"
 
 
 def sample_metrics(error: np.ndarray) -> dict:
@@ -34,8 +42,10 @@ def sample_metrics(error: np.ndarray) -> dict:
             "rmse": float(np.sqrt(np.square(valid).mean())) if valid.size else None}
 
 
-def historical_report(archive: Path) -> dict:
+def historical_report(archive: Path, output: Path | None = None) -> dict:
     splits = json.loads((archive / "split_manifest.json").read_text())
+    target = output if output is not None else archive
+    target.mkdir(parents=True, exist_ok=True)
     with xr.open_dataset(archive / "feature_cube.nc", engine="h5netcdf") as cube:
         dates = {str(day)[:10]: i for i, day in enumerate(cube.time.values)}
         sic = cube.feature_cube.sel(feature="sic").values.astype(float)
@@ -60,8 +70,8 @@ def historical_report(archive: Path) -> dict:
             radius = empirical_radius(validation, coverage)
             result[f"interval_{int(coverage * 100)}"] = {
                 "validation_radius": radius,
-                **interval_metrics(actual, np.maximum(0, prediction - radius),
-                                   np.minimum(1, prediction + radius)),
+                **calibration_metrics(actual, np.maximum(0, prediction - radius),
+                                      np.minimum(1, prediction + radius), coverage),
             }
         sic_results[str(lead)] = result
 
@@ -103,10 +113,12 @@ def historical_report(archive: Path) -> dict:
                             "fde_km": float(np.mean(errors)) if errors else None}
         for coverage in (.8, .95):
             radius_km = empirical_radius(training, coverage) if training.size else None
+            achieved = (float((np.asarray(errors) <= radius_km).mean())
+                        if radius_km is not None and errors else None)
             drift[str(lead)][f"region_{int(coverage * 100)}"] = {
                 "radius_km": radius_km,
-                "test_coverage": float((np.asarray(errors) <= radius_km).mean())
-                if radius_km is not None and errors else None,
+                "test_coverage": achieved,
+                "absolute_coverage_error": abs(achieved - coverage) if achieved is not None else None,
             }
     report = {
         "mode": Mode.ARCHIVAL.value,
@@ -128,24 +140,18 @@ def historical_report(archive: Path) -> dict:
         xr.Dataset({"mae": (("lead_hours", "y", "x"), np.asarray(mae_maps))},
                    coords={"lead_hours": [24, 72, 168], "y": cube.y.values, "x": cube.x.values},
                    attrs={"crs": "EPSG:3031", "mode": Mode.ARCHIVAL.value}).to_netcdf(
-            archive / "sic_test_mae.nc", engine="h5netcdf")
-    write_json(archive / "baseline_metrics.json", report)
+            target / "sic_test_mae.nc", engine="h5netcdf")
+    write_json(target / "baseline_metrics.json", report)
     return report
 
 
 def realize(route: Route, grid) -> tuple[float, bool]:
-    losses = grid.severity[0]
-    total = 0.
-    blocked = False
-    path = route.path
-    for (y, x, start), (dy, dx, end) in zip(path, path[1:]):
-        total += .5 * (losses[start, y, x] + losses[end, dy, dx]) * (LEADS[end] - LEADS[start])
     graph = RouteGraph(grid)
-    for state, dest in zip(path, path[1:]):
-        if not graph.timed_edge_is_feasible(state, dest):
-            blocked = True
-            break
-    return float(total), blocked
+    edges = tuple(zip(route.path, route.path[1:]))
+    return (
+        sum(float(graph.edge_loss(state, dest)[0]) for state, dest in edges),
+        any(not graph.timed_edge_is_feasible(state, dest) for state, dest in edges),
+    )
 
 
 def feature_pairs(sic: np.ndarray, iceberg: np.ndarray) -> np.ndarray:
@@ -165,30 +171,41 @@ def ensemble_metrics(scenarios: np.ndarray, truth: np.ndarray) -> dict:
     }
 
 
-def synthetic_report() -> dict:
-    vessel = VESSELS["research"]
-    depart = ISSUE + timedelta(hours=4)
-    start, goal = tuple(REGION["start"]), tuple(REGION["goal"])
-    truth_arrays = simulated_environment(np.arange(72, 96), "initial")
-    standard = build()
-    truths = [
+def synthetic_truths(standard: ScenarioSet, vessel: VesselProfile, test_span: tuple[int, int]
+                     ) -> tuple[tuple[np.ndarray, ...], list[HazardField]]:
+    truth_arrays = simulated_environment(np.arange(*test_span), "initial")
+    grids = [
         field(replace(standard, member_ids=(f"truth:{i}",), sic=sic[None], iceberg_m=berg[None],
                       wind_m_s=wind[None], current_m_s=current[None]), vessel)
-        for i, (sic, berg, wind, current) in enumerate(zip(*truth_arrays))
+        for i, (sic, berg, wind, current) in enumerate(zip(*truth_arrays, strict=True))
     ]
+    return truth_arrays, grids
+
+
+def synthetic_report(output: Path | None = None, settings: dict | None = None) -> dict:
+    settings = settings if settings is not None else config("evaluation")["synthetic"]
+    vessel = VESSELS["research"]
+    depart = ISSUE + timedelta(hours=settings["departure_lead_hours"])
+    start, goal = tuple(REGION["start"]), tuple(REGION["goal"])
+    test_start, test_end = settings["test_block_span"]
+    if tuple(settings["fit_block_span"]) != FIT_BLOCK_SPAN or test_start < FIT_BLOCK_SPAN[1]:
+        raise ValueError("Synthetic verification requires a test span disjoint from the fitted blocks.")
+    scenario_args = {"seed": settings["scenario_seed"], "members": settings["members"]}
+    standard = build(**scenario_args)
+    truth_arrays, truths = synthetic_truths(standard, vessel, (test_start, test_end))
     truth_features = feature_pairs(*truth_arrays[:2])
     variants = {}
     paths = {}
     paired_losses = {}
     for label, method, strict in (("B0", "deterministic", False), ("B1", "independent", False),
                                   ("B2", "coupled", False), ("B3", "coupled", True)):
-        scenarios = build("initial", method)
+        scenarios = build("initial", method, **scenario_args)
         grid = field(scenarios, vessel)
         baseline = optimize(grid, start, goal, depart, strict, static=label == "B0")["balanced"]
         paths[label] = baseline
         realized, violations = zip(*(realize(baseline, truth) for truth in truths))
         paired_losses[label] = np.asarray(realized)
-        withheld_grid = field(build("withheld", method), vessel)
+        withheld_grid = field(build("withheld", method, **scenario_args), vessel)
         withheld = optimize(withheld_grid, start, goal, depart, strict, static=label == "B0").get("balanced")
         withheld_through_missing = bool(withheld and "SIC_MISSING" in withheld.warnings)
         variants[label] = {
@@ -208,9 +225,9 @@ def synthetic_report() -> dict:
                 feature_pairs(scenarios.sic, scenarios.iceberg_m), truth_features,
             )
 
-    seed = np.random.default_rng(390)
+    seed = np.random.default_rng(settings["resampling_seed"])
     delta = paired_losses["B2"] - paired_losses["B1"]
-    samples = seed.choice(delta, size=(2_000, len(delta)), replace=True).mean(axis=1)
+    samples = seed.choice(delta, size=(settings["bootstrap_replicates"], len(delta)), replace=True).mean(axis=1)
     paired = {"B2_minus_B1_mean": float(delta.mean()),
               "bootstrap_95_interval": np.quantile(samples, [.025, .975]).tolist(),
               "interprets": "Conditional synthetic realization variation for one corridor and issue."}
@@ -220,7 +237,7 @@ def synthetic_report() -> dict:
     replan = []
     for policy in ("hysteresis", "threshold-only", "always"):
         for case in ("initial", "update", "withheld", "stale"):
-            updated = field(build(case), vessel)
+            updated = field(build(case, **scenario_args), vessel)
             before = perf_counter()
             trace, _ = evaluate(paths["B3"], normal, updated, "balanced", policy, explain=False)
             replan.append({"policy": policy, "case": case, "triggered": trace["triggered"],
@@ -236,14 +253,19 @@ def synthetic_report() -> dict:
         for nominal in (.80, .95):
             radius = empirical_radius(member_distance, nominal)
             lo, hi = np.quantile(standard.sic[:, idx], [(1 - nominal) / 2, (1 + nominal) / 2], axis=0)
+            iceberg_rate = float((truth_position <= radius).mean())
             ensemble_coverage[str(lead)][str(int(nominal * 100))] = {
-                "sic": interval_metrics(truth_arrays[0][:, idx], lo, hi),
-                "iceberg": {"test_coverage": float((truth_position <= radius).mean()),
+                "sic": calibration_metrics(truth_arrays[0][:, idx], lo, hi, nominal),
+                "iceberg": {"test_coverage": iceberg_rate, "absolute_coverage_error": abs(iceberg_rate - nominal),
                             "radius_km": radius, "n": len(truth_position)},
             }
     report = {
-        "mode": Mode.SYNTHETIC.value, "seed": 59, "fit_issue_blocks": [48, 71],
-        "held_out_issue_blocks": [72, 95],
+        "mode": Mode.SYNTHETIC.value, "seed": settings["scenario_seed"],
+        "dataset_id": standard.dataset_id, "model_version": standard.model_version,
+        "scenario_set_id": standard.id, "forecast_issue_time": ISSUE.isoformat(),
+        "data_availability_cutoff": ISSUE.isoformat(), "departure_time": depart.isoformat(),
+        "fit_issue_blocks": [settings["fit_block_span"][0], settings["fit_block_span"][1] - 1],
+        "held_out_issue_blocks": [test_start, test_end - 1],
         "variants": variants, "paired_route_exposure": paired, "replanning_comparison": replan,
         "ensemble_coverage": ensemble_coverage,
         "exploratory_voi": evaluate_strategies(standard, voi_routes, truth_arrays, voi_realized),
@@ -251,5 +273,7 @@ def synthetic_report() -> dict:
                         "Held-out realizations share the same initial demo snapshot.",
                         "No incident-based hazard calibration or historical decision benefit demonstrated."],
     }
-    write_json(DATA / "synthetic_metrics.json", report)
+    target = output if output is not None else DEMO_OUTPUT
+    target.mkdir(parents=True, exist_ok=True)
+    write_json(target / "synthetic_metrics.json", report)
     return report

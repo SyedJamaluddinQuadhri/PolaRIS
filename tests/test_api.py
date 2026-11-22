@@ -1,7 +1,12 @@
+from dataclasses import replace
+
+import numpy as np
 import pytest
 from fastapi.testclient import TestClient
 
 from polaris.api import app
+from polaris.hazard import VESSELS, field
+from polaris.scenarios import build
 
 client = TestClient(app)
 
@@ -32,6 +37,8 @@ def test_forecast_joint_members_and_quality():
     berg = client.post("/forecast/iceberg", json={"hour": 24}).json()
     ensemble = client.post("/scenarios/build", json={}).json()
     assert sea["meta"]["scenario_set_id"] == berg["meta"]["scenario_set_id"] == ensemble["scenario_set_id"]
+    assert sea["meta"]["dataset_id"] == ensemble["dataset_id"]
+    assert sea["meta"]["source_cutoff"] == ensemble["source_cutoff"] == ensemble["issue_time"]
     assert set(sea["members"]) == set(berg["tracks_m"]) == set(ensemble["member_ids"])
     assert sum(ensemble["member_weights"].values()) == pytest.approx(1)
     assert client.get("/quality?row=7&column=12&case=withheld").json()["status"] == "INSUFFICIENT_EVIDENCE"
@@ -41,6 +48,19 @@ def test_forecast_joint_members_and_quality():
     assert result["evidence"]["status"] == "INSUFFICIENT_EVIDENCE"
     request["scenario_set_id"] = "incorrect"
     assert client.post("/hazard/build", json=request).status_code == 409
+
+
+def test_environment_does_not_hide_valid_sic_when_joint_hazard_is_unavailable(monkeypatch):
+    scenario = build()
+    grid = field(replace(scenario, wind_m_s=np.full_like(scenario.wind_m_s, np.nan)), VESSELS["research"])
+    monkeypatch.setattr("polaris.api.cached_field", lambda *_: grid)
+    environment = client.get("/environment").json()
+    cell = next(cell for cell in environment["cells"] if (cell["row"], cell["column"]) == (7, 2))
+    assert cell["forecast_sic"] == pytest.approx(grid.mean_sic[0, 7, 2])
+    assert cell["hazard_frequency"] is None
+    assert cell["quality"] == "INSUFFICIENT_EVIDENCE"
+    hazard = client.post("/hazard/build", json={"row": 7, "column": 2}).json()
+    assert hazard["valid_member_count"] == 0 and hazard["total_member_count"] == len(scenario.member_ids)
 
 
 def test_routes_repeat_and_replan_with_attribution(route_plan):
@@ -63,6 +83,7 @@ def test_route_timed_trace_matches_map_issue(route_plan):
     trace = client.post("/route/replan", json={"route_id": route["route_id"], "case": "update"}).json()
     env = client.get("/environment?case=update").json()
     assert trace["decision"] == "switch"
+    assert trace["scenario_event"] == env["meta"]["scenario_event"] == "iceberg_position_correction"
     assert trace["new_issue_time"] == env["meta"]["issue_time"]
     assert trace["route"]["scenario_set_id"] == env["meta"]["scenario_set_id"]
     assert any(x["held_component"] == "iceberg" and not x["would_switch"] for x in trace["counterfactuals"])
@@ -107,6 +128,8 @@ def test_absolute_departure_is_stable_across_issue_updates(route_plan):
 @pytest.mark.parametrize("body", [
     {"departure_time": "2024-09-15T16:00:00"},
     {"departure_time": "2024-09-15T16:01:00Z"},
+    {"departure_time": "2024-09-15T16:00:00.000001Z"},
+    {"departure_time": 1726416000},
     {"departure_time": "2024-09-18T16:00:00Z"},
     {"case": "update", "departure_time": "2024-09-15T12:00:00Z"},
     {"departure_time": "2024-09-15T16:00:00Z", "departure_hour": 4},
