@@ -1,0 +1,128 @@
+{
+  "scope": "First frozen midnight issue at 24 h only",
+  "wind": {
+    "source": {
+      "provider": "GFS",
+      "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261015/00/atmos/gfs.t00z.pgrb2.0p25.f048",
+      "benchmark_issue_at": "2026-10-16T00:00:00+00:00",
+      "forecast_cycle_at": "2026-10-15T00:00:00+00:00",
+      "forecast_hour": 48,
+      "valid_at": "2026-10-17T00:00:00+00:00",
+      "benchmark_lead_hours": 24,
+      "http_status": 200,
+      "http_release_at": "2026-10-15T03:47:57+00:00",
+      "eligible_by_issue": true,
+      "etag": "\"4a56ccc87c2d28077e230460d3e2f485\"",
+      "bytes": 545847915
+    },
+    "sha256_two_messages": "b55e8640af6ba1b72c327d1e2d41f3cfb65220dd1bea69d0977f043462ac4fec",
+    "byte_ranges": {
+      "UGRD": [
+        427918757,
+        428885382
+      ],
+      "VGRD": [
+        428885383,
+        429831364
+      ]
+    },
+    "native_grid_sampling": "nearest pixel at each fixed corridor endpoint",
+    "endpoints": [
+      {
+        "corridor": "outer-peninsula",
+        "endpoint": "start",
+        "cell": [
+          27,
+          5
+        ],
+        "lon": -56.44506377892101,
+        "lat": -63.41042087913502,
+        "u_m_s": 1.16716063022614,
+        "v_m_s": -8.06202602386475
+      },
+      {
+        "corridor": "outer-peninsula",
+        "endpoint": "goal",
+        "cell": [
+          31,
+          15
+        ],
+        "lon": -51.900328169277294,
+        "lat": -64.67377316581408,
+        "u_m_s": 1.82716059684753,
+        "v_m_s": 0.707973599433899
+      },
+      {
+        "corridor": "weddell-crossing",
+        "endpoint": "start",
+        "cell": [
+          26,
+          10
+        ],
+        "lon": -55.46533842860065,
+        "lat": -64.43950915535387,
+        "u_m_s": -0.0228393543511629,
+        "v_m_s": -2.76202630996704
+      },
+      {
+        "corridor": "weddell-crossing",
+        "endpoint": "goal",
+        "cell": [
+          26,
+          28
+        ],
+        "lon": -49.52476847283419,
+        "lat": -67.5925906080854,
+        "u_m_s": 1.75716066360474,
+        "v_m_s": 2.06797361373901
+      },
+      {
+        "corridor": "training-selected-control",
+        "endpoint": "start",
+        "cell": [
+          17,
+          2
+        ],
+        "lon": -61.429301451533405,
+        "lat": -63.97717040568865,
+        "u_m_s": 0.877160608768463,
+        "v_m_s": 1.62797355651855
+      },
+      {
+        "corridor": "training-selected-control",
+        "endpoint": "goal",
+        "cell": [
+          31,
+          2
+        ],
+        "lon": -55.66034829453534,
+        "lat": -62.38129301440894,
+        "u_m_s": 8.66716003417969,
+        "v_m_s": 0.567973613739014
+      }
+    ]
+  },
+  "ocean": {
+    "source": {
+      "provider": "RTOFS",
+      "url": "https://noaa-nws-rtofs-pds.s3.amazonaws.com/rtofs.20261015/rtofs_glo_2ds_f048_diag.nc",
+      "benchmark_issue_at": "2026-10-16T00:00:00+00:00",
+      "forecast_cycle_at": "2026-10-15T00:00:00+00:00",
+      "forecast_hour": 48,
+      "valid_at": "2026-10-17T00:00:00+00:00",
+      "benchmark_lead_hours": 24,
+      "http_status": 200,
+      "http_release_at": "2026-10-15T16:03:00+00:00",
+      "eligible_by_issue": true,
+      "etag": "\"3024d626e8f9bd84bc90f432ff998830-24\"",
+      "bytes": 194364301
+    },
+    "three_dimensional_datasets": {
+      "ssh": "sea surf. height  [93.1H]",
+      "u_barotropic_velocity": "baro. u-vel.   [93.1H]",
+      "v_barotropic_velocity": "baro. v-vel.   [93.1H]",
+      "surface_boundary_layer_thickness": "bnd.layr.thickness [93.1H]",
+      "mixed_layer_thickness": "mix.layr.thickness [93.1H]"
+    }
+  }
+}

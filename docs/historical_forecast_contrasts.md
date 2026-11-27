@@ -46,3 +46,13 @@ print({h: distinct_pairs(fixes, h) for h in (24, 48, 72, 168)})
 ```
 
 The next joint study requires release-stamped origin and prior fixes, same-berg independent targets with subdaily valid times, and numeric as-issued SIC/wind/current coverage for the same frozen corridors and leads. The present archive yields zero eligible episodes. Independent confirmation of the feasible SIC-only results also needs a separately reserved season.
+
+## Follow-up on the public forecast objects
+
+A bounded online check used the **first** frozen midnight issue, 16 October 2026 00:00 UTC, and a 24-hour benchmark lead. The prior 15 October 00:00 UTC forecast cycle reached the required valid time at forecast hour 48. Both source objects still matched their frozen ETags, byte sizes and issue-time release cutoffs.
+
+GFS contained both 10 m wind components in m/s. GDAL decoded their cycle and valid time and returned finite wind at all six fixed corridor endpoints. For example, the control start had u = 0.8772 and v = 1.6280 m/s. The probe fetched 1,912,608 bytes of GRIB messages using the published index. This verifies six endpoint samples for a single valid time. Numeric route-wide, multi-lead wind coverage remains unverified.
+
+The matched RTOFS diagnostic file contains `u_barotropic_velocity` and `v_barotropic_velocity`. These velocities are depth-averaged. The other fields are sea-surface height and boundary/mixed-layer thicknesses. None supplies the near-surface current vector required by the drift model. The original object-availability counts describe release timing only. No substitute current was passed to the model. The public cycle listing also showed regional 3-D netCDF forecast-hour-48 files for US East, US West and Alaska, outside the Antarctic study region.
+
+Reproduce with `python -m scripts.probe_issued_forcing --output /tmp/polaris-issued-forcing.json` on a host with network access, the GDAL CLI (`gdalinfo`, `gdallocationinfo`), fsspec HTTP support and h5py. Production and offline tests do not require live access to the archives. The saved artifact includes native variable names, release metadata, wind message ranges and digest, and sampled locations and values. [Live source-check result](../data/evaluation/scientific_validation/issued_forcing_probe.json)

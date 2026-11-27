@@ -1,5 +1,13 @@
 # PolaRIS implementation status
 
+## Scientific validation · Issued forcing source check · 27 November 2026
+
+After forecast checkpoint `13b5114`, the first frozen midnight issue and its 24 h lead were probed online. Six corridor endpoints had both decoded GFS 10 m wind components at the correct cycle and valid time. The corresponding RTOFS diagnostic object supplies depth-averaged currents. It cannot supply the required near-surface velocity for this issue. This finding narrows the original metadata-only inventory. The [source-check report](historical_forecast_contrasts.md#follow-up-on-the-public-forecast-objects) records the sampling scope and the available regional alternatives.
+
+Added `scripts/probe_issued_forcing.py`, `tests/test_issued_forcing_probe.py` and [retrieval evidence](../data/evaluation/scientific_validation/issued_forcing_probe.json). Ran `python -m scripts.probe_issued_forcing --output data/evaluation/scientific_validation/issued_forcing_probe.json` and repeated it with `--output /tmp/polaris-nov27-probe.json`. The outputs matched under `cmp`. Final `pytest -q` passed **115 tests**, with one existing Starlette warning. `ruff check .` passed and `mypy polaris scripts/evaluate_historical_policy.py scripts/evaluate_historical_contrasts.py scripts/probe_issued_forcing.py --ignore-missing-imports` passed on 30 files.
+
+The historical joint experiment is blocked by the absence of release-stamped short-lead iceberg origin/target episodes and matched near-surface current coverage. The single wind check supplies neither requirement. Next acquire co-located, timestamped track observations and as-issued near-surface currents, then rerun eligibility on an independently reserved period before making a confirmatory comparison.
+
 ## Scientific validation · Independent historical forecast contrasts · 27 November 2026
 
 After the historical C2 checkpoint `1a3c630`, both remaining forecast contrasts in the protocol were executed on the frozen historical cases. Added `polaris/historical_contrasts.py`, `scripts/evaluate_historical_contrasts.py`, `tests/test_historical_contrasts.py`, the [paired case results](../data/evaluation/scientific_validation/forecast_contrasts.json) and the [scientific report with the source checks](historical_forecast_contrasts.md). This work used the archived fits and existing metrics.
