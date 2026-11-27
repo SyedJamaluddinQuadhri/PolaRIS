@@ -1,0 +1,904 @@
+{
+  "development-D33A.json": {
+    "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=Collection%2FName+eq+%27SENTINEL-1%27+and+contains%28Name%2C%27_GRD%27%29+and+ContentDate%2FEnd+ge+2026-11-01T18%3A00%3A00.000Z+and+ContentDate%2FStart+le+2026-11-08T18%3A00%3A00.000Z+and+OData.CSC.Intersects%28area%3Dgeography%27SRID%3D4326%3BPOINT%28-55.22+-63.96%29%27%29&%24select=Id%2CName%2CContentDate%2CPublicationDate%2CGeoFootprint&%24orderby=ContentDate%2FStart+asc&%24top=100&%24count=true",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:27:33.537574+00:00",
+    "bytes": 4052,
+    "sha256": "1edd53ed00cbb5a64a0baa4e375161e029620f3e12cf13a803ab5451ea91ee89"
+  },
+  "development-D33D.json": {
+    "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=Collection%2FName+eq+%27SENTINEL-1%27+and+contains%28Name%2C%27_GRD%27%29+and+ContentDate%2FEnd+ge+2026-11-01T18%3A00%3A00.000Z+and+ContentDate%2FStart+le+2026-11-08T18%3A00%3A00.000Z+and+OData.CSC.Intersects%28area%3Dgeography%27SRID%3D4326%3BPOINT%28-55.26+-63.67%29%27%29&%24select=Id%2CName%2CContentDate%2CPublicationDate%2CGeoFootprint&%24orderby=ContentDate%2FStart+asc&%24top=100&%24count=true",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:27:38.039253+00:00",
+    "bytes": 3070,
+    "sha256": "3775f6041afc9391e231a09a9bac82129b8a0d00036df279af85db17c4f90b3f"
+  },
+  "development-kerchunk.xml": {
+    "url": "https://noaa-nodd-kerchunk-pds.s3.amazonaws.com/?list-type=2&prefix=rtofs%2Frtofs.20261105.",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:27:38.346081+00:00",
+    "bytes": 108605,
+    "sha256": "2efc992f33952473d452d7c60c11aec5b69fd20326c9881ed27c1c6e93ef4add"
+  },
+  "reserved-D33A.json": {
+    "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=Collection%2FName+eq+%27SENTINEL-1%27+and+contains%28Name%2C%27_GRD%27%29+and+ContentDate%2FEnd+ge+2026-11-08T18%3A00%3A00.000Z+and+ContentDate%2FStart+le+2026-11-15T18%3A00%3A00.000Z+and+OData.CSC.Intersects%28area%3Dgeography%27SRID%3D4326%3BPOINT%28-55.34+-64.14%29%27%29&%24select=Id%2CName%2CContentDate%2CPublicationDate%2CGeoFootprint&%24orderby=ContentDate%2FStart+asc&%24top=100&%24count=true",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:27:41.630433+00:00",
+    "bytes": 4058,
+    "sha256": "242e9f9b44a2688ee4d073e8643898a53c1e07ecb86bc2f027a2300d2013437c"
+  },
+  "reserved-D33D.json": {
+    "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=Collection%2FName+eq+%27SENTINEL-1%27+and+contains%28Name%2C%27_GRD%27%29+and+ContentDate%2FEnd+ge+2026-11-08T18%3A00%3A00.000Z+and+ContentDate%2FStart+le+2026-11-15T18%3A00%3A00.000Z+and+OData.CSC.Intersects%28area%3Dgeography%27SRID%3D4326%3BPOINT%28-55.18+-63.74%29%27%29&%24select=Id%2CName%2CContentDate%2CPublicationDate%2CGeoFootprint&%24orderby=ContentDate%2FStart+asc&%24top=100&%24count=true",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:27:45.079177+00:00",
+    "bytes": 4050,
+    "sha256": "62dea69aafbc706f252daba5132886af75c7b972dd17834b25db463578ae77b7"
+  },
+  "reserved-kerchunk.xml": {
+    "url": "https://noaa-nodd-kerchunk-pds.s3.amazonaws.com/?list-type=2&prefix=rtofs%2Frtofs.20261112.",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:27:45.357089+00:00",
+    "bytes": 108605,
+    "sha256": "997f45a7054833d13a01236c175b4ec1d51687b303ad2a989f457305af7954b6"
+  },
+  "warning-2212.html": {
+    "url": "https://www.sealagom.com/coastal/14/message/52330/",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:27:46.831224+00:00",
+    "bytes": 212923,
+    "sha256": "abd13cbcc91a6604384aedea2c8a9ee0e45c371b964b92504fe957b9bb265cda"
+  },
+  "warning-2246.html": {
+    "url": "https://www.sealagom.com/coastal/14/message/53563/",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:05.947054+00:00",
+    "bytes": 215667,
+    "sha256": "8c45ff75bd1503ea67060fc3f4b6445a07f245993b7c7a56509323ee8ac00af2"
+  },
+  "warning-2252.html": {
+    "url": "https://www.sealagom.com/coastal/14/message/53886/",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:06.556834+00:00",
+    "bytes": 214761,
+    "sha256": "ec2dad1dd85863414ba95c85bf3647ee4a2a0de5d69bcfbce2b62b1bf66923e7"
+  },
+  "warning-2278.html": {
+    "url": "https://www.sealagom.com/coastal/14/message/54538/",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:07.370881+00:00",
+    "bytes": 213758,
+    "sha256": "313749a3598f127443aefff14c6ed2c558ac49464fe264d2189b498779121cea"
+  },
+  "f042-metadata.json": {
+    "method": "HEAD",
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "range": null,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "retrieved_at": "2026-11-27T05:28:07.568011+00:00",
+    "bytes": 233,
+    "sha256": "f6c5c597809d37db552319cf204e89bc667c9edf4ecd459d900c576eae497a83"
+  },
+  "f042-0-32767.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "method": "GET",
+    "range": [
+      0,
+      32767
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:07.689877+00:00",
+    "bytes": 32768,
+    "sha256": "79268147288fe8c7cff794952e02f0f51e27d9cd66876d4c84b682098dc48f4a"
+  },
+  "f042-65667072-65699839.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "method": "GET",
+    "range": [
+      65667072,
+      65699839
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:07.920515+00:00",
+    "bytes": 32768,
+    "sha256": "b456c34bad42813dbd0e5873440b48414dae99eb570489a978cfa0b9d32f46c2"
+  },
+  "f042-155287552-155320319.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "method": "GET",
+    "range": [
+      155287552,
+      155320319
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:08.048264+00:00",
+    "bytes": 32768,
+    "sha256": "e7b6d5adc39581dba204d8bfa31ae96fda2450a618de0094bfc3abddd489255d"
+  },
+  "f042-38141952-38174719.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "method": "GET",
+    "range": [
+      38141952,
+      38174719
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:08.198553+00:00",
+    "bytes": 32768,
+    "sha256": "dbdf021623622d2f633a5a256944f2d55be8e72e6874a8025efa5e5e6eeac386"
+  },
+  "f042-129466368-129499135.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "method": "GET",
+    "range": [
+      129466368,
+      129499135
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:08.286843+00:00",
+    "bytes": 32768,
+    "sha256": "3b5edb9f2e7f040f68d10dd5a3370d3cfd5d403de8dfc1b715e699c0005eecb8"
+  },
+  "f042-9076736-9109503.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "method": "GET",
+    "range": [
+      9076736,
+      9109503
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:08.404633+00:00",
+    "bytes": 32768,
+    "sha256": "115641b6278ca1f422d5bd4a38f6229289dacf634407e5f701ab3e4a592e5e29"
+  },
+  "f042-4456448-4489215.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "method": "GET",
+    "range": [
+      4456448,
+      4489215
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:08.469768+00:00",
+    "bytes": 32768,
+    "sha256": "090a0d0128467cdd65b5b8da4e725046b0c16f0bfa1dfab7ce2c66d8b6562537"
+  },
+  "f042-4456448-4587519.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "method": "GET",
+    "range": [
+      4456448,
+      4587519
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:08.538278+00:00",
+    "bytes": 131072,
+    "sha256": "7126828b47768e4e86faa0f1977408fadaf8ee9e6befab77c72c5378dcf2aea2"
+  },
+  "f042-4554752-4653055.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "method": "GET",
+    "range": [
+      4554752,
+      4653055
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:08.605402+00:00",
+    "bytes": 98304,
+    "sha256": "325f2ab669c3718efb6da6d1aa646d44802e2d75559b85178835ed17f03eb35a"
+  },
+  "f042-4620288-4685823.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "method": "GET",
+    "range": [
+      4620288,
+      4685823
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:08.693925+00:00",
+    "bytes": 65536,
+    "sha256": "244814060d8642b4933181426240a5c504f9123bd741a68de35d4fb6f37e4d8d"
+  },
+  "f042-4653056-4751359.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "method": "GET",
+    "range": [
+      4653056,
+      4751359
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:08.765400+00:00",
+    "bytes": 98304,
+    "sha256": "4791dfb927f30f632a41a11ede1c9753d3714af6d21c8251481f25f7968da836"
+  },
+  "f042-32768-65535.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "method": "GET",
+    "range": [
+      32768,
+      65535
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:08.812557+00:00",
+    "bytes": 32768,
+    "sha256": "51d34b8e7ecd9d442e650ca12a924c4e3f6615c890fbd6da28d806cf1f72ecc9"
+  },
+  "f042-32768-98303.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "method": "GET",
+    "range": [
+      32768,
+      98303
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:08.941511+00:00",
+    "bytes": 65536,
+    "sha256": "33d4218e71519099f93f4473e2dfdd9bac1938876b4b24656c3eb340cc49c1e8"
+  },
+  "f042-65536-131071.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "method": "GET",
+    "range": [
+      65536,
+      131071
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:09.055179+00:00",
+    "bytes": 65536,
+    "sha256": "89fcfaf1a3ad99dddc96876151f858209b8711e79c48b9abca7c07b1e0e15ba4"
+  },
+  "f042-13500416-18579455.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "method": "GET",
+    "range": [
+      13500416,
+      18579455
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:09.417727+00:00",
+    "bytes": 5079040,
+    "sha256": "9974398491328b685ed45501947f0dd5c8a1c088f46d5600f16b77e8c148e196"
+  },
+  "f042-94928896-94961663.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "method": "GET",
+    "range": [
+      94928896,
+      94961663
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:09.590693+00:00",
+    "bytes": 32768,
+    "sha256": "febc695ea2890da4d51c5a8fcea100b47d4cc9c62d27e8e38b9caf67a3edc1c3"
+  },
+  "f042-70123520-75268095.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f042_prog.nc",
+    "method": "GET",
+    "range": [
+      70123520,
+      75268095
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:21 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:09.826944+00:00",
+    "bytes": 5144576,
+    "sha256": "5f1626924c48552143f6ee1f6db754e61d076ebd6add1262f475ec722c847f97"
+  },
+  "f066-metadata.json": {
+    "method": "HEAD",
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "range": null,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "retrieved_at": "2026-11-27T05:28:10.044346+00:00",
+    "bytes": 233,
+    "sha256": "4675b887093c66dd1eb364079038fa2b9e6c47f487ebd0f76544006b08aeab82"
+  },
+  "f066-0-32767.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      0,
+      32767
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:10.125037+00:00",
+    "bytes": 32768,
+    "sha256": "c6e752fc96f793b1679643c4f9ecfa1e15e9f3f11d3c2f93b1c0a22bd938bcdb"
+  },
+  "f066-65667072-65699839.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      65667072,
+      65699839
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:10.298543+00:00",
+    "bytes": 32768,
+    "sha256": "2a00aa47794c37b6e9fba718e783d4492c1115585701e90cb41c1914c940a800"
+  },
+  "f066-155287552-155320319.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      155287552,
+      155320319
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:10.427105+00:00",
+    "bytes": 32768,
+    "sha256": "e5bec7a44e1e958558154212ad431eff7e87af07327c4f4215170bab2993a484"
+  },
+  "f066-38141952-38174719.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      38141952,
+      38174719
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:10.574300+00:00",
+    "bytes": 32768,
+    "sha256": "69e708abec53a1c15e2da74a709b56509b5a53331c15cad4cb131acb811ac45b"
+  },
+  "f066-129499136-129531903.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      129499136,
+      129531903
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:10.627954+00:00",
+    "bytes": 32768,
+    "sha256": "6a390a39a0715765bea2595b101cdf5bd151c92c1efc0c2a47260e26789bf4c7"
+  },
+  "f066-9076736-9109503.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      9076736,
+      9109503
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:10.700520+00:00",
+    "bytes": 32768,
+    "sha256": "434320767900258d56cf157a8b3e48713d639db70452e43d16434879e5b8ec16"
+  },
+  "f066-4456448-4489215.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      4456448,
+      4489215
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:10.764007+00:00",
+    "bytes": 32768,
+    "sha256": "a6954f929996e85d7c21edc9ae512936dc56f6b22642e6dd971cfc3eb5c344d2"
+  },
+  "f066-4456448-4587519.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      4456448,
+      4587519
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:10.829673+00:00",
+    "bytes": 131072,
+    "sha256": "e4788d91fefabb973af634a9f5110a83b9c9fb694c06d2efa4dcfe8079f2083f"
+  },
+  "f066-4554752-4653055.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      4554752,
+      4653055
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:10.881617+00:00",
+    "bytes": 98304,
+    "sha256": "325f2ab669c3718efb6da6d1aa646d44802e2d75559b85178835ed17f03eb35a"
+  },
+  "f066-4620288-4685823.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      4620288,
+      4685823
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:10.984915+00:00",
+    "bytes": 65536,
+    "sha256": "244814060d8642b4933181426240a5c504f9123bd741a68de35d4fb6f37e4d8d"
+  },
+  "f066-4653056-4751359.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      4653056,
+      4751359
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:11.046463+00:00",
+    "bytes": 98304,
+    "sha256": "4791dfb927f30f632a41a11ede1c9753d3714af6d21c8251481f25f7968da836"
+  },
+  "f066-32768-65535.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      32768,
+      65535
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:11.109969+00:00",
+    "bytes": 32768,
+    "sha256": "851a7980807b8e5f0a1fba5d4fa7561bcc5aa552fcb2dc119e1f546c0a60b168"
+  },
+  "f066-32768-98303.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      32768,
+      98303
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:11.311673+00:00",
+    "bytes": 65536,
+    "sha256": "96a23902762aa20bda190ed1e435d1823e60415b9b2da6477d2c86f3640a5a19"
+  },
+  "f066-65536-131071.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      65536,
+      131071
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:11.388740+00:00",
+    "bytes": 65536,
+    "sha256": "89fcfaf1a3ad99dddc96876151f858209b8711e79c48b9abca7c07b1e0e15ba4"
+  },
+  "f066-13500416-18579455.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      13500416,
+      18579455
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:11.584728+00:00",
+    "bytes": 5079040,
+    "sha256": "cbb08befb92ac0fe28c19c1f87a8290f7ba8cf4dec101500c78b2bb49f410f7e"
+  },
+  "f066-94928896-94961663.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      94928896,
+      94961663
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:11.707989+00:00",
+    "bytes": 32768,
+    "sha256": "57c2b003b56708fe9a426a917a7936b3db8781b147f48ef1ea927578770bdb28"
+  },
+  "f066-94928896-94994431.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      94928896,
+      94994431
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:11.758208+00:00",
+    "bytes": 65536,
+    "sha256": "f8af787c13b3cbaa93f1a9875b955f3cf2e01cf86e548c0c32e4c480f53cdd79"
+  },
+  "f066-70123520-75268095.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f066_prog.nc",
+    "method": "GET",
+    "range": [
+      70123520,
+      75268095
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 09:16:18 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:12.230065+00:00",
+    "bytes": 5144576,
+    "sha256": "5bf79fc964179d4e68356d9a2028d36bee13f66f18a064c653edd4317eb4a141"
+  },
+  "f090-metadata.json": {
+    "method": "HEAD",
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "range": null,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "retrieved_at": "2026-11-27T05:28:12.356645+00:00",
+    "bytes": 233,
+    "sha256": "89a659ccf880ae4791813a9fd7fc972874e06cdc2c7749cd047d05960bf6ec55"
+  },
+  "f090-0-32767.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "method": "GET",
+    "range": [
+      0,
+      32767
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:12.428396+00:00",
+    "bytes": 32768,
+    "sha256": "3607921ea6c1d5312f0e771b1c355ef235a13ff9acad4351360b7ee08310bb47"
+  },
+  "f090-65667072-65699839.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "method": "GET",
+    "range": [
+      65667072,
+      65699839
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:12.477346+00:00",
+    "bytes": 32768,
+    "sha256": "2bfcc784838af4f867e7e93a5e0f6b47c629c74a20951b413a377b83f4494ead"
+  },
+  "f090-155287552-155320319.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "method": "GET",
+    "range": [
+      155287552,
+      155320319
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:12.535351+00:00",
+    "bytes": 32768,
+    "sha256": "074d83f9984703911cfef21423dccc80d6118d2629bb930db39120f4593fc431"
+  },
+  "f090-38141952-38174719.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "method": "GET",
+    "range": [
+      38141952,
+      38174719
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:12.584868+00:00",
+    "bytes": 32768,
+    "sha256": "3dff6835ca8a21106d9baa5e459949b06655465c92c63b7f340708c16889fea8"
+  },
+  "f090-129499136-129531903.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "method": "GET",
+    "range": [
+      129499136,
+      129531903
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:12.635987+00:00",
+    "bytes": 32768,
+    "sha256": "657d2958acd07a965d5635b49e9d9b05d11b7ee2b4431249eae3180b822ab5e4"
+  },
+  "f090-9076736-9109503.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "method": "GET",
+    "range": [
+      9076736,
+      9109503
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:12.698278+00:00",
+    "bytes": 32768,
+    "sha256": "93af0df39c9295004f1e3fcf15f894e7f0d6f8625db52539375359c39c6d346b"
+  },
+  "f090-4456448-4489215.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "method": "GET",
+    "range": [
+      4456448,
+      4489215
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:12.751380+00:00",
+    "bytes": 32768,
+    "sha256": "d0675d66550e9b9cc9d80438058fc7e2344b6898ad63ccf7d304eaf0fa7c1a50"
+  },
+  "f090-4456448-4587519.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "method": "GET",
+    "range": [
+      4456448,
+      4587519
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:12.815343+00:00",
+    "bytes": 131072,
+    "sha256": "5028cd539c5ed0d146fa01327c3c27fcb6a8fe2a8c2127ec11c7f11426a08235"
+  },
+  "f090-4554752-4653055.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "method": "GET",
+    "range": [
+      4554752,
+      4653055
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:12.878415+00:00",
+    "bytes": 98304,
+    "sha256": "325f2ab669c3718efb6da6d1aa646d44802e2d75559b85178835ed17f03eb35a"
+  },
+  "f090-4620288-4685823.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "method": "GET",
+    "range": [
+      4620288,
+      4685823
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:12.981908+00:00",
+    "bytes": 65536,
+    "sha256": "244814060d8642b4933181426240a5c504f9123bd741a68de35d4fb6f37e4d8d"
+  },
+  "f090-4653056-4751359.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "method": "GET",
+    "range": [
+      4653056,
+      4751359
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:13.048514+00:00",
+    "bytes": 98304,
+    "sha256": "4791dfb927f30f632a41a11ede1c9753d3714af6d21c8251481f25f7968da836"
+  },
+  "f090-32768-65535.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "method": "GET",
+    "range": [
+      32768,
+      65535
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:13.301494+00:00",
+    "bytes": 32768,
+    "sha256": "27c8c9b178d8cede705f4c2a81a629d261660ce0264f10fecd831013f6692b09"
+  },
+  "f090-32768-98303.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "method": "GET",
+    "range": [
+      32768,
+      98303
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:13.353560+00:00",
+    "bytes": 65536,
+    "sha256": "bdd1893994c8031f73223059413fce1615f2384f8a71582a894c359833d285bd"
+  },
+  "f090-65536-131071.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "method": "GET",
+    "range": [
+      65536,
+      131071
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:13.406307+00:00",
+    "bytes": 65536,
+    "sha256": "89fcfaf1a3ad99dddc96876151f858209b8711e79c48b9abca7c07b1e0e15ba4"
+  },
+  "f090-13533184-18612223.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "method": "GET",
+    "range": [
+      13533184,
+      18612223
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:14.212691+00:00",
+    "bytes": 5079040,
+    "sha256": "4f0ba615c2dbd6d7633ff2534321a992e1ed7e25164cbfff5575008a1fbe9fdf"
+  },
+  "f090-94928896-94961663.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "method": "GET",
+    "range": [
+      94928896,
+      94961663
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:14.322165+00:00",
+    "bytes": 32768,
+    "sha256": "792935708a1e97171b229b9d52b8fe49fecc76a3f69c94aeffcb5d9a86e0b478"
+  },
+  "f090-70123520-75300863.bin": {
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/rtofs.20261126/rtofs_glo_2ds_f090_prog.nc",
+    "method": "GET",
+    "range": [
+      70123520,
+      75300863
+    ],
+    "http_status": 206,
+    "last_modified": "Thu, 26 Nov 2026 15:11:41 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T05:28:14.819820+00:00",
+    "bytes": 5177344,
+    "sha256": "24412aa50ad5258a706712f972cbe5827ced83b277a9acfafe5743ee26924bb4"
+  },
+  "shn-metadata.json": {
+    "method": "HEAD",
+    "url": "https://www.hidro.gov.ar/ArchivosUP/GLACIO/Carta_Tempanos_Sigrid-3.zip",
+    "range": null,
+    "last_modified": "Wed, 25 Nov 2026 16:40:07 GMT",
+    "retrieved_at": "2026-11-27T05:29:12.241002+00:00",
+    "bytes": 203,
+    "sha256": "aaa310264410df0af4563169d63276acbc52dc454e3b3afa250b89e19ab01d0b"
+  },
+  "shn-18087936-18099439.bin": {
+    "url": "https://www.hidro.gov.ar/ArchivosUP/GLACIO/Carta_Tempanos_Sigrid-3.zip",
+    "method": "GET",
+    "range": [
+      18087936,
+      18099439
+    ],
+    "http_status": 206,
+    "last_modified": "Wed, 25 Nov 2026 16:40:07 GMT",
+    "etag": "\"d34444a1fb7cdd1:0\"",
+    "retrieved_at": "2026-11-27T05:29:13.212840+00:00",
+    "bytes": 11504,
+    "sha256": "0c0eab35c9a0106068993f7a7f6c871cdfffbcfcc540489da65834b4a0b16c3b"
+  },
+  "shn-0-32767.bin": {
+    "url": "https://www.hidro.gov.ar/ArchivosUP/GLACIO/Carta_Tempanos_Sigrid-3.zip",
+    "method": "GET",
+    "range": [
+      0,
+      32767
+    ],
+    "http_status": 206,
+    "last_modified": "Wed, 25 Nov 2026 16:40:07 GMT",
+    "etag": "\"d34444a1fb7cdd1:0\"",
+    "retrieved_at": "2026-11-27T05:29:13.419854+00:00",
+    "bytes": 32768,
+    "sha256": "2014c186ec87d56e2548eaf8d5f6b878c219973bc30c97f63c5a47c4fe9407ec"
+  }
+}
