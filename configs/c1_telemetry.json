@@ -1,0 +1,6 @@
+{
+  "purpose": "Retrospective endpoint colocation diagnostic, independent of the frozen navigation evaluation.",
+  "include": "All unflagged endpoint pairs in PANGAEA.854974 with a calendar-day difference equal to a project lead of one, two or three days; retain pairs outside the Weddell navigation box as out-of-domain diagnostics.",
+  "sic": "Sample the native nearest G02202 v6 daily southern ocean cell at the published start and end coordinates using existing quality, temporal-interpolation and water masks. Report missing samples. Never assign a time of day to the track.",
+  "inference": "Descriptive endpoint displacement and observed SIC only. No forcing interpolation, path exposure, issue-time eligibility or route-skill inference."
+}
