@@ -1,5 +1,44 @@
 # PolaRIS implementation status
 
+## Scientific validation · Historical C1 acquisition and SIC fallback · 27 November 2026
+
+### Phase completed
+
+Verified a two-issue Weddell acquisition and eligibility census and executed the independently specified SIC fallback. Study selection was frozen at `5838045`. Code, acquired evidence and results are checkpointed at `e829c6e`. [Scientific feasibility report](c1_historical_acquisition.md)
+
+### Root cause
+
+All 12 candidate horizon rows (four issue–iceberg combinations) failed. USNIC supplied six regional, day-precision fixes for two bergs, spaced weekly. The most recent listed position was already at least 138 hours old at issue. BYU v8 supplied zero original NIC or ASCAT rows in this window. Neither the required timed same-ID targets nor a release-verified origin was established. A separate current-data blocker persists. Six Copernicus vintages were later hindcasts, and the six identified as-issued RTOFS binary objects have yet to yield verified regional numeric vectors.
+
+### Code changes
+
+Added the frozen study config, acquisition and offline validation commands, ETag-checked HDF5 range sampling, case and forecast-clock checks, and regression tests. Committed 78 original source assets or HTTP evidence records, their checksums and acquisition metadata, and three generated evaluation outputs. Forecasting, hazard and routing code have no changes in these checkpoints. [Source manifest](../data/acquisition/c1_v1/manifest.json) · [Case ledger](../data/evaluation/scientific_validation/c1_acquisition/ledger.json)
+
+### Verification
+
+Commands ran from the repository root with executables in `/workspace/work/venv/bin`. Python 3.12.14, GDAL 3.10.3, h5py 3.16.0 and HDF5 2.0.0 were used.
+
+| Command executed | Outcome |
+|---|---|
+| `python -m scripts.acquire_c1` | Retrieved the evidence incrementally. Final cache verification returned 78 records. |
+| `python -m scripts.verify_c1_acquisition` | 78 verified records, 12 candidate rows, zero eligible joint origins. |
+| `python -m scripts.verify_c1_acquisition --output /tmp/c1-reproduced` followed by `diff -qr data/evaluation/scientific_validation/c1_acquisition /tmp/c1-reproduced` | All three outputs byte-identical. |
+| `pytest -q` | 128 passed in 31.16 s. One upstream Starlette TestClient deprecation warning. |
+| `ruff check .` | Passed. |
+| `mypy --explicit-package-bases --ignore-missing-imports polaris scripts/acquire_c1.py scripts/verify_c1_acquisition.py scripts/c1_native_current.py` | Passed, 31 source files. An initial invocation without explicit package bases stopped at duplicate module discovery in the scripts namespace. |
+
+### Scientific implications
+
+Decoded issued GFS wind pairs at all 1,408 grid centres for all six issue/lead combinations. For one development horizon, two near-surface Copernicus vectors were decoded at the prior bulletin locations and excluded by vintage. The frozen SIC persistence experiment scored 1,129 QA-valid water cells on each of three reserved target days. Reserved MAE was 0.04636, 0.03989 and 0.04179 at nominal 24, 48 and 72 hours. Both issues used a daily SIC input aged 114 hours and one second after coverage end. [Full SIC scores](../data/evaluation/scientific_validation/c1_acquisition/sic_persistence.json)
+
+### Remaining issues
+
+The census produced **zero eligible historical joint episodes** within its bounded region and dates. C1 has no held-out route-decision comparison here. One reserved SIC issue, repeated iceberg IDs and spatially correlated pixels limit inference. Original publication hours for USNIC reports, a regional issue-valid current decode and intermediate trajectory support remain unresolved.
+
+### Next priority
+
+Acquire a provider archive with timestamped and release-traceable short-lead tracks, obtain a regional RTOFS extraction with masks and orientation, and freeze a new evaluation period before comparing route decisions.
+
 ## Scientific validation · Issued forcing source check · 27 November 2026
 
 After forecast checkpoint `13b5114`, the first frozen midnight issue and its 24 h lead were probed online. Six corridor endpoints had both decoded GFS 10 m wind components at the correct cycle and valid time. The corresponding RTOFS diagnostic object supplies depth-averaged currents. It cannot supply the required near-surface velocity for this issue. This finding narrows the original metadata-only inventory. The [source-check report](historical_forecast_contrasts.md#follow-up-on-the-public-forecast-objects) records the sampling scope and the available regional alternatives.
