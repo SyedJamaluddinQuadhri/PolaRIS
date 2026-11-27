@@ -1,5 +1,42 @@
 # PolaRIS implementation status
 
+## Scientific validation · Tagged iceberg telemetry and endpoint SIC · 27 November 2026
+
+### Phase completed
+
+Audited Ross Sea GPS export lineage and checked all published Weddell deployment endpoints for short-lead verification. Performed the independent retrospective SIC endpoint diagnostic under rule checkpoint `01257a3`. Code, original inputs, results and tests are at `085a5b6`. [Scientific report](iceberg_telemetry.md)
+
+### Root cause
+
+All seven USAP station text previews describe an interpolated common timeline. The public catalog lists no native MATLAB asset. The Weddell table has deployment and final-transmission dates without per-fix UTC clocks or contemporaneous release evidence. Twelve transmitter IDs were reused, requiring deployment-specific matching.
+
+### Code changes
+
+Added the sampling rule, offline verifier, regression tests, 12 source records, source manifest and endpoint ledger. The verifier uses the existing SIC quality and water masks and keeps provider-flagged coordinates unavailable. [Verifier](../scripts/verify_iceberg_telemetry.py) · [Measured output](../data/evaluation/scientific_validation/iceberg_telemetry.json)
+
+### Verification
+
+From the repository root with executables in `/workspace/work/venv/bin`:
+
+| Command | Result |
+|---|---|
+| `python -m scripts.verify_iceberg_telemetry --acquire` | 51 deployments, 49 unflagged endpoint pairs, one pair three calendar days apart. |
+| `python -m scripts.verify_iceberg_telemetry` followed by `python -m scripts.verify_iceberg_telemetry --output /tmp/telemetry-replay.json` and `cmp data/evaluation/scientific_validation/iceberg_telemetry.json /tmp/telemetry-replay.json` | Byte-identical offline output. |
+| `pytest -q` | 132 passed in 34.93 s. One Starlette warning and four pyproj/NumPy single-cell array conversion deprecation warnings. |
+| `ruff check .` and `mypy --explicit-package-bases --ignore-missing-imports polaris scripts/verify_iceberg_telemetry.py` | Passed; mypy checked 29 source files. |
+
+### Scientific implications
+
+Transmitter 14955 moved 17.03 km between its 19 and 22 December 2002 endpoints. Daily retrospective SIC was 0.23 and 0.00 at the two sampled water cells. The second value carried weather-filter bits. Both endpoints are outside the original navigation box. The observations support a dated displacement comparison only.
+
+### Remaining issues
+
+Zero new eligible joint episodes. Native positions, event clocks, observation-level release records and matched historical forcing remain outstanding. The 3 December reserved comparison is unscored.
+
+### Next priority
+
+Obtain the original GPS time, position and error arrays with deployment and release metadata. A release-independent archival drift benchmark can proceed when original timed fixes are verified.
+
 ## Scientific validation · Regional operational current pilot and track clocks · 27 November 2026
 
 ### Phase completed
