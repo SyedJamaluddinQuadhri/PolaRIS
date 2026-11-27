@@ -1,0 +1,12 @@
+{
+  "version": "c1-acquisition-v1",
+  "region": "weddell-peninsula",
+  "crs": "EPSG:3031",
+  "bounds_m": [-2575000, 950000, -1500000, 1725000],
+  "grid_step_m": 25000,
+  "leads_hours": [24, 48, 72],
+  "issues": {"development": "2026-11-05T18:00:00+00:00", "reserved": "2026-11-12T18:00:00+00:00"},
+  "snapshot_window": ["2026-10-29", "2026-11-16"],
+  "selection": "First two Thursdays after the earlier 2026 study, at the first native six-hour clock after the previously training-selected 14 UTC release clock. Evaluate all regional fixes. No route or forecast outcomes used.",
+  "fallback": "Frozen SIC persistence on all finite common water cells at each daily verifying date. Report per-issue MAE and RMSE descriptively. Keep the reserved case separate and do not fit from its observations."
+}
