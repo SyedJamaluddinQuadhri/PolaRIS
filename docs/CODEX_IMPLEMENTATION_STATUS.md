@@ -1,5 +1,21 @@
 # PolaRIS implementation status
 
+## Scientific validation · Independent historical forecast contrasts · 27 November 2026
+
+After the historical C2 checkpoint `1a3c630`, both remaining forecast contrasts in the protocol were executed on the frozen historical cases. Added `polaris/historical_contrasts.py`, `scripts/evaluate_historical_contrasts.py`, `tests/test_historical_contrasts.py`, the [paired case results](../data/evaluation/scientific_validation/forecast_contrasts.json) and the [scientific report with the source checks](historical_forecast_contrasts.md). This work used the archived fits and existing metrics.
+
+At 72 hours and 80% nominal, the regime-specific minus as-of pooled interval-score difference averaged −0.13157 across 13 issues. Empirical coverage decreased from 54.84% to 52.80%. The unstratified issue-block fit tied the pool. At 48 hours, prescribed wind-plus-current drift increased mean FDE by 15.70 km against constant velocity on seven endpoints from two bergs.
+
+| Executed check | Result |
+|---|---|
+| `python -m scripts.evaluate_historical_contrasts` followed by a repeat with `--output /tmp/polaris-nov27-forecast.json`; `cmp data/evaluation/scientific_validation/forecast_contrasts.json /tmp/polaris-nov27-forecast.json` | Byte-identical output. |
+| `pytest -q tests/test_historical_contrasts.py tests/test_forecast_calibration.py` | 7 passed. |
+| `pytest -q` | 114 passed. One existing upstream Starlette TestClient deprecation warning. |
+| `ruff check .` and `mypy polaris scripts/evaluate_historical_policy.py scripts/evaluate_historical_contrasts.py --ignore-missing-imports` | Passed. mypy checked 29 files. |
+| Local BYU original-flag extraction and the USNIC dated-pair census, reproduced by the code in the report | BYU contained zero regional ASCAT/NIC fixes in the 2026 window. USNIC supplied six week-separated pairs and zero at the three required leads. |
+
+**External data blocker.** Historical joint C1 still has zero eligible episodes. The additional checked sources cannot supply release-stamped short-lead track pairs. The prescribed experiment uses later reanalysis, and the issued forcing audit contains metadata only. The next task is acquisition and eligibility verification of a time-stamped same-berg observation series and corresponding as-issued gridded forcing. A confirmatory test also requires independent episodes in a newly reserved period. The eligible frozen-data analyses are complete.
+
 ## Scientific validation 2 · Historical SIC-only evidence policies
 
 Completed the next feasible experiment in the protocol after eligibility checkpoint `054bec4`. Added `polaris/historical_policy.py`, `scripts/evaluate_historical_policy.py`, `tests/test_historical_policy.py`, the [case-level output](../data/evaluation/scientific_validation/c2_sic.json), and [scientific report](historical_sic_policy.md). Production forecasting, routing, evidence thresholds and historical metrics retain their existing implementations.
