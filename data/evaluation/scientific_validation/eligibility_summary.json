@@ -1,0 +1,1247 @@
+{
+  "usnic_2026": {
+    "reports": 11,
+    "named_bergs": [
+      "D33A",
+      "D33D"
+    ],
+    "regional_fix_days_by_id": 22,
+    "with_same_day_valid_sic": 22,
+    "reports_with_release_metadata": 0,
+    "same_berg_exact_day_pairs": {
+      "24": 0,
+      "48": 0,
+      "72": 0
+    }
+  },
+  "mask_available_at": "2025-10-09T20:21:32+00:00",
+  "nrt_splits": {
+    "train": {
+      "start": "2026-08-18",
+      "target_end": "2026-09-25",
+      "issue_dates": [
+        "2026-08-18",
+        "2026-08-19",
+        "2026-08-20",
+        "2026-08-21",
+        "2026-08-22",
+        "2026-08-23",
+        "2026-08-24",
+        "2026-08-25",
+        "2026-08-26",
+        "2026-08-27",
+        "2026-08-28",
+        "2026-08-29",
+        "2026-08-30",
+        "2026-08-31",
+        "2026-09-01",
+        "2026-09-02",
+        "2026-09-03",
+        "2026-09-04",
+        "2026-09-05",
+        "2026-09-06",
+        "2026-09-07",
+        "2026-09-08",
+        "2026-09-09",
+        "2026-09-10",
+        "2026-09-11",
+        "2026-09-12",
+        "2026-09-13",
+        "2026-09-14",
+        "2026-09-15",
+        "2026-09-16",
+        "2026-09-17",
+        "2026-09-18"
+      ]
+    },
+    "validation": {
+      "start": "2026-09-26",
+      "target_end": "2026-10-15",
+      "issue_dates": [
+        "2026-09-26",
+        "2026-09-27",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-03",
+        "2026-10-04",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08"
+      ]
+    },
+    "test": {
+      "start": "2026-10-16",
+      "target_end": "2026-11-04",
+      "issue_dates": [
+        "2026-10-16",
+        "2026-10-17",
+        "2026-10-18",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-24",
+        "2026-10-25",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28"
+      ]
+    }
+  },
+  "protocol": "historical-eligibility-v1",
+  "issue_table_sha256": "9b75b02ed4da64493d37b479d1174b56fe565ac2b9281a07ebcfcb0b78c3b562",
+  "archive_checksums": {
+    "feature_cube.nc": "8c8aa6efeea09bc881dd3433e4ebeb8ddf0e27c4a2e4a69cfbf0a6eb3cdc4130",
+    "iceberg_tracks.csv": "5bf4c046b437f51ce2491d8723bfcbbf89ef3e1e35c2fe5e7c065a3358c1f8b9",
+    "nrt_issue_index.csv": "5f0f9b57b9829824fa40081d856e26d9441574467e6113c3972fd8661703de1b",
+    "nrt_route_cases.json": "e66975fd04a99a4d82cfdae1195c89bdbd7d1085a309083044638d2a17cd77d1",
+    "nrt_route_metrics.json": "c28a4a65563808d89bd0a549db3314f3229a67b4094fcc0a547b8596db6c3e7f",
+    "nrt_sic_cube.nc": "419d6a2b914cc0ee3f862c659b708f41d4bc97a748b8fff2288d5aca9665adb0",
+    "nrt_sic_metrics.json": "853e100f989849d3d0187b624401561f98c4765949ac791f0db8bade7a02b1d4",
+    "nrt_source_manifest.json": "a8693126f5220e61f749c3a1c5dbc25670de83dccc53a0f2d5eb0cb320cf6d60",
+    "operational_archive_audit.json": "7a115d2743caa19d3cb92d8a83cc2187d34b78bd10362c18b1231fcfead5685a",
+    "prescribed_feature_cube.nc": "0a6f7b7c9ad86746db912344a2c512782498edc06a5250d2631b4f8963fbf6a6",
+    "prescribed_forcing.manifest.json": "55fb2f864d41e98d3d75ce9f922017b634bc8caf614271896a5db065269966a9",
+    "prescribed_forcing.nc": "32a4b2e3824f45a5f4dba693ca2afd951653cb61e2b972efad001a41f761d80a",
+    "prescribed_iceberg_cases.csv": "4e2e94d6755be8c787a4d1871fb564df4af232131d24c3425889811e48ebab59",
+    "prescribed_iceberg_metrics.json": "0eb5f0da255f80d9b0221a942e9d78ae4568fb4cb9159af508343684e05c3d5e",
+    "scatterometer_tracks.csv": "d96914c4f0a091625359a9b8b3d6788241ded0a9d508696fc03efea4cc3c3f2e",
+    "source_manifest.json": "4b2c7f0b82c1d593039a1d851fb9faadb43330209e619a91f183957f430e5e10",
+    "split_manifest.json": "9033964e1537ced4bacbaeefa57266aae5844eaa17aebbe30f81a7b1bcafbe7f"
+  },
+  "test_schedules": {
+    "00": {
+      "issues": 13,
+      "distinct_sic_inputs": 8,
+      "verified_decisions": 0,
+      "issues_with_verified_route": 0,
+      "future_berg_date_only_issue_counts": {
+        "24": 1,
+        "48": 2,
+        "72": 2
+      },
+      "exact_valid_time_object_metadata": {
+        "GFS": {
+          "24": {
+            "metadata_only": 13
+          },
+          "48": {
+            "metadata_only": 13
+          },
+          "72": {
+            "metadata_only": 13
+          }
+        },
+        "RTOFS": {
+          "24": {
+            "metadata_only": 12,
+            "unavailable_at_issue": 1
+          },
+          "48": {
+            "metadata_only": 12,
+            "unavailable_at_issue": 1
+          },
+          "72": {
+            "metadata_only": 12,
+            "unavailable_at_issue": 1
+          }
+        }
+      }
+    },
+    "14": {
+      "issues": 13,
+      "distinct_sic_inputs": 7,
+      "verified_decisions": 14,
+      "issues_with_verified_route": 7,
+      "future_berg_date_only_issue_counts": {
+        "24": 1,
+        "48": 2,
+        "72": 2
+      },
+      "exact_valid_time_object_metadata": {
+        "GFS": {
+          "24": {
+            "not_audited": 13
+          },
+          "48": {
+            "not_audited": 13
+          },
+          "72": {
+            "not_audited": 13
+          }
+        },
+        "RTOFS": {
+          "24": {
+            "not_audited": 13
+          },
+          "48": {
+            "not_audited": 13
+          },
+          "72": {
+            "not_audited": 13
+          }
+        }
+      }
+    }
+  },
+  "issue_upper_bound_from_same_berg_date_pairs_alone": 0,
+  "eligible_joint_issues": 0,
+  "midnight_sic_forecast_counts": {
+    "test": {
+      "24": 13,
+      "72": 13,
+      "168": 13
+    },
+    "train": {
+      "24": 24,
+      "72": 24,
+      "168": 24
+    },
+    "validation": {
+      "24": 13,
+      "72": 13,
+      "168": 13
+    }
+  },
+  "as_of_eligible_training_labels": {
+    "24": 24,
+    "72": 23,
+    "168": 19
+  },
+  "as_of_eligible_calibration_labels": {
+    "24": 13,
+    "72": 12,
+    "168": 8
+  },
+  "prescribed_2023": {
+    "mode": "prescribed-forcing",
+    "dates": 76,
+    "sensors": {
+      "iceberg_tracks": {
+        "rows": 47,
+        "named_bergs": 9,
+        "with_release_time": 0,
+        "fixes_with_sic_wind_current": 47,
+        "both_ends_supported_day_pairs": {
+          "24": 0,
+          "48": 0,
+          "72": 0
+        }
+      },
+      "scatterometer_tracks": {
+        "rows": 95,
+        "named_bergs": 7,
+        "with_release_time": 0,
+        "fixes_with_sic_wind_current": 95,
+        "both_ends_supported_day_pairs": {
+          "24": 57,
+          "48": 49,
+          "72": 43
+        }
+      }
+    },
+    "by_origin_day": [
+      {
+        "origin_day": "2023-08-01",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A",
+          "A74B",
+          "A76B",
+          "A76C",
+          "A80A",
+          "A80D",
+          "D20A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-02",
+        "split": "train",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-03",
+        "split": "train",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-04",
+        "split": "train",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-05",
+        "split": "train",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-06",
+        "split": "train",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-07",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A"
+          ],
+          "48": [
+            "A23A"
+          ],
+          "72": [
+            "A23A"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-08",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A",
+          "A76C",
+          "A80D",
+          "D20A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A",
+            "A76C",
+            "A80D",
+            "D20A"
+          ],
+          "48": [
+            "A23A",
+            "A76C",
+            "A80D"
+          ],
+          "72": [
+            "A23A",
+            "A76C",
+            "A80D"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-09",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A",
+          "A76B",
+          "A76C",
+          "A80D",
+          "D20A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A",
+            "A76B",
+            "A76C",
+            "A80D"
+          ],
+          "48": [
+            "A23A",
+            "A76B",
+            "A76C",
+            "A80D"
+          ],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-10",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A",
+          "A76B",
+          "A76C",
+          "A80D"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A",
+            "A76B",
+            "A76C",
+            "A80D"
+          ],
+          "48": [],
+          "72": [
+            "A23A",
+            "A76B",
+            "A76C",
+            "A80D"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-11",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A",
+          "A76B",
+          "A76C",
+          "A80A",
+          "A80D"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [
+            "A23A",
+            "A76B",
+            "A76C",
+            "A80D"
+          ],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-12",
+        "split": "train",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-13",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A",
+          "A74B",
+          "A76B",
+          "A76C",
+          "A80D",
+          "D20A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [
+            "A23A"
+          ],
+          "72": [
+            "A23A",
+            "A76C",
+            "A80D",
+            "D20A"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-14",
+        "split": "train",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-15",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A"
+          ],
+          "48": [
+            "A23A"
+          ],
+          "72": [
+            "A23A"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-16",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A",
+          "A76C",
+          "A80A",
+          "A80D",
+          "D20A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A",
+            "A76C",
+            "D20A"
+          ],
+          "48": [
+            "A23A",
+            "A76C",
+            "D20A"
+          ],
+          "72": [
+            "A23A",
+            "A76C",
+            "A80A",
+            "D20A"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-17",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A",
+          "A76B",
+          "A76C",
+          "D20A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A",
+            "A76B",
+            "A76C",
+            "D20A"
+          ],
+          "48": [
+            "A23A",
+            "A76B",
+            "A76C",
+            "D20A"
+          ],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-18",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A",
+          "A74B",
+          "A76B",
+          "A76C",
+          "D20A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A",
+            "A76B",
+            "A76C",
+            "D20A"
+          ],
+          "48": [],
+          "72": [
+            "A23A"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-19",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A",
+          "A76B",
+          "A76C",
+          "A80A",
+          "D20A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [
+            "A23A"
+          ],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-20",
+        "split": "train",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-21",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [
+            "A23A"
+          ],
+          "72": [
+            "A23A"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-22",
+        "split": "train",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-23",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A"
+          ],
+          "48": [],
+          "72": [
+            "A23A"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-24",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [
+            "A23A"
+          ],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-25",
+        "split": "train",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-26",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": [
+            "A23A"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-27",
+        "split": "train",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-28",
+        "split": "train",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-29",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A"
+          ],
+          "48": [
+            "A23A"
+          ],
+          "72": [
+            "A23A"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-30",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A"
+          ],
+          "48": [
+            "A23A"
+          ],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-08-31",
+        "split": "train",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A"
+          ],
+          "48": [],
+          "72": [
+            "A23A"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": null
+      },
+      {
+        "origin_day": "2023-09-08",
+        "split": "validation",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": [
+            "A23A"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": {
+          "72": 1
+        }
+      },
+      {
+        "origin_day": "2023-09-09",
+        "split": "validation",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": {}
+      },
+      {
+        "origin_day": "2023-09-10",
+        "split": "validation",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": {}
+      },
+      {
+        "origin_day": "2023-09-11",
+        "split": "validation",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A"
+          ],
+          "48": [],
+          "72": [
+            "A23A"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": {
+          "24": 1,
+          "72": 1
+        }
+      },
+      {
+        "origin_day": "2023-09-12",
+        "split": "validation",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [
+            "A23A"
+          ],
+          "72": [
+            "A23A"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": {
+          "48": 1,
+          "72": 1
+        }
+      },
+      {
+        "origin_day": "2023-09-13",
+        "split": "validation",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": {}
+      },
+      {
+        "origin_day": "2023-09-14",
+        "split": "validation",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A"
+          ],
+          "48": [
+            "A23A"
+          ],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": {
+          "24": 1,
+          "48": 1
+        }
+      },
+      {
+        "origin_day": "2023-09-15",
+        "split": "validation",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A"
+          ],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": {
+          "24": 1
+        }
+      },
+      {
+        "origin_day": "2023-09-16",
+        "split": "validation",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": {}
+      },
+      {
+        "origin_day": "2023-09-17",
+        "split": "validation",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": {}
+      },
+      {
+        "origin_day": "2023-09-18",
+        "split": "validation",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": {}
+      },
+      {
+        "origin_day": "2023-09-19",
+        "split": "validation",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": {}
+      },
+      {
+        "origin_day": "2023-09-27",
+        "split": "test",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A"
+          ],
+          "48": [
+            "A23A"
+          ],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": {}
+      },
+      {
+        "origin_day": "2023-09-28",
+        "split": "test",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A"
+          ],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": {
+          "24": 1
+        }
+      },
+      {
+        "origin_day": "2023-09-29",
+        "split": "test",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": [
+            "A23A"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": {
+          "72": 1
+        }
+      },
+      {
+        "origin_day": "2023-09-30",
+        "split": "test",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": {}
+      },
+      {
+        "origin_day": "2023-10-01",
+        "split": "test",
+        "colocated_ascat_origins": [],
+        "dated_pairs_by_lead": {
+          "24": [],
+          "48": [],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": {}
+      },
+      {
+        "origin_day": "2023-10-02",
+        "split": "test",
+        "colocated_ascat_origins": [
+          "A23A"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A"
+          ],
+          "48": [
+            "A23A"
+          ],
+          "72": [
+            "A23A"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": {
+          "24": 1,
+          "48": 1
+        }
+      },
+      {
+        "origin_day": "2023-10-03",
+        "split": "test",
+        "colocated_ascat_origins": [
+          "A23A",
+          "A76C"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A",
+            "A76C"
+          ],
+          "48": [
+            "A23A",
+            "A76C"
+          ],
+          "72": [
+            "A23A",
+            "A76C"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": {
+          "24": 1
+        }
+      },
+      {
+        "origin_day": "2023-10-04",
+        "split": "test",
+        "colocated_ascat_origins": [
+          "A23A",
+          "A76C"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A",
+            "A76C"
+          ],
+          "48": [
+            "A23A",
+            "A76C"
+          ],
+          "72": [
+            "A23A",
+            "A76C"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": {
+          "24": 2,
+          "48": 1,
+          "72": 1
+        }
+      },
+      {
+        "origin_day": "2023-10-05",
+        "split": "test",
+        "colocated_ascat_origins": [
+          "A23A",
+          "A76C"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A",
+            "A76C"
+          ],
+          "48": [
+            "A23A",
+            "A76C"
+          ],
+          "72": [
+            "A23A",
+            "A76C"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": {
+          "24": 1,
+          "48": 1,
+          "72": 1
+        }
+      },
+      {
+        "origin_day": "2023-10-06",
+        "split": "test",
+        "colocated_ascat_origins": [
+          "A23A",
+          "A76C"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A",
+            "A76C"
+          ],
+          "48": [
+            "A23A",
+            "A76C"
+          ],
+          "72": [
+            "A23A",
+            "A76C"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": {
+          "24": 2,
+          "48": 2,
+          "72": 1
+        }
+      },
+      {
+        "origin_day": "2023-10-07",
+        "split": "test",
+        "colocated_ascat_origins": [
+          "A23A",
+          "A76C"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A",
+            "A76C"
+          ],
+          "48": [
+            "A23A",
+            "A76C"
+          ],
+          "72": [
+            "A76C"
+          ]
+        },
+        "drift_cases_after_qa_by_lead": {
+          "24": 2,
+          "48": 1,
+          "72": 1
+        }
+      },
+      {
+        "origin_day": "2023-10-08",
+        "split": "test",
+        "colocated_ascat_origins": [
+          "A23A",
+          "A76C"
+        ],
+        "dated_pairs_by_lead": {
+          "24": [
+            "A23A",
+            "A76C"
+          ],
+          "48": [
+            "A76C"
+          ],
+          "72": []
+        },
+        "drift_cases_after_qa_by_lead": {
+          "24": 1,
+          "48": 1
+        }
+      }
+    ],
+    "shared_supported_berg_days_across_sensors": 15,
+    "archived_drift_cases": {
+      "test": {
+        "endpoints_by_lead": {
+          "24": 11,
+          "48": 7,
+          "72": 5
+        },
+        "also_colocated_at_both_ends": {
+          "24": 11,
+          "48": 7,
+          "72": 5
+        },
+        "unique_origins": 12,
+        "issue_days": 9,
+        "bergs": [
+          "A23A",
+          "A76C"
+        ],
+        "complete_three_lead_origins": 4
+      },
+      "validation": {
+        "endpoints_by_lead": {
+          "24": 3,
+          "48": 2,
+          "72": 3
+        },
+        "also_colocated_at_both_ends": {
+          "24": 3,
+          "48": 2,
+          "72": 3
+        },
+        "unique_origins": 5,
+        "issue_days": 5,
+        "bergs": [
+          "A23A"
+        ],
+        "complete_three_lead_origins": 0
+      }
+    }
+  }
+}

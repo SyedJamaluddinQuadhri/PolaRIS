@@ -1,5 +1,11 @@
 # PolaRIS implementation status
 
+## Scientific validation 1 · Historical eligibility
+
+The issue census and experimental design passed verification. The 71-row UTC ledger contains 26 held-out issue clocks on 13 dates. All 22 regional 2026 iceberg fixes overlap valid SIC. Zero same-berg origin–target pairs at 24/48/72 hours and unavailable issue-time joint forcing block C1. The separate prescribed drift archive supplies 11/7/5 test endpoints on two bergs. The SIC-only replay supplies seven paired issue dates under the release-aligned clock.
+
+The added files are `polaris/historical_eligibility.py`, `scripts/audit_historical_eligibility.py`, `tests/test_historical_eligibility.py`, the two census artifacts under `data/evaluation/scientific_validation/` and the [scientific validation protocol](SCIENTIFIC_VALIDATION_PROTOCOL.md). The protocol records source limitations, chronological freezes, geographic controls, hypotheses, and the original 110-test verification. On 27 November the audit was run with `python -m scripts.audit_historical_eligibility --output /tmp/polaris-nov27-census`; `diff -rq data/evaluation/scientific_validation /tmp/polaris-nov27-census` was empty and `pytest -q tests/test_historical_eligibility.py` passed all five tests. The preceding checkpoint `09d0ae8` records the exact Git-managed source contents of the verified route-optimization release.
+
 ## Route optimization improvement · 24 November 2026
 
 ### Phase completed
