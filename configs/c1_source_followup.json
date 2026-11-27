@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "development_issue": "2026-11-26T18:00:00+00:00",
+  "reserved_issue": "2026-12-03T18:00:00+00:00",
+  "leads_hours": [24, 48, 72],
+  "cycle_hour_utc": 0,
+  "selection": "Use the most recent fully elapsed 18 UTC issue at discovery, and the following Thursday for reservation. Use the NOAA global surface prognostic product. Check the two fixed positions in the pre-development October 30 USNIC regional bulletin for source feasibility only.",
+  "satellite_scope": "For the November 5 and 12 frozen clocks, check every Sentinel-1 GRD product footprint at each last pre-issue regional bulletin position. Query the four days before issue through 72 hours after issue. A footprint alone cannot identify an iceberg. No acquisition-to-target timing tolerance."
+}
