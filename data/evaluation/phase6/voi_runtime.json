@@ -1,0 +1,197 @@
+{
+  "configuration_version": "phase6-v1",
+  "units": "milliseconds",
+  "scope": "One run. Includes route and loss setup, shared fit, and evaluation loop with metric aggregation.",
+  "corridor_audit": {
+    "setup_ms": 311.570262,
+    "archived_objective_winners": {
+      "prepare_routes_and_losses_ms": 2519.490816,
+      "fit_candidates_ms": 0.703666,
+      "construct_choices_ms": 0.204287,
+      "evaluate_policies_ms": {
+        "none": 0.136627,
+        "random": 0.132885,
+        "maximum_uncertainty": 0.091619,
+        "decision_aware": 0.061622
+      }
+    },
+    "full_generated_candidates": {
+      "prepare_routes_and_losses_ms": 1775.049522,
+      "fit_candidates_ms": 2.505227,
+      "construct_choices_ms": 1.264069,
+      "evaluate_policies_ms": {
+        "none": 0.121183,
+        "random": 0.096751,
+        "maximum_uncertainty": 0.081859,
+        "decision_aware": 0.060585
+      }
+    }
+  },
+  "route_controls": {
+    "persistent-cross-corridor-regime": {
+      "prepare_routes_and_losses_ms": 66.260908,
+      "sweep": {
+        "0.5": {
+          "fit_candidates_ms": 0.590423,
+          "construct_choices_ms": 0.147935,
+          "evaluate_policies_ms": {
+            "none": 0.435182,
+            "random": 0.656867,
+            "maximum_uncertainty": 0.634114,
+            "decision_aware": 0.636886
+          }
+        },
+        "1": {
+          "fit_candidates_ms": 0.648537,
+          "construct_choices_ms": 0.122552,
+          "evaluate_policies_ms": {
+            "none": 0.406915,
+            "random": 0.58042,
+            "maximum_uncertainty": 0.602847,
+            "decision_aware": 0.56589
+          }
+        },
+        "2": {
+          "fit_candidates_ms": 0.434855,
+          "construct_choices_ms": 0.104312,
+          "evaluate_policies_ms": {
+            "none": 0.392065,
+            "random": 0.62352,
+            "maximum_uncertainty": 0.595744,
+            "decision_aware": 0.592991
+          }
+        },
+        "5": {
+          "fit_candidates_ms": 0.440394,
+          "construct_choices_ms": 0.127895,
+          "evaluate_policies_ms": {
+            "none": 0.34906,
+            "random": 0.602256,
+            "maximum_uncertainty": 0.707225,
+            "decision_aware": 0.604363
+          }
+        },
+        "10": {
+          "fit_candidates_ms": 0.475406,
+          "construct_choices_ms": 0.103007,
+          "evaluate_policies_ms": {
+            "none": 0.581422,
+            "random": 0.591187,
+            "maximum_uncertainty": 0.641486,
+            "decision_aware": 0.612751
+          }
+        }
+      }
+    },
+    "weak-early-indicator": {
+      "prepare_routes_and_losses_ms": 96.564578,
+      "sweep": {
+        "0.5": {
+          "fit_candidates_ms": 0.662446,
+          "construct_choices_ms": 0.121102,
+          "evaluate_policies_ms": {
+            "none": 0.425458,
+            "random": 2.754432,
+            "maximum_uncertainty": 0.69522,
+            "decision_aware": 0.599418
+          }
+        },
+        "1": {
+          "fit_candidates_ms": 0.506386,
+          "construct_choices_ms": 0.186717,
+          "evaluate_policies_ms": {
+            "none": 0.42801,
+            "random": 0.881259,
+            "maximum_uncertainty": 0.61182,
+            "decision_aware": 0.577616
+          }
+        },
+        "2": {
+          "fit_candidates_ms": 0.475054,
+          "construct_choices_ms": 0.10563,
+          "evaluate_policies_ms": {
+            "none": 0.390039,
+            "random": 0.745458,
+            "maximum_uncertainty": 0.57411,
+            "decision_aware": 0.596465
+          }
+        },
+        "5": {
+          "fit_candidates_ms": 0.460491,
+          "construct_choices_ms": 0.104007,
+          "evaluate_policies_ms": {
+            "none": 0.491785,
+            "random": 0.617945,
+            "maximum_uncertainty": 0.610937,
+            "decision_aware": 0.341605
+          }
+        },
+        "10": {
+          "fit_candidates_ms": 0.789212,
+          "construct_choices_ms": 0.111915,
+          "evaluate_policies_ms": {
+            "none": 0.574023,
+            "random": 0.666272,
+            "maximum_uncertainty": 0.897444,
+            "decision_aware": 0.571138
+          }
+        }
+      }
+    },
+    "dominant-southern-corridor": {
+      "prepare_routes_and_losses_ms": 27.550735,
+      "sweep": {
+        "0.5": {
+          "fit_candidates_ms": 0.529994,
+          "construct_choices_ms": 0.247822,
+          "evaluate_policies_ms": {
+            "none": 0.590213,
+            "random": 0.742434,
+            "maximum_uncertainty": 0.774342,
+            "decision_aware": 0.525436
+          }
+        },
+        "1": {
+          "fit_candidates_ms": 0.669818,
+          "construct_choices_ms": 0.110108,
+          "evaluate_policies_ms": {
+            "none": 0.566453,
+            "random": 0.620603,
+            "maximum_uncertainty": 4.508093,
+            "decision_aware": 0.483152
+          }
+        },
+        "2": {
+          "fit_candidates_ms": 0.581413,
+          "construct_choices_ms": 0.176852,
+          "evaluate_policies_ms": {
+            "none": 0.487503,
+            "random": 0.959663,
+            "maximum_uncertainty": 0.694174,
+            "decision_aware": 0.474051
+          }
+        },
+        "5": {
+          "fit_candidates_ms": 0.609015,
+          "construct_choices_ms": 0.108751,
+          "evaluate_policies_ms": {
+            "none": 0.478403,
+            "random": 0.712437,
+            "maximum_uncertainty": 0.592538,
+            "decision_aware": 0.344547
+          }
+        },
+        "10": {
+          "fit_candidates_ms": 0.609833,
+          "construct_choices_ms": 0.107413,
+          "evaluate_policies_ms": {
+            "none": 0.508145,
+            "random": 0.606229,
+            "maximum_uncertainty": 0.600947,
+            "decision_aware": 0.356005
+          }
+        }
+      }
+    }
+  }
+}

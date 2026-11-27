@@ -8,7 +8,8 @@ import numpy as np
 from pydantic import BaseModel, Field
 
 from polaris.data import config
-from polaris.quality import assess
+from polaris.quality import assess, missing_sic_observation
+from polaris.quality import valid_sic as valid_sic
 from polaris.scenarios import LEADS, Case, Pairing, ScenarioSet, build
 
 
@@ -46,7 +47,9 @@ class HazardField:
 
     def estimate_available(self, row: int, column: int, bin_index: int) -> bool:
         return bool(self.supported[bin_index, row, column] and not (
-            self.scenario.land[row, column] or self.scenario.missing[row, column]
+            self.scenario.land[row, column] or missing_sic_observation(
+                self.scenario.observed_sic[row, column], self.scenario.missing[row, column]
+            )
         ))
 
     def evidence(self, row: int, column: int, bin_index: int) -> dict:
@@ -63,10 +66,6 @@ class HazardField:
         return assess(self.scenario, row, column, bin_index, float(self.disagreement[idx]),
                       reason_codes=reasons, numerical_support=bool(self.supported[idx]),
                       member_missing_fraction=1 - count / len(self.scenario.member_ids))
-
-
-def valid_sic(values: np.ndarray) -> np.ndarray:
-    return np.isfinite(values) & (values >= 0) & (values <= 1)
 
 
 def member_mean(values: np.ndarray, valid: np.ndarray) -> np.ndarray:

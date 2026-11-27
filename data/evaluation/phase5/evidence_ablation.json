@@ -1,0 +1,5737 @@
+{
+  "configuration_version": "phase5-v1",
+  "config_sha256": {
+    "evidence_routing": "5705e01e3a4461bcd41ef6c2bed86b4d62993e0d3230d637067f4732eb4024a7",
+    "evidence": "7013a49d785d079db713f9ba7e38c1296a0786cad6fd5c245ecae16337a0e5f2",
+    "objectives": "b46cf528f384d001620054ee26b01b11c38841d8192595956157a22eef6f8b54",
+    "vessels": "4f66d38e634c1cc73076c45cccd921a65f7f8f4928984f5d5be5e89f53730c40",
+    "region": "2d82a0f98f5497f84b3b6a97a475ef486335aa7f8aab6b9ccbaa57081d9f910c",
+    "evaluation": "90fc31bd12721f1e3ef5bc6a490086d60daf68235078ddf1a1cd5ce950326ce0"
+  },
+  "synthetic_blocks": "72d8a13c61f91662399b947cc8f58b2bcc7606dc5a35d9b05b706e864315d562",
+  "module_sha256": {
+    "decision": "2c17c22cdab48afff4867fdaa1501e5f15c9c5dcbfe1a3e4d14b7735f6ba4692",
+    "evaluate": "45b7f153e24f82ccd502b23ea621c2423d808d1cec49dc6b2e9182c7f712f978",
+    "evidence_ablation": "f67bf8f6bcf3c21a3cb8418e9cabb233754d09e4edd28bd1b216053c1feb8fad",
+    "hazard": "87eecaafd1957a43143e2fb94d3f5f9c1d858539422f46c2082ff272ced6d514",
+    "quality": "b593d9df38f722148e9e3e4d85ac431a9ecda9644a13bce56b5b8fe3b5ebdf2b",
+    "routing": "94e72ad26178a2fa58cba55e57305e943b7bcc80871244c19733e057729b7702",
+    "routing_validation": "8934014b4cd73ebe43072dda1419540b3a50e456d18aa53880a4fa268547d0d2",
+    "scenarios": "d59d38187382e19e20c82b9d1e167bd646b5f2fb07ee899696bc7a3d7903792b"
+  },
+  "mode": "synthetic-fixture",
+  "dataset_id": "polaris-weddell-fixture-v2",
+  "model_version": "0.2.0",
+  "forecast_issue_time": "2024-09-15T12:00:00+00:00",
+  "data_availability_cutoff": "2024-09-15T12:00:00+00:00",
+  "departure_time": "2024-09-15T16:00:00+00:00",
+  "forecast_fit_block_span": [
+    48,
+    72
+  ],
+  "configuration": {
+    "seed": 59,
+    "members": 24,
+    "test_block_span": [
+      72,
+      96
+    ],
+    "departure_lead_hours": 4,
+    "vessels": [
+      "research",
+      "ice-capable"
+    ]
+  },
+  "objective": "balanced",
+  "start": [
+    7,
+    2
+  ],
+  "goal": [
+    7,
+    21
+  ],
+  "freshness_rules": {
+    "version": "evidence-v2",
+    "sic": {
+      "review_after_hours": 24,
+      "exclude_after_hours": 120
+    },
+    "iceberg": {
+      "review_after_hours": 48,
+      "exclude_after_hours": 96
+    }
+  },
+  "policy_summary": {
+    "B2": {
+      "runs": 24,
+      "selected": 22,
+      "abstained": 2,
+      "selected_evidence_ineligible": 12,
+      "unsupported_selection_rate_all_runs": 0.5,
+      "unsupported_selection_rate_among_selected": 0.5454545454545454
+    },
+    "B3": {
+      "runs": 24,
+      "selected": 12,
+      "abstained": 12,
+      "selected_evidence_ineligible": 0,
+      "unsupported_selection_rate_all_runs": 0.0,
+      "unsupported_selection_rate_among_selected": 0.0
+    }
+  },
+  "results": [
+    {
+      "case": "fresh_corridor",
+      "vessel": "research",
+      "scenario_set_id": "6ef90bb4d9e5bcbc",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "FORECAST_ASSESSED",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.995707761011305,
+          "public_cvar_90": 4.251177270118061,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.7885821767301198,
+            2.351461395649642,
+            1.593788926020215,
+            2.3297706446305444,
+            4.156420124564216,
+            2.203974468809369,
+            1.9542090206801352,
+            1.9719974384360672,
+            1.790591201941046,
+            3.0815118862670756,
+            2.4133711680765755,
+            1.8367686589738097,
+            2.259016391053452,
+            2.4831074683886527,
+            3.8419404334289964,
+            2.5428214222778585,
+            2.9140230502781983,
+            2.4483223014085156,
+            3.331000408645492,
+            2.636323153942754,
+            4.275176007028963,
+            3.5826097226850044,
+            4.6060986028021835,
+            2.9320485418548716
+          ],
+          "realized_mean_exposure": 2.763538942273907,
+          "realized_cvar_90": 4.393267774857014,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.995707761011305,
+          "public_cvar_90": 4.251177270118061,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.7885821767301198,
+            2.351461395649642,
+            1.593788926020215,
+            2.3297706446305444,
+            4.156420124564216,
+            2.203974468809369,
+            1.9542090206801352,
+            1.9719974384360672,
+            1.790591201941046,
+            3.0815118862670756,
+            2.4133711680765755,
+            1.8367686589738097,
+            2.259016391053452,
+            2.4831074683886527,
+            3.8419404334289964,
+            2.5428214222778585,
+            2.9140230502781983,
+            2.4483223014085156,
+            3.331000408645492,
+            2.636323153942754,
+            4.275176007028963,
+            3.5826097226850044,
+            4.6060986028021835,
+            2.9320485418548716
+          ],
+          "realized_mean_exposure": 2.763538942273907,
+          "realized_cvar_90": 4.393267774857014,
+          "realized_constraint_violations": 0
+        }
+      },
+      "paired": {
+        "same_schedule": true,
+        "B3_minus_B2_mean_exposure": 0.0,
+        "B3_minus_B2_cvar_90": 0.0
+      }
+    },
+    {
+      "case": "sic_review_age",
+      "vessel": "research",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-sic-review-age",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "LOW_CONFIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "STALE_SIC"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.995707761011305,
+          "public_cvar_90": 4.251177270118061,
+          "low_confidence_warning": true,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "LOW_CONFIDENCE",
+            "STALE_SIC"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.7885821767301198,
+            2.351461395649642,
+            1.593788926020215,
+            2.3297706446305444,
+            4.156420124564216,
+            2.203974468809369,
+            1.9542090206801352,
+            1.9719974384360672,
+            1.790591201941046,
+            3.0815118862670756,
+            2.4133711680765755,
+            1.8367686589738097,
+            2.259016391053452,
+            2.4831074683886527,
+            3.8419404334289964,
+            2.5428214222778585,
+            2.9140230502781983,
+            2.4483223014085156,
+            3.331000408645492,
+            2.636323153942754,
+            4.275176007028963,
+            3.5826097226850044,
+            4.6060986028021835,
+            2.9320485418548716
+          ],
+          "realized_mean_exposure": 2.763538942273907,
+          "realized_cvar_90": 4.393267774857014,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.995707761011305,
+          "public_cvar_90": 4.251177270118061,
+          "low_confidence_warning": true,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "LOW_CONFIDENCE",
+            "STALE_SIC"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.7885821767301198,
+            2.351461395649642,
+            1.593788926020215,
+            2.3297706446305444,
+            4.156420124564216,
+            2.203974468809369,
+            1.9542090206801352,
+            1.9719974384360672,
+            1.790591201941046,
+            3.0815118862670756,
+            2.4133711680765755,
+            1.8367686589738097,
+            2.259016391053452,
+            2.4831074683886527,
+            3.8419404334289964,
+            2.5428214222778585,
+            2.9140230502781983,
+            2.4483223014085156,
+            3.331000408645492,
+            2.636323153942754,
+            4.275176007028963,
+            3.5826097226850044,
+            4.6060986028021835,
+            2.9320485418548716
+          ],
+          "realized_mean_exposure": 2.763538942273907,
+          "realized_cvar_90": 4.393267774857014,
+          "realized_constraint_violations": 0
+        }
+      },
+      "paired": {
+        "same_schedule": true,
+        "B3_minus_B2_mean_exposure": 0.0,
+        "B3_minus_B2_cvar_90": 0.0
+      }
+    },
+    {
+      "case": "iceberg_review_age",
+      "vessel": "research",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-iceberg-review-age",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "LOW_CONFIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "STALE_ICEBERG"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.995707761011305,
+          "public_cvar_90": 4.251177270118061,
+          "low_confidence_warning": true,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "LOW_CONFIDENCE",
+            "STALE_ICEBERG"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.7885821767301198,
+            2.351461395649642,
+            1.593788926020215,
+            2.3297706446305444,
+            4.156420124564216,
+            2.203974468809369,
+            1.9542090206801352,
+            1.9719974384360672,
+            1.790591201941046,
+            3.0815118862670756,
+            2.4133711680765755,
+            1.8367686589738097,
+            2.259016391053452,
+            2.4831074683886527,
+            3.8419404334289964,
+            2.5428214222778585,
+            2.9140230502781983,
+            2.4483223014085156,
+            3.331000408645492,
+            2.636323153942754,
+            4.275176007028963,
+            3.5826097226850044,
+            4.6060986028021835,
+            2.9320485418548716
+          ],
+          "realized_mean_exposure": 2.763538942273907,
+          "realized_cvar_90": 4.393267774857014,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.995707761011305,
+          "public_cvar_90": 4.251177270118061,
+          "low_confidence_warning": true,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "LOW_CONFIDENCE",
+            "STALE_ICEBERG"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.7885821767301198,
+            2.351461395649642,
+            1.593788926020215,
+            2.3297706446305444,
+            4.156420124564216,
+            2.203974468809369,
+            1.9542090206801352,
+            1.9719974384360672,
+            1.790591201941046,
+            3.0815118862670756,
+            2.4133711680765755,
+            1.8367686589738097,
+            2.259016391053452,
+            2.4831074683886527,
+            3.8419404334289964,
+            2.5428214222778585,
+            2.9140230502781983,
+            2.4483223014085156,
+            3.331000408645492,
+            2.636323153942754,
+            4.275176007028963,
+            3.5826097226850044,
+            4.6060986028021835,
+            2.9320485418548716
+          ],
+          "realized_mean_exposure": 2.763538942273907,
+          "realized_cvar_90": 4.393267774857014,
+          "realized_constraint_violations": 0
+        }
+      },
+      "paired": {
+        "same_schedule": true,
+        "B3_minus_B2_mean_exposure": 0.0,
+        "B3_minus_B2_cvar_90": 0.0
+      }
+    },
+    {
+      "case": "localized_observation_gap",
+      "vessel": "research",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-localized-observation-gap",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "SIC_MISSING"
+        ],
+        "event_frequency": null,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": true,
+          "public_mean_exposure": null,
+          "public_cvar_90": null,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [
+            "SIC_MISSING"
+          ],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "SIC_MISSING"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.7885821767301198,
+            2.351461395649642,
+            1.593788926020215,
+            2.3297706446305444,
+            4.156420124564216,
+            2.203974468809369,
+            1.9542090206801352,
+            1.9719974384360672,
+            1.790591201941046,
+            3.0815118862670756,
+            2.4133711680765755,
+            1.8367686589738097,
+            2.259016391053452,
+            2.4831074683886527,
+            3.8419404334289964,
+            2.5428214222778585,
+            2.9140230502781983,
+            2.4483223014085156,
+            3.331000408645492,
+            2.636323153942754,
+            4.275176007028963,
+            3.5826097226850044,
+            4.6060986028021835,
+            2.9320485418548716
+          ],
+          "realized_mean_exposure": 2.763538942273907,
+          "realized_cvar_90": 4.393267774857014,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 3.125220229309417,
+          "public_cvar_90": 4.4440833761535234,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              1,
+              16,
+              16
+            ],
+            [
+              2,
+              17,
+              17
+            ],
+            [
+              3,
+              18,
+              18
+            ],
+            [
+              4,
+              19,
+              19
+            ],
+            [
+              5,
+              20,
+              20
+            ],
+            [
+              6,
+              21,
+              21
+            ],
+            [
+              7,
+              21,
+              22
+            ]
+          ],
+          "realized_exposure": [
+            2.9782377687350072,
+            2.4032691964739885,
+            1.7207654699413788,
+            2.447854498444501,
+            4.345048286892498,
+            2.326389067297631,
+            2.057841139335537,
+            2.0137120797315444,
+            1.8212273744711598,
+            3.2926802289809523,
+            2.491445046475933,
+            1.9791890469412416,
+            2.3412306277839936,
+            2.6070946496133165,
+            3.8943308180346494,
+            2.6823101614778224,
+            3.290870005751565,
+            2.5701994323538266,
+            3.5545373277670915,
+            2.7531905124421123,
+            4.48524009331484,
+            3.7445710734738338,
+            4.9114099665537845,
+            3.084379948691277
+          ],
+          "realized_mean_exposure": 2.9082093258741453,
+          "realized_cvar_90": 4.6394455727606765,
+          "realized_constraint_violations": 0
+        }
+      },
+      "paired": {
+        "same_schedule": false,
+        "B3_minus_B2_mean_exposure": 0.14467038360023832,
+        "B3_minus_B2_cvar_90": 0.24617779790366257
+      }
+    },
+    {
+      "case": "observation_barrier",
+      "vessel": "research",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-observation-barrier",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "SIC_MISSING"
+        ],
+        "event_frequency": null,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": true,
+          "public_mean_exposure": null,
+          "public_cvar_90": null,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [
+            "SIC_MISSING"
+          ],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "SIC_MISSING"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.7885821767301198,
+            2.351461395649642,
+            1.593788926020215,
+            2.3297706446305444,
+            4.156420124564216,
+            2.203974468809369,
+            1.9542090206801352,
+            1.9719974384360672,
+            1.790591201941046,
+            3.0815118862670756,
+            2.4133711680765755,
+            1.8367686589738097,
+            2.259016391053452,
+            2.4831074683886527,
+            3.8419404334289964,
+            2.5428214222778585,
+            2.9140230502781983,
+            2.4483223014085156,
+            3.331000408645492,
+            2.636323153942754,
+            4.275176007028963,
+            3.5826097226850044,
+            4.6060986028021835,
+            2.9320485418548716
+          ],
+          "realized_mean_exposure": 2.763538942273907,
+          "realized_cvar_90": 4.393267774857014,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": true
+        }
+      },
+      "paired": null
+    },
+    {
+      "case": "missing_sic_age",
+      "vessel": "research",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-missing-sic-age",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "SIC_OBSERVATION_UNAVAILABLE"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": true,
+          "public_mean_exposure": null,
+          "public_cvar_90": null,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [
+            "SIC_OBSERVATION_UNAVAILABLE"
+          ],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "SIC_OBSERVATION_UNAVAILABLE"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.7885821767301198,
+            2.351461395649642,
+            1.593788926020215,
+            2.3297706446305444,
+            4.156420124564216,
+            2.203974468809369,
+            1.9542090206801352,
+            1.9719974384360672,
+            1.790591201941046,
+            3.0815118862670756,
+            2.4133711680765755,
+            1.8367686589738097,
+            2.259016391053452,
+            2.4831074683886527,
+            3.8419404334289964,
+            2.5428214222778585,
+            2.9140230502781983,
+            2.4483223014085156,
+            3.331000408645492,
+            2.636323153942754,
+            4.275176007028963,
+            3.5826097226850044,
+            4.6060986028021835,
+            2.9320485418548716
+          ],
+          "realized_mean_exposure": 2.763538942273907,
+          "realized_cvar_90": 4.393267774857014,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": true
+        }
+      },
+      "paired": null
+    },
+    {
+      "case": "severe_sic_age",
+      "vessel": "research",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-severe-sic-age",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "SIC_OBSERVATION_TOO_OLD"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": true,
+          "public_mean_exposure": null,
+          "public_cvar_90": null,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [
+            "SIC_OBSERVATION_TOO_OLD"
+          ],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "SIC_OBSERVATION_TOO_OLD"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.7885821767301198,
+            2.351461395649642,
+            1.593788926020215,
+            2.3297706446305444,
+            4.156420124564216,
+            2.203974468809369,
+            1.9542090206801352,
+            1.9719974384360672,
+            1.790591201941046,
+            3.0815118862670756,
+            2.4133711680765755,
+            1.8367686589738097,
+            2.259016391053452,
+            2.4831074683886527,
+            3.8419404334289964,
+            2.5428214222778585,
+            2.9140230502781983,
+            2.4483223014085156,
+            3.331000408645492,
+            2.636323153942754,
+            4.275176007028963,
+            3.5826097226850044,
+            4.6060986028021835,
+            2.9320485418548716
+          ],
+          "realized_mean_exposure": 2.763538942273907,
+          "realized_cvar_90": 4.393267774857014,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": true
+        }
+      },
+      "paired": null
+    },
+    {
+      "case": "severe_iceberg_age",
+      "vessel": "research",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-severe-iceberg-age",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "ICEBERG_OBSERVATION_TOO_OLD"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": true,
+          "public_mean_exposure": null,
+          "public_cvar_90": null,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [
+            "ICEBERG_OBSERVATION_TOO_OLD"
+          ],
+          "warnings": [
+            "ICEBERG_OBSERVATION_TOO_OLD",
+            "LARGE_TRACKED_ICEBERGS_ONLY"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.7885821767301198,
+            2.351461395649642,
+            1.593788926020215,
+            2.3297706446305444,
+            4.156420124564216,
+            2.203974468809369,
+            1.9542090206801352,
+            1.9719974384360672,
+            1.790591201941046,
+            3.0815118862670756,
+            2.4133711680765755,
+            1.8367686589738097,
+            2.259016391053452,
+            2.4831074683886527,
+            3.8419404334289964,
+            2.5428214222778585,
+            2.9140230502781983,
+            2.4483223014085156,
+            3.331000408645492,
+            2.636323153942754,
+            4.275176007028963,
+            3.5826097226850044,
+            4.6060986028021835,
+            2.9320485418548716
+          ],
+          "realized_mean_exposure": 2.763538942273907,
+          "realized_cvar_90": 4.393267774857014,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": true
+        }
+      },
+      "paired": null
+    },
+    {
+      "case": "missing_iceberg_age",
+      "vessel": "research",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-missing-iceberg-age",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "ICEBERG_OBSERVATION_UNAVAILABLE"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": true,
+          "public_mean_exposure": null,
+          "public_cvar_90": null,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [
+            "ICEBERG_OBSERVATION_UNAVAILABLE"
+          ],
+          "warnings": [
+            "ICEBERG_OBSERVATION_UNAVAILABLE",
+            "LARGE_TRACKED_ICEBERGS_ONLY"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.7885821767301198,
+            2.351461395649642,
+            1.593788926020215,
+            2.3297706446305444,
+            4.156420124564216,
+            2.203974468809369,
+            1.9542090206801352,
+            1.9719974384360672,
+            1.790591201941046,
+            3.0815118862670756,
+            2.4133711680765755,
+            1.8367686589738097,
+            2.259016391053452,
+            2.4831074683886527,
+            3.8419404334289964,
+            2.5428214222778585,
+            2.9140230502781983,
+            2.4483223014085156,
+            3.331000408645492,
+            2.636323153942754,
+            4.275176007028963,
+            3.5826097226850044,
+            4.6060986028021835,
+            2.9320485418548716
+          ],
+          "realized_mean_exposure": 2.763538942273907,
+          "realized_cvar_90": 4.393267774857014,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": true
+        }
+      },
+      "paired": null
+    },
+    {
+      "case": "complete_numerical_gap",
+      "vessel": "research",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-complete-numerical-gap",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "SIC_MISSING",
+          "INSUFFICIENT_ENSEMBLE"
+        ],
+        "event_frequency": null,
+        "valid_members": 0,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": true
+        },
+        "B3": {
+          "abstained": true
+        }
+      },
+      "paired": null
+    },
+    {
+      "case": "partial_numerical_patch",
+      "vessel": "research",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-partial-numerical-patch",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "LOW_CONFIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "PARTIAL_ENSEMBLE"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 18,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 3.125220229309417,
+          "public_cvar_90": 4.4440833761535234,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              1,
+              16,
+              16
+            ],
+            [
+              2,
+              17,
+              17
+            ],
+            [
+              3,
+              18,
+              18
+            ],
+            [
+              4,
+              19,
+              19
+            ],
+            [
+              5,
+              20,
+              20
+            ],
+            [
+              6,
+              21,
+              21
+            ],
+            [
+              7,
+              21,
+              22
+            ]
+          ],
+          "realized_exposure": [
+            2.9782377687350072,
+            2.4032691964739885,
+            1.7207654699413788,
+            2.447854498444501,
+            4.345048286892498,
+            2.326389067297631,
+            2.057841139335537,
+            2.0137120797315444,
+            1.8212273744711598,
+            3.2926802289809523,
+            2.491445046475933,
+            1.9791890469412416,
+            2.3412306277839936,
+            2.6070946496133165,
+            3.8943308180346494,
+            2.6823101614778224,
+            3.290870005751565,
+            2.5701994323538266,
+            3.5545373277670915,
+            2.7531905124421123,
+            4.48524009331484,
+            3.7445710734738338,
+            4.9114099665537845,
+            3.084379948691277
+          ],
+          "realized_mean_exposure": 2.9082093258741453,
+          "realized_cvar_90": 4.6394455727606765,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 3.125220229309417,
+          "public_cvar_90": 4.4440833761535234,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              1,
+              16,
+              16
+            ],
+            [
+              2,
+              17,
+              17
+            ],
+            [
+              3,
+              18,
+              18
+            ],
+            [
+              4,
+              19,
+              19
+            ],
+            [
+              5,
+              20,
+              20
+            ],
+            [
+              6,
+              21,
+              21
+            ],
+            [
+              7,
+              21,
+              22
+            ]
+          ],
+          "realized_exposure": [
+            2.9782377687350072,
+            2.4032691964739885,
+            1.7207654699413788,
+            2.447854498444501,
+            4.345048286892498,
+            2.326389067297631,
+            2.057841139335537,
+            2.0137120797315444,
+            1.8212273744711598,
+            3.2926802289809523,
+            2.491445046475933,
+            1.9791890469412416,
+            2.3412306277839936,
+            2.6070946496133165,
+            3.8943308180346494,
+            2.6823101614778224,
+            3.290870005751565,
+            2.5701994323538266,
+            3.5545373277670915,
+            2.7531905124421123,
+            4.48524009331484,
+            3.7445710734738338,
+            4.9114099665537845,
+            3.084379948691277
+          ],
+          "realized_mean_exposure": 2.9082093258741453,
+          "realized_cvar_90": 4.6394455727606765,
+          "realized_constraint_violations": 0
+        }
+      },
+      "paired": {
+        "same_schedule": true,
+        "B3_minus_B2_mean_exposure": 0.0,
+        "B3_minus_B2_cvar_90": 0.0
+      }
+    },
+    {
+      "case": "sic_member_disagreement",
+      "vessel": "research",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-sic-member-disagreement",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "LOW_CONFIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "MODEL_DISAGREEMENT"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.995707761011305,
+          "public_cvar_90": 4.251177270118061,
+          "low_confidence_warning": true,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "LOW_CONFIDENCE",
+            "MODEL_DISAGREEMENT"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.7885821767301198,
+            2.351461395649642,
+            1.593788926020215,
+            2.3297706446305444,
+            4.156420124564216,
+            2.203974468809369,
+            1.9542090206801352,
+            1.9719974384360672,
+            1.790591201941046,
+            3.0815118862670756,
+            2.4133711680765755,
+            1.8367686589738097,
+            2.259016391053452,
+            2.4831074683886527,
+            3.8419404334289964,
+            2.5428214222778585,
+            2.9140230502781983,
+            2.4483223014085156,
+            3.331000408645492,
+            2.636323153942754,
+            4.275176007028963,
+            3.5826097226850044,
+            4.6060986028021835,
+            2.9320485418548716
+          ],
+          "realized_mean_exposure": 2.763538942273907,
+          "realized_cvar_90": 4.393267774857014,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.995707761011305,
+          "public_cvar_90": 4.251177270118061,
+          "low_confidence_warning": true,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "LOW_CONFIDENCE",
+            "MODEL_DISAGREEMENT"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.7885821767301198,
+            2.351461395649642,
+            1.593788926020215,
+            2.3297706446305444,
+            4.156420124564216,
+            2.203974468809369,
+            1.9542090206801352,
+            1.9719974384360672,
+            1.790591201941046,
+            3.0815118862670756,
+            2.4133711680765755,
+            1.8367686589738097,
+            2.259016391053452,
+            2.4831074683886527,
+            3.8419404334289964,
+            2.5428214222778585,
+            2.9140230502781983,
+            2.4483223014085156,
+            3.331000408645492,
+            2.636323153942754,
+            4.275176007028963,
+            3.5826097226850044,
+            4.6060986028021835,
+            2.9320485418548716
+          ],
+          "realized_mean_exposure": 2.763538942273907,
+          "realized_cvar_90": 4.393267774857014,
+          "realized_constraint_violations": 0
+        }
+      },
+      "paired": {
+        "same_schedule": true,
+        "B3_minus_B2_mean_exposure": 0.0,
+        "B3_minus_B2_cvar_90": 0.0
+      }
+    },
+    {
+      "case": "fresh_corridor",
+      "vessel": "ice-capable",
+      "scenario_set_id": "6ef90bb4d9e5bcbc",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "FORECAST_ASSESSED",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.6613663219218298,
+          "public_cvar_90": 3.7521157681231516,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.498247862949065,
+            2.123892033048327,
+            1.4053410131692685,
+            2.096900213880741,
+            3.660281465281429,
+            1.8794034838179723,
+            1.7102349382118962,
+            1.7686449518893526,
+            1.5932811876247528,
+            2.792506889057885,
+            2.1621479931679843,
+            1.5989813588232842,
+            2.0285601024409825,
+            2.2295071254970766,
+            3.4419155617610966,
+            2.2973351354366747,
+            2.587388854957277,
+            2.1527735136020394,
+            2.96687491154244,
+            2.306655828016546,
+            3.7257855679226024,
+            3.190682414365496,
+            4.082183321413814,
+            2.6008090488572773
+          ],
+          "realized_mean_exposure": 2.4541806156973034,
+          "realized_cvar_90": 3.8633672814370787,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.6613663219218298,
+          "public_cvar_90": 3.7521157681231516,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.498247862949065,
+            2.123892033048327,
+            1.4053410131692685,
+            2.096900213880741,
+            3.660281465281429,
+            1.8794034838179723,
+            1.7102349382118962,
+            1.7686449518893526,
+            1.5932811876247528,
+            2.792506889057885,
+            2.1621479931679843,
+            1.5989813588232842,
+            2.0285601024409825,
+            2.2295071254970766,
+            3.4419155617610966,
+            2.2973351354366747,
+            2.587388854957277,
+            2.1527735136020394,
+            2.96687491154244,
+            2.306655828016546,
+            3.7257855679226024,
+            3.190682414365496,
+            4.082183321413814,
+            2.6008090488572773
+          ],
+          "realized_mean_exposure": 2.4541806156973034,
+          "realized_cvar_90": 3.8633672814370787,
+          "realized_constraint_violations": 0
+        }
+      },
+      "paired": {
+        "same_schedule": true,
+        "B3_minus_B2_mean_exposure": 0.0,
+        "B3_minus_B2_cvar_90": 0.0
+      }
+    },
+    {
+      "case": "sic_review_age",
+      "vessel": "ice-capable",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-sic-review-age",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "LOW_CONFIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "STALE_SIC"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.6613663219218298,
+          "public_cvar_90": 3.7521157681231516,
+          "low_confidence_warning": true,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "LOW_CONFIDENCE",
+            "STALE_SIC"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.498247862949065,
+            2.123892033048327,
+            1.4053410131692685,
+            2.096900213880741,
+            3.660281465281429,
+            1.8794034838179723,
+            1.7102349382118962,
+            1.7686449518893526,
+            1.5932811876247528,
+            2.792506889057885,
+            2.1621479931679843,
+            1.5989813588232842,
+            2.0285601024409825,
+            2.2295071254970766,
+            3.4419155617610966,
+            2.2973351354366747,
+            2.587388854957277,
+            2.1527735136020394,
+            2.96687491154244,
+            2.306655828016546,
+            3.7257855679226024,
+            3.190682414365496,
+            4.082183321413814,
+            2.6008090488572773
+          ],
+          "realized_mean_exposure": 2.4541806156973034,
+          "realized_cvar_90": 3.8633672814370787,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.6613663219218298,
+          "public_cvar_90": 3.7521157681231516,
+          "low_confidence_warning": true,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "LOW_CONFIDENCE",
+            "STALE_SIC"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.498247862949065,
+            2.123892033048327,
+            1.4053410131692685,
+            2.096900213880741,
+            3.660281465281429,
+            1.8794034838179723,
+            1.7102349382118962,
+            1.7686449518893526,
+            1.5932811876247528,
+            2.792506889057885,
+            2.1621479931679843,
+            1.5989813588232842,
+            2.0285601024409825,
+            2.2295071254970766,
+            3.4419155617610966,
+            2.2973351354366747,
+            2.587388854957277,
+            2.1527735136020394,
+            2.96687491154244,
+            2.306655828016546,
+            3.7257855679226024,
+            3.190682414365496,
+            4.082183321413814,
+            2.6008090488572773
+          ],
+          "realized_mean_exposure": 2.4541806156973034,
+          "realized_cvar_90": 3.8633672814370787,
+          "realized_constraint_violations": 0
+        }
+      },
+      "paired": {
+        "same_schedule": true,
+        "B3_minus_B2_mean_exposure": 0.0,
+        "B3_minus_B2_cvar_90": 0.0
+      }
+    },
+    {
+      "case": "iceberg_review_age",
+      "vessel": "ice-capable",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-iceberg-review-age",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "LOW_CONFIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "STALE_ICEBERG"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.6613663219218298,
+          "public_cvar_90": 3.7521157681231516,
+          "low_confidence_warning": true,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "LOW_CONFIDENCE",
+            "STALE_ICEBERG"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.498247862949065,
+            2.123892033048327,
+            1.4053410131692685,
+            2.096900213880741,
+            3.660281465281429,
+            1.8794034838179723,
+            1.7102349382118962,
+            1.7686449518893526,
+            1.5932811876247528,
+            2.792506889057885,
+            2.1621479931679843,
+            1.5989813588232842,
+            2.0285601024409825,
+            2.2295071254970766,
+            3.4419155617610966,
+            2.2973351354366747,
+            2.587388854957277,
+            2.1527735136020394,
+            2.96687491154244,
+            2.306655828016546,
+            3.7257855679226024,
+            3.190682414365496,
+            4.082183321413814,
+            2.6008090488572773
+          ],
+          "realized_mean_exposure": 2.4541806156973034,
+          "realized_cvar_90": 3.8633672814370787,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.6613663219218298,
+          "public_cvar_90": 3.7521157681231516,
+          "low_confidence_warning": true,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "LOW_CONFIDENCE",
+            "STALE_ICEBERG"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.498247862949065,
+            2.123892033048327,
+            1.4053410131692685,
+            2.096900213880741,
+            3.660281465281429,
+            1.8794034838179723,
+            1.7102349382118962,
+            1.7686449518893526,
+            1.5932811876247528,
+            2.792506889057885,
+            2.1621479931679843,
+            1.5989813588232842,
+            2.0285601024409825,
+            2.2295071254970766,
+            3.4419155617610966,
+            2.2973351354366747,
+            2.587388854957277,
+            2.1527735136020394,
+            2.96687491154244,
+            2.306655828016546,
+            3.7257855679226024,
+            3.190682414365496,
+            4.082183321413814,
+            2.6008090488572773
+          ],
+          "realized_mean_exposure": 2.4541806156973034,
+          "realized_cvar_90": 3.8633672814370787,
+          "realized_constraint_violations": 0
+        }
+      },
+      "paired": {
+        "same_schedule": true,
+        "B3_minus_B2_mean_exposure": 0.0,
+        "B3_minus_B2_cvar_90": 0.0
+      }
+    },
+    {
+      "case": "localized_observation_gap",
+      "vessel": "ice-capable",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-localized-observation-gap",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "SIC_MISSING"
+        ],
+        "event_frequency": null,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": true,
+          "public_mean_exposure": null,
+          "public_cvar_90": null,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [
+            "SIC_MISSING"
+          ],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "SIC_MISSING"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.498247862949065,
+            2.123892033048327,
+            1.4053410131692685,
+            2.096900213880741,
+            3.660281465281429,
+            1.8794034838179723,
+            1.7102349382118962,
+            1.7686449518893526,
+            1.5932811876247528,
+            2.792506889057885,
+            2.1621479931679843,
+            1.5989813588232842,
+            2.0285601024409825,
+            2.2295071254970766,
+            3.4419155617610966,
+            2.2973351354366747,
+            2.587388854957277,
+            2.1527735136020394,
+            2.96687491154244,
+            2.306655828016546,
+            3.7257855679226024,
+            3.190682414365496,
+            4.082183321413814,
+            2.6008090488572773
+          ],
+          "realized_mean_exposure": 2.4541806156973034,
+          "realized_cvar_90": 3.8633672814370787,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.782236575739049,
+          "public_cvar_90": 3.9305984432954184,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              1,
+              16,
+              16
+            ],
+            [
+              2,
+              17,
+              17
+            ],
+            [
+              3,
+              18,
+              18
+            ],
+            [
+              4,
+              19,
+              19
+            ],
+            [
+              5,
+              20,
+              20
+            ],
+            [
+              6,
+              21,
+              21
+            ],
+            [
+              7,
+              21,
+              22
+            ]
+          ],
+          "realized_exposure": [
+            2.666627284255077,
+            2.174778447870606,
+            1.5188411484764082,
+            2.1979176516764456,
+            3.835918061451195,
+            1.9906503343323878,
+            1.8023073499126763,
+            1.8077744929786692,
+            1.6239778722333664,
+            2.9778280102129897,
+            2.234824157946941,
+            1.724962702074491,
+            2.097951423174177,
+            2.3455033863764116,
+            3.505438841938597,
+            2.4231554804321274,
+            2.9052135605667115,
+            2.2592716697165938,
+            3.169239223945382,
+            2.4169415707556845,
+            3.9315036984881493,
+            3.343646137648952,
+            4.354479549063546,
+            2.7383195659381947
+          ],
+          "realized_mean_exposure": 2.5852946508944075,
+          "realized_cvar_90": 4.091812696721739,
+          "realized_constraint_violations": 0
+        }
+      },
+      "paired": {
+        "same_schedule": false,
+        "B3_minus_B2_mean_exposure": 0.13111403519710407,
+        "B3_minus_B2_cvar_90": 0.22844541528466022
+      }
+    },
+    {
+      "case": "observation_barrier",
+      "vessel": "ice-capable",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-observation-barrier",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "SIC_MISSING"
+        ],
+        "event_frequency": null,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": true,
+          "public_mean_exposure": null,
+          "public_cvar_90": null,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [
+            "SIC_MISSING"
+          ],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "SIC_MISSING"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.498247862949065,
+            2.123892033048327,
+            1.4053410131692685,
+            2.096900213880741,
+            3.660281465281429,
+            1.8794034838179723,
+            1.7102349382118962,
+            1.7686449518893526,
+            1.5932811876247528,
+            2.792506889057885,
+            2.1621479931679843,
+            1.5989813588232842,
+            2.0285601024409825,
+            2.2295071254970766,
+            3.4419155617610966,
+            2.2973351354366747,
+            2.587388854957277,
+            2.1527735136020394,
+            2.96687491154244,
+            2.306655828016546,
+            3.7257855679226024,
+            3.190682414365496,
+            4.082183321413814,
+            2.6008090488572773
+          ],
+          "realized_mean_exposure": 2.4541806156973034,
+          "realized_cvar_90": 3.8633672814370787,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": true
+        }
+      },
+      "paired": null
+    },
+    {
+      "case": "missing_sic_age",
+      "vessel": "ice-capable",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-missing-sic-age",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "SIC_OBSERVATION_UNAVAILABLE"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": true,
+          "public_mean_exposure": null,
+          "public_cvar_90": null,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [
+            "SIC_OBSERVATION_UNAVAILABLE"
+          ],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "SIC_OBSERVATION_UNAVAILABLE"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.498247862949065,
+            2.123892033048327,
+            1.4053410131692685,
+            2.096900213880741,
+            3.660281465281429,
+            1.8794034838179723,
+            1.7102349382118962,
+            1.7686449518893526,
+            1.5932811876247528,
+            2.792506889057885,
+            2.1621479931679843,
+            1.5989813588232842,
+            2.0285601024409825,
+            2.2295071254970766,
+            3.4419155617610966,
+            2.2973351354366747,
+            2.587388854957277,
+            2.1527735136020394,
+            2.96687491154244,
+            2.306655828016546,
+            3.7257855679226024,
+            3.190682414365496,
+            4.082183321413814,
+            2.6008090488572773
+          ],
+          "realized_mean_exposure": 2.4541806156973034,
+          "realized_cvar_90": 3.8633672814370787,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": true
+        }
+      },
+      "paired": null
+    },
+    {
+      "case": "severe_sic_age",
+      "vessel": "ice-capable",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-severe-sic-age",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "SIC_OBSERVATION_TOO_OLD"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": true,
+          "public_mean_exposure": null,
+          "public_cvar_90": null,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [
+            "SIC_OBSERVATION_TOO_OLD"
+          ],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "SIC_OBSERVATION_TOO_OLD"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.498247862949065,
+            2.123892033048327,
+            1.4053410131692685,
+            2.096900213880741,
+            3.660281465281429,
+            1.8794034838179723,
+            1.7102349382118962,
+            1.7686449518893526,
+            1.5932811876247528,
+            2.792506889057885,
+            2.1621479931679843,
+            1.5989813588232842,
+            2.0285601024409825,
+            2.2295071254970766,
+            3.4419155617610966,
+            2.2973351354366747,
+            2.587388854957277,
+            2.1527735136020394,
+            2.96687491154244,
+            2.306655828016546,
+            3.7257855679226024,
+            3.190682414365496,
+            4.082183321413814,
+            2.6008090488572773
+          ],
+          "realized_mean_exposure": 2.4541806156973034,
+          "realized_cvar_90": 3.8633672814370787,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": true
+        }
+      },
+      "paired": null
+    },
+    {
+      "case": "severe_iceberg_age",
+      "vessel": "ice-capable",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-severe-iceberg-age",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "ICEBERG_OBSERVATION_TOO_OLD"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": true,
+          "public_mean_exposure": null,
+          "public_cvar_90": null,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [
+            "ICEBERG_OBSERVATION_TOO_OLD"
+          ],
+          "warnings": [
+            "ICEBERG_OBSERVATION_TOO_OLD",
+            "LARGE_TRACKED_ICEBERGS_ONLY"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.498247862949065,
+            2.123892033048327,
+            1.4053410131692685,
+            2.096900213880741,
+            3.660281465281429,
+            1.8794034838179723,
+            1.7102349382118962,
+            1.7686449518893526,
+            1.5932811876247528,
+            2.792506889057885,
+            2.1621479931679843,
+            1.5989813588232842,
+            2.0285601024409825,
+            2.2295071254970766,
+            3.4419155617610966,
+            2.2973351354366747,
+            2.587388854957277,
+            2.1527735136020394,
+            2.96687491154244,
+            2.306655828016546,
+            3.7257855679226024,
+            3.190682414365496,
+            4.082183321413814,
+            2.6008090488572773
+          ],
+          "realized_mean_exposure": 2.4541806156973034,
+          "realized_cvar_90": 3.8633672814370787,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": true
+        }
+      },
+      "paired": null
+    },
+    {
+      "case": "missing_iceberg_age",
+      "vessel": "ice-capable",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-missing-iceberg-age",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "ICEBERG_OBSERVATION_UNAVAILABLE"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": true,
+          "public_mean_exposure": null,
+          "public_cvar_90": null,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [
+            "ICEBERG_OBSERVATION_UNAVAILABLE"
+          ],
+          "warnings": [
+            "ICEBERG_OBSERVATION_UNAVAILABLE",
+            "LARGE_TRACKED_ICEBERGS_ONLY"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.498247862949065,
+            2.123892033048327,
+            1.4053410131692685,
+            2.096900213880741,
+            3.660281465281429,
+            1.8794034838179723,
+            1.7102349382118962,
+            1.7686449518893526,
+            1.5932811876247528,
+            2.792506889057885,
+            2.1621479931679843,
+            1.5989813588232842,
+            2.0285601024409825,
+            2.2295071254970766,
+            3.4419155617610966,
+            2.2973351354366747,
+            2.587388854957277,
+            2.1527735136020394,
+            2.96687491154244,
+            2.306655828016546,
+            3.7257855679226024,
+            3.190682414365496,
+            4.082183321413814,
+            2.6008090488572773
+          ],
+          "realized_mean_exposure": 2.4541806156973034,
+          "realized_cvar_90": 3.8633672814370787,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": true
+        }
+      },
+      "paired": null
+    },
+    {
+      "case": "complete_numerical_gap",
+      "vessel": "ice-capable",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-complete-numerical-gap",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "SIC_MISSING",
+          "INSUFFICIENT_ENSEMBLE"
+        ],
+        "event_frequency": null,
+        "valid_members": 0,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": true
+        },
+        "B3": {
+          "abstained": true
+        }
+      },
+      "paired": null
+    },
+    {
+      "case": "partial_numerical_patch",
+      "vessel": "ice-capable",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-partial-numerical-patch",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "LOW_CONFIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "PARTIAL_ENSEMBLE"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 18,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.782236575739049,
+          "public_cvar_90": 3.9305984432954184,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              1,
+              16,
+              16
+            ],
+            [
+              2,
+              17,
+              17
+            ],
+            [
+              3,
+              18,
+              18
+            ],
+            [
+              4,
+              19,
+              19
+            ],
+            [
+              5,
+              20,
+              20
+            ],
+            [
+              6,
+              21,
+              21
+            ],
+            [
+              7,
+              21,
+              22
+            ]
+          ],
+          "realized_exposure": [
+            2.666627284255077,
+            2.174778447870606,
+            1.5188411484764082,
+            2.1979176516764456,
+            3.835918061451195,
+            1.9906503343323878,
+            1.8023073499126763,
+            1.8077744929786692,
+            1.6239778722333664,
+            2.9778280102129897,
+            2.234824157946941,
+            1.724962702074491,
+            2.097951423174177,
+            2.3455033863764116,
+            3.505438841938597,
+            2.4231554804321274,
+            2.9052135605667115,
+            2.2592716697165938,
+            3.169239223945382,
+            2.4169415707556845,
+            3.9315036984881493,
+            3.343646137648952,
+            4.354479549063546,
+            2.7383195659381947
+          ],
+          "realized_mean_exposure": 2.5852946508944075,
+          "realized_cvar_90": 4.091812696721739,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.782236575739049,
+          "public_cvar_90": 3.9305984432954184,
+          "low_confidence_warning": false,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              1,
+              16,
+              16
+            ],
+            [
+              2,
+              17,
+              17
+            ],
+            [
+              3,
+              18,
+              18
+            ],
+            [
+              4,
+              19,
+              19
+            ],
+            [
+              5,
+              20,
+              20
+            ],
+            [
+              6,
+              21,
+              21
+            ],
+            [
+              7,
+              21,
+              22
+            ]
+          ],
+          "realized_exposure": [
+            2.666627284255077,
+            2.174778447870606,
+            1.5188411484764082,
+            2.1979176516764456,
+            3.835918061451195,
+            1.9906503343323878,
+            1.8023073499126763,
+            1.8077744929786692,
+            1.6239778722333664,
+            2.9778280102129897,
+            2.234824157946941,
+            1.724962702074491,
+            2.097951423174177,
+            2.3455033863764116,
+            3.505438841938597,
+            2.4231554804321274,
+            2.9052135605667115,
+            2.2592716697165938,
+            3.169239223945382,
+            2.4169415707556845,
+            3.9315036984881493,
+            3.343646137648952,
+            4.354479549063546,
+            2.7383195659381947
+          ],
+          "realized_mean_exposure": 2.5852946508944075,
+          "realized_cvar_90": 4.091812696721739,
+          "realized_constraint_violations": 0
+        }
+      },
+      "paired": {
+        "same_schedule": true,
+        "B3_minus_B2_mean_exposure": 0.0,
+        "B3_minus_B2_cvar_90": 0.0
+      }
+    },
+    {
+      "case": "sic_member_disagreement",
+      "vessel": "ice-capable",
+      "scenario_set_id": "6ef90bb4d9e5bcbc-sic-member-disagreement",
+      "probe": {
+        "cell": [
+          7,
+          12
+        ],
+        "valid_time": "2024-09-15T16:00:00+00:00",
+        "status": "LOW_CONFIDENCE",
+        "reason_codes": [
+          "LARGE_TRACKED_ICEBERGS_ONLY",
+          "MODEL_DISAGREEMENT"
+        ],
+        "event_frequency": 0.0,
+        "valid_members": 24,
+        "total_members": 24
+      },
+      "policies": {
+        "B2": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.6613663219218298,
+          "public_cvar_90": 3.7521157681231516,
+          "low_confidence_warning": true,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "LOW_CONFIDENCE",
+            "MODEL_DISAGREEMENT"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.498247862949065,
+            2.123892033048327,
+            1.4053410131692685,
+            2.096900213880741,
+            3.660281465281429,
+            1.8794034838179723,
+            1.7102349382118962,
+            1.7686449518893526,
+            1.5932811876247528,
+            2.792506889057885,
+            2.1621479931679843,
+            1.5989813588232842,
+            2.0285601024409825,
+            2.2295071254970766,
+            3.4419155617610966,
+            2.2973351354366747,
+            2.587388854957277,
+            2.1527735136020394,
+            2.96687491154244,
+            2.306655828016546,
+            3.7257855679226024,
+            3.190682414365496,
+            4.082183321413814,
+            2.6008090488572773
+          ],
+          "realized_mean_exposure": 2.4541806156973034,
+          "realized_cvar_90": 3.8633672814370787,
+          "realized_constraint_violations": 0
+        },
+        "B3": {
+          "abstained": false,
+          "selected_evidence_ineligible_schedule": false,
+          "public_mean_exposure": 2.6613663219218298,
+          "public_cvar_90": 3.7521157681231516,
+          "low_confidence_warning": true,
+          "exclusion_reason_codes": [],
+          "warnings": [
+            "LARGE_TRACKED_ICEBERGS_ONLY",
+            "LOW_CONFIDENCE",
+            "MODEL_DISAGREEMENT"
+          ],
+          "schedule": [
+            [
+              7,
+              2,
+              2
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              5,
+              4,
+              4
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              6
+            ],
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              9,
+              9
+            ],
+            [
+              1,
+              10,
+              10
+            ],
+            [
+              1,
+              11,
+              11
+            ],
+            [
+              1,
+              12,
+              12
+            ],
+            [
+              1,
+              13,
+              13
+            ],
+            [
+              1,
+              14,
+              14
+            ],
+            [
+              1,
+              15,
+              15
+            ],
+            [
+              2,
+              16,
+              16
+            ],
+            [
+              3,
+              17,
+              17
+            ],
+            [
+              4,
+              18,
+              18
+            ],
+            [
+              5,
+              19,
+              19
+            ],
+            [
+              6,
+              20,
+              20
+            ],
+            [
+              7,
+              21,
+              21
+            ]
+          ],
+          "realized_exposure": [
+            2.498247862949065,
+            2.123892033048327,
+            1.4053410131692685,
+            2.096900213880741,
+            3.660281465281429,
+            1.8794034838179723,
+            1.7102349382118962,
+            1.7686449518893526,
+            1.5932811876247528,
+            2.792506889057885,
+            2.1621479931679843,
+            1.5989813588232842,
+            2.0285601024409825,
+            2.2295071254970766,
+            3.4419155617610966,
+            2.2973351354366747,
+            2.587388854957277,
+            2.1527735136020394,
+            2.96687491154244,
+            2.306655828016546,
+            3.7257855679226024,
+            3.190682414365496,
+            4.082183321413814,
+            2.6008090488572773
+          ],
+          "realized_mean_exposure": 2.4541806156973034,
+          "realized_cvar_90": 3.8633672814370787,
+          "realized_constraint_violations": 0
+        }
+      },
+      "paired": {
+        "same_schedule": true,
+        "B3_minus_B2_mean_exposure": 0.0,
+        "B3_minus_B2_cvar_90": 0.0
+      }
+    }
+  ],
+  "replanning": {
+    "research": {
+      "sic_review_age": {
+        "decision": "retain",
+        "trigger_conditions": [
+          "EVIDENCE_DETERIORATED"
+        ],
+        "expected_delta": 0.0,
+        "tail_delta": 0.0
+      },
+      "iceberg_review_age": {
+        "decision": "retain",
+        "trigger_conditions": [
+          "EVIDENCE_DETERIORATED"
+        ],
+        "expected_delta": 0.0,
+        "tail_delta": 0.0
+      },
+      "localized_observation_gap": {
+        "decision": "switch",
+        "trigger_conditions": [
+          "CORRIDOR_INFEASIBLE_OR_UNSUPPORTED"
+        ],
+        "expected_delta": null,
+        "tail_delta": null
+      },
+      "observation_barrier": {
+        "decision": "abstain",
+        "trigger_conditions": [
+          "CORRIDOR_INFEASIBLE_OR_UNSUPPORTED"
+        ],
+        "expected_delta": null,
+        "tail_delta": null
+      },
+      "missing_iceberg_age": {
+        "decision": "abstain",
+        "trigger_conditions": [
+          "CORRIDOR_INFEASIBLE_OR_UNSUPPORTED"
+        ],
+        "expected_delta": null,
+        "tail_delta": null
+      }
+    },
+    "ice-capable": {
+      "sic_review_age": {
+        "decision": "retain",
+        "trigger_conditions": [
+          "EVIDENCE_DETERIORATED"
+        ],
+        "expected_delta": 0.0,
+        "tail_delta": 0.0
+      },
+      "iceberg_review_age": {
+        "decision": "retain",
+        "trigger_conditions": [
+          "EVIDENCE_DETERIORATED"
+        ],
+        "expected_delta": 0.0,
+        "tail_delta": 0.0
+      },
+      "localized_observation_gap": {
+        "decision": "switch",
+        "trigger_conditions": [
+          "CORRIDOR_INFEASIBLE_OR_UNSUPPORTED"
+        ],
+        "expected_delta": null,
+        "tail_delta": null
+      },
+      "observation_barrier": {
+        "decision": "abstain",
+        "trigger_conditions": [
+          "CORRIDOR_INFEASIBLE_OR_UNSUPPORTED"
+        ],
+        "expected_delta": null,
+        "tail_delta": null
+      },
+      "missing_iceberg_age": {
+        "decision": "abstain",
+        "trigger_conditions": [
+          "CORRIDOR_INFEASIBLE_OR_UNSUPPORTED"
+        ],
+        "expected_delta": null,
+        "tail_delta": null
+      }
+    }
+  },
+  "paired_summary": {
+    "joint_selections": 12,
+    "schedule_changes": 2,
+    "B3_minus_B2_mean_exposure": 0.02298203489977853,
+    "B3_minus_B2_mean_cvar_90": 0.039551934432360235
+  }
+}

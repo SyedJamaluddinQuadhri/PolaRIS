@@ -1,0 +1,18 @@
+{
+  "version": "phase5-v1",
+  "synthetic": {
+    "seed": 59,
+    "members": 24,
+    "test_block_span": [72, 96],
+    "departure_lead_hours": 4,
+    "vessels": ["research", "ice-capable"]
+  },
+  "exact_fixtures": [
+    {"id": "archived-reference", "shape": [3, 5], "seed": 26059, "step_km": 10, "last_bin": 5, "vessel": "research", "design": "random"},
+    {"id": "moving-ice-front", "shape": [3, 5], "seed": 42, "step_km": 24, "last_bin": 7, "vessel": "research", "design": "front"},
+    {"id": "localized-missing-and-land", "shape": [4, 5], "seed": 83, "step_km": 16, "last_bin": 6, "vessel": "ice-capable", "design": "gaps"},
+    {"id": "persistent-member-anomalies", "shape": [4, 5], "seed": 123, "step_km": 12, "last_bin": 6, "vessel": "research", "design": "persistent"},
+    {"id": "persistent-member-anomalies-ice-capable", "shape": [4, 5], "seed": 123, "step_km": 12, "last_bin": 6, "vessel": "ice-capable", "design": "persistent"},
+    {"id": "numerically-disconnected", "shape": [3, 5], "seed": 9, "step_km": 10, "last_bin": 6, "vessel": "research", "design": "barrier"}
+  ]
+}

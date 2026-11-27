@@ -93,7 +93,7 @@ export function Research() {
 
   return <main className="research">
     <div className="research-heading"><h1>Research validation</h1>
-      <p>Held-out forecast errors and controlled uncertainty experiments for SIH26059.</p></div>
+      <p>Frozen v2 evaluation reports for SIH26059. See the project documentation for the expanded phase experiments.</p></div>
     {loading && <div role="status">Loading evaluation reports…</div>}
     {error && <p role="alert">{error}</p>}
     {!loading && historical && <section className="panel report">

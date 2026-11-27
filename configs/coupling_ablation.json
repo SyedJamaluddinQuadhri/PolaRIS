@@ -1,0 +1,17 @@
+{
+  "protocol": "phase4-c1-v1",
+  "forecast_seed": 59,
+  "member_count": 24,
+  "holdout_blocks": [72, 96],
+  "additional_independent_seeds": [173, 341],
+  "vessels": ["research", "ice-capable"],
+  "tail_weight_multipliers": [0, 1, 3],
+  "bootstrap_seed": 390,
+  "bootstrap_replicates": 2000,
+  "designs": [
+    {"id": "initial-east-west", "case": "initial", "start": [7, 2], "goal": [7, 21], "departure_lead_hours": 4},
+    {"id": "corrected-east-west", "case": "update", "start": [7, 2], "goal": [7, 21], "departure_lead_hours": 2},
+    {"id": "initial-northeast", "case": "initial", "start": [5, 3], "goal": [9, 21], "departure_lead_hours": 4},
+    {"id": "corrected-southeast", "case": "update", "start": [10, 8], "goal": [5, 21], "departure_lead_hours": 2}
+  ]
+}

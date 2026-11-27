@@ -1,0 +1,308 @@
+{
+  "mode": "issue-time-realistic",
+  "scope": "sea-ice-only route benchmark",
+  "dataset_id": "noaa-nsidc-g10016-v4-retained-vintages",
+  "model_version": "0.2.0",
+  "split": "test",
+  "evaluation_period": [
+    "2026-10-16T00:00:00+00:00",
+    "2026-10-28T00:00:00+00:00"
+  ],
+  "issue_schedule": {
+    "name": "archived-midnight",
+    "utc_hour": 0,
+    "training_release_count": 0,
+    "rule": "Original 00:00 UTC held-out issue timestamps."
+  },
+  "issues": [
+    {
+      "issued_at": "2026-10-16T00:00:00+00:00",
+      "vintage": {
+        "input_observation_day": "2026-10-10",
+        "input_valid_at": "2026-10-10T23:59:59+00:00",
+        "input_available_at": "2026-10-15T12:12:31+00:00",
+        "input_sha256": "8a9a6e9fcc36f7f406aaae865e71d8157a88e6e7ab3c43db99312d803ec461e8",
+        "input_age_hours": 120.00027777777778,
+        "source_release_lag_hours": 108.2088888888889
+      }
+    },
+    {
+      "issued_at": "2026-10-17T00:00:00+00:00",
+      "vintage": {
+        "input_observation_day": "2026-10-11",
+        "input_valid_at": "2026-10-11T23:59:59+00:00",
+        "input_available_at": "2026-10-16T12:12:32+00:00",
+        "input_sha256": "d8ed4818fe2e9a8906a103d152770cbf00aa92aec484a0d887fe664bd9c16ea6",
+        "input_age_hours": 120.00027777777778,
+        "source_release_lag_hours": 108.20916666666666
+      }
+    },
+    {
+      "issued_at": "2026-10-18T00:00:00+00:00",
+      "vintage": {
+        "input_observation_day": "2026-10-12",
+        "input_valid_at": "2026-10-12T23:59:59+00:00",
+        "input_available_at": "2026-10-17T12:12:32+00:00",
+        "input_sha256": "262c1b167b77be24386ccea4acc84b27111b131949b296692d308537e0b16600",
+        "input_age_hours": 120.00027777777778,
+        "source_release_lag_hours": 108.20916666666666
+      }
+    },
+    {
+      "issued_at": "2026-10-19T00:00:00+00:00",
+      "vintage": {
+        "input_observation_day": "2026-10-13",
+        "input_valid_at": "2026-10-13T23:59:59+00:00",
+        "input_available_at": "2026-10-18T12:12:31+00:00",
+        "input_sha256": "1811f7f278aba78dbc2871547c1ec88db1a8104dde7460a5100aaf304c5d4519",
+        "input_age_hours": 120.00027777777778,
+        "source_release_lag_hours": 108.2088888888889
+      }
+    },
+    {
+      "issued_at": "2026-10-20T00:00:00+00:00",
+      "vintage": {
+        "input_observation_day": "2026-10-14",
+        "input_valid_at": "2026-10-14T23:59:59+00:00",
+        "input_available_at": "2026-10-19T12:12:32+00:00",
+        "input_sha256": "22b481bd19023c9f2e1470532983e5946fbd5b5916d90230167b1c2173029691",
+        "input_age_hours": 120.00027777777778,
+        "source_release_lag_hours": 108.20916666666666
+      }
+    },
+    {
+      "issued_at": "2026-10-21T00:00:00+00:00",
+      "vintage": {
+        "input_observation_day": "2026-10-15",
+        "input_valid_at": "2026-10-15T23:59:59+00:00",
+        "input_available_at": "2026-10-20T12:12:31+00:00",
+        "input_sha256": "eb08b96aa9d918bdb8d9a02b0ced205140f795a87463b7528fbdd64144b9fd38",
+        "input_age_hours": 120.00027777777778,
+        "source_release_lag_hours": 108.2088888888889
+      }
+    },
+    {
+      "issued_at": "2026-10-22T00:00:00+00:00",
+      "vintage": {
+        "input_observation_day": "2026-10-16",
+        "input_valid_at": "2026-10-16T23:59:59+00:00",
+        "input_available_at": "2026-10-21T12:12:31+00:00",
+        "input_sha256": "d190988086c5ef59500f0e5e6b0a60047b676a7d5e0e1329079a7fd07495b084",
+        "input_age_hours": 120.00027777777778,
+        "source_release_lag_hours": 108.2088888888889
+      }
+    },
+    {
+      "issued_at": "2026-10-23T00:00:00+00:00",
+      "vintage": {
+        "input_observation_day": "2026-10-17",
+        "input_valid_at": "2026-10-17T23:59:59+00:00",
+        "input_available_at": "2026-10-22T12:12:30+00:00",
+        "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+        "input_age_hours": 120.00027777777778,
+        "source_release_lag_hours": 108.20861111111111
+      }
+    },
+    {
+      "issued_at": "2026-10-24T00:00:00+00:00",
+      "vintage": {
+        "input_observation_day": "2026-10-17",
+        "input_valid_at": "2026-10-17T23:59:59+00:00",
+        "input_available_at": "2026-10-22T12:12:30+00:00",
+        "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+        "input_age_hours": 144.00027777777777,
+        "source_release_lag_hours": 108.20861111111111
+      }
+    },
+    {
+      "issued_at": "2026-10-25T00:00:00+00:00",
+      "vintage": {
+        "input_observation_day": "2026-10-17",
+        "input_valid_at": "2026-10-17T23:59:59+00:00",
+        "input_available_at": "2026-10-22T12:12:30+00:00",
+        "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+        "input_age_hours": 168.00027777777777,
+        "source_release_lag_hours": 108.20861111111111
+      }
+    },
+    {
+      "issued_at": "2026-10-26T00:00:00+00:00",
+      "vintage": {
+        "input_observation_day": "2026-10-17",
+        "input_valid_at": "2026-10-17T23:59:59+00:00",
+        "input_available_at": "2026-10-22T12:12:30+00:00",
+        "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+        "input_age_hours": 192.00027777777777,
+        "source_release_lag_hours": 108.20861111111111
+      }
+    },
+    {
+      "issued_at": "2026-10-27T00:00:00+00:00",
+      "vintage": {
+        "input_observation_day": "2026-10-17",
+        "input_valid_at": "2026-10-17T23:59:59+00:00",
+        "input_available_at": "2026-10-22T12:12:30+00:00",
+        "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+        "input_age_hours": 216.00027777777777,
+        "source_release_lag_hours": 108.20861111111111
+      }
+    },
+    {
+      "issued_at": "2026-10-28T00:00:00+00:00",
+      "vintage": {
+        "input_observation_day": "2026-10-17",
+        "input_valid_at": "2026-10-17T23:59:59+00:00",
+        "input_available_at": "2026-10-22T12:12:30+00:00",
+        "input_sha256": "3c54b7504e1ba17324e73b5cb8f847d1634da4d5488607e8d8d66974ca60ac5c",
+        "input_age_hours": 240.00027777777777,
+        "source_release_lag_hours": 108.20861111111111
+      }
+    }
+  ],
+  "diagnostics": {
+    "version": 1,
+    "attempts": 78,
+    "statuses": {
+      "endpoint_blocked_or_unassessed": 78
+    },
+    "primary_failure_counts": {
+      "SIC_OBSERVATION_TOO_OLD": 78
+    },
+    "overlapping_failure_counts": {
+      "BLOCKED_ENDPOINT": 78,
+      "SIC_OBSERVATION_TOO_OLD": 78,
+      "VESSEL_ICE_LIMIT": 52
+    },
+    "search_attempts": 0,
+    "routes_without_observed_verification": 0,
+    "spatial_connectivity_semantics": "Layers add geographic masking, available SIC, vessel limit and strict evidence in order. Null means an endpoint is excluded at that layer."
+  },
+  "sic_age_exclusion_hours": 120,
+  "corridors": {
+    "outer-peninsula": {
+      "start": [
+        27,
+        5
+      ],
+      "goal": [
+        31,
+        15
+      ]
+    },
+    "weddell-crossing": {
+      "start": [
+        26,
+        10
+      ],
+      "goal": [
+        26,
+        28
+      ]
+    },
+    "training-selected-control": {
+      "start": [
+        17,
+        2
+      ],
+      "goal": [
+        31,
+        2
+      ],
+      "training_minimum_open_fraction": 0.9230769230769231,
+      "training_straight_line_distance_km": 350.0,
+      "selection": "training SIC vintages only"
+    }
+  },
+  "vessel": {
+    "id": "ice-capable",
+    "label": "Ice-capable vessel",
+    "speed_kmh": 25.0,
+    "ice_limit": 0.87,
+    "clearance_km": 20.0,
+    "fuel_per_km": 1.22,
+    "ice_fuel_coefficient": 1.35,
+    "risk_preference": 0.85
+  },
+  "tail_level": 0.9,
+  "summary": {
+    "outer-peninsula": {
+      "fast": {
+        "issued_with_available_sic": 13,
+        "planned": 0,
+        "verified_sic_exposure": 0,
+        "mean_realized_sic_exposure_index_hours": null,
+        "observed_ice_limit_cases": 0
+      },
+      "safer": {
+        "issued_with_available_sic": 13,
+        "planned": 0,
+        "verified_sic_exposure": 0,
+        "mean_realized_sic_exposure_index_hours": null,
+        "observed_ice_limit_cases": 0
+      },
+      "paired_exposure_first_minus_fast": {
+        "n": 0,
+        "mean_exposure_delta_index_hours": null,
+        "mean_planned_eta_delta_hours": null
+      }
+    },
+    "weddell-crossing": {
+      "fast": {
+        "issued_with_available_sic": 13,
+        "planned": 0,
+        "verified_sic_exposure": 0,
+        "mean_realized_sic_exposure_index_hours": null,
+        "observed_ice_limit_cases": 0
+      },
+      "safer": {
+        "issued_with_available_sic": 13,
+        "planned": 0,
+        "verified_sic_exposure": 0,
+        "mean_realized_sic_exposure_index_hours": null,
+        "observed_ice_limit_cases": 0
+      },
+      "paired_exposure_first_minus_fast": {
+        "n": 0,
+        "mean_exposure_delta_index_hours": null,
+        "mean_planned_eta_delta_hours": null
+      }
+    },
+    "training-selected-control": {
+      "fast": {
+        "issued_with_available_sic": 13,
+        "planned": 0,
+        "verified_sic_exposure": 0,
+        "mean_realized_sic_exposure_index_hours": null,
+        "observed_ice_limit_cases": 0
+      },
+      "safer": {
+        "issued_with_available_sic": 13,
+        "planned": 0,
+        "verified_sic_exposure": 0,
+        "mean_realized_sic_exposure_index_hours": null,
+        "observed_ice_limit_cases": 0
+      },
+      "paired_exposure_first_minus_fast": {
+        "n": 0,
+        "mean_exposure_delta_index_hours": null,
+        "mean_planned_eta_delta_hours": null
+      }
+    }
+  },
+  "held_out_issues": 13,
+  "case_file": {
+    "name": "nrt_route_cases.json",
+    "sha256": "60db4d7ae85f9e985b7e8c619b5831b2b952a75c69d6c34359e94ead906b8b7c"
+  },
+  "inputs": {
+    "nrt_sic_cube.nc": "419d6a2b914cc0ee3f862c659b708f41d4bc97a748b8fff2288d5aca9665adb0",
+    "nrt_issue_index.csv": "5f0f9b57b9829824fa40081d856e26d9441574467e6113c3972fd8661703de1b",
+    "nrt_source_manifest.json": "a8693126f5220e61f749c3a1c5dbc25670de83dccc53a0f2d5eb0cb320cf6d60"
+  },
+  "limitations": [
+    "The route exposure index only uses SIC. Icebergs, wind, current, and bathymetry were not assessed.",
+    "Endpoints are fixed research grid cells. Vessel capabilities are illustrative.",
+    "Exposure uses the original route schedule and archived daily SIC at touched cells. Later observations are isolated from route planning. Daily mean SIC can span time before departure.",
+    "A deterministic member yields identical mean and CVaR. The experiment tests aging SIC and exposure trade-offs on real grids without joint hazard validation."
+  ]
+}

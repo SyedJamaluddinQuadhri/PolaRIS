@@ -1,0 +1,9 @@
+{
+  "version": "waypoint-comparison-v1",
+  "timing_repeats": 5,
+  "additional_exact_fixtures": [
+    {"id": "fractional-tail-persistent", "shape": [3, 4], "seed": 701, "step_km": 14, "last_bin": 6, "members": 16, "vessel": "research", "design": "persistent"},
+    {"id": "multibin-front", "shape": [4, 4], "seed": 702, "step_km": 51, "last_bin": 7, "members": 24, "vessel": "ice-capable", "design": "front"},
+    {"id": "masked-fractional-tail", "shape": [3, 4], "seed": 703, "step_km": 19, "last_bin": 6, "members": 16, "vessel": "research", "design": "gaps"}
+  ]
+}

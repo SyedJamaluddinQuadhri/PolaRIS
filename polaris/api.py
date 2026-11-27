@@ -32,8 +32,8 @@ from polaris.hazard import (
     query,
     valid_sic,
 )
-from polaris.quality import Quality
-from polaris.routing import Route, RouteMode, optimize, time_bin
+from polaris.quality import Quality, missing_sic_observation
+from polaris.routing import Route, RouteGraph, RouteMode, optimize, route_candidates, time_bin
 from polaris.scenarios import (
     COLS,
     ISSUE,
@@ -407,7 +407,10 @@ def sea_ice(request: ForecastRequest):
     scenario = build(request.case, request.method)
     values = scenario.sic[:, request.hour // 2]
     valid = valid_sic(values)
-    missing = scenario.land | scenario.missing | (valid.sum(axis=0) < MIN_MEMBER_FRACTION * len(values))
+    missing = (
+        scenario.land | missing_sic_observation(scenario.observed_sic, scenario.missing)
+        | (valid.sum(axis=0) < MIN_MEMBER_FRACTION * len(values))
+    )
     finite = np.where(valid, values, np.nan)
     lower = np.full(missing.shape, np.nan)
     upper = lower.copy()
@@ -481,12 +484,13 @@ def environment(case: Case = "initial", method: Pairing = "coupled", vessel: Ves
                 hour: Annotated[int, Query(ge=0, le=72, multiple_of=2)] = 0):
     grid = cached_field(case, method, vessel)
     scenario, idx = grid.scenario, hour // 2
+    observation_missing = missing_sic_observation(scenario.observed_sic, scenario.missing)
     cells = []
     for row in range(ROWS):
         for column in range(COLS):
             evidence = grid.evidence(row, column, idx)
             hazard_known = grid.estimate_available(row, column, idx)
-            source_in_scope = not (scenario.land[row, column] or scenario.missing[row, column])
+            source_in_scope = not (scenario.land[row, column] or observation_missing[row, column])
             sic_known = source_in_scope and (
                 grid.sic_valid[:, idx, row, column].sum() >= MIN_MEMBER_FRACTION * len(scenario.member_ids)
             )
@@ -495,7 +499,7 @@ def environment(case: Case = "initial", method: Pairing = "coupled", vessel: Ves
                 row=row, column=column, quality=evidence["status"],
                 sic_age_hours=evidence["sic_age_hours"], land=bool(scenario.land[row, column]),
                 restricted=bool(scenario.restricted[row, column]),
-                observed_sic=float(observation) if source_in_scope and 0 <= observation <= 1 else None,
+                observed_sic=float(observation) if source_in_scope else None,
                 forecast_sic=float(grid.mean_sic[idx, row, column]) if sic_known else None,
                 sic_spread=float(grid.disagreement[idx, row, column]) if sic_known else None,
                 hazard_frequency=float(grid.frequency[idx, row, column]) if hazard_known else None,
@@ -520,12 +524,11 @@ def observation_value(request: OptimizeRequest):
     depart = request.departure_at(grid)
     if request.method == "deterministic":
         raise HTTPException(422, "VOI needs a valid departure and probabilistic scenarios.")
-    found = plan(request.case, request.method, request.vessel, request.start, request.goal, depart)
-    if not found:
+    routes = route_candidates(RouteGraph(grid), request.start, request.goal, depart)
+    if not routes:
         raise HTTPException(409, "No feasible candidate routes for observation valuation.")
-    unique = list({route.path: route for route in found.values()}.values())
     lead = int((depart - grid.scenario.issue_time).total_seconds() / 3600)
-    return {"scenario_set_id": grid.scenario.id, "candidates": score_candidates(grid.scenario, unique, lead)}
+    return {"scenario_set_id": grid.scenario.id, "candidates": score_candidates(grid.scenario, routes, lead)}
 
 
 @app.post("/route/optimize", response_model=OptimizeResponse)

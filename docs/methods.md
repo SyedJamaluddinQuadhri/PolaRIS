@@ -24,6 +24,8 @@ A trigger requests pre-departure reevaluation while preserving the scheduled UTC
 
 VOI is exploratory and local to the candidate routes. It integrates the best expected action across two possible outcomes defined by a fitted median, deducts simulated severity-equivalent acquisition cost, and compares four selection policies across separate held-out outcomes. No live sensing requests are made.
 
+The Phase 6 audit reproduced zero regret in the original synthetic corridor. Bounded SIC controls with a decision-relevant signal showed a benefit after cost, while a dominant route and high-cost weak readings led to zero acquisition. [Phase 6 evaluation](decision_aware_information.md)
+
 ## Interpretation
 
 The final-product historical pilot tests forecasts. The newer NRT replay evaluates the evidence gate on historical SIC inputs. Joint issue-time evaluation needs matched iceberg targets, eligible regional forcing, real coupled scenario calibration and geographically independent validation. A null or worse result is retained in the reports. Vessel characteristics, safety buffers, and relative fuel coefficients are illustrative.

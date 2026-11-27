@@ -4,6 +4,7 @@ from datetime import timedelta
 from enum import StrEnum
 
 import numpy as np
+from numpy.typing import ArrayLike
 
 from polaris.data import config
 from polaris.scenarios import LEADS, ScenarioSet
@@ -22,6 +23,15 @@ class Quality(StrEnum):
     INSUFFICIENT = "INSUFFICIENT_EVIDENCE"
 
 
+def valid_sic(values: ArrayLike) -> np.ndarray:
+    sic = np.asarray(values)
+    return np.isfinite(sic) & (sic >= 0) & (sic <= 1)
+
+
+def missing_sic_observation(values: ArrayLike, missing: ArrayLike) -> np.ndarray:
+    return np.asarray(missing) | ~valid_sic(values)
+
+
 def freshness_reason(source: str, age: float | None) -> str | None:
     label = source.upper()
     if age is None or not np.isfinite(age) or age < 0:
@@ -37,7 +47,8 @@ def freshness_reason(source: str, age: float | None) -> str | None:
 def excluded_observation_cells(scenario: ScenarioSet) -> np.ndarray:
     iceberg_reason = freshness_reason("iceberg", scenario.iceberg_age_h) if scenario.assess_icebergs else None
     age = scenario.sic_age_h
-    return (scenario.missing | (iceberg_reason in EXCLUDED_EVIDENCE_REASONS)
+    return (missing_sic_observation(scenario.observed_sic, scenario.missing)
+            | (iceberg_reason in EXCLUDED_EVIDENCE_REASONS)
             | ~np.isfinite(age) | (age < 0) | (age > FRESHNESS["sic"]["exclude_after_hours"]))
 
 
@@ -46,10 +57,14 @@ def assess(scenario: ScenarioSet, y: int, x: int, bin_index: int, disagreement: 
     lead_hours = int(LEADS[bin_index])
     reasons = ["LARGE_TRACKED_ICEBERGS_ONLY" if scenario.assess_icebergs else "ICEBERGS_NOT_ASSESSED"]
     sic_age = float(scenario.sic_age_h[y, x])
-    observation_gap = bool(scenario.land[y, x] or scenario.missing[y, x])
+    land = scenario.land[y, x]
+    missing = scenario.missing[y, x] or (
+        not land and missing_sic_observation(scenario.observed_sic[y, x], False)
+    )
+    observation_gap = bool(land or missing)
     if scenario.land[y, x]:
         reasons.append("OUTSIDE_SENSOR_SCOPE")
-    if scenario.missing[y, x]:
+    if missing:
         reasons.append("SIC_MISSING")
     reasons.extend(reason for reason in reason_codes if reason not in reasons)
     sic_reason = freshness_reason("sic", sic_age)

@@ -116,27 +116,39 @@ def report_for(values: np.ndarray, days: list[date], sources: list[SourceTime],
     }
 
 
+def cached_vintages(data: xr.Dataset, manifest: dict) -> tuple[list[date], list[dict], list[SourceTime]]:
+    """Reconstruct release cutoffs and check them against the manifest and the cube."""
+    dates = pd.DatetimeIndex(data.time.values)
+    days = list(dates.date)
+    products = [item for item in manifest["products"] if "observation_date" in item]
+    records = {item["observation_date"]: item for item in products}
+    if (not dates.equals(dates.normalize()) or days != sorted(set(days))
+            or len(products) != len(records) or set(records) != {day.isoformat() for day in days}):
+        raise ValueError("Cached SIC dates disagree with the retained source records.")
+    inputs = [records[day.isoformat()] for day in days]
+    sources = []
+    for day, row in zip(days, inputs, strict=True):
+        valid = datetime.fromisoformat(row["coverage_end"])
+        ready = release_time(row["built_at"], row["coverage_end"], row["http_last_modified"])
+        retained = datetime.fromisoformat(row["used_available_at"]) if row["used_available_at"] else None
+        if valid.utcoffset() is None or valid.astimezone(UTC).date() != day or ready != retained:
+            raise ValueError("Cached SIC source timestamps disagree with the release audit.")
+        sources.append(SourceTime(valid, ready, "observation"))
+    expected = pd.to_datetime([item.available_at for item in sources], utc=True).tz_localize(None).as_unit("ns")
+    actual = pd.DatetimeIndex(data.available_at.values).as_unit("ns")
+    if not actual.equals(expected):
+        raise ValueError("Cached SIC availability timestamps disagree with the release audit.")
+    return days, inputs, sources
+
+
 def replay_cached(archive: Path, output: Path) -> dict:
     """Reproduce cutoff selection and SIC forecast verification without downloading inputs."""
     manifest = json.loads((archive / "nrt_source_manifest.json").read_text())
     cube = archive / manifest["cube"]["name"]
     if sha256(cube) != manifest["cube"]["sha256"]:
         raise ValueError("Cached SIC cube differs from the retained source manifest.")
-    records = {item["observation_date"]: item for item in manifest["products"] if "observation_date" in item}
     with xr.open_dataset(cube, engine="h5netcdf") as data:
-        days = list(pd.DatetimeIndex(data.time.values).date)
-        inputs = [records[day.isoformat()] for day in days]
-        available = [
-            release_time(row["built_at"], row["coverage_end"], row["http_last_modified"]) for row in inputs
-        ]
-        expected = pd.to_datetime(available, utc=True).tz_localize(None).as_unit("ns")
-        actual = pd.DatetimeIndex(data.available_at.values).as_unit("ns")
-        if not actual.equals(expected):
-            raise ValueError("Cached SIC availability timestamps disagree with the release audit.")
-        sources = [
-            SourceTime(datetime.fromisoformat(row["coverage_end"]), ready, "observation")
-            for row, ready in zip(inputs, available, strict=True)
-        ]
+        days, inputs, sources = cached_vintages(data, manifest)
         output.mkdir(parents=True, exist_ok=True)
         return report_for(data.sic.values, days, sources, inputs, output)
 

@@ -1,0 +1,2453 @@
+{
+  "mode": "synthetic-fixture",
+  "configuration": {
+    "version": "waypoint-comparison-v1",
+    "timing_repeats": 5,
+    "additional_exact_fixtures": [
+      {
+        "id": "fractional-tail-persistent",
+        "shape": [
+          3,
+          4
+        ],
+        "seed": 701,
+        "step_km": 14,
+        "last_bin": 6,
+        "members": 16,
+        "vessel": "research",
+        "design": "persistent"
+      },
+      {
+        "id": "multibin-front",
+        "shape": [
+          4,
+          4
+        ],
+        "seed": 702,
+        "step_km": 51,
+        "last_bin": 7,
+        "members": 24,
+        "vessel": "ice-capable",
+        "design": "front"
+      },
+      {
+        "id": "masked-fractional-tail",
+        "shape": [
+          3,
+          4
+        ],
+        "seed": 703,
+        "step_km": 19,
+        "last_bin": 6,
+        "members": 16,
+        "vessel": "research",
+        "design": "gaps"
+      }
+    ]
+  },
+  "archived_case_count": 6,
+  "routing_sha256": "94e72ad26178a2fa58cba55e57305e943b7bcc80871244c19733e057729b7702",
+  "issue_time": "2024-09-15T12:00:00+00:00",
+  "cases": [
+    {
+      "fixture": {
+        "id": "archived-reference",
+        "shape": [
+          3,
+          5
+        ],
+        "seed": 26059,
+        "step_km": 10,
+        "last_bin": 5,
+        "vessel": "research",
+        "design": "random"
+      },
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        1,
+        4
+      ],
+      "feasible_terminal_paths": 137,
+      "candidate_schedules": 5,
+      "objectives": {
+        "fast": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.27066666666666667,
+          "approximate_score": 0.27066666666666667,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 3.010206305464711,
+          "approximate_cvar_90": 3.010206305464711,
+          "independent_score_error": 0.0
+        },
+        "safer": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.21889114344237484,
+          "approximate_score": 0.21889114344237484,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 2.5993372522260128,
+          "approximate_cvar_90": 2.5993372522260128,
+          "independent_score_error": 0.0
+        },
+        "fuel": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.10745476319890536,
+          "approximate_score": 0.10745476319890536,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 3.010206305464711,
+          "approximate_cvar_90": 3.010206305464711,
+          "independent_score_error": 0.0
+        },
+        "balanced": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.2187978646894909,
+          "approximate_score": 0.21879786468949092,
+          "absolute_gap": 2.7755575615628914e-17,
+          "relative_gap": 1.2685487426953873e-16,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 2.6981273417197147,
+          "approximate_cvar_90": 2.698127341719715,
+          "independent_score_error": 2.7755575615628914e-17
+        }
+      },
+      "timing": {
+        "seconds": [
+          0.01251784700002645,
+          0.010087368000085917,
+          0.010397721000117599,
+          0.012000223999848458,
+          0.011981500000047163
+        ],
+        "median_seconds": 0.011981500000047163,
+        "feasible_modes": [
+          "fast",
+          "safer",
+          "fuel",
+          "balanced"
+        ]
+      }
+    },
+    {
+      "fixture": {
+        "id": "moving-ice-front",
+        "shape": [
+          3,
+          5
+        ],
+        "seed": 42,
+        "step_km": 24,
+        "last_bin": 7,
+        "vessel": "research",
+        "design": "front"
+      },
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        1,
+        4
+      ],
+      "feasible_terminal_paths": 2130,
+      "candidate_schedules": 3,
+      "objectives": {
+        "fast": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.27626666666666666,
+          "approximate_score": 0.27626666666666666,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 0.5772365066908973,
+          "approximate_cvar_90": 0.5772365066908973,
+          "independent_score_error": 0.0
+        },
+        "safer": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.08196526520287474,
+          "approximate_score": 0.08196526520287474,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 0.5772365066908973,
+          "approximate_cvar_90": 0.5772365066908973,
+          "independent_score_error": 0.0
+        },
+        "fuel": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.17079931030859727,
+          "approximate_score": 0.17079931030859727,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 0.5772365066908973,
+          "approximate_cvar_90": 0.5772365066908973,
+          "independent_score_error": 0.0
+        },
+        "balanced": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.17283631336396316,
+          "approximate_score": 0.17283631336396316,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 0.5772365066908973,
+          "approximate_cvar_90": 0.5772365066908973,
+          "independent_score_error": 0.0
+        }
+      },
+      "timing": {
+        "seconds": [
+          0.006153440000161936,
+          0.006998325000040495,
+          0.007236038999963057,
+          0.007315491999861479,
+          0.006429530999866984
+        ],
+        "median_seconds": 0.006998325000040495,
+        "feasible_modes": [
+          "fast",
+          "safer",
+          "fuel",
+          "balanced"
+        ]
+      }
+    },
+    {
+      "fixture": {
+        "id": "localized-missing-and-land",
+        "shape": [
+          4,
+          5
+        ],
+        "seed": 83,
+        "step_km": 16,
+        "last_bin": 6,
+        "vessel": "ice-capable",
+        "design": "gaps"
+      },
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        1,
+        4
+      ],
+      "feasible_terminal_paths": 440,
+      "candidate_schedules": 3,
+      "objectives": {
+        "fast": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.2730666666666667,
+          "approximate_score": 0.2730666666666667,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 2.3355760542453035,
+          "approximate_cvar_90": 2.3355760542453035,
+          "independent_score_error": 0.0
+        },
+        "safer": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.1326749670834313,
+          "approximate_score": 0.13431362899971452,
+          "absolute_gap": 0.0016386619162832294,
+          "relative_gap": 0.01235095023805639,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": false,
+          "exact_cvar_90": 1.4822579081570466,
+          "approximate_cvar_90": 1.6414236954849757,
+          "independent_score_error": 2.7755575615628914e-17
+        },
+        "fuel": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.15484206871941641,
+          "approximate_score": 0.15484206871941641,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 2.3355760542453035,
+          "approximate_cvar_90": 2.3355760542453035,
+          "independent_score_error": 0.0
+        },
+        "balanced": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.19428426616408428,
+          "approximate_score": 0.19428426616408426,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 1.6414236954849757,
+          "approximate_cvar_90": 1.6414236954849757,
+          "independent_score_error": 2.7755575615628914e-17
+        }
+      },
+      "timing": {
+        "seconds": [
+          0.009253412999896682,
+          0.00837829499982945,
+          0.008398189999979877,
+          0.008621123000011721,
+          0.009326784999984739
+        ],
+        "median_seconds": 0.008621123000011721,
+        "feasible_modes": [
+          "fast",
+          "safer",
+          "fuel",
+          "balanced"
+        ]
+      }
+    },
+    {
+      "fixture": {
+        "id": "persistent-member-anomalies",
+        "shape": [
+          4,
+          5
+        ],
+        "seed": 123,
+        "step_km": 12,
+        "last_bin": 6,
+        "vessel": "research",
+        "design": "persistent"
+      },
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        1,
+        4
+      ],
+      "feasible_terminal_paths": 1219,
+      "candidate_schedules": 3,
+      "objectives": {
+        "fast": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.2714666666666667,
+          "approximate_score": 0.2714666666666667,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 4.825150921690757,
+          "approximate_cvar_90": 4.825150921690757,
+          "independent_score_error": 0.0
+        },
+        "safer": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.184125445132622,
+          "approximate_score": 0.21760374796162585,
+          "absolute_gap": 0.03347830282900385,
+          "relative_gap": 0.18182333682826987,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": false,
+          "exact_cvar_90": 2.4233370232949953,
+          "approximate_cvar_90": 3.2959724380553292,
+          "independent_score_error": 0.0
+        },
+        "fuel": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.10748581843061872,
+          "approximate_score": 0.10748581843061872,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 4.825150921690757,
+          "approximate_cvar_90": 4.825150921690757,
+          "independent_score_error": 0.0
+        },
+        "balanced": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.207779713849474,
+          "approximate_score": 0.21692845961355606,
+          "absolute_gap": 0.009148745764082061,
+          "relative_gap": 0.04403098644514387,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": false,
+          "exact_cvar_90": 2.4233370232949953,
+          "approximate_cvar_90": 3.2959724380553292,
+          "independent_score_error": 0.0
+        }
+      },
+      "timing": {
+        "seconds": [
+          0.01204541800007064,
+          0.013855011999794442,
+          0.01879535900002338,
+          0.013374651999811249,
+          0.01283027099998435
+        ],
+        "median_seconds": 0.013374651999811249,
+        "feasible_modes": [
+          "fast",
+          "safer",
+          "fuel",
+          "balanced"
+        ]
+      }
+    },
+    {
+      "fixture": {
+        "id": "persistent-member-anomalies-ice-capable",
+        "shape": [
+          4,
+          5
+        ],
+        "seed": 123,
+        "step_km": 12,
+        "last_bin": 6,
+        "vessel": "ice-capable",
+        "design": "persistent"
+      },
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        1,
+        4
+      ],
+      "feasible_terminal_paths": 1219,
+      "candidate_schedules": 3,
+      "objectives": {
+        "fast": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.2714666666666667,
+          "approximate_score": 0.2714666666666667,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 3.3971765440203523,
+          "approximate_cvar_90": 3.3971765440203523,
+          "independent_score_error": 0.0
+        },
+        "safer": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.12402795399908936,
+          "approximate_score": 0.18096439919205393,
+          "absolute_gap": 0.05693644519296456,
+          "relative_gap": 0.45906139186479367,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": false,
+          "exact_cvar_90": 1.7061650148155671,
+          "approximate_cvar_90": 3.3971765440203523,
+          "independent_score_error": 0.0
+        },
+        "fuel": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.11309188013969138,
+          "approximate_score": 0.11309188013969138,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 3.3971765440203523,
+          "approximate_cvar_90": 3.3971765440203523,
+          "independent_score_error": 0.0
+        },
+        "balanced": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.18213231155444676,
+          "approximate_score": 0.196095135777437,
+          "absolute_gap": 0.01396282422299025,
+          "relative_gap": 0.07666308138199955,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "exact_path_in_candidate_set": false,
+          "exact_cvar_90": 1.7061650148155671,
+          "approximate_cvar_90": 3.3971765440203523,
+          "independent_score_error": 2.7755575615628914e-17
+        }
+      },
+      "timing": {
+        "seconds": [
+          0.012166674000127387,
+          0.012015702000098827,
+          0.011689097000044057,
+          0.011821596999880057,
+          0.011911802999975407
+        ],
+        "median_seconds": 0.011911802999975407,
+        "feasible_modes": [
+          "fast",
+          "safer",
+          "fuel",
+          "balanced"
+        ]
+      }
+    },
+    {
+      "fixture": {
+        "id": "numerically-disconnected",
+        "shape": [
+          3,
+          5
+        ],
+        "seed": 9,
+        "step_km": 10,
+        "last_bin": 6,
+        "vessel": "research",
+        "design": "barrier"
+      },
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        1,
+        4
+      ],
+      "feasible_terminal_paths": 0,
+      "candidate_schedules": 0,
+      "objectives": {
+        "fast": {
+          "exact_found": false,
+          "approximate_found": false
+        },
+        "safer": {
+          "exact_found": false,
+          "approximate_found": false
+        },
+        "fuel": {
+          "exact_found": false,
+          "approximate_found": false
+        },
+        "balanced": {
+          "exact_found": false,
+          "approximate_found": false
+        }
+      },
+      "timing": {
+        "seconds": [
+          0.00618058000009114,
+          0.006019152000135364,
+          0.005302598000071157,
+          0.005436425999960193,
+          0.005302799999981289
+        ],
+        "median_seconds": 0.005436425999960193,
+        "feasible_modes": []
+      }
+    },
+    {
+      "fixture": {
+        "id": "fractional-tail-persistent",
+        "shape": [
+          3,
+          4
+        ],
+        "seed": 701,
+        "step_km": 14,
+        "last_bin": 6,
+        "members": 16,
+        "vessel": "research",
+        "design": "persistent"
+      },
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        1,
+        3
+      ],
+      "feasible_terminal_paths": 1435,
+      "candidate_schedules": 2,
+      "objectives": {
+        "fast": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.20420000000000002,
+          "approximate_score": 0.20420000000000002,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 2.611524978264646,
+          "approximate_cvar_90": 2.611524978264646,
+          "independent_score_error": 0.0
+        },
+        "safer": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.1412934649900316,
+          "approximate_score": 0.14129346499003156,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 2.096474659343473,
+          "approximate_cvar_90": 2.096474659343473,
+          "independent_score_error": 2.7755575615628914e-17
+        },
+        "fuel": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.08362601472256138,
+          "approximate_score": 0.08362601472256138,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 2.611524978264646,
+          "approximate_cvar_90": 2.611524978264646,
+          "independent_score_error": 0.0
+        },
+        "balanced": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.15723909323020727,
+          "approximate_score": 0.1572390932302073,
+          "absolute_gap": 2.7755575615628914e-17,
+          "relative_gap": 1.7651828845764915e-16,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 2.096474659343473,
+          "approximate_cvar_90": 2.096474659343473,
+          "independent_score_error": 2.7755575615628914e-17
+        }
+      },
+      "timing": {
+        "seconds": [
+          0.006733580999934929,
+          0.00580609500002538,
+          0.005610456000113118,
+          0.005899912999893786,
+          0.005314769000051456
+        ],
+        "median_seconds": 0.00580609500002538,
+        "feasible_modes": [
+          "fast",
+          "safer",
+          "fuel",
+          "balanced"
+        ]
+      }
+    },
+    {
+      "fixture": {
+        "id": "multibin-front",
+        "shape": [
+          4,
+          4
+        ],
+        "seed": 702,
+        "step_km": 51,
+        "last_bin": 7,
+        "members": 24,
+        "vessel": "ice-capable",
+        "design": "front"
+      },
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        1,
+        3
+      ],
+      "feasible_terminal_paths": 7,
+      "candidate_schedules": 1,
+      "objectives": {
+        "fast": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.4153,
+          "approximate_score": 0.4153,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              6
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              6
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 2.2248369682610334,
+          "approximate_cvar_90": 2.224836968261033,
+          "independent_score_error": 0.0
+        },
+        "safer": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.22013692777315924,
+          "approximate_score": 0.2201369277731592,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              6
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              6
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 2.2248369682610334,
+          "approximate_cvar_90": 2.224836968261033,
+          "independent_score_error": 2.7755575615628914e-17
+        },
+        "fuel": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.3439408424497939,
+          "approximate_score": 0.3439408424497939,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              6
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              6
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 2.2248369682610334,
+          "approximate_cvar_90": 2.224836968261033,
+          "independent_score_error": 0.0
+        },
+        "balanced": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.3222975531348574,
+          "approximate_score": 0.32229755313485736,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              6
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              6
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 2.2248369682610334,
+          "approximate_cvar_90": 2.224836968261033,
+          "independent_score_error": 5.551115123125783e-17
+        }
+      },
+      "timing": {
+        "seconds": [
+          0.006885426000053485,
+          0.007005977000062558,
+          0.007043366000061724,
+          0.008256082000116294,
+          0.007376518999990367
+        ],
+        "median_seconds": 0.007043366000061724,
+        "feasible_modes": [
+          "fast",
+          "safer",
+          "fuel",
+          "balanced"
+        ]
+      }
+    },
+    {
+      "fixture": {
+        "id": "masked-fractional-tail",
+        "shape": [
+          3,
+          4
+        ],
+        "seed": 703,
+        "step_km": 19,
+        "last_bin": 6,
+        "members": 16,
+        "vessel": "research",
+        "design": "gaps"
+      },
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        1,
+        3
+      ],
+      "feasible_terminal_paths": 79,
+      "candidate_schedules": 1,
+      "objectives": {
+        "fast": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.20570000000000002,
+          "approximate_score": 0.20570000000000002,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 2.344826128211355,
+          "approximate_cvar_90": 2.344826128211355,
+          "independent_score_error": 0.0
+        },
+        "safer": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.18889115633046072,
+          "approximate_score": 0.18889115633046075,
+          "absolute_gap": 2.7755575615628914e-17,
+          "relative_gap": 1.4693951879394065e-16,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 2.344826128211355,
+          "approximate_cvar_90": 2.344826128211355,
+          "independent_score_error": 2.7755575615628914e-17
+        },
+        "fuel": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.1343828183321818,
+          "approximate_score": 0.1343828183321818,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 2.344826128211355,
+          "approximate_cvar_90": 2.344826128211355,
+          "independent_score_error": 0.0
+        },
+        "balanced": {
+          "exact_found": true,
+          "approximate_found": true,
+          "exact_score": 0.18620112249616627,
+          "approximate_score": 0.18620112249616627,
+          "absolute_gap": 0.0,
+          "relative_gap": 0.0,
+          "exact_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ]
+          ],
+          "approximate_path": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ]
+          ],
+          "exact_path_in_candidate_set": true,
+          "exact_cvar_90": 2.344826128211355,
+          "approximate_cvar_90": 2.344826128211355,
+          "independent_score_error": 0.0
+        }
+      },
+      "timing": {
+        "seconds": [
+          0.004819993999944927,
+          0.00463710799999717,
+          0.004237191999891365,
+          0.0048292260000835086,
+          0.00456622999990941
+        ],
+        "median_seconds": 0.00463710799999717,
+        "feasible_modes": [
+          "fast",
+          "safer",
+          "fuel",
+          "balanced"
+        ]
+      }
+    }
+  ],
+  "regional_demo_timing": {
+    "seconds": [
+      0.7494838560000971,
+      0.7516323980000834,
+      0.7713983589999316,
+      0.7636614489999829,
+      0.8212112619999061
+    ],
+    "median_seconds": 0.7636614489999829,
+    "feasible_modes": [
+      "fast",
+      "safer",
+      "fuel",
+      "balanced"
+    ]
+  }
+}

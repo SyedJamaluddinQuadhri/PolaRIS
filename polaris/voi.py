@@ -1,9 +1,11 @@
 """Discrete simulated value of information over the candidate route set."""
 
 from dataclasses import dataclass
+from time import perf_counter_ns
 
 import numpy as np
 
+from polaris.quality import missing_sic_observation, valid_sic
 from polaris.routing import Route
 from polaris.scenarios import LEADS, ScenarioSet
 
@@ -31,6 +33,7 @@ CANDIDATES = (
     Candidate("sic-central", "Sea-ice concentration near central corridor", 7, 13, 2, .10),
     Candidate("sic-south", "Sea-ice concentration near southern corridor", 3, 13, 2, .10),
 )
+NET_VALUE_TOLERANCE = 1e-12
 
 
 def samples(candidate: Candidate, sic: np.ndarray, iceberg: np.ndarray) -> np.ndarray:
@@ -41,7 +44,7 @@ def samples(candidate: Candidate, sic: np.ndarray, iceberg: np.ndarray) -> np.nd
 
 
 def condition(losses: np.ndarray, values: np.ndarray, cost: float) -> tuple[dict, float, tuple[int, int]]:
-    if (losses.ndim != 2 or losses.shape[1] != len(values) or not losses.size
+    if (losses.ndim != 2 or values.ndim != 1 or losses.shape[1] != values.size or not losses.size
             or not np.isfinite(losses).all() or not np.isfinite(values).all() or not np.isfinite(cost) or cost < 0):
         raise ValueError("VOI requires a route × scenario loss matrix aligned to possible observations.")
     median = float(np.median(values))
@@ -62,23 +65,50 @@ def condition(losses: np.ndarray, values: np.ndarray, cost: float) -> tuple[dict
     return report, median, (actions[0], actions[1])
 
 
-def score_candidates(scenario: ScenarioSet, routes: list[Route], departure_hour: int) -> list[dict]:
+def candidate_measurement(candidate: Candidate, scenario: ScenarioSet, departure_hour: int
+                          ) -> tuple[np.ndarray, bool] | None:
+    """Return a finite simulated signal and whether it can arrive before the decision."""
+    row, column = candidate.row, candidate.column
+    if candidate.lead_hours not in LEADS or (row is None) != (column is None):
+        return None
+    if row is None and not scenario.assess_icebergs:
+        return None
+    if (row is not None and column is not None
+            and not (0 <= row < scenario.sic.shape[2] and 0 <= column < scenario.sic.shape[3])):
+        return None
+    values = samples(candidate, scenario.sic, scenario.iceberg_m)
+    if not np.isfinite(values).all():
+        return None
+    feasible = candidate.lead_hours <= departure_hour
+    if row is not None and column is not None:
+        if not valid_sic(values).all():
+            return None
+        feasible = feasible and not (
+            scenario.land[row, column] or missing_sic_observation(
+                scenario.observed_sic[row, column], scenario.missing[row, column],
+            )
+        )
+    return values, bool(feasible)
+
+
+def score_candidates(scenario: ScenarioSet, routes: tuple[Route, ...] | list[Route],
+                     departure_hour: int) -> list[dict]:
+    if not routes:
+        return []
     losses = np.stack([r.loss for r in routes])
     results = []
     for candidate in CANDIDATES:
-        feasible = candidate.lead_hours <= departure_hour
-        if candidate.row is not None and candidate.column is not None:
-            feasible = feasible and not bool(scenario.missing[candidate.row, candidate.column])
-        values = samples(candidate, scenario.sic, scenario.iceberg_m)
-        if not np.isfinite(values).all():
+        measurement = candidate_measurement(candidate, scenario, departure_hour)
+        if measurement is None:
             continue
+        values, feasible = measurement
         report, median, _ = condition(losses, values, candidate.acquisition_cost)
         results.append({
             **report, "id": candidate.id, "observation": candidate.observation,
             "row": candidate.row, "column": candidate.column, "lead_hours": candidate.lead_hours,
             "simulated_cost": candidate.acquisition_cost,
             "spread": float(values.std()), "split_median": median,
-            "feasible": feasible, "recommended": feasible and report["net_voi"] > 0,
+            "feasible": feasible, "recommended": feasible and report["net_voi"] > NET_VALUE_TOLERANCE,
         })
     return sorted(results, key=lambda result: (bool(result["feasible"]), float(result["net_voi"])), reverse=True)
 
@@ -96,43 +126,83 @@ def evaluate_strategies(scenario: ScenarioSet, routes: list[Route], truth_arrays
 
 def compare_strategies(forecast_losses: np.ndarray, realized: np.ndarray,
                        trials: dict[str, ObservationTrial], seed: int) -> dict:
+    """Return the original metrics for the frozen evaluation pipeline."""
+    evaluation, _ = evaluate_policies(forecast_losses, realized, trials, seed)
+    keys = ("mean_regret", "observations", "total_acquisition_cost", "mean_regret_including_cost",
+            "observation_counts", "regret_reduction_per_observation")
+    return {name: {key: metrics[key] for key in keys} for name, metrics in evaluation["policies"].items()}
+
+
+def evaluate_policies(forecast_losses: np.ndarray, realized: np.ndarray,
+                      trials: dict[str, ObservationTrial], seed: int) -> tuple[dict, dict]:
+    """Fit on forecast members, then score fixed policies on separate realized episodes."""
+    if (forecast_losses.ndim != 2 or realized.ndim != 2 or forecast_losses.shape[0] != realized.shape[0]
+            or not forecast_losses.size or not realized.size
+            or not np.isfinite(forecast_losses).all() or not np.isfinite(realized).all()):
+        raise ValueError("Fit and realized losses require the same nonempty action axis and finite losses.")
     prior = int(np.argmin(forecast_losses.mean(axis=1)))
-    conditions, scores = {}, {}
+    start = perf_counter_ns()
+    candidates = {}
     for name, trial in trials.items():
+        if (trial.held_out.shape != (realized.shape[1],) or not np.isfinite(trial.held_out).all()
+                or not np.isfinite(trial.reference_scale) or trial.reference_scale <= 0):
+            raise ValueError("Held-out signals must align with realized episodes and scales must be positive.")
         report, median, actions = condition(forecast_losses, trial.forecast, trial.cost)
-        conditions[name] = (median, actions)
-        scores[name] = report["net_voi"]
+        high_probability = float((trial.forecast > median).mean())
+        candidates[name] = {
+            **report, "split_median": median, "conditional_actions": actions,
+            "outcome_probabilities": (1 - high_probability, high_probability),
+            "normalized_spread": float(trial.forecast.std() / trial.reference_scale), "cost": trial.cost,
+        }
+    fit_ms = (perf_counter_ns() - start) / 1e6
+    start = perf_counter_ns()
     names = list(trials)
-    chosen = max(names, key=lambda name: scores[name])
+    best = max(names, key=lambda name: candidates[name]["net_voi"], default=None)
+    chosen = best if best is not None and candidates[best]["net_voi"] > NET_VALUE_TOLERANCE else None
     rng = np.random.default_rng(seed)
-    widest = max(names, key=lambda name: trials[name].forecast.std() / trials[name].reference_scale)
+    widest = max(names, key=lambda name: candidates[name]["normalized_spread"], default=None)
+    episodes = realized.shape[1]
     policies: dict[str, list[str | None]] = {
-        "none": [None] * realized.shape[1],
-        "random": [names[i] for i in rng.integers(0, len(names), size=(realized.shape[1],)).tolist()],
-        "maximum_uncertainty": [widest] * realized.shape[1],
-        "decision_aware": [chosen if scores[chosen] > 0 else None] * realized.shape[1],
+        "none": [None] * episodes,
+        "random": [names[i] for i in rng.integers(0, len(names), size=(episodes,)).tolist()]
+        if names else [None] * episodes,
+        "maximum_uncertainty": [widest] * episodes,
+        "decision_aware": [chosen] * episodes,
     }
+    choices_ms = (perf_counter_ns() - start) / 1e6
     oracle = realized.min(axis=0)
     baseline = realized[prior] - oracle
-    results = {}
+    results, times = {}, {}
     for name, observations in policies.items():
-        regret, costs = [], []
+        start = perf_counter_ns()
+        regret, costs, selected = [], [], []
         for i, item in enumerate(observations):
-            if item is None:
-                regret.append(float(baseline[i]))
-                costs.append(0.)
-                continue
-            median, decisions = conditions[item]
-            value = trials[item].held_out[i]
-            regret.append(float(realized[decisions[int(value > median)], i] - oracle[i]))
-            costs.append(trials[item].cost)
+            action, cost = prior, 0.
+            if item is not None:
+                fitted = candidates[item]
+                high = int(trials[item].held_out[i] > fitted["split_median"])
+                action = fitted["conditional_actions"][high]
+                cost = trials[item].cost
+            selected.append(action)
+            regret.append(float(realized[action, i] - oracle[i]))
+            costs.append(cost)
         n = sum(item is not None for item in observations)
-        results[name] = {"mean_regret": float(np.mean(regret)), "observations": n,
-                         "total_acquisition_cost": sum(costs),
-                         "mean_regret_including_cost": float(np.mean(regret) + np.mean(costs)),
-                         "observation_counts": {key: observations.count(key) for key in names},
-                         "regret_reduction_per_observation": float((baseline.sum() - sum(regret)) / n) if n else None}
-    return results
+        savings = baseline - regret
+        results[name] = {
+            "mean_regret": float(np.mean(regret)), "observations": n,
+            "total_acquisition_cost": sum(costs),
+            "mean_regret_including_cost": float(np.mean(regret) + np.mean(costs)),
+            "observation_counts": {key: observations.count(key) for key in names},
+            "regret_reduction_per_observation": float((baseline.sum() - sum(regret)) / n) if n else None,
+            "mean_gross_regret_reduction": float(savings.mean()), "mean_net_regret_reduction": float(
+                np.mean(savings - costs)),
+            "route_changes": sum(action != prior for action in selected),
+            "episode_actions": selected,
+        }
+        times[name] = (perf_counter_ns() - start) / 1e6
+    return {"prior_action": prior, "candidate_scores": candidates, "policies": results}, {
+        "fit_candidates_ms": fit_ms, "construct_choices_ms": choices_ms, "evaluate_policies_ms": times,
+    }
 
 
 def decision_control(settings: dict) -> dict:

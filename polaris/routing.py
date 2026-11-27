@@ -65,8 +65,9 @@ class Route:
     loss: np.ndarray
     warnings: tuple[str, ...]
 
-    def score(self, mode: RouteMode, preference: float = 1) -> float:
+    def score(self, mode: RouteMode, preference: float = 1, *, tail_multiplier: float = 1) -> float:
         weights = objective_weights(mode, preference)
+        weights[4] *= tail_multiplier
         metrics = np.asarray([self.distance, self.eta, self.fuel, self.loss.mean(), cvar(self.loss, Q)])
         return float((metrics / SCALES) @ weights)
 
@@ -117,6 +118,14 @@ class RouteGraph:
 
     def _hazard_time(self, index: int) -> int:
         return 0 if self.static else index
+
+    def _warnings(self, state: State) -> set[str]:
+        row, column, time = state
+        evidence = self.evidence(row, column, self._hazard_time(time))
+        warnings = set(evidence["reason_codes"])
+        if evidence["status"] == Quality.LOW:
+            warnings.add(Quality.LOW.value)
+        return warnings
 
     def valid(self, cell: Cell, time: int) -> bool:
         r, c = cell
@@ -235,12 +244,8 @@ class RouteGraph:
             1 + self.grid.vessel.ice_fuel_coefficient * concentration
         )
         warning_set = set()
-        for row, column, time_index in self.edge_samples(state, endpoint):
-            t = self._hazard_time(time_index)
-            evidence = self.evidence(row, column, t)
-            warning_set.update(evidence["reason_codes"])
-            if evidence["status"] == Quality.LOW:
-                warning_set.add(Quality.LOW.value)
+        for sample in self.edge_samples(state, endpoint):
+            warning_set.update(self._warnings(sample))
         return Edge((dy, dx, arrival), distance, hours, fuel, loss, tuple(sorted(warning_set)))
 
     def replay(self, cells: tuple[Cell, ...], depart: datetime) -> Route | None:
@@ -250,7 +255,7 @@ class RouteGraph:
         path = [(*cells[0], time)]
         loss = np.zeros(len(self.grid.scenario.member_ids))
         distance = hours = fuel = 0.
-        warnings: set[str] = set()
+        warnings = self._warnings(path[0])
         for y, x in cells[1:]:
             if (y - path[-1][0], x - path[-1][1]) not in NEIGHBORS:
                 raise ValueError("Route contains a nonadjacent step.")
@@ -311,6 +316,28 @@ class RouteGraph:
         return None
 
 
+def _refine_waypoints(graph: RouteGraph, route: Route, mode: RouteMode) -> Route:
+    """One sweep of single-cell substitutions, scored after replaying the complete route."""
+    preference = graph.grid.vessel.risk_preference
+    cells = [state[:2] for state in route.path]
+    best_score = route.score(mode, preference)
+    for i in range(1, len(cells) - 1):
+        previous, current, following = cells[i - 1:i + 2]
+        for dr, dc in NEIGHBORS:
+            y, x = previous[0] + dr, previous[1] + dc
+            if (y, x) in (current, cells[-1]) or (following[0] - y, following[1] - x) not in NEIGHBORS:
+                continue
+            # A different SIC can change all subsequent arrivals and edge constraints.
+            trial = graph.replay((*cells[:i], (y, x), *cells[i + 1:]), route.depart)
+            if trial is None:
+                continue
+            score = trial.score(mode, preference)
+            if score < best_score - 1e-12:
+                route, best_score = trial, score
+                cells[i] = (y, x)
+    return route
+
+
 def route_candidates(graph: RouteGraph, start: Cell, goal: Cell, depart: datetime) -> tuple[Route, ...]:
     preference = graph.grid.vessel.risk_preference
     candidates: dict[tuple[State, ...], Route] = {}
@@ -329,6 +356,14 @@ def route_candidates(graph: RouteGraph, start: Cell, goal: Cell, depart: datetim
         route = graph.shortest(start, goal, depart, weights, member=member, north_bias=bias)
         if route:
             candidates[route.path] = route
+    # The scalar searches already optimize objectives with no tail term. Refine
+    # the other incumbents using joint member losses, keeping all original candidates.
+    original = tuple(candidates.values())
+    for mode in MODES:
+        if objective_weights(mode, preference)[4] > 0:
+            incumbent = min(original, key=lambda route: route.score(mode, preference))
+            refined = _refine_waypoints(graph, incumbent, mode)
+            candidates[refined.path] = refined
     return tuple(candidates.values())
 
 

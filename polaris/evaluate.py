@@ -173,7 +173,7 @@ def ensemble_metrics(scenarios: np.ndarray, truth: np.ndarray) -> dict:
 
 def synthetic_truths(standard: ScenarioSet, vessel: VesselProfile, test_span: tuple[int, int]
                      ) -> tuple[tuple[np.ndarray, ...], list[HazardField]]:
-    truth_arrays = simulated_environment(np.arange(*test_span), "initial")
+    truth_arrays = simulated_environment(np.arange(*test_span), standard.case)
     grids = [
         field(replace(standard, member_ids=(f"truth:{i}",), sic=sic[None], iceberg_m=berg[None],
                       wind_m_s=wind[None], current_m_s=current[None]), vessel)

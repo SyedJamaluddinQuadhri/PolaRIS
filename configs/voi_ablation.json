@@ -1,0 +1,21 @@
+{
+  "version": "phase6-v1",
+  "synthetic_route_control": {
+    "seed": 6059,
+    "random_policy_seed": 6060,
+    "fit_episodes": 256,
+    "test_episodes": 384,
+    "step_km": 16,
+    "departure_lead_hours": 4,
+    "observation_lead_hours": 2,
+    "transition_end_hour": 12,
+    "cost_multipliers": [0.5, 1, 2, 5, 10],
+    "measurement_sd_sic": 0.045,
+    "candidate_costs": {"north-sic": 0.12, "south-sic": 0.12, "off-route-sic": 0.08},
+    "designs": [
+      {"id": "persistent-cross-corridor-regime", "early_sic_anomaly": 0.13, "late_sic_anomaly": 0.19, "north_mean_offset": 0.0},
+      {"id": "weak-early-indicator", "early_sic_anomaly": 0.02, "late_sic_anomaly": 0.19, "north_mean_offset": 0.0},
+      {"id": "dominant-southern-corridor", "early_sic_anomaly": 0.04, "late_sic_anomaly": 0.08, "north_mean_offset": 0.11}
+    ]
+  }
+}

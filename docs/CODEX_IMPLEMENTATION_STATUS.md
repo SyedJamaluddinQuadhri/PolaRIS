@@ -1,5 +1,296 @@
 # PolaRIS implementation status
 
+## Route optimization improvement · 24 November 2026
+
+### Phase completed
+
+Improved risk-sensitive routing in the Phase 7 working tree based on `4533dc89726f6a64d268a2247e9b00d29016540e`. Reproduced all six archived synthetic fixture records, including all timed paths and scores, before changing the optimizer. The old and new routing module hashes are recorded in the two new result files.
+
+### Root cause
+
+Five exact winners were absent from the scalar A* candidate pool. The full-path CVaR computation agreed with independent rescoring. The scalar searches could discard a route with a different distribution of accumulated member losses even though that route scored better after later legs.
+
+### Code changes
+
+| File | Modification |
+|---|---|
+| `polaris/routing.py` | Added a single sweep of feasible waypoint substitutions for the original safer and balanced incumbents. Full replay recalculates timings, eligibility and route-level member losses. The original candidates are retained. |
+| `polaris/routing_validation.py` | Extracted fixture construction for reuse in timing measurements and allowed larger ensembles for fractional-tail tests. Enumeration and independent objective calculations are preserved. |
+| `configs/route_optimization.json`, `scripts/benchmark_route_optimization.py` | Added three synthetic exact fixtures and a common runner for enumeration and five cold-graph optimizer timings per case, including one regional demo. |
+| `tests/test_evidence_routing.py` | Pinned bounds on archived gaps, checked all objectives against their prior scores, added fractional-tail and multi-bin exact comparisons, and tested a detour whose later arrival encounters missing data. |
+| `data/evaluation/route_optimization/before.json`, `after.json` | Saved both executed benchmark runs separately, including all scores, paths, candidate counts, feasibility, CVaRs and timing samples. |
+| `docs/routing_correctness.md`, `docs/CODEX_IMPLEMENTATION_STATUS.md` | Recorded measurements, the remaining local optimum, verification, and reproduction instructions. |
+
+### Verification
+
+Commands ran in `/workspace/polaris`. Python, pytest, Ruff and mypy below resolve to `/workspace/work/venv/bin/`.
+
+| Command or check | Result |
+|---|---|
+| `python -m scripts.benchmark_route_optimization --output data/evaluation/route_optimization/before.json` | All six original scientific records matched the archived Phase 5 cases. Reproduced 15/20 exact feasible objectives, 45.91% worst gap. |
+| `pytest -q tests/test_evidence_routing.py -k 'archived_exact or fractional_tail_and_multibin'` before the algorithm change | Confirmed failure of the improvement assertion (five original gaps). Also found an initial test fixture with 37 km spacing allowed one-bin winning routes. Increased spacing to 51 km to exercise multi-bin travel for the 25 km/h vessel. The three added cases then passed on the old solver; the saved before/after runs use the same 51 km input. |
+| `python -m scripts.benchmark_route_optimization --output data/evaluation/route_optimization/after.json` | 18/20 archived and 12/12 added exact feasible objectives. Worst gap 17.44%. All 36 feasibility decisions matched enumeration. |
+| `python -m scripts.benchmark_route_optimization --output /tmp/polaris-waypoint-repeat.json` | Compared all nine case records excluding timing. Paths, scores, CVaR and feasibility reproduced exactly. |
+| `pytest -q tests/test_evidence_routing.py` | 19 passed, including full-route replay after a timing change. |
+| `pytest -q` | 105 passed. One upstream Starlette TestClient deprecation warning. |
+| `ruff check .`, `mypy polaris scripts/benchmark_route_optimization.py --ignore-missing-imports`, `git diff --check` | Passed. mypy checked 25 source files. |
+| `POLARIS_PORT=8784 POLARIS_PYTHON=/workspace/work/venv/bin/python /workspace/work/venv/bin/python -m scripts.verify_offline_demo` | Started the actual FastAPI application with outbound TCP and UDP blocked. |
+| `POLARIS_URL=http://127.0.0.1:8784 POLARIS_CHROMIUM=/usr/bin/chromium npm --prefix frontend test` | 9 passed against the running application, including route generation, live route table, and replanning. |
+
+### Scientific implications
+
+On the original 20 feasible objective comparisons, mean relative gap fell from 3.87% to 1.00%. In the largest-gap case the safer route's forecast CVaR₉₀ fell from 3.397 to 2.271 severity-hours. The exact safer route scored 1.706 severity-hours on this metric. Median regional demo optimization time increased from 0.764 to 0.863 seconds. The added fixtures all matched before and after. [Full results and per-objective comparison](routing_correctness.md)
+
+### Remaining issues
+
+Two objectives on the persistent-anomaly ice-capable fixture still miss the exact path. Its two intermediate waypoint changes must be considered together to reach it from the new selection. Enumeration uses the same finite forecast bins and edge constraints. General optimality and operational safety remain unverified.
+
+### Next priority
+
+This routing phase is complete. A future routing study could measure the additional cost and benefit of searching paired-waypoint changes on independent fixtures.
+
+## Phase 7 engineering and scientific readiness for PolaRIS v2
+
+### Phase completed
+
+**Complete · 22 November 2026.** The native SIH demonstration passed with the application running locally and outbound networking blocked at the server and browser boundaries. Verification used the working tree based on `4533dc89726f6a64d268a2247e9b00d29016540e`, including the earlier phase changes.
+
+### Root cause
+
+The observed SIC overlay drew the observation field, but the map inspector always displayed forecast SIC. The live browser comparison reproduced 52.8% displayed against a 53.4% observation. The inspector now selects the matching field and identifies its source.
+
+### Code changes
+
+- Updated the SIC inspector and identified the research view as the frozen v2 report set.
+- Expanded the Playwright suite with live HTTP contract checks, browser/API numeric comparisons, provenance checks, and offline request enforcement. Added a Linux verification launcher and GitHub Actions workflow.
+- Updated the installation and demo guide. The [readiness report](phase7_readiness.md) classifies each component and records test commands, changed files, and blockers.
+
+### Verification
+
+| Command or procedure | Result |
+| --- | --- |
+| `python -m pip install -e '.[dev]'` with cached dependencies, `python -m pip check`, and clean cached `npm ci --offline` | Passed. |
+| `pytest -q`, `ruff check .`, `mypy polaris scripts/verify_offline_demo.py --ignore-missing-imports` | 101 passed and both static checks passed. |
+| `npm --prefix frontend run build` | Passed with local Swagger assets. |
+| `POLARIS_PORT=8773 POLARIS_PYTHON=/workspace/work/venv/bin/python /workspace/work/venv/bin/python -m scripts.verify_offline_demo`, followed by `POLARIS_URL=http://127.0.0.1:8773 POLARIS_CHROMIUM=/usr/bin/chromium npm --prefix frontend test` | 9 passed. Browser tests verified no attempted off-origin requests. |
+| `docker build --check -f docker/Dockerfile .` and `docker compose config --quiet` | Passed. Actual build and cached-image launch hit the rootless Docker storage limit. |
+| `python -m scripts.evaluate_revision --output /tmp/polaris-phase7-v2` and the five Phase 2–6 evaluators | All completed, including optional CPU CNN inference. Nine Phase 2–6 scientific artifacts reproduced byte-for-byte. |
+
+### Scientific implications
+
+The dashboard identifies simulated navigation forecasts and distinguishes synthetic, archival, prescribed-forcing, and issue-time evaluation reports. Archived science was reproducible. Phase 2–6 evidence and limitations remain applicable, including the 45.91% maximum small-grid routing approximation gap and the original corridor's null VOI result.
+
+### Remaining issues
+
+Docker image execution needs a host with more writable layer storage. The hosted CI run and presentation-machine rehearsal are pending. Joint historical validation still needs matched issue-time iceberg observations and independent navigation outcomes.
+
+### Next priority
+
+Phase 7 concludes this session.
+
+## Phase 6 C3 decision-aware value of information for PolaRIS v2
+
+### Phase completed
+
+**Complete · 22 November 2026.** Worked from `main` at `4533dc89726f6a64d268a2247e9b00d29016540e` with the earlier phase changes in the working tree. Reproduced the zero-regret corridor result and ran three separate synthetic route controls with four acquisition policies and five cost levels.
+
+### Root cause
+
+The prior minimum-exposure route was the realized minimum in all 24 reserved Weddell environments. This held for the original three objective winners and the four generated candidates. None of the three catalog readings changed the forecast-optimal action after conditioning. Random and maximum-uncertainty acquisition incurred cost without changing routes. Decision-aware acquisition chose no reading.
+
+### Code changes
+
+- `polaris/voi.py` validates candidate measurements and fit/holdout alignment, computes conditional forecast decisions from member subsets, and records route changes, acquisition cost, and gross and net realized regret. The chooser can abstain when every eligible reading has nonpositive net value.
+- `polaris/api.py` values observations across the full generated assessed candidate set. The endpoint remains a synthetic report.
+- `polaris/voi_ablation.py`, `configs/voi_ablation.json` and `scripts/evaluate_voi_ablation.py` add a reproducible audit and controlled experiments. Scientific metrics and measured runtime are stored separately under `data/evaluation/phase6`.
+
+### Verification
+
+| Command | Result |
+| --- | --- |
+| `/workspace/work/venv/bin/pytest -q tests/test_voi_ablation.py` | 9 passed. |
+| `/workspace/work/venv/bin/pytest -q` | 101 passed. One existing upstream TestClient deprecation warning. |
+| `/workspace/work/venv/bin/ruff check .` and `/workspace/work/venv/bin/mypy polaris scripts/evaluate_voi_ablation.py --ignore-missing-imports` | Passed. |
+| `/workspace/work/venv/bin/python -m scripts.evaluate_voi_ablation` | Wrote Phase 6 results and timings. |
+| `/workspace/work/venv/bin/python -m scripts.evaluate_voi_ablation --output /tmp/polaris-phase6-repeat` and `cmp` on the scientific results | Scientific report reproduced byte-for-byte. |
+| Recomputed `decision_control` and `synthetic_report` with frozen v2 settings | Original mechanism and corridor results matched after excluding runtime metadata. |
+| `git diff --check` and `git diff --exit-code -- data/archive data/evaluation/v2 data/synthetic_metrics.json` | Passed. |
+
+### Scientific implications
+
+At reference acquisition costs, decision-aware selection reduced mean regret including cost by 1.522 severity-hours per held-out episode in the persistent-regime control and 0.262 in the weak-indicator control. It changed the prior route in 205 and 220 of 384 episodes respectively. It requested no reading in the dominant-corridor control or in the weak-indicator case at 5× and 10× cost. See the [C3 evaluation report](decision_aware_information.md) for all policies, costs, and measured runtimes.
+
+### Remaining issues
+
+C3 remains exploratory. The route controls use a fixed route menu, a binary conditioning rule and simulated costs. The Weddell fixture gives no measured navigation benefit. Existing Antarctic archives do not establish C3 benefit with matched issue-time acquisitions and realized route outcomes.
+
+### Next priority
+
+Phase 6 concludes this session.
+
+## Phase 5 C2 evidence-aware decisions and routing correctness for PolaRIS v2
+
+### Phase completed
+
+**Complete · 22 November 2026.** Worked from `main` at `4533dc89726f6a64d268a2247e9b00d29016540e` with the prior phase changes present in the working tree. Verified observation handling, pre-departure replanning, timed member loss, and discrete route optimization.
+
+### Root cause
+
+Observation quality relied on the explicit SIC missing flag, so an invalid observed value could appear assessed with a finite forecast. Zero-length replay collected warnings only from edges. Both issues had failing regressions before correction. The exact benchmark exposed a separate limitation in approximate routing. Some full-route CVaR optima were absent from the generated candidate paths.
+
+### Code changes
+
+- `polaris/quality.py`, `hazard.py`, `api.py` share the physical observation validity rule across evidence, route eligibility and public estimates. `polaris/routing.py` carries evidence warnings from the route origin.
+- `polaris/evidence_ablation.py` and `routing_validation.py` implement the matched C2 evaluation, bounded exact routing, analytic member-loss control and hysteresis control.
+- `configs/evidence_routing.json` and `scripts/evaluate_evidence_routing.py` reproduce both reports under `data/evaluation/phase5`. Regressions cover the API, freshness gates, missing arrivals, vessel SIC and iceberg constraints, horizon-aware replay, tail integration and hysteresis.
+
+### Verification
+
+| Command | Result |
+| --- | --- |
+| `/workspace/work/venv/bin/pytest -q tests/test_evidence_routing.py` before the fixes | Five regressions reproduced the two defects. |
+| `/workspace/work/venv/bin/pytest -q tests/test_evidence_routing.py tests/test_engine_regressions.py tests/test_science.py tests/test_api.py` | 66 passed. |
+| `/workspace/work/venv/bin/pytest -q` | 92 passed. One existing upstream TestClient deprecation warning. |
+| `/workspace/work/venv/bin/ruff check .` and `/workspace/work/venv/bin/mypy polaris scripts/evaluate_evidence_routing.py --ignore-missing-imports` | Passed. |
+| `/workspace/work/venv/bin/python -m scripts.evaluate_evidence_routing` | Wrote both Phase 5 JSON reports. |
+| `/workspace/work/venv/bin/python -m scripts.evaluate_evidence_routing --output /tmp/polaris-phase5-final-repeat` followed by `cmp` on both JSON reports | Byte-identical reproduction. Recorded module fingerprints matched the current source. |
+| Recomputed `polaris.evaluate.synthetic_report` and `polaris.route_benchmarks.route_benchmarks` with the frozen v2 configuration | Scientific results matched the original JSON reports after dropping runtime metadata. |
+| `git diff --check` and `git diff --exit-code -- data/archive data/evaluation/v2 data/synthetic_metrics.json` | Passed. |
+
+### Scientific implications
+
+- Across 12 synthetic cases and two vessels, B2 selected 12 evidence-ineligible schedules and B3 selected zero. Abstentions rose from 2 to 12 out of 24. In the 12 paired selections, the two B3 detours increased mean exposure and CVaR on the shared simulated realizations. Review-age evidence triggered replanning without changing expected or tail exposure.
+- The timed control matched every analytic member loss and fractional CVaR calculation. The forecast update preserved the absolute departure. The bounded references agreed on feasibility in all 24 entries and exposed five positive gaps in 20 feasible comparisons. The largest normalized score gap was 0.056936, or 45.91% relative to the exact score.
+- [Evidence-quality ablation](evidence_quality_ablation.md) and [routing correctness](routing_correctness.md) contain the full findings and commands.
+
+### Remaining issues
+
+The candidate-based optimizer has no general optimality guarantee. The exact reference shares the grid, edge model and movement assumptions. The C2 evidence effects were measured on synthetic stress cases. Joint historical validation remains limited by the lack of verified matched iceberg observations.
+
+### Next priority
+
+Phase 5 concludes this session.
+
+## Phase 4 C1 coupled forecast uncertainty for PolaRIS v2
+
+**Complete · 22 November 2026.** Worked from `main` at `4533dc89726f6a64d268a2247e9b00d29016540e` with the Phase 2 and 3 work already present. The new evaluation compares matched forecast marginals on shared synthetic truth blocks.
+
+- **Original tie.** B1 and B2 selected the same timed path. It had zero forecast iceberg proximity exposure in all 24 members, so shuffling tracks left member losses, expected exposure, and CVaR unchanged. The original frozen scientific results reproduced.
+- **Dependence and propagation.** The 72-hour SIC/iceberg-displacement correlation was −0.531 for B2 and +0.049 for the original B1. Re-pairing preserved complete track marginals and serial structure. SIC/forcing–iceberg covariance reached the path loss vector. Across the expanded matrix, 21 of 35 matched candidate-path cases changed forecast CVaR under at least one permutation. Fixed-path expected additive exposure matched across pairings.
+- **Decision ablation.** Evaluated four labeled synthetic designs, two vessels, three tail weights and three independent permutations. Native and common candidate comparisons selected the same timed route in 71 of 72 B1/B2 contrasts. At triple tail weight, one corrected-east–west research-vessel comparison changed route. B2 reduced mean simulated exposure by 0.358 severity-hours and realized CVaR by 0.491, with 14.64 km more distance and two more travel hours. The mean exposure difference across the full matrix was −0.005 severity-hours.
+- **Limits.** The single changing choice drives the aggregate effect. The experimental forcing shares one synthetic driver, and the held-out sample comes from that simulator. Real-data C1 validation remains limited by the missing matched issue-time iceberg observations.
+
+### Verification
+
+| Command | Result |
+| --- | --- |
+| `/workspace/work/venv/bin/python -m scripts.evaluate_coupling_ablation` | Wrote the fixed-design results and path diagnostics under `data/evaluation/phase4`. |
+| Repeat with `--output /tmp/polaris-phase4-repeat` and compare with `cmp` | Byte-identical reproduction. |
+| Re-run `polaris.evaluate.synthetic_report` in a temporary directory | All frozen primary scientific fields matched after excluding runtime metadata. |
+| `/workspace/work/venv/bin/pytest -q tests/test_coupling_ablation.py tests/test_science.py tests/test_engine_regressions.py` | 39 passed. |
+| `/workspace/work/venv/bin/pytest -q` | 76 passed. One existing upstream TestClient deprecation warning. |
+| `/workspace/work/venv/bin/ruff check .` and `/workspace/work/venv/bin/mypy polaris scripts/evaluate_coupling_ablation.py --ignore-missing-imports` | Passed. |
+
+See the [C1 research report](coupled_uncertainty.md) for the forcing checks, matched protocol and decision outcomes.
+
+## Phase 3 scientific forecast calibration for PolaRIS v2
+
+**Complete · 22 November 2026.** Worked from `main` at `4533dc89726f6a64d268a2247e9b00d29016540e` with the Phase 2 changes already in the working tree. This is an offline interval study on the original 13 held-out SIC issues and frozen persistence predictions.
+
+- **Diagnosis and cutoff.** The 24-hour 80% pooled radius was zero, while mixed ice had about 19 percentage points of validation error at the same percentile. Reproduced the frozen 80% coverages of 48.8%, 55.0% and 65.1%. The chronological split separated target dates, but one 72-hour and five 168-hour validation labels were published after the first held-out issue. The as-of fit retained 13, 12 and 8 labels at 24, 72 and 168 hours.
+- **Methods.** Implemented as-of pooled, issue-block and forecast-SIC-regime issue-block comparisons. Scored all methods on identical valid pixels and dates. Recorded coverage, mean and median width, proper interval scores, tail misses, and per-issue, regime and input-age diagnostics.
+- **Results.** At 95%, regime-block coverage rose from the as-of pool's 86.8%, 86.5% and 85.7% to 92.9%, 93.1% and 91.9%. Mean widths grew from 15.5, 20.0 and 29.0 to 27.4, 32.5 and 41.4 percentage points. At 80%, unstratified issue-block coverage was 56.0%, 54.8% and 65.7%. Regime blocks improved mixed-ice coverage and overall interval scores, while overall coverage fell at 72 and 168 hours against the as-of pool. Coverage remains descriptive for this dependent sample.
+- **Iceberg audit.** The prescribed-forcing hindcast had 3, 2 and 3 calibration examples at 24, 48 and 72 hours. The audited issue-time archive contains zero exact matched iceberg targets there. The report preserves separate synthetic and prescribed-forcing reference metrics.
+
+### Verification
+
+| Command | Result |
+| --- | --- |
+| `/workspace/work/venv/bin/python -m scripts.evaluate_forecast_calibration` | Wrote `data/evaluation/phase3/forecast_calibration.json` and verified the frozen baseline. |
+| Repeat with `--output /tmp/polaris-phase3-repeat` and compare the JSON files with `cmp` | Byte-identical reproduction. |
+| `/workspace/work/venv/bin/pytest -q tests/test_forecast_calibration.py tests/test_archive_replay.py tests/test_science.py` | 30 passed. |
+| `/workspace/work/venv/bin/pytest -q` | 72 passed. One existing upstream TestClient deprecation warning. |
+| `/workspace/work/venv/bin/ruff check .` and `/workspace/work/venv/bin/mypy polaris scripts/evaluate_forecast_calibration.py --ignore-missing-imports` | Passed. |
+
+The [Phase 3 report](forecast_calibration.md) includes the complete before/after comparison, reproduction command and sample limitations. The archived evaluation reports remain available as baselines.
+
+## Phase 2 historical route feasibility for PolaRIS v2
+
+**Complete · 22 November 2026.** The work used `main` at `4533dc89726f6a64d268a2247e9b00d29016540e` and preserved the Phase 1 status entry already in the Git diff. Both schedules were evaluated on the same 13 held-out dates with the existing 120-hour issue-time SIC age limit.
+
+- **Archived midnight replay.** The 78 unsuccessful attempts reproduced. Every attempt was blocked by stale SIC at the endpoints. Eight issue days exceeded the threshold by one second. In 52 attempts at least one endpoint also reached the vessel SIC limit. The search was never reached. Geographic masks, missing SIC and graph disconnection accounted for zero failures.
+- **Issue-time availability.** Recomputed cutoffs from coverage end, file creation and retained HTTP Last-Modified. Checked all 80 cached file digests and all 79 daily grids' embedded timestamps. The reader now reconciles cube and manifest availability and reconstructs the latest admissible vintage for training, validation and test index rows.
+- **Real-data sensitivity experiment.** The median release clock time from 26 training vintages rounded up to 14:00 UTC. Applied that fixed hour to the original test dates. The training-selected corridor produced seven paired routes, each 350 km and 28 h. All 14 routes had observed SIC support and zero realized SIC exposure under this metric. The predefined corridors produced zero routes. The 64 remaining abstentions had 36 primary stale-input failures and 28 primary vessel-limit failures.
+- **Diagnostics.** Each case reports input valid and available times, exact age and release lag, endpoint eligibility and SIC, overlapping blocking reasons, geographic and hazard connectivity layers, and whether the timed search ran. Search failures have separate spatial disconnection and time-horizon categories. The tracked v2 archive remains the frozen comparison.
+- **Remaining data blocker.** The available records support a SIC-only retrospective control. The archive census found zero exact matched iceberg targets at 24, 48 and 72 hours. Joint historical route validation remains blocked.
+
+### Verification
+
+| Command | Result |
+| --- | --- |
+| `/workspace/work/venv/bin/python -m scripts.evaluate_nrt_routes` | Produced both checksummed summaries and detailed case files under `data/evaluation/phase2`. |
+| `/workspace/work/venv/bin/python -m scripts.evaluate_nrt_routes --output /tmp/polaris-phase2.TLw0dO/repeat` and `diff -rq data/evaluation/phase2 /tmp/polaris-phase2.TLw0dO/repeat` | Byte-identical reproduction. A separate comparison preserved every original midnight case field. |
+| `/workspace/work/venv/bin/pytest -q tests/test_historical_route_diagnostics.py tests/test_archive_replay.py` | 17 passed. |
+| `/workspace/work/venv/bin/pytest -q` | 67 passed. One existing upstream TestClient deprecation warning. |
+| `/workspace/work/venv/bin/ruff check .` and `/workspace/work/venv/bin/mypy polaris scripts/evaluate_nrt_routes.py scripts/evaluate_revision.py --ignore-missing-imports` | Passed. |
+
+See the [Phase 2 evaluation report](historical_route_validation.md) for the failure counts, reproduction command and limits of observed daily SIC verification.
+
+## Phase 1 baseline verification for PolaRIS v2
+
+**PASS · 22 November 2026.** Tested `main` at `4533dc89726f6a64d268a2247e9b00d29016540e`. The working tree was clean at intake. The v2 ZIP passed its integrity check and matched all 102 tracked files at that revision. All 12 frozen v2 evaluation artifacts matched the hashes in their manifest. No `AGENTS.md` was found in the checkout or its workspace parents. The standalone independent verification audit was unavailable in the workspace, the ZIP, and the files linked from the open Page, so its findings could not be cross-checked.
+
+### Repository review
+
+| Area | Baseline reviewed |
+| --- | --- |
+| Data and forecasts | `data.py`, `forcing.py`, `public_forcing.py`, `issued_sic.py`, `historical_drift.py` and `seaice_ml.py` cover projected grids, masks, source cutoffs, SIC forecasts and tracked-iceberg motion. Cached products keep archival, prescribed and issue-time provenance separate. |
+| Scientific decision pipeline | `scenarios.py`, `hazard.py`, `quality.py`, `routing.py`, `decision.py` and `voi.py` connect scenario members to vessel-specific exposure, timed route alternatives, whole-route CVaR, pre-departure updates and experimental observation selection. |
+| Backend and frontend | `api.py` provides FastAPI contracts and serves the React/Vite dashboard and local API docs. Navigation uses the synthetic fixture. The Research view presents versioned experiment reports. |
+| Tests and evaluation | Four Python test modules cover the science, archive, API and engine regressions. Five Playwright workflows exercise the built app. `scripts/evaluate_demo.py` reproduces the main synthetic report. The versioned runner also includes archived-data comparisons and supplemental synthetic controls. |
+
+### Environment and executed checks
+
+The environment initially failed to start and recovered before setup. Verification used Python 3.12.14, Node.js 24.22.3, npm 11.19.1 and system Chromium 156.0.8078.79. Dependency installation, builds and evaluation outputs stayed in an isolated copy. The setup command was run from `/workspace/polaris`.
+
+```sh
+run_dir=$(mktemp -d /tmp/polaris-phase1.XXXXXX)
+mkdir "$run_dir/repo"
+git archive HEAD | tar -x -C "$run_dir/repo"
+```
+
+The isolated directory was `/tmp/polaris-phase1.Zfif8D`. The following commands ran from its `repo` directory.
+
+| Command | Result |
+| --- | --- |
+| `python -m venv .venv` | PASS. Created an isolated Python 3.12 environment. |
+| `.venv/bin/python -m pip --disable-pip-version-check --cache-dir /tmp/polaris-phase1.Zfif8D/pip-cache install --retries 0 --timeout 15 -e '.[dev]'` | PASS. Installed the documented runtime and development dependencies. |
+| `.venv/bin/python -m pip --cache-dir /tmp/polaris-phase1.Zfif8D/pip-cache check` | PASS. No broken requirements found. |
+| `npm --prefix frontend ci --cache /tmp/polaris-phase1.Zfif8D/npm-cache` | PASS. Installed 73 packages from the lockfile. npm reported install-script approval notices for Scarf and esbuild. |
+| `.venv/bin/pytest -q` | PASS. 58 passed in 33.83 s. Starlette emitted one upstream TestClient deprecation warning. |
+| `.venv/bin/ruff check .` | PASS. All checks passed. |
+| `.venv/bin/mypy polaris scripts/evaluate_revision.py --ignore-missing-imports` | PASS. No issues in 19 source files. |
+| `npm --prefix frontend run build` | PASS. TypeScript, Vite production build and local Swagger asset copy completed. |
+| `POLARIS_PYTHON=.venv/bin/python POLARIS_PORT=8871 POLARIS_SOURCE_BUNDLE=/workspace/work/PolaRIS-SIH26059-v2.zip ./scripts/demo.sh` | PASS. Served the isolated API and built dashboard on loopback. |
+| `.venv/bin/python /tmp/polaris-phase1.Zfif8D/check_api.py` | PASS. 29 live HTTP checks, including the expected redirect and error responses. |
+| `POLARIS_URL=http://127.0.0.1:8871 POLARIS_CHROMIUM=/usr/bin/chromium npm --prefix frontend test` | PASS. All five Playwright workflows passed in 15.8 s. |
+| `.venv/bin/python -m scripts.evaluate_demo` | PASS. Regenerated the B0–B3 synthetic report under `data/evaluation/demo` in the isolated copy. |
+| `.venv/bin/python /tmp/polaris-phase1.Zfif8D/check_synthetic_supplements.py` | PASS. Recomputed coupling and evidence sensitivity, the exact route benchmark and the controlled VOI result. |
+
+The HTTP checks exercised health, dashboard HTML, local Swagger and OpenAPI, download bytes, scenario member alignment, environment, both forecasts, iceberg retrieval, quality, hazard, route optimization and retrieval, replanning, observation value, and all eight research reports. The withheld cell returned unavailable hazard values, the route correction preserved the `2024-09-15T16:00:00Z` departure while changing the first forecast lead to two hours, and invalid requests returned the expected 404, 409 or 422 responses.
+
+### Synthetic reproduction
+
+The regenerated scientific fields matched the frozen v2 reports after omitting timing and the pipeline run envelope. The mean realized exposures in severity-hours were 5.519775 for B0 and 2.763539 each for B1, B2 and B3. The paired B2 minus B1 difference was 0.0, with a 95% bootstrap interval of [0.0, 0.0]. The evidence gate reduced unsupported selections from 3/7 to 0/7 while increasing abstentions from 1/7 to 3/7. The approximate optimizer matched the exact reference over 137 feasible timed paths. The separate VOI control reproduced a regret reduction of 1.575 severity-hours per observation. The main corridor VOI retained zero observed regret improvement.
+
+### Findings and next action
+
+- No required dependency was missing, and the requested baseline checks surfaced no runtime or test failures. CPU PyTorch is optional for the historical CNN. It was outside this fresh install and was unnecessary for the synthetic reproduction. The API served the cached CNN report.
+- The Playwright fallback URL uses port 8000 while `scripts/demo.sh` defaults to 8765. The documented `POLARIS_URL` override worked against the isolated server.
+- The existing historical SIC result records zero planned routes on all 13 held-out issues under the 120-hour freshness gate. The operational archive census records zero exact matched iceberg targets at 24, 48 and 72 hours. These gaps remain open for a later phase.
+- This status report is the only repository file changed. Historical routing and the frozen results were left intact.
+- Next action for review is to reconcile the standalone independent audit and confirm the intended SIC freshness acceptance criterion before changing historical routing.
+
 ## Phase 0
 
 ### Phase completed

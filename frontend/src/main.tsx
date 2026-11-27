@@ -189,7 +189,9 @@ function App() {
             <label className="check"><input type="checkbox" checked={showIcebergs}
               onChange={(e) => setShowIcebergs(e.target.checked)} /> Iceberg ensembles</label>
             {inspectedCell ? <span>R{inspectedCell.row} · C{inspectedCell.column} &nbsp;
-              <b>{qualityNames[inspectedCell.quality]}</b> &nbsp; SIC {percent(inspectedCell.forecast_sic)}
+              <b>{qualityNames[inspectedCell.quality]}</b> &nbsp;
+              {field === 'observed' ? 'Observed SIC ' + percent(inspectedCell.observed_sic)
+                : 'Forecast SIC ' + percent(inspectedCell.forecast_sic)}
               {inspectedCell.sic_age_hours === null ? '' : ' · age ' + inspectedCell.sic_age_hours + ' h'}
               {field === 'hazard' ? ' · threshold ' + percent(inspectedCell.hazard_frequency) : ''}
               {field === 'forecast' && inspectedCell.sic_spread !== null

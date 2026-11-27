@@ -63,6 +63,22 @@ def test_environment_does_not_hide_valid_sic_when_joint_hazard_is_unavailable(mo
     assert hazard["valid_member_count"] == 0 and hazard["total_member_count"] == len(scenario.member_ids)
 
 
+def test_invalid_unmasked_observation_stays_unavailable_across_api_views(monkeypatch):
+    initial = build()
+    observed = initial.observed_sic.copy()
+    observed[7, 2] = np.nan
+    scenario = replace(initial, observed_sic=observed)
+    grid = field(scenario, VESSELS["research"])
+    monkeypatch.setattr("polaris.api.build", lambda *_, **__: scenario)
+    monkeypatch.setattr("polaris.api.cached_field", lambda *_: grid)
+    forecast = client.post("/forecast/sea-ice", json={}).json()
+    assert forecast["mean"][7][2] is None
+    cells = client.get("/environment").json()["cells"]
+    cell = next(cell for cell in cells if (cell["row"], cell["column"]) == (7, 2))
+    assert cell["observed_sic"] is cell["forecast_sic"] is cell["hazard_frequency"] is None
+    assert cell["quality"] == "INSUFFICIENT_EVIDENCE"
+
+
 def test_routes_repeat_and_replan_with_attribution(route_plan):
     assert len(route_plan) == 4
     again = client.post("/route/optimize", json={}).json()["routes"]
@@ -107,6 +123,7 @@ def test_exploratory_voi_endpoint():
     assert result["provenance"] == "experimental-synthetic-voi"
     assert {c["id"] for c in result["candidates"]} == {"berg-northing", "sic-central", "sic-south"}
     assert all(c["gross_voi"] >= 0 for c in result["candidates"])
+    assert all(c["feasible"] and not c["recommended"] for c in result["candidates"])
 
 
 def test_absolute_departure_is_stable_across_issue_updates(route_plan):

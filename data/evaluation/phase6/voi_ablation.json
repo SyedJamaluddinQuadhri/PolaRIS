@@ -1,0 +1,4984 @@
+{
+  "configuration_version": "phase6-v1",
+  "config_sha256": {
+    "voi_ablation": "3e25e57727af76ea92e5cf5012f9841dbc1be7393997742e3c3d8e01ea74a16d",
+    "evaluation": "90fc31bd12721f1e3ef5bc6a490086d60daf68235078ddf1a1cd5ce950326ce0",
+    "evidence": "7013a49d785d079db713f9ba7e38c1296a0786cad6fd5c245ecae16337a0e5f2",
+    "vessels": "4f66d38e634c1cc73076c45cccd921a65f7f8f4928984f5d5be5e89f53730c40",
+    "objectives": "b46cf528f384d001620054ee26b01b11c38841d8192595956157a22eef6f8b54",
+    "region": "2d82a0f98f5497f84b3b6a97a475ef486335aa7f8aab6b9ccbaa57081d9f910c"
+  },
+  "module_sha256": {
+    "evaluate": "45b7f153e24f82ccd502b23ea621c2423d808d1cec49dc6b2e9182c7f712f978",
+    "scenarios": "d59d38187382e19e20c82b9d1e167bd646b5f2fb07ee899696bc7a3d7903792b",
+    "hazard": "87eecaafd1957a43143e2fb94d3f5f9c1d858539422f46c2082ff272ced6d514",
+    "quality": "b593d9df38f722148e9e3e4d85ac431a9ecda9644a13bce56b5b8fe3b5ebdf2b",
+    "routing": "94e72ad26178a2fa58cba55e57305e943b7bcc80871244c19733e057729b7702",
+    "routing_validation": "8934014b4cd73ebe43072dda1419540b3a50e456d18aa53880a4fa268547d0d2",
+    "voi": "bfea36371769e66b82e584f354fa977d4f8cc18311d8fa52acadebd2e39acb3f",
+    "voi_ablation": "8e531358b139d994e401f49a5931265a466b79b2db402e3f5768fb14fb56ef6f"
+  },
+  "synthetic_blocks": "72d8a13c61f91662399b947cc8f58b2bcc7606dc5a35d9b05b706e864315d562",
+  "mode": "synthetic-fixture",
+  "contribution": "C3-exploratory",
+  "configuration": {
+    "version": "phase6-v1",
+    "synthetic_route_control": {
+      "seed": 6059,
+      "random_policy_seed": 6060,
+      "fit_episodes": 256,
+      "test_episodes": 384,
+      "step_km": 16,
+      "departure_lead_hours": 4,
+      "observation_lead_hours": 2,
+      "transition_end_hour": 12,
+      "cost_multipliers": [
+        0.5,
+        1,
+        2,
+        5,
+        10
+      ],
+      "measurement_sd_sic": 0.045,
+      "candidate_costs": {
+        "north-sic": 0.12,
+        "south-sic": 0.12,
+        "off-route-sic": 0.08
+      },
+      "designs": [
+        {
+          "id": "persistent-cross-corridor-regime",
+          "early_sic_anomaly": 0.13,
+          "late_sic_anomaly": 0.19,
+          "north_mean_offset": 0.0
+        },
+        {
+          "id": "weak-early-indicator",
+          "early_sic_anomaly": 0.02,
+          "late_sic_anomaly": 0.19,
+          "north_mean_offset": 0.0
+        },
+        {
+          "id": "dominant-southern-corridor",
+          "early_sic_anomaly": 0.04,
+          "late_sic_anomaly": 0.08,
+          "north_mean_offset": 0.11
+        }
+      ]
+    }
+  },
+  "corridor_audit": {
+    "dataset_id": "polaris-weddell-fixture-v2",
+    "model_version": "0.2.0",
+    "scenario_set_id": "6ef90bb4d9e5bcbc",
+    "issue_time": "2024-09-15T12:00:00+00:00",
+    "depart_at": "2024-09-15T16:00:00+00:00",
+    "fit_block_span": [
+      48,
+      72
+    ],
+    "test_block_span": [
+      72,
+      96
+    ],
+    "candidate_signals": {
+      "berg-northing": {
+        "lead_hours": 2,
+        "feasible": true,
+        "forecast_sd_native_units": 219.75181526125502
+      },
+      "sic-central": {
+        "lead_hours": 2,
+        "feasible": true,
+        "forecast_sd_native_units": 0.009067125633335386
+      },
+      "sic-south": {
+        "lead_hours": 2,
+        "feasible": true,
+        "forecast_sd_native_units": 0.005384583885793063
+      }
+    },
+    "candidate_sets": {
+      "archived_objective_winners": {
+        "prior_action": 1,
+        "candidate_scores": {
+          "berg-northing": {
+            "prior_expected_loss": 2.995707761011305,
+            "posterior_expected_loss": 2.995707761011305,
+            "gross_voi": 0.0,
+            "net_voi": -0.08,
+            "distinct_post_observation_actions": 1,
+            "split_median": 1223661.2904198025,
+            "conditional_actions": [
+              1,
+              1
+            ],
+            "outcome_probabilities": [
+              0.5,
+              0.5
+            ],
+            "normalized_spread": 0.0073250605087085,
+            "cost": 0.08
+          },
+          "sic-central": {
+            "prior_expected_loss": 2.995707761011305,
+            "posterior_expected_loss": 2.995707761011305,
+            "gross_voi": 0.0,
+            "net_voi": -0.1,
+            "distinct_post_observation_actions": 1,
+            "split_median": 0.535923181898537,
+            "conditional_actions": [
+              1,
+              1
+            ],
+            "outcome_probabilities": [
+              0.5,
+              0.5
+            ],
+            "normalized_spread": 0.09067125633335386,
+            "cost": 0.1
+          },
+          "sic-south": {
+            "prior_expected_loss": 2.995707761011305,
+            "posterior_expected_loss": 2.995707761011305,
+            "gross_voi": 0.0,
+            "net_voi": -0.1,
+            "distinct_post_observation_actions": 1,
+            "split_median": 0.10379046021189504,
+            "conditional_actions": [
+              1,
+              1
+            ],
+            "outcome_probabilities": [
+              0.5,
+              0.5
+            ],
+            "normalized_spread": 0.05384583885793063,
+            "cost": 0.1
+          }
+        },
+        "policies": {
+          "none": {
+            "mean_regret": 0.0,
+            "observations": 0,
+            "total_acquisition_cost": 0.0,
+            "mean_regret_including_cost": 0.0,
+            "observation_counts": {
+              "berg-northing": 0,
+              "sic-central": 0,
+              "sic-south": 0
+            },
+            "regret_reduction_per_observation": null,
+            "mean_gross_regret_reduction": 0.0,
+            "mean_net_regret_reduction": 0.0,
+            "route_changes": 0,
+            "selected_action_counts": {
+              "route-0": 0,
+              "route-1": 24,
+              "route-2": 0
+            },
+            "selected_realized_violations": 0
+          },
+          "random": {
+            "mean_regret": 0.0,
+            "observations": 24,
+            "total_acquisition_cost": 2.2,
+            "mean_regret_including_cost": 0.09166666666666667,
+            "observation_counts": {
+              "berg-northing": 10,
+              "sic-central": 5,
+              "sic-south": 9
+            },
+            "regret_reduction_per_observation": 0.0,
+            "mean_gross_regret_reduction": 0.0,
+            "mean_net_regret_reduction": -0.09166666666666667,
+            "route_changes": 0,
+            "selected_action_counts": {
+              "route-0": 0,
+              "route-1": 24,
+              "route-2": 0
+            },
+            "selected_realized_violations": 0
+          },
+          "maximum_uncertainty": {
+            "mean_regret": 0.0,
+            "observations": 24,
+            "total_acquisition_cost": 2.4000000000000004,
+            "mean_regret_including_cost": 0.10000000000000002,
+            "observation_counts": {
+              "berg-northing": 0,
+              "sic-central": 24,
+              "sic-south": 0
+            },
+            "regret_reduction_per_observation": 0.0,
+            "mean_gross_regret_reduction": 0.0,
+            "mean_net_regret_reduction": -0.10000000000000002,
+            "route_changes": 0,
+            "selected_action_counts": {
+              "route-0": 0,
+              "route-1": 24,
+              "route-2": 0
+            },
+            "selected_realized_violations": 0
+          },
+          "decision_aware": {
+            "mean_regret": 0.0,
+            "observations": 0,
+            "total_acquisition_cost": 0.0,
+            "mean_regret_including_cost": 0.0,
+            "observation_counts": {
+              "berg-northing": 0,
+              "sic-central": 0,
+              "sic-south": 0
+            },
+            "regret_reduction_per_observation": null,
+            "mean_gross_regret_reduction": 0.0,
+            "mean_net_regret_reduction": 0.0,
+            "route_changes": 0,
+            "selected_action_counts": {
+              "route-0": 0,
+              "route-1": 24,
+              "route-2": 0
+            },
+            "selected_realized_violations": 0
+          }
+        },
+        "held_out_episodes": 24,
+        "oracle_counts": [
+          0,
+          24,
+          0
+        ],
+        "episodes_with_any_feasible_route": 24,
+        "episodes_where_feasibility_changes_oracle_loss": 0,
+        "actions": [
+          {
+            "id": "route-0",
+            "path": [
+              [
+                7,
+                2,
+                2
+              ],
+              [
+                7,
+                3,
+                3
+              ],
+              [
+                7,
+                4,
+                4
+              ],
+              [
+                7,
+                5,
+                5
+              ],
+              [
+                7,
+                6,
+                6
+              ],
+              [
+                7,
+                7,
+                7
+              ],
+              [
+                7,
+                8,
+                8
+              ],
+              [
+                7,
+                9,
+                9
+              ],
+              [
+                7,
+                10,
+                10
+              ],
+              [
+                7,
+                11,
+                11
+              ],
+              [
+                7,
+                12,
+                12
+              ],
+              [
+                7,
+                13,
+                13
+              ],
+              [
+                7,
+                14,
+                14
+              ],
+              [
+                7,
+                15,
+                15
+              ],
+              [
+                7,
+                16,
+                16
+              ],
+              [
+                7,
+                17,
+                17
+              ],
+              [
+                7,
+                18,
+                18
+              ],
+              [
+                7,
+                19,
+                19
+              ],
+              [
+                7,
+                20,
+                20
+              ],
+              [
+                7,
+                21,
+                21
+              ]
+            ],
+            "distance_km": 475.0,
+            "eta_hours": 38.0,
+            "forecast_mean_exposure": 19.803527819016786,
+            "held_out_mean_exposure": 19.30184417196517,
+            "held_out_oracle_gap_range": [
+              12.058338609370045,
+              21.57998636196846
+            ],
+            "held_out_constraint_violations": 8
+          },
+          {
+            "id": "route-1",
+            "path": [
+              [
+                7,
+                2,
+                2
+              ],
+              [
+                6,
+                3,
+                3
+              ],
+              [
+                5,
+                4,
+                4
+              ],
+              [
+                4,
+                5,
+                5
+              ],
+              [
+                3,
+                6,
+                6
+              ],
+              [
+                2,
+                7,
+                7
+              ],
+              [
+                1,
+                8,
+                8
+              ],
+              [
+                1,
+                9,
+                9
+              ],
+              [
+                1,
+                10,
+                10
+              ],
+              [
+                1,
+                11,
+                11
+              ],
+              [
+                1,
+                12,
+                12
+              ],
+              [
+                1,
+                13,
+                13
+              ],
+              [
+                1,
+                14,
+                14
+              ],
+              [
+                1,
+                15,
+                15
+              ],
+              [
+                2,
+                16,
+                16
+              ],
+              [
+                3,
+                17,
+                17
+              ],
+              [
+                4,
+                18,
+                18
+              ],
+              [
+                5,
+                19,
+                19
+              ],
+              [
+                6,
+                20,
+                20
+              ],
+              [
+                7,
+                21,
+                21
+              ]
+            ],
+            "distance_km": 599.2640687119285,
+            "eta_hours": 38.0,
+            "forecast_mean_exposure": 2.995707761011305,
+            "held_out_mean_exposure": 2.763538942273907,
+            "held_out_oracle_gap_range": [
+              0.0,
+              0.0
+            ],
+            "held_out_constraint_violations": 0
+          },
+          {
+            "id": "route-2",
+            "path": [
+              [
+                7,
+                2,
+                2
+              ],
+              [
+                6,
+                3,
+                3
+              ],
+              [
+                5,
+                4,
+                4
+              ],
+              [
+                5,
+                5,
+                5
+              ],
+              [
+                5,
+                6,
+                6
+              ],
+              [
+                5,
+                7,
+                7
+              ],
+              [
+                5,
+                8,
+                8
+              ],
+              [
+                5,
+                9,
+                9
+              ],
+              [
+                5,
+                10,
+                10
+              ],
+              [
+                5,
+                11,
+                11
+              ],
+              [
+                4,
+                12,
+                12
+              ],
+              [
+                4,
+                13,
+                13
+              ],
+              [
+                4,
+                14,
+                14
+              ],
+              [
+                4,
+                15,
+                15
+              ],
+              [
+                4,
+                16,
+                16
+              ],
+              [
+                4,
+                17,
+                17
+              ],
+              [
+                4,
+                18,
+                18
+              ],
+              [
+                5,
+                19,
+                19
+              ],
+              [
+                6,
+                20,
+                20
+              ],
+              [
+                7,
+                21,
+                21
+              ]
+            ],
+            "distance_km": 537.1320343559643,
+            "eta_hours": 38.0,
+            "forecast_mean_exposure": 4.192334405733274,
+            "held_out_mean_exposure": 3.8630856811147893,
+            "held_out_oracle_gap_range": [
+              0.4944062760739716,
+              2.1292821259456485
+            ],
+            "held_out_constraint_violations": 0
+          }
+        ]
+      },
+      "full_generated_candidates": {
+        "prior_action": 1,
+        "candidate_scores": {
+          "berg-northing": {
+            "prior_expected_loss": 2.995707761011305,
+            "posterior_expected_loss": 2.995707761011305,
+            "gross_voi": 0.0,
+            "net_voi": -0.08,
+            "distinct_post_observation_actions": 1,
+            "split_median": 1223661.2904198025,
+            "conditional_actions": [
+              1,
+              1
+            ],
+            "outcome_probabilities": [
+              0.5,
+              0.5
+            ],
+            "normalized_spread": 0.0073250605087085,
+            "cost": 0.08
+          },
+          "sic-central": {
+            "prior_expected_loss": 2.995707761011305,
+            "posterior_expected_loss": 2.995707761011305,
+            "gross_voi": 0.0,
+            "net_voi": -0.1,
+            "distinct_post_observation_actions": 1,
+            "split_median": 0.535923181898537,
+            "conditional_actions": [
+              1,
+              1
+            ],
+            "outcome_probabilities": [
+              0.5,
+              0.5
+            ],
+            "normalized_spread": 0.09067125633335386,
+            "cost": 0.1
+          },
+          "sic-south": {
+            "prior_expected_loss": 2.995707761011305,
+            "posterior_expected_loss": 2.995707761011305,
+            "gross_voi": 0.0,
+            "net_voi": -0.1,
+            "distinct_post_observation_actions": 1,
+            "split_median": 0.10379046021189504,
+            "conditional_actions": [
+              1,
+              1
+            ],
+            "outcome_probabilities": [
+              0.5,
+              0.5
+            ],
+            "normalized_spread": 0.05384583885793063,
+            "cost": 0.1
+          }
+        },
+        "policies": {
+          "none": {
+            "mean_regret": 0.0,
+            "observations": 0,
+            "total_acquisition_cost": 0.0,
+            "mean_regret_including_cost": 0.0,
+            "observation_counts": {
+              "berg-northing": 0,
+              "sic-central": 0,
+              "sic-south": 0
+            },
+            "regret_reduction_per_observation": null,
+            "mean_gross_regret_reduction": 0.0,
+            "mean_net_regret_reduction": 0.0,
+            "route_changes": 0,
+            "selected_action_counts": {
+              "route-0": 0,
+              "route-1": 24,
+              "route-2": 0,
+              "route-3": 0
+            },
+            "selected_realized_violations": 0
+          },
+          "random": {
+            "mean_regret": 0.0,
+            "observations": 24,
+            "total_acquisition_cost": 2.2,
+            "mean_regret_including_cost": 0.09166666666666667,
+            "observation_counts": {
+              "berg-northing": 10,
+              "sic-central": 5,
+              "sic-south": 9
+            },
+            "regret_reduction_per_observation": 0.0,
+            "mean_gross_regret_reduction": 0.0,
+            "mean_net_regret_reduction": -0.09166666666666667,
+            "route_changes": 0,
+            "selected_action_counts": {
+              "route-0": 0,
+              "route-1": 24,
+              "route-2": 0,
+              "route-3": 0
+            },
+            "selected_realized_violations": 0
+          },
+          "maximum_uncertainty": {
+            "mean_regret": 0.0,
+            "observations": 24,
+            "total_acquisition_cost": 2.4000000000000004,
+            "mean_regret_including_cost": 0.10000000000000002,
+            "observation_counts": {
+              "berg-northing": 0,
+              "sic-central": 24,
+              "sic-south": 0
+            },
+            "regret_reduction_per_observation": 0.0,
+            "mean_gross_regret_reduction": 0.0,
+            "mean_net_regret_reduction": -0.10000000000000002,
+            "route_changes": 0,
+            "selected_action_counts": {
+              "route-0": 0,
+              "route-1": 24,
+              "route-2": 0,
+              "route-3": 0
+            },
+            "selected_realized_violations": 0
+          },
+          "decision_aware": {
+            "mean_regret": 0.0,
+            "observations": 0,
+            "total_acquisition_cost": 0.0,
+            "mean_regret_including_cost": 0.0,
+            "observation_counts": {
+              "berg-northing": 0,
+              "sic-central": 0,
+              "sic-south": 0
+            },
+            "regret_reduction_per_observation": null,
+            "mean_gross_regret_reduction": 0.0,
+            "mean_net_regret_reduction": 0.0,
+            "route_changes": 0,
+            "selected_action_counts": {
+              "route-0": 0,
+              "route-1": 24,
+              "route-2": 0,
+              "route-3": 0
+            },
+            "selected_realized_violations": 0
+          }
+        },
+        "held_out_episodes": 24,
+        "oracle_counts": [
+          0,
+          24,
+          0,
+          0
+        ],
+        "episodes_with_any_feasible_route": 24,
+        "episodes_where_feasibility_changes_oracle_loss": 0,
+        "actions": [
+          {
+            "id": "route-0",
+            "path": [
+              [
+                7,
+                2,
+                2
+              ],
+              [
+                7,
+                3,
+                3
+              ],
+              [
+                7,
+                4,
+                4
+              ],
+              [
+                7,
+                5,
+                5
+              ],
+              [
+                7,
+                6,
+                6
+              ],
+              [
+                7,
+                7,
+                7
+              ],
+              [
+                7,
+                8,
+                8
+              ],
+              [
+                7,
+                9,
+                9
+              ],
+              [
+                7,
+                10,
+                10
+              ],
+              [
+                7,
+                11,
+                11
+              ],
+              [
+                7,
+                12,
+                12
+              ],
+              [
+                7,
+                13,
+                13
+              ],
+              [
+                7,
+                14,
+                14
+              ],
+              [
+                7,
+                15,
+                15
+              ],
+              [
+                7,
+                16,
+                16
+              ],
+              [
+                7,
+                17,
+                17
+              ],
+              [
+                7,
+                18,
+                18
+              ],
+              [
+                7,
+                19,
+                19
+              ],
+              [
+                7,
+                20,
+                20
+              ],
+              [
+                7,
+                21,
+                21
+              ]
+            ],
+            "distance_km": 475.0,
+            "eta_hours": 38.0,
+            "forecast_mean_exposure": 19.803527819016786,
+            "held_out_mean_exposure": 19.30184417196517,
+            "held_out_oracle_gap_range": [
+              12.058338609370045,
+              21.57998636196846
+            ],
+            "held_out_constraint_violations": 8
+          },
+          {
+            "id": "route-1",
+            "path": [
+              [
+                7,
+                2,
+                2
+              ],
+              [
+                6,
+                3,
+                3
+              ],
+              [
+                5,
+                4,
+                4
+              ],
+              [
+                4,
+                5,
+                5
+              ],
+              [
+                3,
+                6,
+                6
+              ],
+              [
+                2,
+                7,
+                7
+              ],
+              [
+                1,
+                8,
+                8
+              ],
+              [
+                1,
+                9,
+                9
+              ],
+              [
+                1,
+                10,
+                10
+              ],
+              [
+                1,
+                11,
+                11
+              ],
+              [
+                1,
+                12,
+                12
+              ],
+              [
+                1,
+                13,
+                13
+              ],
+              [
+                1,
+                14,
+                14
+              ],
+              [
+                1,
+                15,
+                15
+              ],
+              [
+                2,
+                16,
+                16
+              ],
+              [
+                3,
+                17,
+                17
+              ],
+              [
+                4,
+                18,
+                18
+              ],
+              [
+                5,
+                19,
+                19
+              ],
+              [
+                6,
+                20,
+                20
+              ],
+              [
+                7,
+                21,
+                21
+              ]
+            ],
+            "distance_km": 599.2640687119285,
+            "eta_hours": 38.0,
+            "forecast_mean_exposure": 2.995707761011305,
+            "held_out_mean_exposure": 2.763538942273907,
+            "held_out_oracle_gap_range": [
+              0.0,
+              0.0
+            ],
+            "held_out_constraint_violations": 0
+          },
+          {
+            "id": "route-2",
+            "path": [
+              [
+                7,
+                2,
+                2
+              ],
+              [
+                6,
+                3,
+                3
+              ],
+              [
+                5,
+                4,
+                4
+              ],
+              [
+                5,
+                5,
+                5
+              ],
+              [
+                5,
+                6,
+                6
+              ],
+              [
+                5,
+                7,
+                7
+              ],
+              [
+                5,
+                8,
+                8
+              ],
+              [
+                5,
+                9,
+                9
+              ],
+              [
+                5,
+                10,
+                10
+              ],
+              [
+                5,
+                11,
+                11
+              ],
+              [
+                4,
+                12,
+                12
+              ],
+              [
+                4,
+                13,
+                13
+              ],
+              [
+                4,
+                14,
+                14
+              ],
+              [
+                4,
+                15,
+                15
+              ],
+              [
+                4,
+                16,
+                16
+              ],
+              [
+                4,
+                17,
+                17
+              ],
+              [
+                4,
+                18,
+                18
+              ],
+              [
+                5,
+                19,
+                19
+              ],
+              [
+                6,
+                20,
+                20
+              ],
+              [
+                7,
+                21,
+                21
+              ]
+            ],
+            "distance_km": 537.1320343559643,
+            "eta_hours": 38.0,
+            "forecast_mean_exposure": 4.192334405733274,
+            "held_out_mean_exposure": 3.8630856811147893,
+            "held_out_oracle_gap_range": [
+              0.4944062760739716,
+              2.1292821259456485
+            ],
+            "held_out_constraint_violations": 0
+          },
+          {
+            "id": "route-3",
+            "path": [
+              [
+                7,
+                2,
+                2
+              ],
+              [
+                6,
+                3,
+                3
+              ],
+              [
+                5,
+                4,
+                4
+              ],
+              [
+                4,
+                5,
+                5
+              ],
+              [
+                3,
+                6,
+                6
+              ],
+              [
+                2,
+                7,
+                7
+              ],
+              [
+                2,
+                8,
+                8
+              ],
+              [
+                1,
+                9,
+                9
+              ],
+              [
+                1,
+                10,
+                10
+              ],
+              [
+                1,
+                11,
+                11
+              ],
+              [
+                2,
+                12,
+                12
+              ],
+              [
+                2,
+                13,
+                13
+              ],
+              [
+                2,
+                14,
+                14
+              ],
+              [
+                2,
+                15,
+                15
+              ],
+              [
+                2,
+                16,
+                16
+              ],
+              [
+                3,
+                17,
+                17
+              ],
+              [
+                4,
+                18,
+                18
+              ],
+              [
+                5,
+                19,
+                19
+              ],
+              [
+                6,
+                20,
+                20
+              ],
+              [
+                7,
+                21,
+                21
+              ]
+            ],
+            "distance_km": 599.2640687119285,
+            "eta_hours": 38.0,
+            "forecast_mean_exposure": 3.043509579637753,
+            "held_out_mean_exposure": 2.805708393121826,
+            "held_out_oracle_gap_range": [
+              0.005381834346085412,
+              0.10392319496724056
+            ],
+            "held_out_constraint_violations": 0
+          }
+        ]
+      }
+    }
+  },
+  "route_controls": {
+    "persistent-cross-corridor-regime": {
+      "design": {
+        "id": "persistent-cross-corridor-regime",
+        "early_sic_anomaly": 0.13,
+        "late_sic_anomaly": 0.19,
+        "north_mean_offset": 0.0
+      },
+      "cost_sweep": {
+        "0.5": {
+          "prior_action": 0,
+          "candidate_scores": {
+            "north-sic": {
+              "prior_expected_loss": 2.607046443243358,
+              "posterior_expected_loss": 0.8452963285888417,
+              "gross_voi": 1.7617501146545163,
+              "net_voi": 1.7017501146545162,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.27498473593989886,
+              "conditional_actions": [
+                0,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.3714594747140325,
+              "cost": 0.06
+            },
+            "south-sic": {
+              "prior_expected_loss": 2.607046443243358,
+              "posterior_expected_loss": 0.82733159997867,
+              "gross_voi": 1.779714843264688,
+              "net_voi": 1.719714843264688,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.4110291173540478,
+              "conditional_actions": [
+                1,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.3530504885035948,
+              "cost": 0.06
+            },
+            "off-route-sic": {
+              "prior_expected_loss": 2.607046443243358,
+              "posterior_expected_loss": 2.6070464432433575,
+              "gross_voi": 4.440892098500626e-16,
+              "net_voi": -0.03999999999999956,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.3463828989873492,
+              "conditional_actions": [
+                0,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.5084336180996398,
+              "cost": 0.04
+            }
+          },
+          "policies": {
+            "none": {
+              "mean_regret": 1.993630419793485,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 1.993630419793485,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "random": {
+              "mean_regret": 0.6885261411055486,
+              "observations": 384,
+              "total_acquisition_cost": 20.72,
+              "mean_regret_including_cost": 0.7424844744388819,
+              "observation_counts": {
+                "north-sic": 126,
+                "south-sic": 142,
+                "off-route-sic": 116
+              },
+              "regret_reduction_per_observation": 1.3051042786879365,
+              "mean_gross_regret_reduction": 1.3051042786879368,
+              "mean_net_regret_reduction": 1.2511459453546037,
+              "route_changes": 138,
+              "selected_action_counts": {
+                "north": 246,
+                "south": 138
+              },
+              "selected_realized_violations": 0
+            },
+            "maximum_uncertainty": {
+              "mean_regret": 1.993630419793485,
+              "observations": 384,
+              "total_acquisition_cost": 15.36,
+              "mean_regret_including_cost": 2.033630419793485,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 384
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.039999999999999994,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "decision_aware": {
+              "mean_regret": 0.3519253941924738,
+              "observations": 384,
+              "total_acquisition_cost": 23.04,
+              "mean_regret_including_cost": 0.4119253941924738,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 384,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": 1.6417050256010113,
+              "mean_gross_regret_reduction": 1.6417050256010117,
+              "mean_net_regret_reduction": 1.5817050256010117,
+              "route_changes": 205,
+              "selected_action_counts": {
+                "north": 179,
+                "south": 205
+              },
+              "selected_realized_violations": 0
+            }
+          },
+          "held_out_episodes": 384,
+          "oracle_counts": [
+            212,
+            172
+          ],
+          "episodes_with_any_feasible_route": 384,
+          "episodes_where_feasibility_changes_oracle_loss": 0,
+          "actions": [
+            {
+              "id": "north",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  5
+                ],
+                [
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 2.607046443243358,
+              "held_out_mean_exposure": 2.6072708207616913,
+              "held_out_oracle_gap_range": [
+                0.0,
+                5.615799926080432
+              ],
+              "held_out_constraint_violations": 0
+            },
+            {
+              "id": "south",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  3,
+                  1,
+                  3
+                ],
+                [
+                  3,
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3,
+                  5
+                ],
+                [
+                  3,
+                  4,
+                  6
+                ],
+                [
+                  3,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 3.062325348254512,
+              "held_out_mean_exposure": 3.0631172929155865,
+              "held_out_oracle_gap_range": [
+                0.0,
+                5.445949570418742
+              ],
+              "held_out_constraint_violations": 0
+            }
+          ]
+        },
+        "1": {
+          "prior_action": 0,
+          "candidate_scores": {
+            "north-sic": {
+              "prior_expected_loss": 2.607046443243358,
+              "posterior_expected_loss": 0.8452963285888417,
+              "gross_voi": 1.7617501146545163,
+              "net_voi": 1.6417501146545161,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.27498473593989886,
+              "conditional_actions": [
+                0,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.3714594747140325,
+              "cost": 0.12
+            },
+            "south-sic": {
+              "prior_expected_loss": 2.607046443243358,
+              "posterior_expected_loss": 0.82733159997867,
+              "gross_voi": 1.779714843264688,
+              "net_voi": 1.659714843264688,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.4110291173540478,
+              "conditional_actions": [
+                1,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.3530504885035948,
+              "cost": 0.12
+            },
+            "off-route-sic": {
+              "prior_expected_loss": 2.607046443243358,
+              "posterior_expected_loss": 2.6070464432433575,
+              "gross_voi": 4.440892098500626e-16,
+              "net_voi": -0.07999999999999956,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.3463828989873492,
+              "conditional_actions": [
+                0,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.5084336180996398,
+              "cost": 0.08
+            }
+          },
+          "policies": {
+            "none": {
+              "mean_regret": 1.993630419793485,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 1.993630419793485,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "random": {
+              "mean_regret": 0.6885261411055486,
+              "observations": 384,
+              "total_acquisition_cost": 41.44,
+              "mean_regret_including_cost": 0.7964428077722152,
+              "observation_counts": {
+                "north-sic": 126,
+                "south-sic": 142,
+                "off-route-sic": 116
+              },
+              "regret_reduction_per_observation": 1.3051042786879365,
+              "mean_gross_regret_reduction": 1.3051042786879368,
+              "mean_net_regret_reduction": 1.1971876120212699,
+              "route_changes": 138,
+              "selected_action_counts": {
+                "north": 246,
+                "south": 138
+              },
+              "selected_realized_violations": 0
+            },
+            "maximum_uncertainty": {
+              "mean_regret": 1.993630419793485,
+              "observations": 384,
+              "total_acquisition_cost": 30.72,
+              "mean_regret_including_cost": 2.073630419793485,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 384
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.07999999999999999,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "decision_aware": {
+              "mean_regret": 0.3519253941924738,
+              "observations": 384,
+              "total_acquisition_cost": 46.08,
+              "mean_regret_including_cost": 0.47192539419247387,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 384,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": 1.6417050256010113,
+              "mean_gross_regret_reduction": 1.6417050256010117,
+              "mean_net_regret_reduction": 1.5217050256010112,
+              "route_changes": 205,
+              "selected_action_counts": {
+                "north": 179,
+                "south": 205
+              },
+              "selected_realized_violations": 0
+            }
+          },
+          "held_out_episodes": 384,
+          "oracle_counts": [
+            212,
+            172
+          ],
+          "episodes_with_any_feasible_route": 384,
+          "episodes_where_feasibility_changes_oracle_loss": 0,
+          "actions": [
+            {
+              "id": "north",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  5
+                ],
+                [
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 2.607046443243358,
+              "held_out_mean_exposure": 2.6072708207616913,
+              "held_out_oracle_gap_range": [
+                0.0,
+                5.615799926080432
+              ],
+              "held_out_constraint_violations": 0
+            },
+            {
+              "id": "south",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  3,
+                  1,
+                  3
+                ],
+                [
+                  3,
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3,
+                  5
+                ],
+                [
+                  3,
+                  4,
+                  6
+                ],
+                [
+                  3,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 3.062325348254512,
+              "held_out_mean_exposure": 3.0631172929155865,
+              "held_out_oracle_gap_range": [
+                0.0,
+                5.445949570418742
+              ],
+              "held_out_constraint_violations": 0
+            }
+          ]
+        },
+        "2": {
+          "prior_action": 0,
+          "candidate_scores": {
+            "north-sic": {
+              "prior_expected_loss": 2.607046443243358,
+              "posterior_expected_loss": 0.8452963285888417,
+              "gross_voi": 1.7617501146545163,
+              "net_voi": 1.5217501146545163,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.27498473593989886,
+              "conditional_actions": [
+                0,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.3714594747140325,
+              "cost": 0.24
+            },
+            "south-sic": {
+              "prior_expected_loss": 2.607046443243358,
+              "posterior_expected_loss": 0.82733159997867,
+              "gross_voi": 1.779714843264688,
+              "net_voi": 1.539714843264688,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.4110291173540478,
+              "conditional_actions": [
+                1,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.3530504885035948,
+              "cost": 0.24
+            },
+            "off-route-sic": {
+              "prior_expected_loss": 2.607046443243358,
+              "posterior_expected_loss": 2.6070464432433575,
+              "gross_voi": 4.440892098500626e-16,
+              "net_voi": -0.15999999999999956,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.3463828989873492,
+              "conditional_actions": [
+                0,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.5084336180996398,
+              "cost": 0.16
+            }
+          },
+          "policies": {
+            "none": {
+              "mean_regret": 1.993630419793485,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 1.993630419793485,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "random": {
+              "mean_regret": 0.6885261411055486,
+              "observations": 384,
+              "total_acquisition_cost": 82.88,
+              "mean_regret_including_cost": 0.9043594744388819,
+              "observation_counts": {
+                "north-sic": 126,
+                "south-sic": 142,
+                "off-route-sic": 116
+              },
+              "regret_reduction_per_observation": 1.3051042786879365,
+              "mean_gross_regret_reduction": 1.3051042786879368,
+              "mean_net_regret_reduction": 1.0892709453546034,
+              "route_changes": 138,
+              "selected_action_counts": {
+                "north": 246,
+                "south": 138
+              },
+              "selected_realized_violations": 0
+            },
+            "maximum_uncertainty": {
+              "mean_regret": 1.993630419793485,
+              "observations": 384,
+              "total_acquisition_cost": 61.44,
+              "mean_regret_including_cost": 2.153630419793485,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 384
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.15999999999999998,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "decision_aware": {
+              "mean_regret": 0.3519253941924738,
+              "observations": 384,
+              "total_acquisition_cost": 92.16,
+              "mean_regret_including_cost": 0.5919253941924739,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 384,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": 1.6417050256010113,
+              "mean_gross_regret_reduction": 1.6417050256010117,
+              "mean_net_regret_reduction": 1.4017050256010115,
+              "route_changes": 205,
+              "selected_action_counts": {
+                "north": 179,
+                "south": 205
+              },
+              "selected_realized_violations": 0
+            }
+          },
+          "held_out_episodes": 384,
+          "oracle_counts": [
+            212,
+            172
+          ],
+          "episodes_with_any_feasible_route": 384,
+          "episodes_where_feasibility_changes_oracle_loss": 0,
+          "actions": [
+            {
+              "id": "north",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  5
+                ],
+                [
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 2.607046443243358,
+              "held_out_mean_exposure": 2.6072708207616913,
+              "held_out_oracle_gap_range": [
+                0.0,
+                5.615799926080432
+              ],
+              "held_out_constraint_violations": 0
+            },
+            {
+              "id": "south",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  3,
+                  1,
+                  3
+                ],
+                [
+                  3,
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3,
+                  5
+                ],
+                [
+                  3,
+                  4,
+                  6
+                ],
+                [
+                  3,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 3.062325348254512,
+              "held_out_mean_exposure": 3.0631172929155865,
+              "held_out_oracle_gap_range": [
+                0.0,
+                5.445949570418742
+              ],
+              "held_out_constraint_violations": 0
+            }
+          ]
+        },
+        "5": {
+          "prior_action": 0,
+          "candidate_scores": {
+            "north-sic": {
+              "prior_expected_loss": 2.607046443243358,
+              "posterior_expected_loss": 0.8452963285888417,
+              "gross_voi": 1.7617501146545163,
+              "net_voi": 1.1617501146545162,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.27498473593989886,
+              "conditional_actions": [
+                0,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.3714594747140325,
+              "cost": 0.6
+            },
+            "south-sic": {
+              "prior_expected_loss": 2.607046443243358,
+              "posterior_expected_loss": 0.82733159997867,
+              "gross_voi": 1.779714843264688,
+              "net_voi": 1.179714843264688,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.4110291173540478,
+              "conditional_actions": [
+                1,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.3530504885035948,
+              "cost": 0.6
+            },
+            "off-route-sic": {
+              "prior_expected_loss": 2.607046443243358,
+              "posterior_expected_loss": 2.6070464432433575,
+              "gross_voi": 4.440892098500626e-16,
+              "net_voi": -0.3999999999999996,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.3463828989873492,
+              "conditional_actions": [
+                0,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.5084336180996398,
+              "cost": 0.4
+            }
+          },
+          "policies": {
+            "none": {
+              "mean_regret": 1.993630419793485,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 1.993630419793485,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "random": {
+              "mean_regret": 0.6885261411055486,
+              "observations": 384,
+              "total_acquisition_cost": 207.2,
+              "mean_regret_including_cost": 1.2281094744388819,
+              "observation_counts": {
+                "north-sic": 126,
+                "south-sic": 142,
+                "off-route-sic": 116
+              },
+              "regret_reduction_per_observation": 1.3051042786879365,
+              "mean_gross_regret_reduction": 1.3051042786879368,
+              "mean_net_regret_reduction": 0.7655209453546035,
+              "route_changes": 138,
+              "selected_action_counts": {
+                "north": 246,
+                "south": 138
+              },
+              "selected_realized_violations": 0
+            },
+            "maximum_uncertainty": {
+              "mean_regret": 1.993630419793485,
+              "observations": 384,
+              "total_acquisition_cost": 153.60000000000002,
+              "mean_regret_including_cost": 2.3936304197934852,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 384
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.39999999999999997,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "decision_aware": {
+              "mean_regret": 0.3519253941924738,
+              "observations": 384,
+              "total_acquisition_cost": 230.39999999999998,
+              "mean_regret_including_cost": 0.9519253941924737,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 384,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": 1.6417050256010113,
+              "mean_gross_regret_reduction": 1.6417050256010117,
+              "mean_net_regret_reduction": 1.0417050256010116,
+              "route_changes": 205,
+              "selected_action_counts": {
+                "north": 179,
+                "south": 205
+              },
+              "selected_realized_violations": 0
+            }
+          },
+          "held_out_episodes": 384,
+          "oracle_counts": [
+            212,
+            172
+          ],
+          "episodes_with_any_feasible_route": 384,
+          "episodes_where_feasibility_changes_oracle_loss": 0,
+          "actions": [
+            {
+              "id": "north",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  5
+                ],
+                [
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 2.607046443243358,
+              "held_out_mean_exposure": 2.6072708207616913,
+              "held_out_oracle_gap_range": [
+                0.0,
+                5.615799926080432
+              ],
+              "held_out_constraint_violations": 0
+            },
+            {
+              "id": "south",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  3,
+                  1,
+                  3
+                ],
+                [
+                  3,
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3,
+                  5
+                ],
+                [
+                  3,
+                  4,
+                  6
+                ],
+                [
+                  3,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 3.062325348254512,
+              "held_out_mean_exposure": 3.0631172929155865,
+              "held_out_oracle_gap_range": [
+                0.0,
+                5.445949570418742
+              ],
+              "held_out_constraint_violations": 0
+            }
+          ]
+        },
+        "10": {
+          "prior_action": 0,
+          "candidate_scores": {
+            "north-sic": {
+              "prior_expected_loss": 2.607046443243358,
+              "posterior_expected_loss": 0.8452963285888417,
+              "gross_voi": 1.7617501146545163,
+              "net_voi": 0.5617501146545163,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.27498473593989886,
+              "conditional_actions": [
+                0,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.3714594747140325,
+              "cost": 1.2
+            },
+            "south-sic": {
+              "prior_expected_loss": 2.607046443243358,
+              "posterior_expected_loss": 0.82733159997867,
+              "gross_voi": 1.779714843264688,
+              "net_voi": 0.5797148432646881,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.4110291173540478,
+              "conditional_actions": [
+                1,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.3530504885035948,
+              "cost": 1.2
+            },
+            "off-route-sic": {
+              "prior_expected_loss": 2.607046443243358,
+              "posterior_expected_loss": 2.6070464432433575,
+              "gross_voi": 4.440892098500626e-16,
+              "net_voi": -0.7999999999999996,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.3463828989873492,
+              "conditional_actions": [
+                0,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.5084336180996398,
+              "cost": 0.8
+            }
+          },
+          "policies": {
+            "none": {
+              "mean_regret": 1.993630419793485,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 1.993630419793485,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "random": {
+              "mean_regret": 0.6885261411055486,
+              "observations": 384,
+              "total_acquisition_cost": 414.4,
+              "mean_regret_including_cost": 1.767692807772215,
+              "observation_counts": {
+                "north-sic": 126,
+                "south-sic": 142,
+                "off-route-sic": 116
+              },
+              "regret_reduction_per_observation": 1.3051042786879365,
+              "mean_gross_regret_reduction": 1.3051042786879368,
+              "mean_net_regret_reduction": 0.22593761202127002,
+              "route_changes": 138,
+              "selected_action_counts": {
+                "north": 246,
+                "south": 138
+              },
+              "selected_realized_violations": 0
+            },
+            "maximum_uncertainty": {
+              "mean_regret": 1.993630419793485,
+              "observations": 384,
+              "total_acquisition_cost": 307.20000000000005,
+              "mean_regret_including_cost": 2.793630419793485,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 384
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.7999999999999999,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "decision_aware": {
+              "mean_regret": 0.3519253941924738,
+              "observations": 384,
+              "total_acquisition_cost": 460.79999999999995,
+              "mean_regret_including_cost": 1.5519253941924736,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 384,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": 1.6417050256010113,
+              "mean_gross_regret_reduction": 1.6417050256010117,
+              "mean_net_regret_reduction": 0.4417050256010114,
+              "route_changes": 205,
+              "selected_action_counts": {
+                "north": 179,
+                "south": 205
+              },
+              "selected_realized_violations": 0
+            }
+          },
+          "held_out_episodes": 384,
+          "oracle_counts": [
+            212,
+            172
+          ],
+          "episodes_with_any_feasible_route": 384,
+          "episodes_where_feasibility_changes_oracle_loss": 0,
+          "actions": [
+            {
+              "id": "north",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  5
+                ],
+                [
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 2.607046443243358,
+              "held_out_mean_exposure": 2.6072708207616913,
+              "held_out_oracle_gap_range": [
+                0.0,
+                5.615799926080432
+              ],
+              "held_out_constraint_violations": 0
+            },
+            {
+              "id": "south",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  3,
+                  1,
+                  3
+                ],
+                [
+                  3,
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3,
+                  5
+                ],
+                [
+                  3,
+                  4,
+                  6
+                ],
+                [
+                  3,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 3.062325348254512,
+              "held_out_mean_exposure": 3.0631172929155865,
+              "held_out_oracle_gap_range": [
+                0.0,
+                5.445949570418742
+              ],
+              "held_out_constraint_violations": 0
+            }
+          ]
+        }
+      }
+    },
+    "weak-early-indicator": {
+      "design": {
+        "id": "weak-early-indicator",
+        "early_sic_anomaly": 0.02,
+        "late_sic_anomaly": 0.19,
+        "north_mean_offset": 0.0
+      },
+      "cost_sweep": {
+        "0.5": {
+          "prior_action": 0,
+          "candidate_scores": {
+            "north-sic": {
+              "prior_expected_loss": 2.5051308038295437,
+              "posterior_expected_loss": 2.1396163306116263,
+              "gross_voi": 0.3655144732179174,
+              "net_voi": 0.3055144732179174,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.33559837690958594,
+              "conditional_actions": [
+                0,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.5192756079675404,
+              "cost": 0.06
+            },
+            "south-sic": {
+              "prior_expected_loss": 2.5051308038295437,
+              "posterior_expected_loss": 2.1989161897761966,
+              "gross_voi": 0.30621461405334705,
+              "net_voi": 0.24621461405334705,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.34464780762384417,
+              "conditional_actions": [
+                1,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.5089572632957395,
+              "cost": 0.06
+            },
+            "off-route-sic": {
+              "prior_expected_loss": 2.5051308038295437,
+              "posterior_expected_loss": 2.5051308038295432,
+              "gross_voi": 4.440892098500626e-16,
+              "net_voi": -0.03999999999999956,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.3463828989873492,
+              "conditional_actions": [
+                0,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.5084336180996398,
+              "cost": 0.04
+            }
+          },
+          "policies": {
+            "none": {
+              "mean_regret": 1.6931252339898084,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 1.6931252339898084,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "random": {
+              "mean_regret": 1.3843559447307279,
+              "observations": 384,
+              "total_acquisition_cost": 20.72,
+              "mean_regret_including_cost": 1.4383142780640612,
+              "observation_counts": {
+                "north-sic": 126,
+                "south-sic": 142,
+                "off-route-sic": 116
+              },
+              "regret_reduction_per_observation": 0.30876928925908054,
+              "mean_gross_regret_reduction": 0.30876928925908054,
+              "mean_net_regret_reduction": 0.25481095592574726,
+              "route_changes": 148,
+              "selected_action_counts": {
+                "north": 236,
+                "south": 148
+              },
+              "selected_realized_violations": 0
+            },
+            "maximum_uncertainty": {
+              "mean_regret": 1.6931252339898084,
+              "observations": 384,
+              "total_acquisition_cost": 15.36,
+              "mean_regret_including_cost": 1.7331252339898084,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 384
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.039999999999999994,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "decision_aware": {
+              "mean_regret": 1.3110506429723452,
+              "observations": 384,
+              "total_acquisition_cost": 23.04,
+              "mean_regret_including_cost": 1.3710506429723452,
+              "observation_counts": {
+                "north-sic": 384,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": 0.38207459101746305,
+              "mean_gross_regret_reduction": 0.3820745910174632,
+              "mean_net_regret_reduction": 0.3220745910174632,
+              "route_changes": 220,
+              "selected_action_counts": {
+                "north": 164,
+                "south": 220
+              },
+              "selected_realized_violations": 0
+            }
+          },
+          "held_out_episodes": 384,
+          "oracle_counts": [
+            212,
+            172
+          ],
+          "episodes_with_any_feasible_route": 384,
+          "episodes_where_feasibility_changes_oracle_loss": 0,
+          "actions": [
+            {
+              "id": "north",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  5
+                ],
+                [
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 2.5051308038295437,
+              "held_out_mean_exposure": 2.5074771498546355,
+              "held_out_oracle_gap_range": [
+                0.0,
+                4.821886458451511
+              ],
+              "held_out_constraint_violations": 0
+            },
+            {
+              "id": "south",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  3,
+                  1,
+                  3
+                ],
+                [
+                  3,
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3,
+                  5
+                ],
+                [
+                  3,
+                  4,
+                  6
+                ],
+                [
+                  3,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 2.8946888435027183,
+              "held_out_mean_exposure": 2.8939057128372014,
+              "held_out_oracle_gap_range": [
+                0.0,
+                4.721331983260203
+              ],
+              "held_out_constraint_violations": 0
+            }
+          ]
+        },
+        "1": {
+          "prior_action": 0,
+          "candidate_scores": {
+            "north-sic": {
+              "prior_expected_loss": 2.5051308038295437,
+              "posterior_expected_loss": 2.1396163306116263,
+              "gross_voi": 0.3655144732179174,
+              "net_voi": 0.24551447321791742,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.33559837690958594,
+              "conditional_actions": [
+                0,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.5192756079675404,
+              "cost": 0.12
+            },
+            "south-sic": {
+              "prior_expected_loss": 2.5051308038295437,
+              "posterior_expected_loss": 2.1989161897761966,
+              "gross_voi": 0.30621461405334705,
+              "net_voi": 0.18621461405334705,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.34464780762384417,
+              "conditional_actions": [
+                1,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.5089572632957395,
+              "cost": 0.12
+            },
+            "off-route-sic": {
+              "prior_expected_loss": 2.5051308038295437,
+              "posterior_expected_loss": 2.5051308038295432,
+              "gross_voi": 4.440892098500626e-16,
+              "net_voi": -0.07999999999999956,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.3463828989873492,
+              "conditional_actions": [
+                0,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.5084336180996398,
+              "cost": 0.08
+            }
+          },
+          "policies": {
+            "none": {
+              "mean_regret": 1.6931252339898084,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 1.6931252339898084,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "random": {
+              "mean_regret": 1.3843559447307279,
+              "observations": 384,
+              "total_acquisition_cost": 41.44,
+              "mean_regret_including_cost": 1.4922726113973945,
+              "observation_counts": {
+                "north-sic": 126,
+                "south-sic": 142,
+                "off-route-sic": 116
+              },
+              "regret_reduction_per_observation": 0.30876928925908054,
+              "mean_gross_regret_reduction": 0.30876928925908054,
+              "mean_net_regret_reduction": 0.20085262259241385,
+              "route_changes": 148,
+              "selected_action_counts": {
+                "north": 236,
+                "south": 148
+              },
+              "selected_realized_violations": 0
+            },
+            "maximum_uncertainty": {
+              "mean_regret": 1.6931252339898084,
+              "observations": 384,
+              "total_acquisition_cost": 30.72,
+              "mean_regret_including_cost": 1.7731252339898085,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 384
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.07999999999999999,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "decision_aware": {
+              "mean_regret": 1.3110506429723452,
+              "observations": 384,
+              "total_acquisition_cost": 46.08,
+              "mean_regret_including_cost": 1.4310506429723453,
+              "observation_counts": {
+                "north-sic": 384,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": 0.38207459101746305,
+              "mean_gross_regret_reduction": 0.3820745910174632,
+              "mean_net_regret_reduction": 0.26207459101746317,
+              "route_changes": 220,
+              "selected_action_counts": {
+                "north": 164,
+                "south": 220
+              },
+              "selected_realized_violations": 0
+            }
+          },
+          "held_out_episodes": 384,
+          "oracle_counts": [
+            212,
+            172
+          ],
+          "episodes_with_any_feasible_route": 384,
+          "episodes_where_feasibility_changes_oracle_loss": 0,
+          "actions": [
+            {
+              "id": "north",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  5
+                ],
+                [
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 2.5051308038295437,
+              "held_out_mean_exposure": 2.5074771498546355,
+              "held_out_oracle_gap_range": [
+                0.0,
+                4.821886458451511
+              ],
+              "held_out_constraint_violations": 0
+            },
+            {
+              "id": "south",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  3,
+                  1,
+                  3
+                ],
+                [
+                  3,
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3,
+                  5
+                ],
+                [
+                  3,
+                  4,
+                  6
+                ],
+                [
+                  3,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 2.8946888435027183,
+              "held_out_mean_exposure": 2.8939057128372014,
+              "held_out_oracle_gap_range": [
+                0.0,
+                4.721331983260203
+              ],
+              "held_out_constraint_violations": 0
+            }
+          ]
+        },
+        "2": {
+          "prior_action": 0,
+          "candidate_scores": {
+            "north-sic": {
+              "prior_expected_loss": 2.5051308038295437,
+              "posterior_expected_loss": 2.1396163306116263,
+              "gross_voi": 0.3655144732179174,
+              "net_voi": 0.12551447321791742,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.33559837690958594,
+              "conditional_actions": [
+                0,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.5192756079675404,
+              "cost": 0.24
+            },
+            "south-sic": {
+              "prior_expected_loss": 2.5051308038295437,
+              "posterior_expected_loss": 2.1989161897761966,
+              "gross_voi": 0.30621461405334705,
+              "net_voi": 0.06621461405334705,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.34464780762384417,
+              "conditional_actions": [
+                1,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.5089572632957395,
+              "cost": 0.24
+            },
+            "off-route-sic": {
+              "prior_expected_loss": 2.5051308038295437,
+              "posterior_expected_loss": 2.5051308038295432,
+              "gross_voi": 4.440892098500626e-16,
+              "net_voi": -0.15999999999999956,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.3463828989873492,
+              "conditional_actions": [
+                0,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.5084336180996398,
+              "cost": 0.16
+            }
+          },
+          "policies": {
+            "none": {
+              "mean_regret": 1.6931252339898084,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 1.6931252339898084,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "random": {
+              "mean_regret": 1.3843559447307279,
+              "observations": 384,
+              "total_acquisition_cost": 82.88,
+              "mean_regret_including_cost": 1.6001892780640612,
+              "observation_counts": {
+                "north-sic": 126,
+                "south-sic": 142,
+                "off-route-sic": 116
+              },
+              "regret_reduction_per_observation": 0.30876928925908054,
+              "mean_gross_regret_reduction": 0.30876928925908054,
+              "mean_net_regret_reduction": 0.09293595592574709,
+              "route_changes": 148,
+              "selected_action_counts": {
+                "north": 236,
+                "south": 148
+              },
+              "selected_realized_violations": 0
+            },
+            "maximum_uncertainty": {
+              "mean_regret": 1.6931252339898084,
+              "observations": 384,
+              "total_acquisition_cost": 61.44,
+              "mean_regret_including_cost": 1.8531252339898083,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 384
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.15999999999999998,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "decision_aware": {
+              "mean_regret": 1.3110506429723452,
+              "observations": 384,
+              "total_acquisition_cost": 92.16,
+              "mean_regret_including_cost": 1.5510506429723452,
+              "observation_counts": {
+                "north-sic": 384,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": 0.38207459101746305,
+              "mean_gross_regret_reduction": 0.3820745910174632,
+              "mean_net_regret_reduction": 0.1420745910174631,
+              "route_changes": 220,
+              "selected_action_counts": {
+                "north": 164,
+                "south": 220
+              },
+              "selected_realized_violations": 0
+            }
+          },
+          "held_out_episodes": 384,
+          "oracle_counts": [
+            212,
+            172
+          ],
+          "episodes_with_any_feasible_route": 384,
+          "episodes_where_feasibility_changes_oracle_loss": 0,
+          "actions": [
+            {
+              "id": "north",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  5
+                ],
+                [
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 2.5051308038295437,
+              "held_out_mean_exposure": 2.5074771498546355,
+              "held_out_oracle_gap_range": [
+                0.0,
+                4.821886458451511
+              ],
+              "held_out_constraint_violations": 0
+            },
+            {
+              "id": "south",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  3,
+                  1,
+                  3
+                ],
+                [
+                  3,
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3,
+                  5
+                ],
+                [
+                  3,
+                  4,
+                  6
+                ],
+                [
+                  3,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 2.8946888435027183,
+              "held_out_mean_exposure": 2.8939057128372014,
+              "held_out_oracle_gap_range": [
+                0.0,
+                4.721331983260203
+              ],
+              "held_out_constraint_violations": 0
+            }
+          ]
+        },
+        "5": {
+          "prior_action": 0,
+          "candidate_scores": {
+            "north-sic": {
+              "prior_expected_loss": 2.5051308038295437,
+              "posterior_expected_loss": 2.1396163306116263,
+              "gross_voi": 0.3655144732179174,
+              "net_voi": -0.23448552678208257,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.33559837690958594,
+              "conditional_actions": [
+                0,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.5192756079675404,
+              "cost": 0.6
+            },
+            "south-sic": {
+              "prior_expected_loss": 2.5051308038295437,
+              "posterior_expected_loss": 2.1989161897761966,
+              "gross_voi": 0.30621461405334705,
+              "net_voi": -0.29378538594665293,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.34464780762384417,
+              "conditional_actions": [
+                1,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.5089572632957395,
+              "cost": 0.6
+            },
+            "off-route-sic": {
+              "prior_expected_loss": 2.5051308038295437,
+              "posterior_expected_loss": 2.5051308038295432,
+              "gross_voi": 4.440892098500626e-16,
+              "net_voi": -0.3999999999999996,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.3463828989873492,
+              "conditional_actions": [
+                0,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.5084336180996398,
+              "cost": 0.4
+            }
+          },
+          "policies": {
+            "none": {
+              "mean_regret": 1.6931252339898084,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 1.6931252339898084,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "random": {
+              "mean_regret": 1.3843559447307279,
+              "observations": 384,
+              "total_acquisition_cost": 207.2,
+              "mean_regret_including_cost": 1.923939278064061,
+              "observation_counts": {
+                "north-sic": 126,
+                "south-sic": 142,
+                "off-route-sic": 116
+              },
+              "regret_reduction_per_observation": 0.30876928925908054,
+              "mean_gross_regret_reduction": 0.30876928925908054,
+              "mean_net_regret_reduction": -0.23081404407425277,
+              "route_changes": 148,
+              "selected_action_counts": {
+                "north": 236,
+                "south": 148
+              },
+              "selected_realized_violations": 0
+            },
+            "maximum_uncertainty": {
+              "mean_regret": 1.6931252339898084,
+              "observations": 384,
+              "total_acquisition_cost": 153.60000000000002,
+              "mean_regret_including_cost": 2.0931252339898085,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 384
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.39999999999999997,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "decision_aware": {
+              "mean_regret": 1.6931252339898084,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 1.6931252339898084,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            }
+          },
+          "held_out_episodes": 384,
+          "oracle_counts": [
+            212,
+            172
+          ],
+          "episodes_with_any_feasible_route": 384,
+          "episodes_where_feasibility_changes_oracle_loss": 0,
+          "actions": [
+            {
+              "id": "north",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  5
+                ],
+                [
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 2.5051308038295437,
+              "held_out_mean_exposure": 2.5074771498546355,
+              "held_out_oracle_gap_range": [
+                0.0,
+                4.821886458451511
+              ],
+              "held_out_constraint_violations": 0
+            },
+            {
+              "id": "south",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  3,
+                  1,
+                  3
+                ],
+                [
+                  3,
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3,
+                  5
+                ],
+                [
+                  3,
+                  4,
+                  6
+                ],
+                [
+                  3,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 2.8946888435027183,
+              "held_out_mean_exposure": 2.8939057128372014,
+              "held_out_oracle_gap_range": [
+                0.0,
+                4.721331983260203
+              ],
+              "held_out_constraint_violations": 0
+            }
+          ]
+        },
+        "10": {
+          "prior_action": 0,
+          "candidate_scores": {
+            "north-sic": {
+              "prior_expected_loss": 2.5051308038295437,
+              "posterior_expected_loss": 2.1396163306116263,
+              "gross_voi": 0.3655144732179174,
+              "net_voi": -0.8344855267820825,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.33559837690958594,
+              "conditional_actions": [
+                0,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.5192756079675404,
+              "cost": 1.2
+            },
+            "south-sic": {
+              "prior_expected_loss": 2.5051308038295437,
+              "posterior_expected_loss": 2.1989161897761966,
+              "gross_voi": 0.30621461405334705,
+              "net_voi": -0.8937853859466529,
+              "distinct_post_observation_actions": 2,
+              "split_median": 0.34464780762384417,
+              "conditional_actions": [
+                1,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.5089572632957395,
+              "cost": 1.2
+            },
+            "off-route-sic": {
+              "prior_expected_loss": 2.5051308038295437,
+              "posterior_expected_loss": 2.5051308038295432,
+              "gross_voi": 4.440892098500626e-16,
+              "net_voi": -0.7999999999999996,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.3463828989873492,
+              "conditional_actions": [
+                0,
+                0
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.5084336180996398,
+              "cost": 0.8
+            }
+          },
+          "policies": {
+            "none": {
+              "mean_regret": 1.6931252339898084,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 1.6931252339898084,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "random": {
+              "mean_regret": 1.3843559447307279,
+              "observations": 384,
+              "total_acquisition_cost": 414.4,
+              "mean_regret_including_cost": 2.4635226113973943,
+              "observation_counts": {
+                "north-sic": 126,
+                "south-sic": 142,
+                "off-route-sic": 116
+              },
+              "regret_reduction_per_observation": 0.30876928925908054,
+              "mean_gross_regret_reduction": 0.30876928925908054,
+              "mean_net_regret_reduction": -0.7703973774075861,
+              "route_changes": 148,
+              "selected_action_counts": {
+                "north": 236,
+                "south": 148
+              },
+              "selected_realized_violations": 0
+            },
+            "maximum_uncertainty": {
+              "mean_regret": 1.6931252339898084,
+              "observations": 384,
+              "total_acquisition_cost": 307.20000000000005,
+              "mean_regret_including_cost": 2.4931252339898085,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 384
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.7999999999999999,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            },
+            "decision_aware": {
+              "mean_regret": 1.6931252339898084,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 1.6931252339898084,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 384,
+                "south": 0
+              },
+              "selected_realized_violations": 0
+            }
+          },
+          "held_out_episodes": 384,
+          "oracle_counts": [
+            212,
+            172
+          ],
+          "episodes_with_any_feasible_route": 384,
+          "episodes_where_feasibility_changes_oracle_loss": 0,
+          "actions": [
+            {
+              "id": "north",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  5
+                ],
+                [
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 2.5051308038295437,
+              "held_out_mean_exposure": 2.5074771498546355,
+              "held_out_oracle_gap_range": [
+                0.0,
+                4.821886458451511
+              ],
+              "held_out_constraint_violations": 0
+            },
+            {
+              "id": "south",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  3,
+                  1,
+                  3
+                ],
+                [
+                  3,
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3,
+                  5
+                ],
+                [
+                  3,
+                  4,
+                  6
+                ],
+                [
+                  3,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 2.8946888435027183,
+              "held_out_mean_exposure": 2.8939057128372014,
+              "held_out_oracle_gap_range": [
+                0.0,
+                4.721331983260203
+              ],
+              "held_out_constraint_violations": 0
+            }
+          ]
+        }
+      }
+    },
+    "dominant-southern-corridor": {
+      "design": {
+        "id": "dominant-southern-corridor",
+        "early_sic_anomaly": 0.04,
+        "late_sic_anomaly": 0.08,
+        "north_mean_offset": 0.11
+      },
+      "cost_sweep": {
+        "0.5": {
+          "prior_action": 1,
+          "candidate_scores": {
+            "north-sic": {
+              "prior_expected_loss": 1.2427515454138454,
+              "posterior_expected_loss": 1.2427515454138454,
+              "gross_voi": 0.0,
+              "net_voi": -0.06,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.43871086052999475,
+              "conditional_actions": [
+                1,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.6200476652367273,
+              "cost": 0.06
+            },
+            "south-sic": {
+              "prior_expected_loss": 1.2427515454138454,
+              "posterior_expected_loss": 1.2427515454138454,
+              "gross_voi": 0.0,
+              "net_voi": -0.06,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.23567540121974886,
+              "conditional_actions": [
+                1,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.6055239876351575,
+              "cost": 0.06
+            },
+            "off-route-sic": {
+              "prior_expected_loss": 1.2427515454138454,
+              "posterior_expected_loss": 1.2427515454138454,
+              "gross_voi": 0.0,
+              "net_voi": -0.04,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.3463828989873492,
+              "conditional_actions": [
+                1,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.5084336180996398,
+              "cost": 0.04
+            }
+          },
+          "policies": {
+            "none": {
+              "mean_regret": 0.0,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 0.0,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            },
+            "random": {
+              "mean_regret": 0.0,
+              "observations": 384,
+              "total_acquisition_cost": 20.72,
+              "mean_regret_including_cost": 0.05395833333333334,
+              "observation_counts": {
+                "north-sic": 126,
+                "south-sic": 142,
+                "off-route-sic": 116
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.05395833333333334,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            },
+            "maximum_uncertainty": {
+              "mean_regret": 0.0,
+              "observations": 384,
+              "total_acquisition_cost": 15.36,
+              "mean_regret_including_cost": 0.039999999999999994,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 384
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.039999999999999994,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            },
+            "decision_aware": {
+              "mean_regret": 0.0,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 0.0,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            }
+          },
+          "held_out_episodes": 384,
+          "oracle_counts": [
+            0,
+            384
+          ],
+          "episodes_with_any_feasible_route": 384,
+          "episodes_where_feasibility_changes_oracle_loss": 0,
+          "actions": [
+            {
+              "id": "north",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  5
+                ],
+                [
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 3.8428724808608057,
+              "held_out_mean_exposure": 3.854548365505942,
+              "held_out_oracle_gap_range": [
+                0.46078167035844464,
+                5.760147829285691
+              ],
+              "held_out_constraint_violations": 0
+            },
+            {
+              "id": "south",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  3,
+                  1,
+                  3
+                ],
+                [
+                  3,
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3,
+                  5
+                ],
+                [
+                  3,
+                  4,
+                  6
+                ],
+                [
+                  3,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 1.2427515454138454,
+              "held_out_mean_exposure": 1.2403238175659415,
+              "held_out_oracle_gap_range": [
+                0.0,
+                0.0
+              ],
+              "held_out_constraint_violations": 0
+            }
+          ]
+        },
+        "1": {
+          "prior_action": 1,
+          "candidate_scores": {
+            "north-sic": {
+              "prior_expected_loss": 1.2427515454138454,
+              "posterior_expected_loss": 1.2427515454138454,
+              "gross_voi": 0.0,
+              "net_voi": -0.12,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.43871086052999475,
+              "conditional_actions": [
+                1,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.6200476652367273,
+              "cost": 0.12
+            },
+            "south-sic": {
+              "prior_expected_loss": 1.2427515454138454,
+              "posterior_expected_loss": 1.2427515454138454,
+              "gross_voi": 0.0,
+              "net_voi": -0.12,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.23567540121974886,
+              "conditional_actions": [
+                1,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.6055239876351575,
+              "cost": 0.12
+            },
+            "off-route-sic": {
+              "prior_expected_loss": 1.2427515454138454,
+              "posterior_expected_loss": 1.2427515454138454,
+              "gross_voi": 0.0,
+              "net_voi": -0.08,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.3463828989873492,
+              "conditional_actions": [
+                1,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.5084336180996398,
+              "cost": 0.08
+            }
+          },
+          "policies": {
+            "none": {
+              "mean_regret": 0.0,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 0.0,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            },
+            "random": {
+              "mean_regret": 0.0,
+              "observations": 384,
+              "total_acquisition_cost": 41.44,
+              "mean_regret_including_cost": 0.10791666666666667,
+              "observation_counts": {
+                "north-sic": 126,
+                "south-sic": 142,
+                "off-route-sic": 116
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.10791666666666667,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            },
+            "maximum_uncertainty": {
+              "mean_regret": 0.0,
+              "observations": 384,
+              "total_acquisition_cost": 30.72,
+              "mean_regret_including_cost": 0.07999999999999999,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 384
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.07999999999999999,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            },
+            "decision_aware": {
+              "mean_regret": 0.0,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 0.0,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            }
+          },
+          "held_out_episodes": 384,
+          "oracle_counts": [
+            0,
+            384
+          ],
+          "episodes_with_any_feasible_route": 384,
+          "episodes_where_feasibility_changes_oracle_loss": 0,
+          "actions": [
+            {
+              "id": "north",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  5
+                ],
+                [
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 3.8428724808608057,
+              "held_out_mean_exposure": 3.854548365505942,
+              "held_out_oracle_gap_range": [
+                0.46078167035844464,
+                5.760147829285691
+              ],
+              "held_out_constraint_violations": 0
+            },
+            {
+              "id": "south",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  3,
+                  1,
+                  3
+                ],
+                [
+                  3,
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3,
+                  5
+                ],
+                [
+                  3,
+                  4,
+                  6
+                ],
+                [
+                  3,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 1.2427515454138454,
+              "held_out_mean_exposure": 1.2403238175659415,
+              "held_out_oracle_gap_range": [
+                0.0,
+                0.0
+              ],
+              "held_out_constraint_violations": 0
+            }
+          ]
+        },
+        "2": {
+          "prior_action": 1,
+          "candidate_scores": {
+            "north-sic": {
+              "prior_expected_loss": 1.2427515454138454,
+              "posterior_expected_loss": 1.2427515454138454,
+              "gross_voi": 0.0,
+              "net_voi": -0.24,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.43871086052999475,
+              "conditional_actions": [
+                1,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.6200476652367273,
+              "cost": 0.24
+            },
+            "south-sic": {
+              "prior_expected_loss": 1.2427515454138454,
+              "posterior_expected_loss": 1.2427515454138454,
+              "gross_voi": 0.0,
+              "net_voi": -0.24,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.23567540121974886,
+              "conditional_actions": [
+                1,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.6055239876351575,
+              "cost": 0.24
+            },
+            "off-route-sic": {
+              "prior_expected_loss": 1.2427515454138454,
+              "posterior_expected_loss": 1.2427515454138454,
+              "gross_voi": 0.0,
+              "net_voi": -0.16,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.3463828989873492,
+              "conditional_actions": [
+                1,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.5084336180996398,
+              "cost": 0.16
+            }
+          },
+          "policies": {
+            "none": {
+              "mean_regret": 0.0,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 0.0,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            },
+            "random": {
+              "mean_regret": 0.0,
+              "observations": 384,
+              "total_acquisition_cost": 82.88,
+              "mean_regret_including_cost": 0.21583333333333335,
+              "observation_counts": {
+                "north-sic": 126,
+                "south-sic": 142,
+                "off-route-sic": 116
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.21583333333333335,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            },
+            "maximum_uncertainty": {
+              "mean_regret": 0.0,
+              "observations": 384,
+              "total_acquisition_cost": 61.44,
+              "mean_regret_including_cost": 0.15999999999999998,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 384
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.15999999999999998,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            },
+            "decision_aware": {
+              "mean_regret": 0.0,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 0.0,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            }
+          },
+          "held_out_episodes": 384,
+          "oracle_counts": [
+            0,
+            384
+          ],
+          "episodes_with_any_feasible_route": 384,
+          "episodes_where_feasibility_changes_oracle_loss": 0,
+          "actions": [
+            {
+              "id": "north",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  5
+                ],
+                [
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 3.8428724808608057,
+              "held_out_mean_exposure": 3.854548365505942,
+              "held_out_oracle_gap_range": [
+                0.46078167035844464,
+                5.760147829285691
+              ],
+              "held_out_constraint_violations": 0
+            },
+            {
+              "id": "south",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  3,
+                  1,
+                  3
+                ],
+                [
+                  3,
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3,
+                  5
+                ],
+                [
+                  3,
+                  4,
+                  6
+                ],
+                [
+                  3,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 1.2427515454138454,
+              "held_out_mean_exposure": 1.2403238175659415,
+              "held_out_oracle_gap_range": [
+                0.0,
+                0.0
+              ],
+              "held_out_constraint_violations": 0
+            }
+          ]
+        },
+        "5": {
+          "prior_action": 1,
+          "candidate_scores": {
+            "north-sic": {
+              "prior_expected_loss": 1.2427515454138454,
+              "posterior_expected_loss": 1.2427515454138454,
+              "gross_voi": 0.0,
+              "net_voi": -0.6,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.43871086052999475,
+              "conditional_actions": [
+                1,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.6200476652367273,
+              "cost": 0.6
+            },
+            "south-sic": {
+              "prior_expected_loss": 1.2427515454138454,
+              "posterior_expected_loss": 1.2427515454138454,
+              "gross_voi": 0.0,
+              "net_voi": -0.6,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.23567540121974886,
+              "conditional_actions": [
+                1,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.6055239876351575,
+              "cost": 0.6
+            },
+            "off-route-sic": {
+              "prior_expected_loss": 1.2427515454138454,
+              "posterior_expected_loss": 1.2427515454138454,
+              "gross_voi": 0.0,
+              "net_voi": -0.4,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.3463828989873492,
+              "conditional_actions": [
+                1,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.5084336180996398,
+              "cost": 0.4
+            }
+          },
+          "policies": {
+            "none": {
+              "mean_regret": 0.0,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 0.0,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            },
+            "random": {
+              "mean_regret": 0.0,
+              "observations": 384,
+              "total_acquisition_cost": 207.2,
+              "mean_regret_including_cost": 0.5395833333333332,
+              "observation_counts": {
+                "north-sic": 126,
+                "south-sic": 142,
+                "off-route-sic": 116
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.5395833333333332,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            },
+            "maximum_uncertainty": {
+              "mean_regret": 0.0,
+              "observations": 384,
+              "total_acquisition_cost": 153.60000000000002,
+              "mean_regret_including_cost": 0.39999999999999997,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 384
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.39999999999999997,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            },
+            "decision_aware": {
+              "mean_regret": 0.0,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 0.0,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            }
+          },
+          "held_out_episodes": 384,
+          "oracle_counts": [
+            0,
+            384
+          ],
+          "episodes_with_any_feasible_route": 384,
+          "episodes_where_feasibility_changes_oracle_loss": 0,
+          "actions": [
+            {
+              "id": "north",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  5
+                ],
+                [
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 3.8428724808608057,
+              "held_out_mean_exposure": 3.854548365505942,
+              "held_out_oracle_gap_range": [
+                0.46078167035844464,
+                5.760147829285691
+              ],
+              "held_out_constraint_violations": 0
+            },
+            {
+              "id": "south",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  3,
+                  1,
+                  3
+                ],
+                [
+                  3,
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3,
+                  5
+                ],
+                [
+                  3,
+                  4,
+                  6
+                ],
+                [
+                  3,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 1.2427515454138454,
+              "held_out_mean_exposure": 1.2403238175659415,
+              "held_out_oracle_gap_range": [
+                0.0,
+                0.0
+              ],
+              "held_out_constraint_violations": 0
+            }
+          ]
+        },
+        "10": {
+          "prior_action": 1,
+          "candidate_scores": {
+            "north-sic": {
+              "prior_expected_loss": 1.2427515454138454,
+              "posterior_expected_loss": 1.2427515454138454,
+              "gross_voi": 0.0,
+              "net_voi": -1.2,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.43871086052999475,
+              "conditional_actions": [
+                1,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.6200476652367273,
+              "cost": 1.2
+            },
+            "south-sic": {
+              "prior_expected_loss": 1.2427515454138454,
+              "posterior_expected_loss": 1.2427515454138454,
+              "gross_voi": 0.0,
+              "net_voi": -1.2,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.23567540121974886,
+              "conditional_actions": [
+                1,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 0.6055239876351575,
+              "cost": 1.2
+            },
+            "off-route-sic": {
+              "prior_expected_loss": 1.2427515454138454,
+              "posterior_expected_loss": 1.2427515454138454,
+              "gross_voi": 0.0,
+              "net_voi": -0.8,
+              "distinct_post_observation_actions": 1,
+              "split_median": 0.3463828989873492,
+              "conditional_actions": [
+                1,
+                1
+              ],
+              "outcome_probabilities": [
+                0.5,
+                0.5
+              ],
+              "normalized_spread": 1.5084336180996398,
+              "cost": 0.8
+            }
+          },
+          "policies": {
+            "none": {
+              "mean_regret": 0.0,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 0.0,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            },
+            "random": {
+              "mean_regret": 0.0,
+              "observations": 384,
+              "total_acquisition_cost": 414.4,
+              "mean_regret_including_cost": 1.0791666666666664,
+              "observation_counts": {
+                "north-sic": 126,
+                "south-sic": 142,
+                "off-route-sic": 116
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -1.0791666666666664,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            },
+            "maximum_uncertainty": {
+              "mean_regret": 0.0,
+              "observations": 384,
+              "total_acquisition_cost": 307.20000000000005,
+              "mean_regret_including_cost": 0.7999999999999999,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 384
+              },
+              "regret_reduction_per_observation": 0.0,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": -0.7999999999999999,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            },
+            "decision_aware": {
+              "mean_regret": 0.0,
+              "observations": 0,
+              "total_acquisition_cost": 0.0,
+              "mean_regret_including_cost": 0.0,
+              "observation_counts": {
+                "north-sic": 0,
+                "south-sic": 0,
+                "off-route-sic": 0
+              },
+              "regret_reduction_per_observation": null,
+              "mean_gross_regret_reduction": 0.0,
+              "mean_net_regret_reduction": 0.0,
+              "route_changes": 0,
+              "selected_action_counts": {
+                "north": 0,
+                "south": 384
+              },
+              "selected_realized_violations": 0
+            }
+          },
+          "held_out_episodes": 384,
+          "oracle_counts": [
+            0,
+            384
+          ],
+          "episodes_with_any_feasible_route": 384,
+          "episodes_where_feasibility_changes_oracle_loss": 0,
+          "actions": [
+            {
+              "id": "north",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  5
+                ],
+                [
+                  1,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 3.8428724808608057,
+              "held_out_mean_exposure": 3.854548365505942,
+              "held_out_oracle_gap_range": [
+                0.46078167035844464,
+                5.760147829285691
+              ],
+              "held_out_constraint_violations": 0
+            },
+            {
+              "id": "south",
+              "path": [
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  3,
+                  1,
+                  3
+                ],
+                [
+                  3,
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3,
+                  5
+                ],
+                [
+                  3,
+                  4,
+                  6
+                ],
+                [
+                  3,
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  6,
+                  8
+                ]
+              ],
+              "distance_km": 109.25483399593904,
+              "eta_hours": 12.0,
+              "forecast_mean_exposure": 1.2427515454138454,
+              "held_out_mean_exposure": 1.2403238175659415,
+              "held_out_oracle_gap_range": [
+                0.0,
+                0.0
+              ],
+              "held_out_constraint_violations": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "sensor_cells": {
+    "north-sic": [
+      1,
+      3
+    ],
+    "south-sic": [
+      3,
+      3
+    ],
+    "off-route-sic": [
+      0,
+      3
+    ]
+  },
+  "scope": "One hypothetical pre-departure reading, fixed timed candidates, expected severity-hours."
+}
