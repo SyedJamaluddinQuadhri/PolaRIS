@@ -1,5 +1,43 @@
 # PolaRIS implementation status
 
+## Scientific validation · Regional operational current pilot and track clocks · 27 November 2026
+
+### Phase completed
+
+Verified three issue-valid regional RTOFS surface-current fields for a new development issue and checked further sources of timestamped iceberg evidence. Design checkpoint `dd8994d` precedes data checkpoint `f801f4c`. The independent reservation is 3 December at 18:00 UTC. [Feasibility report](c1_operational_followup.md)
+
+### Root cause
+
+Global surface prognostic NetCDFs are available within NOMADS retention. The cloud-optimized inventories for the older cycles do not include these global fields. The new primary chart has no per-feature observation timestamp. Nearby Sentinel-1 acquisitions have genuine scene and publication clocks but zero exact verification-time overlaps at the four old issue/site queries. Three of four sampled warnings repeat one D33A location.
+
+### Code changes
+
+Added the follow-up design, bounded native-field extraction and scene/track source checks, offline regression tests, the source pack, and the numerical report. Older evaluations remain intact. [Config](../configs/c1_source_followup.json) · [Verifier](../scripts/c1_operational_followup.py) · [Source manifest](../data/acquisition/c1_followup/manifest.json) · [Result](../data/evaluation/scientific_validation/c1_followup.json)
+
+### Verification
+
+The Python commands used `/workspace/work/venv/bin` executables from the repository root.
+
+| Executed command | Outcome |
+|---|---|
+| `python -m scripts.c1_operational_followup --acquire` | 68 evidence records. Four scene queries and three issue-valid local vector fields. |
+| `python -m scripts.c1_operational_followup --output /tmp/c1-followup-repeat.json` and `cmp data/evaluation/scientific_validation/c1_followup.json /tmp/c1-followup-repeat.json` | Offline replay matched byte for byte. |
+| `pytest -q` | 130 passed in 29.60 s. One existing upstream Starlette deprecation warning. |
+| `ruff check .` | Passed. |
+| `mypy --explicit-package-bases --ignore-missing-imports polaris scripts/c1_operational_followup.py scripts/acquire_c1.py scripts/c1_native_current.py scripts/verify_c1_acquisition.py` | Passed on 32 source files. |
+
+### Scientific implications
+
+The 26 November pilot produced paired eastward/northward currents at 44 of 44 local native cells at each of 24, 48 and 72 hours. Each retained file vintage met the issue cutoff and each embedded valid time matched its target. The first model layer has no verified fixed depth in metres. These findings establish input availability only. The original two-issue historical ledger still has zero eligible joint episodes.
+
+### Remaining issues
+
+A timed, release-traceable same-ID series, route-wide forcing and independent verification are outstanding. The December period is future and unscored. After checkpointing the source pack the workspace filesystem reported 7.9 MB available; a new acquisition of similar size will require additional storage.
+
+### Next priority
+
+Acquire individually timestamped positions and preserve the operational current files within their retention period for a new evaluation. Retain abstentions and verify the route-wide space/time coverage before comparing coupled and independent decisions.
+
 ## Scientific validation · Historical C1 acquisition and SIC fallback · 27 November 2026
 
 ### Phase completed
