@@ -1,0 +1,14 @@
+{
+  "x-amz-id-2": "bLCr2R2Dp1OFJdanu03cjbY5W45B5jhhi8MIc92llTLScPLoZAbUwSlI7y6+HFEkeXwCvFCazoNvOADstfqRzm4xcOW4jCID",
+  "x-amz-request-id": "4RMP0E6NHG5TW30E",
+  "server": "envoy",
+  "date": "Fri, 27 Nov 2026 05:00:04 GMT",
+  "last-modified": "Thu, 05 Nov 2026 13:04:11 GMT",
+  "etag": "\"c8afd6c554f6cbb639606fa8fb2fa481-53\"",
+  "x-amz-server-side-encryption": "AES256",
+  "accept-ranges": "bytes",
+  "content-length": "437978734",
+  "content-type": "application/x-tar",
+  "x-envoy-upstream-service-time": "144",
+  "connection": "close"
+}
