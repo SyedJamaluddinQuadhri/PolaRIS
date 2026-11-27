@@ -1,0 +1,277 @@
+<html>
+    <head>
+        
+        <style>
+            .textline {
+                margin:-1px;
+            }
+            .plaintext {
+                font-family:'Courier New', Courier, monospace;
+            }
+        </style>
+        <script>
+            function toggleFixedWidth() {
+                textLines = document.getElementsByClassName("textline");
+                for(let tl of textLines) {
+                    if(tl.classList.contains("plaintext")) {
+                        tl.classList.remove("plaintext")
+                    }
+                    else {
+                        tl.classList.add("plaintext")
+                    }
+                }
+            }
+        </script>
+        
+    </head>
+    <body>
+        
+        <p>To read the entire file, you will need to download it.</p>
+        <label for="FW_checkbox">View in fixed width font</label>
+        <input type="checkbox" name="FW_checkbox" id="FW_checkbox" onclick="toggleFixedWidth()">
+        
+        <p class="textline">This represents the &#34;common time line&#34; time series data from the AWS/GPS station installed on B15K on 5 November 2004.  This station failed to operate relatively soon after installation, thus the time series is short.</p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline">The columns of this file consist of the following variables</p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline">year, month, day, hour, minute  latitude (decimal deg.), longitude, orientation (radians), bottom temperature, top temperature (deg. C), </p>
+        
+        <p class="textline">Relative Humidity (%), wind direction (radians), wind speed (m/s), barometer (mbar), distance to snow surface (m)</p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline">The &#34;original&#34; data, not interpolated to a common time line, is to be found in the matlab *.mat file that is associated with this </p>
+        
+        <p class="textline">text file.  Users are cautioned against relying on the wind direction data that has been interpolated to common time line. Orientation</p>
+        
+        <p class="textline">data (magnetic compass readings on the iceberg of an arbitrary initial direction) is also suspect.</p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline">The data was written with this matlab command:</p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline">%% Make a comma delimited file:</p>
+        
+        <p class="textline">[yr mo day hr mm jjunk]=datevec(t_com);</p>
+        
+        <p class="textline">m=[yr,mo,day,hr,mm,lat_com,lon_com FTS.orientation.common.data*pi/180 FTS.T.bottom.common.data FTS.T.top.common.data FTS.RH.common.data ...</p>
+        
+        <p class="textline">    FTS.winddirection.common.data FTS.windspeed.common.data FTS.pressure.common.data  FTS.snowdistance.common.data];</p>
+        
+        <p class="textline">%save B15J_2006.mat m</p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline">dlmwrite(&#39;B15K_2008.txt&#39;, m, &#39;precision&#39;, &#39;%4i %2i %2i %2i %2i  %3.9f %5.9f %3.8f %3.6f %3.6f %5.7f %5.7f %3.6f %5.7f  %5.7f&#39;)</p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   0 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   0 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   0 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   1 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   1 ,  19 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   1 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   2 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   2 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   2 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   3 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   3 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   3 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   4 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   4 ,  19 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   4 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   5 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   5 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   5 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   6 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   6 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   6 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   7 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   7 ,  19 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   7 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   8 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   8 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   8 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   9 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   9 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,   9 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  10 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  10 ,  19 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  10 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  11 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  11 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  11 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  12 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  12 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  12 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  13 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  13 ,  19 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  13 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  14 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  14 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  14 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  15 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  15 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  15 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  16 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  16 ,  19 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  16 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  17 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  17 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  17 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  18 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  18 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  18 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  19 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  19 ,  19 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  19 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  20 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  20 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  20 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  21 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  21 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  21 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  22 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  22 ,  19 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  22 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  23 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  23 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   5 ,  23 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   0 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   0 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   0 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   1 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   1 ,  19 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   1 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   2 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   2 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   2 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   3 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   3 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   3 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   4 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   4 ,  19 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   4 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   5 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   5 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   5 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   6 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   6 ,  20 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   6 ,  40 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   7 ,   0 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,   7 ,  19 , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2004 ,  11 ,   6 ,…</p>
+        
+        
+    </body>
+</html>

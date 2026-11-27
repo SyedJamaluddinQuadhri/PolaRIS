@@ -1,0 +1,1410 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml"><!-- InstanceBegin template="/Templates/usapdc_home.dwt.php" codeOutsideHTMLIsLocked="false" -->
+<head>
+  <title>United States Antarctic Program Data Center (USAP-DC)</title>
+  <meta name="Description" content="United States Antarctic Program Data Center (USAP-DC)" />
+  <meta name="Keywords" content="Antarctic, Antarctica, Polar, science, data sets" />
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ 
+  <meta http-equiv="Content-Language" content="en-us" />
+  <meta name="Copyright" content="Copyright (c)2010-2017 Interdisciplinary Earth Data Alliance" />
+  
+  <meta http-equiv="imagetoolbar" content="no" />
+  
+  <meta name="MSSmartTagsPreventParsing" content="true" />
+  <meta name="google-signin-client_id" content="721663637720-0a8uo4obj9sqs4vchbl2ti1l0euu6lpr.apps.googleusercontent.com"/>
+  <meta name="google-site-verification" content="Y3conOQPHcauhmSbYswJ6Cj8i8in8PtPPn1UWYHFyNo" />
+  <link rel="icon" href="/static/imgs/favicon.ico" type="image/x-icon"/>
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans|Raleway" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=help" />
+  <link rel="stylesheet" href="https://www.w3schools.com/lib/w3.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"/>
+  <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/v/dt/dt-1.10.24/datatables.min.css"/> 
+
+  
+  <link rel="stylesheet" type="text/css" href="/static/bower_components/ol3/ol.css" />
+  <link rel="stylesheet" type="text/css" href="/static/bower_components/ol3-layerswitcher/src/ol3-layerswitcher.css"/>
+  <link rel="stylesheet" type="text/css" href="/static/bower_components/ol3-popup/src/ol3-popup.css"/>
+  <link rel="stylesheet" type="text/css" href="/static/bower_components/jquery-ui/themes/base/jquery-ui.css"/>
+  
+  
+  
+
+  <!-- InstanceEndEditable -->
+  <script type="text/javascript" src="/static/bower_components/jquery/dist/jquery.js"></script>
+  <script type="text/javascript" src="/static/js/oauth.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.js" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="/static/js/sorttable.js"></script>
+  <script type="text/javascript" src="https://cdn.datatables.net/v/dt/dt-1.10.24/datatables.min.js"></script>
+  <script src="https://npmcdn.com/csv2geojson@latest/csv2geojson.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-treeview/1.2.0/bootstrap-treeview.min.js" integrity="sha512-Hyk+1XSRfagqzuSHE8M856g295mX1i5rfSV5yRugcYFlvQiE3BKgg5oFRfX45s7I8qzMYFa8gbFy9xMFbX7Lqw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script type="text/javascript" src="/static/js/filterList.js"></script>
+
+  
+  
+  
+  <script src="/jsglue.js" type="text/javascript"></script>
+
+  <script type="application/ld+json">
+    {
+      "@context": {
+        "@vocab": "https://schema.org/",
+        "gdx": "https://www.geodex.com.au/"
+      },
+      "@type": [
+      "Service",
+      "Organization"
+      ],
+      "@id": "https://doi.org/10.17616/R31898",
+      "additionalType": "gdx:ResearchRepositoryService",
+      "name": "U.S. Antarctic Program Data Center",
+      "url": "https://www.usap-dc.org/home",
+      "category": ["Earth Science, Polar Science"],
+      "description": "The U.S. Antarctic Program Data Center (USAP-DC) supports investigators funded by the National Science Foundation in documenting, preserving, and disseminating their research results. We provide a central USAP Project Catalog for all projects funded by the NSF Antarctic program and a Data Repository for research datasets derived from these projects. Data managed include the NSF research related glaciology data collection formerly managed  through NSIDC. We register datasets in the Antarctic Metadata Directory (AMD) to comply with the Antarctic Treaty and represent the U.S. in Scientific Committee on Antarctic Research (SCAR) activities.",
+      "sameAs": "https://www.re3data.org/repository/r3d100010660",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "https://purl.org/spar/datacite/doi",
+        "value": "10.17616/R31898",
+        "url": "https://doi.org/10.17616/R31898"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "name": "USAP-DC Manager",
+        "email": "info@usap-dc.org",
+        "url": "https://www.usap-dc.org/contact",
+        "contactType": "technical support"
+      },
+      "funder": {
+        "@type": "Organization",
+        "@id": "https://dx.doi.org/10.13039/100000087",
+        "legalName": "Division Of Polar Programs",
+        "alternateName": "NSF-OPP",
+        "url": "https://www.nsf.gov",
+        "parentOrganization": {
+          "@type": "Organization",
+          "@id": "https://dx.doi.org/10.13039/100000001",
+          "legalName": "National Science Foundation",
+          "alternateName": "NSF",
+          "url": "https://www.nsf.gov"
+        }
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.usap-dc.org/static/imgs/header/usap_dc_logo.png"
+      },
+      "publishingPrinciples": {
+        "@type": "DigitalDocument",
+        "@id": "https://www.usap-dc.org/faq",
+        "additionalType": "gdx:Protocol-TermsOfUse",
+        "name": "Data Publication Policy",
+        "url": "https://www.usap-dc.org/faq",
+        "fileFormat": "text/html"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://viaf.org/viaf/142992181/",
+        "name": "Lamont-Doherty Earth Observatory",
+        "url": "https://www.ldeo.columbia.edu/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "61 Route 9W",
+          "addressLocality": "Palisades",
+          "addressRegion": "NY",
+          "postalCode": "10964-1000",
+          "addressCountry": "USA"
+        },
+        "parentOrganization": {
+          "@type": "Organization",
+          "@id": "https://viaf.org/viaf/156836332/",
+          "legalName": "Columbia University",
+          "url": "https://www.columbia.edu/"
+        }
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "USAP-DC Catalog",
+        "itemListElement": [{
+          "@type": "DataCatalog",
+          "@id": "https://www.usap-dc.org/search",
+          "name": "US Antarctic Program Data Center Catlog",
+          "audience": {
+            "@type": "Audience",
+            "audienceType": "public",
+            "name": "General Public"
+          }
+        }]
+      },
+      "potentialAction": [
+      {
+        "@type": "SearchAction",
+        "@id": "https://earthchem.org/data-access/overview",
+        "additionalType": "gdx:SearchService",
+        "name": "EarthChem Library Search",
+        "description": "Search for datasets in the EarthChem Library repository",
+        "target": {
+          "@type": "EntryPoint",
+          "url": "https://earthchem.org/data-access/overview"
+        }
+      },
+      {
+        "@type": "CreateAction",
+        "@id": "https://www.usap-dc.org/submit",
+        "additionalType": "gdx:SubmissionService",
+        "name": "Submit Data to US Antarctic Program Data Center",
+        "description": "Web application to support submitting a dataset to USAP-DC or Registering a project with the Antarctic Metadata Directory. Requires a sign in using Google or ORCID (free registration). Datasets will be registered with a DOI after acceptance for accession to repository.",
+        "target": {
+          "@type": "EntryPoint",
+          "url": "https://www.usap-dc.org/submit"
+        }
+      }
+      ]
+    }
+  </script> 
+
+  
+  <script type="text/javascript" src="/static/bower_components/proj4/dist/proj4.js"></script>
+  <script type="text/javascript" src="/static/bower_components/ol3/ol-debug.js"></script>
+  <script type="text/javascript" src="/static/bower_components/ol3-layerswitcher/src/ol3-layerswitcher.js"></script>
+  <script type="text/javascript" src="/static/bower_components/ol3-popup/src/ol3-popup.js"></script>
+  
+  
+  
+  <script src="https://apis.google.com/js/platform.js" async defer></script>
+  
+  
+  
+  <script src="/static/js/landing_page.js" type="text/javascript"></script>
+  <script type="text/javascript" src="/static/js/map_functions.js"></script>
+  
+  
+  <script src='https://www.google.com/recaptcha/api.js'></script>
+  
+  
+  
+  
+  
+  
+
+  <link rel="stylesheet" type="text/css" href="/static/bower_components/bootstrap/dist/css/bootstrap.min.css"/>
+  <script type="text/javascript" src="/static/bower_components/bootstrap/dist/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="/static/js/bootstrap3-typeahead.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.6.4/js/bootstrap-datepicker.min.js" integrity="sha512-ZrigzIl5MysuwHc2LaGI+uOLnLDdyYUth+pA5OuJC++WEleiYrztIc7nU/iBRWeP+ufmSGepuJULdgh/K0rIAA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.6.4/css/bootstrap-datepicker.min.css"/>
+  <script type="text/javascript" src="/static/bower_components/bootstrap-select/dist/js/bootstrap-select.min.js"></script>
+  <link rel="stylesheet" type="text/css" href="/static/bower_components/bootstrap-select/dist/css/bootstrap-select.min.css"/>
+
+
+  <link rel="stylesheet" type="text/css" href="/static/css/print.css" media="print" />
+  <link rel="stylesheet" type="text/css" href="/static/css/main.css" media="screen, projection" />
+  
+  
+  <link rel="stylesheet" type="text/css" href="/static/css/landing_page.css" media="screen, projection" />
+  
+  
+  
+  
+  
+  
+  
+
+<!-- <script src="//cdnjs.cloudflare.com/ajax/libs/Snowstorm/20131208/snowstorm-min.js"></script> -->
+  <script>
+    //If viewing on a touch screen, need to disable top menu links
+    window.addEventListener('touchstart', function() {
+      $(".top_link").click(function(){return false;});
+    });
+  </script>
+
+
+
+
+
+
+</head>
+
+<body>
+
+  <div class="ieda-header">
+
+    <ieda-banner>
+            <a href="/"><img id="IEDA" alt="IEDA" height="67" src="/static/imgs/header/usap_dc_logo.png"/></a>
+    </ieda-banner>
+
+    <div id="page-header">
+      <h1 style="margin-bottom:0;margin-top:3px;"><a title="U.S. ANTARCTIC PROGRAM DATA CENTER" href="/"><em>USAP-DC</em></a></h1>
+      <h4 style="margin-top:0;">U.S. ANTARCTIC PROGRAM DATA CENTER</h4>
+    </div>
+
+
+
+    <div id="ieda-menu-wrap">
+      <ul id="ieda-menu">
+        <li><a class="top_link" href="/home">About</a>
+          <ul>
+            <li><a href="/home">Home</a></li>
+            <li><a href="/overview">Overview</a></li>
+            <li><a href="/news">News</a></li>
+            <li><a href="/data">Recent Data</a></li>
+            <li><a href="/stats">Statistics</a></li>
+            <li><a href="/faq">FAQ</a></li>
+          </ul>
+        </li>
+        <li><a class="top_link" href="#">Contribute</a>
+          <ul> 
+            <li><a href="/submit/dataset">Deposit Your Dataset</a></li>
+            <li><a href="/submit/project">Project Registration</a></li>
+            <li><a href="/submit/dataset/help">Dataset Submission Help</a></li>
+            <li><a href="/submit/project/help">Project Registration Help</a></li>
+            <li><a href="/submit/collection">Create a Collection</a></li>
+          </ul>
+        </li>
+        <li><a class="top_link" href="/search">Search</a>
+          <ul>
+            <li><a href="/search">Project & Datasets Search</a></li>
+            <li><a href="/dataset_search">USAP-DC Dataset Search</a></li>
+            <li><a href="https://search.earthdata.nasa.gov/portal/amd/search">Search AMD</a></li>
+          </ul>
+        </li>
+        <li><a class="top_link" href="#">Services and Support</a>
+          <ul>
+            <li><a href="/services">Web Services</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/webinars">Webinars</a></li>
+            <li><a href="https://dmptool.org/">Data Management Plan</a></li>
+          </ul>
+        </li>
+        <li><a class="top_link" href="#">Other Resources</a>
+          <ul>
+            <li><a href="https://search.earthdata.nasa.gov/portal/amd/search">Antarctic Metadata Directory (AMD)</a></li>
+            <li><a href="/sdls">Antarctic Seismic Data Library System (SDLS)</a></li>
+            <li><a href="https://search.dataone.org/data">DataOne</a></li>
+            <li><a href="http://www.geomapapp.org/">GeoMapApp</a></li>
+            <li><a href="https://www.gmrt.org/GMRTMapTool/sp/">GMRT-SP MapTool</a></li> 
+            <li><a href="http://icereader.org">iceREADER</a></li>
+            <li><a href="/links">Polar Related Links</a></li>
+            <li><a href="https://www.rvdata.us/">Polar Ship Data</a></li>
+            <li><a href="https://nsidc.org/">Related data at NSDIC</a></li>
+            <li><a href="https://www.geosamples.org/">SESAR</a></li>          
+            <li><a href="https://www.ncdc.noaa.gov/data-access/paleoclimatology-data/datasets/ice-core">WDC Ice Core Gateway</a></li>
+          </ul>
+        </li>
+        <li><a href="/contact">Contact</a>
+        </li>
+        
+          <li><a class="top_link" href="/dashboard">Login</a></li>
+        
+      </ul>
+    </div>
+  </div>
+
+<!-- <div class="alert alert-danger">
+  <p>
+    <h3 style="color:#800000; line-height:1.6em"><b> This page will undergo planned maintenance at 2018-05-14 20:00 ET. It is possible that this service may be briefly unavailable around that time.</b></h>
+  </p>
+</div>
+ -->
+<!-- <div id="wrapper">
+  <p>
+    <h1 style="color:red"><b> This page is currently under active development and may not be fully operational.</b></h1>
+  </p>
+</div> -->
+
+    
+    <div id="wrapper">
+      
+
+<script type="text/javascript">
+
+var multifile;
+
+function setMultifile(isMultifile) {
+    multifile = isMultifile;
+    document.getElementById("complete_download").hidden = !!multifile;
+    document.getElementById("complete_multifile_download").hidden = !multifile;
+}
+
+function checkboxToggle() {
+    let checkboxes = Array.from(document.getElementsByName("dl_checkbox")),
+        selectAllBtn = document.getElementById("select_all"),
+        dlZipBtn = document.getElementById("dl_zip_btn");
+    if(checkboxes.length > 0) {
+        let checked = checkboxes.filter(x => x.checked);
+        let unchecked = checkboxes.filter(x => !(x.checked));
+        if(0 === unchecked.length) {
+            selectAllBtn.innerHTML = "Deselect All";
+        }
+        else {
+            selectAllBtn.innerHTML = "Select All";
+        }
+    }
+    showSelectedComboSize();
+}
+
+function toggleSelectAll() {
+    let checkboxes = Array.from(document.getElementsByName("dl_checkbox")),
+        selectAllBtn = document.getElementById("select_all");
+    if(selectAllBtn.innerHTML === "Deselect All") {
+        checkboxes.forEach(x => x.checked = false);
+        selectAllBtn.innerHTML = "Select All";
+    }
+    else {
+        checkboxes.forEach(x => x.checked = true);
+        selectAllBtn.innerHTML = "Deselect All";
+    }
+    showSelectedComboSize();
+}
+
+function showSelectedComboSize() {
+    const prefixes = {'': 1, 'k': 1000, 'M': 1000000};
+    let dlZipBtn = document.getElementById("dl_zip_btn");
+    let selected = Array.from(document.getElementsByName("dl_checkbox")).filter(x=>x.checked);
+    if(dlZipBtn) {
+            dlZipBtn.disabled = (0 === selected.length);
+        }
+    let sizes = selected.map(function(x) {
+        let filename = x.id.slice(4);
+        let row = document.getElementById(`row_${filename}`);
+        let sizeCell = row.getElementsByClassName("col2")[0];
+        let sizeTxt = sizeCell.innerHTML.trim();
+        return sizeTxt.slice(0, sizeTxt.search("B"));
+    });
+    let sum = sizes.reduce(function(acc, x) {
+        let w = x.trim().split(" ");
+        if(!w[1]) {
+            w[1] = '';
+        }
+        let mantissa = parseFloat(w[0]), magnitude = prefixes[w[1]];
+        //alert(`${mantissa} * ${magnitude}`);
+        return acc + mantissa * magnitude;
+    }, 0);
+    let str = ""
+    if(Math.round(sum/prefixes['M']*1000)/1000 >= 1) {
+        let precision = Math.floor(Math.log10(sum/prefixes['M']))+2
+        str = `${(sum/prefixes['M']).toPrecision(precision)} M`;
+    }
+    else if(Math.round(sum/prefixes['k']*1000)/1000 >= 1) {
+        let precision = Math.floor(Math.log10(sum/prefixes['k']))+2
+        str = `${((sum/prefixes['k']).toPrecision(precision))} k`;
+    }
+    else {
+        str = `${sum} `;
+    }
+    document.getElementById("selected_size").innerHTML = `Selected:<br>${str}B`;
+}
+
+  $(document).ready(function() {
+
+
+    $('.readme_download').click(function() {
+      var data_url = $(this).attr('data-url');
+      var data_id = $(this).attr('data-id');
+      if (data_url) {
+        if (data_id) {
+          window.open(data_url+'?dataset_id='+data_id, '_blank');
+        }
+        else {
+          window.open(data_url);
+        }
+      };
+    });
+
+    $('.data_download').click(function() {
+      var data_url = $(this).attr('data-url');
+      var data_id = $(this).attr('data-id');
+      if ($(this).text().trim() === 'External') {
+        //don't use captcha for external links
+        window.open(data_url);
+        return;
+      };
+      if (data_url == 'archive') {
+        window.open('mailto: info@usap-dc.org?subject=Request for large dataset 609350');
+        return;
+      }
+      grecaptcha.reset(); 
+      $("#recaptcha_modal").show(); 
+      $("#complete_download").attr({'data-url':data_url, 'data-id':data_id});
+    });
+
+    $('.data_preview').click(function() {
+        //window.open($(this).attr('data-url'));
+        togglePreview($(this).attr('data-url'));
+    });
+
+
+    $('#complete_download').click(function() {
+        setMultifile(false);
+      var response = grecaptcha.getResponse();
+      var data_url = $(this).attr('data-url');
+      var data_id = $(this).attr('data-id');
+      if (typeof response !== 'undefined' && response != '') {
+        $("#recaptcha_modal").hide(); 
+        $("#recaptcha_alert").hide();
+        if (data_url) {
+            if (data_id) {
+                // Create a form
+                var downloadForm = document.createElement("form");
+                downloadForm.target = "_blank";    
+                downloadForm.method = "POST";
+                downloadForm.action = data_url;
+                // Create inputs
+                var datasetInput = document.createElement("input");
+                datasetInput.type = "hidden";
+                datasetInput.name = "dataset_id";
+                datasetInput.value = data_id;
+                var captchaInput = document.createElement("input");
+                captchaInput.type = "hidden";
+                captchaInput.name = "g-recaptcha-response";
+                captchaInput.value = response;
+                // Add the inputs to the form
+                downloadForm.appendChild(datasetInput);
+                downloadForm.appendChild(captchaInput);
+                // Add the form to dom
+                document.body.appendChild(downloadForm);
+                // Just submit
+                downloadForm.submit();
+            }
+            else {
+                window.open(data_url);
+            }
+        }
+      }
+      else {
+        $("#recaptcha_alert").show();
+      }
+    });
+
+    $("#modal_close").click(function() {
+      $("#recaptcha_alert").hide();
+      $("#recaptcha_modal").hide();
+      setMultifile(false);
+    });
+  });
+</script>
+<script type="application/ld+json">
+    {
+  "@context": "https://schema.org/",
+  "@type": "Dataset",
+  "@id": "doi:10.7265/N5VM496K",
+  "additionalType": [
+    "geolink:Dataset",
+    "vivo:Dataset"
+  ],
+  "name": "Giant Icebergs of the Ross Sea, in situ Drift and Weather Measurements, Antarctica",
+  "description": "During 2001-2006, 6 giant icebergs (B15A, B15J, B15K, C16 and C25) adrift in the southwestern Ross Sea, Antarctica, were instrumented with global positioning system (GPS) receivers, magnetic compasses and automatic weather stations (AWS), to monitor their behavior in the near-coastal environment and to record their exit into the Southern Ocean. The GPS and AWS data were collected on a 20-minute interval, Many of the station data timeseries are continuous for periods of up to 7 years, with icebergs C16 and B15J having the longest records.\n\nThe data is considered useful for examining the processes of iceberg drift (and other behaviors) on time scales that are shorter than what is possible through satellite image iceberg tracking. Data are available in comma-delimited ASCII format and Matlab native mat files.",
+  "citation": "MacAyeal, D. R., Aster, R., Bassis, J., & Okal, E. (2008) \"Giant Icebergs of the Ross Sea, in situ Drift and Weather Measurements, Antarctica\" U.S. Antarctic Program (USAP) Data Center. doi: https://doi.org/10.7265/N5VM496K.",
+  "datePublished": "2008-10-20",
+  "keywords": [
+    "AWS",
+    "Glaciology",
+    "GPS",
+    "Iceberg",
+    "Meteorology",
+    "Oceans",
+    "Ross Sea",
+    "Sea Ice",
+    "Southern Ocean",
+    "Weatherstation"
+  ],
+  "creator": [
+    {
+      "@type": "Person",
+      "additionalType": "geolink:Person",
+      "name": "Aster, Richard",
+      "email": "Rick.Aster@ColoState.edu",
+      "affiliation": {
+        "@type": "Organization",
+        "name": ""
+      }
+    },
+    {
+      "@type": "Person",
+      "additionalType": "geolink:Person",
+      "name": "Bassis, Jeremy",
+      "email": "jbassis@umich.edu",
+      "affiliation": {
+        "@type": "Organization",
+        "name": ""
+      }
+    },
+    {
+      "@type": "Person",
+      "additionalType": "geolink:Person",
+      "name": "MacAyeal, Douglas",
+      "email": "drm7@midway.uchicago.edu",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Department of Geophysical Sciences, University of Chicago, 5734 S. Ellis Ave."
+      }
+    },
+    {
+      "@type": "Person",
+      "additionalType": "geolink:Person",
+      "name": "Okal, Emile",
+      "email": "",
+      "affiliation": {
+        "@type": "Organization",
+        "name": ""
+      }
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "additionalType": "http://www.w3.org/ns/dcat#DataCatalog",
+      "encodingFormat": "text/xml",
+      "name": "ISO Metadata Document",
+      "url": "https://www.usap-dc.org/metadata/isoxml/609350iso.xml",
+      "contentUrl": "/dataset/filename"
+    },
+    {
+      "@type": "DataDownload",
+      "@id": "http://dx.doi.org/10.7265/N5VM496K",
+      "additionalType": "dcat:distribution",
+      "url": "http://dx.doi.org/10.7265/N5VM496K",
+      "contentUrl": "/dataset/filename",
+      "encodingFormat": "text/html"
+    },
+    {
+      "@type": "DataDownload",
+      "@id": "https://www.usap-dc.org/view/dataset/609350",
+      "additionalType": "dcat:distribution",
+      "url": "https://www.usap-dc.org/view/dataset/609350",
+      "contentUrl": "/dataset/filename",
+      "encodingFormat": "text/html"
+    }
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "https://registry.identifiers.org/registry/doi",
+    "value": "doi:10.7265/N5VM496K",
+    "url": "https://doi.org/10.7265/N5VM496K"
+  },
+  "contributor": [
+    {
+      "@type": "Role",
+      "roleName": "credit",
+      "description": "funderName:NSF:GEO:PLR:Antarctic Glaciology awardNumber:0229546 awardTitle:Collaborative Research of Earth's Largest Icebergs"
+    }
+  ],
+  "license": [
+    {
+      "@type": "CreativeWork",
+      "URL": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "name": "MD_Constraints",
+      "description": "useLimitation: Creative Commons Attribution-NonCommercial v4.0 Generic [CC BY-NC 4.0]."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "MD_LegalConstraints",
+      "description": "accessConstraints: license.    otherConstraints: Creative Commons Attribution-NonCommercial v4.0 Generic [CC BY-NC 4.0]."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "MD_SecurityConstraints",
+      "description": "classification: "
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "U.S. Antarctic Program (USAP) Data Center"
+  },
+  "spatialCoverage": [
+    {
+      "@type": "Place",
+      "geo": {
+        "@type": "GeoShape",
+        "box": "-78, -178, -60, 110"
+      }
+    }
+  ]
+}
+</script>
+
+<script type="text/javascript">
+    function togglePreview(url){
+        let popup = document.getElementById("preview_data");
+        if(!url) {
+            popup.style.display = "none";
+        }
+        else {
+            let content = document.createElement("object");
+            content.data = url;
+            content.onload = function() {
+                content.width = content.contentWindow.document.body.scrollWidth + 30;
+                content.height = content.contentWindow.document.body.scrollHeight + 10;
+            };
+            let xhr = new XMLHttpRequest();
+            xhr.open('HEAD', url, true);
+            xhr.onload = function() {
+                let contentType = xhr.getResponseHeader('Content-Type');
+                content.type = contentType;
+                popup.replaceChildren(popup.children[0]);
+                popup.appendChild(content);
+                popup.style.display = "block";
+            };
+            xhr.send();
+        }
+    }
+</script>
+
+<style type="text/css">
+    .popup {
+        display: none;
+        position: fixed;
+        width: 30%;
+        height: 30%;
+        z-index: 1000;
+        background-color:whitesmoke;
+        border-radius:15px;
+        overflow-y:auto;
+    }
+    .preview {
+        display: none;
+        position: fixed;
+        max-width: 80%;
+        max-height: 80%;
+        z-index:1001;
+        border-radius:15px;
+        overflow-y: auto;
+        overflow-x: auto;
+        margin-left: auto;
+        margin-right: auto;
+        background-color: whitesmoke;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    .sticky {
+        position: sticky;
+        top: 0;
+    }
+    .sticky-th {
+        position: sticky;
+        text-align: center;
+        top: 40px;
+        background-color:whitesmoke;
+        border:none;
+        border-bottom:1px solid black;
+    }
+</style>
+
+<div id="div_extents" hidden>[{&#34;dataset_id&#34;: &#34;609350&#34;, &#34;west&#34;: -178, &#34;east&#34;: 110, &#34;south&#34;: -78, &#34;north&#34;: -60, &#34;gid&#34;: 86, &#34;geometry&#34;: &#34;0101000020E610000000000000000041C000000000004051C0&#34;, &#34;cross_dateline&#34;: false, &#34;bounds_geometry&#34;: &#34;0103000020E6100000010000002900000000000000004066C00000000000004EC06666666666A662C00000000000004EC09A99999999195EC00000000000004EC06666666666E656C00000000000004EC06666666666664FC00000000000004EC000000000000041C00000000000004EC0CDCCCCCCCCCC14C00000000000004EC09A999999999937400000000000004EC03333333333334A400000000000004EC0CDCCCCCCCC4C54400000000000004EC00000000000805B400000000000004EC00000000000805B406666666666E64EC00000000000805B40CDCCCCCCCCCC4FC00000000000805B409A999999995950C00000000000805B40CDCCCCCCCCCC50C00000000000805B4000000000004051C00000000000805B403333333333B351C00000000000805B4066666666662652C00000000000805B409A999999999952C00000000000805B40CDCCCCCCCC0C53C00000000000805B4000000000008053C0CDCCCCCCCC4C544000000000008053C03333333333334A4000000000008053C09A9999999999374000000000008053C0CDCCCCCCCCCC14C000000000008053C000000000000041C000000000008053C06666666666664FC000000000008053C06666666666E656C000000000008053C09A99999999195EC000000000008053C06666666666A662C000000000008053C000000000004066C000000000008053C000000000004066C0CDCCCCCCCC0C53C000000000004066C09A999999999952C000000000004066C066666666662652C000000000004066C03333333333B351C000000000004066C000000000004051C000000000004066C0CDCCCCCCCCCC50C000000000004066C09A999999995950C000000000004066C0CDCCCCCCCCCC4FC000000000004066C06666666666E64EC000000000004066C00000000000004EC0&#34;}]</div>
+<div id="div_jsonld" hidden >{"@context": "https://schema.org/", "@type": "Dataset", "@id": "doi:10.7265/N5VM496K", "additionalType": ["geolink:Dataset", "vivo:Dataset"], "name": "Giant Icebergs of the Ross Sea, in situ Drift and Weather Measurements, Antarctica", "description": "During 2001-2006, 6 giant icebergs (B15A, B15J, B15K, C16 and C25) adrift in the southwestern Ross Sea, Antarctica, were instrumented with global positioning system (GPS) receivers, magnetic compasses and automatic weather stations (AWS), to monitor their behavior in the near-coastal environment and to record their exit into the Southern Ocean. The GPS and AWS data were collected on a 20-minute interval, Many of the station data timeseries are continuous for periods of up to 7 years, with icebergs C16 and B15J having the longest records.\n\nThe data is considered useful for examining the processes of iceberg drift (and other behaviors) on time scales that are shorter than what is possible through satellite image iceberg tracking. Data are available in comma-delimited ASCII format and Matlab native mat files.", "citation": "MacAyeal, D. R., Aster, R., Bassis, J., & Okal, E. (2008) \"Giant Icebergs of the Ross Sea, in situ Drift and Weather Measurements, Antarctica\" U.S. Antarctic Program (USAP) Data Center. doi: https://doi.org/10.7265/N5VM496K.", "datePublished": "2008-10-20", "keywords": ["AWS", "Glaciology", "GPS", "Iceberg", "Meteorology", "Oceans", "Ross Sea", "Sea Ice", "Southern Ocean", "Weatherstation"], "creator": [{"@type": "Person", "additionalType": "geolink:Person", "name": "Aster, Richard", "email": "Rick.Aster@ColoState.edu", "affiliation": {"@type": "Organization", "name": ""}}, {"@type": "Person", "additionalType": "geolink:Person", "name": "Bassis, Jeremy", "email": "jbassis@umich.edu", "affiliation": {"@type": "Organization", "name": ""}}, {"@type": "Person", "additionalType": "geolink:Person", "name": "MacAyeal, Douglas", "email": "drm7@midway.uchicago.edu", "affiliation": {"@type": "Organization", "name": "Department of Geophysical Sciences, University of Chicago, 5734 S. Ellis Ave."}}, {"@type": "Person", "additionalType": "geolink:Person", "name": "Okal, Emile", "email": "", "affiliation": {"@type": "Organization", "name": ""}}], "distribution": [{"@type": "DataDownload", "additionalType": "http://www.w3.org/ns/dcat#DataCatalog", "encodingFormat": "text/xml", "name": "ISO Metadata Document", "url": "https://www.usap-dc.org/metadata/isoxml/609350iso.xml", "contentUrl": "/dataset/filename"}, {"@type": "DataDownload", "@id": "http://dx.doi.org/10.7265/N5VM496K", "additionalType": "dcat:distribution", "url": "http://dx.doi.org/10.7265/N5VM496K", "contentUrl": "/dataset/filename", "encodingFormat": "text/html"}, {"@type": "DataDownload", "@id": "https://www.usap-dc.org/view/dataset/609350", "additionalType": "dcat:distribution", "url": "https://www.usap-dc.org/view/dataset/609350", "contentUrl": "/dataset/filename", "encodingFormat": "text/html"}], "identifier": {"@type": "PropertyValue", "propertyID": "https://registry.identifiers.org/registry/doi", "value": "doi:10.7265/N5VM496K", "url": "https://doi.org/10.7265/N5VM496K"}, "contributor": [{"@type": "Role", "roleName": "credit", "description": "funderName:NSF:GEO:PLR:Antarctic Glaciology awardNumber:0229546 awardTitle:Collaborative Research of Earth's Largest Icebergs"}], "license": [{"@type": "CreativeWork", "URL": "https://creativecommons.org/licenses/by-nc/4.0/", "name": "MD_Constraints", "description": "useLimitation: Creative Commons Attribution-NonCommercial v4.0 Generic [CC BY-NC 4.0]."}, {"@type": "CreativeWork", "name": "MD_LegalConstraints", "description": "accessConstraints: license.    otherConstraints: Creative Commons Attribution-NonCommercial v4.0 Generic [CC BY-NC 4.0]."}, {"@type": "CreativeWork", "name": "MD_SecurityConstraints", "description": "classification: "}], "publisher": {"@type": "Organization", "name": "U.S. Antarctic Program (USAP) Data Center"}, "spatialCoverage": [{"@type": "Place", "geo": {"@type": "GeoShape", "box": "-78, -178, -60, 110"}}]}</div>
+<div id="div_geom" hidden></div>
+
+
+
+<div id="metadata">
+  <div class="header">
+    Dataset Information
+    <div style="float:right">
+      
+      <button class="download" onclick="location.href='mailto: info@usap-dc.org?subject=Reporting Issue with dataset 609350'">Report Issue</button>
+      <button class="download" onclick="window.location.href='/edit/dataset/609350'">Edit</button>
+    </div>
+  </div>
+  
+  <div class="preview" id="preview_data">
+    <button class="sticky" style="background-color:whitesmoke;border-color:transparent;border-radius:15px;display:block" onclick="togglePreview()">✕</button>
+  </div>
+  <table class="borderless-table">
+    <tr>
+      <td width="75%">
+
+
+        
+
+
+        <div class="lprow-no-margin ">
+          <div class="value-inline title">
+            <b>Giant Icebergs of the Ross Sea, in situ Drift and Weather Measurements, Antarctica</b>
+          </div>
+        </div>
+
+        
+          <div class="lprow-no-margin">
+            <div class="field">
+              Data DOI:
+            </div>
+            <div class="value-inline">
+              https://doi.org/10.7265/N5VM496K
+            </div>
+          </div>
+        
+
+        
+          <div class="lprow">
+            <div class="field">
+              Cite as
+            </div>
+            <div class="value">
+              MacAyeal, D. R., Aster, R., Bassis, J., &amp; Okal, E. (2008) &#34;Giant Icebergs of the Ross Sea, in situ Drift and Weather Measurements, Antarctica&#34; U.S. Antarctic Program (USAP) Data Center. doi: https://doi.org/10.7265/N5VM496K.
+            </div>
+          </div>
+        
+
+        
+        <div class="lprow">
+          <div class="field">
+            AMD - DIF Record(s)
+          </div>
+          <div class="value">
+            
+              
+                <a target=_new href="https://cmr.earthdata.nasa.gov/search/concepts/C2532070904-AMD_USAPDC.html">NSIDC-0350_1</a>
+              
+              <br/>
+            
+          </div>
+        </div>
+        
+
+        
+        <div class="lprow">
+          <div class="field">
+            Abstract
+          </div>
+          <div class="value">
+            
+            During 2001-2006, 6 giant icebergs (B15A, B15J, B15K, C16 and C25) adrift in the southwestern Ross Sea, Antarctica, were instrumented with global positioning system (GPS) receivers, magnetic compasses and automatic weather stations (AWS), to monitor their behavior in the near-coastal environment and to record their exit into the Southern Ocean. The GPS and AWS data were collected on a 20-minute interval, Many of the station data timeseries are continuous for periods of up to 7 years, with icebergs C16 and B15J having the longest records.
+
+The data is considered useful for examining the processes of iceberg drift (and other behaviors) on time scales that are shorter than what is possible through satellite image iceberg tracking. Data are available in comma-delimited ASCII format and Matlab native mat files.
+            
+          </div>
+        </div>
+        
+
+        
+        <div class="lprow">
+          <div class="field">
+            Creator(s):
+          </div>
+          <div class="value-inline">
+            
+              
+                <a target="_blank" href="https://orcid.org/0000-0003-0647-6176">MacAyeal, Douglas</a>;
+              
+            
+              
+                Okal, Emile;
+              
+            
+              
+                <a target="_blank" href="https://orcid.org/0000-0002-0821-4906">Aster, Richard</a>;
+              
+            
+              
+                <a target="_blank" href="https://orcid.org/0000-0003-2946-7176">Bassis, Jeremy</a>
+              
+            
+          </div>
+        </div>
+        
+
+        
+        <div class="lprow">
+          <div class="field">
+            Date Created:
+          </div>
+          <div class="value-inline">
+            2008-10-20
+          </div>
+        </div>
+        
+
+        <div class="lprow">
+          <div class="field">
+            Repository:
+          </div>
+          <div class="value-inline">
+            USAP-DC (current)
+            
+            - NSIDC (original)
+            
+          </div>
+        </div>
+
+        
+        <div class="lprow">
+          <div class="field">
+            License:
+          </div>
+          <div class="value-inline">
+            <a target=_new href="https://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial v4.0 Generic [CC BY-NC 4.0]</a>
+          </div>
+        </div>
+        
+
+        
+        <div class="lprow">
+          <div class="field">
+           Spatial Extent(s)
+         </div>
+         <div class="value">
+           
+            West: -178, East: 110, South: -78, North: -60<br/>
+           
+         </div>
+        </div>
+        
+
+        
+        <div class="lprow">
+          <div class="field">
+          	Temporal Extent(s)
+          </div>
+          <div class="value">
+          	
+              Start: 2001-01-25 - End: 2008-06-30<br/>
+            
+         </div>
+        </div>
+        
+
+        
+
+        
+        <div class="lprow">
+          <div class="field">
+          	Award(s)
+          </div>
+          <div class="value">
+          	
+           <a target=_new href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=0229546">NSF 0229546</a><br/>
+           
+         </div>
+        </div>
+        
+
+        
+        <div class="lprow">
+          <div class="field">
+            Version:
+          </div>
+          <div class="value-inline">
+            1
+          </div>
+        </div>
+        
+
+        
+        <div class="lprow">
+          <div class="field">
+            Related Project(s)
+          </div>
+          <div class="value">
+            
+            <a target=_new href="/view/project/p0000117">Collaborative Research of Earth&#39;s Largest Icebergs</a><br/>
+            
+          </div>
+        </div>
+        
+
+        
+        <div class="lprow">
+          <div class="field">
+          	References
+          </div>
+          <div class="value">
+          	<ol>
+             
+             <li>
+               MacAyeal, D. R., E. A. Okal, R. C. Aster, and J. N. Bassis (2008), Seismic and hydroacoustic tremor generated by colliding icebergs, J. Geophys. Res., 113, F03011. 
+               
+                (<a target="=_blank" href="https://doi.org/10.1029/2008JF001005">doi:10.1029/2008JF001005</a>) 
+             </li>
+             
+             <li>
+               Sergienko O.V, D.R. MacAyeal and J.E. Thom, 2008. Reconstruction of Snow/Firn Thermal Diffusivities from Observed Temperature Variation: Application to Iceberg C16, Ross Sea,Antarctica, 2004–07. Ann. Glaciol. 49, 91-95. 
+               
+                (<a target="=_blank" href="https://doi.org/10.3189/172756408787814906">doi:10.3189/172756408787814906</a>) 
+             </li>
+             
+             <li>
+               MacAyeal, D. R., M. H. Okal, J. E. Thom, K. M. Brunt, Y.-J. Kim and A. K. Bliss, 2008. Tabular iceberg collisions within the coastal regime. J. Glaciol. Vol 54, No. 185, pages 371-386. 
+               
+                (<a target="=_blank" href="https://doi.org/10.3189/002214308784886180">doi:10.3189/002214308784886180</a>) 
+             </li>
+             
+             <li>
+               MacAyeal, D. R., E. A. Okal, R. C. Aster, J. N. Bassis, K. M. Brunt, L. M. Cathles, R. Drucker, H. A. Fricker, Y.-J. Kim, S. Martin, M. H. Okal, O. V. Sergienko, M. P. Sponsler, J. E. Thom, 2006. Transoceanic wave propagation links iceberg calving margins of Antarctica with storms in tropics and Northern Hemisphere. Geophys. Res. Lett., Vol 33. 
+               
+                (<a target="=_blank" href="https://doi.org/10.1029/2006GL027235">doi:10.1029/2006GL027235</a>) 
+             </li>
+             
+             <li>
+               K. M. Brunt, 2008. Tidal Motion of the Ross Ice Shelf and its Interaction with the Siple Coast Ice Streams, Antarctica. (PhD dissertation, University of Chicago, Chicago, IL, 202 pages). 
+               
+             </li>
+             
+           </ol>
+         </div>
+        </div>
+        
+
+        
+        <div class="lprow">
+          <div class="field">
+            Keywords
+          </div>
+          <div class="value">
+            
+              <div id="kw_button_div" class="ck-button" >
+                <label>
+                  <a class="kw-btn" href="/dataset_search?free_text=AWS">
+                    <span>AWS</span>
+                  </a>
+                </label>
+              </div>
+            
+              <div id="kw_button_div" class="ck-button" >
+                <label>
+                  <a class="kw-btn" href="/dataset_search?free_text=Glaciology">
+                    <span>Glaciology</span>
+                  </a>
+                </label>
+              </div>
+            
+              <div id="kw_button_div" class="ck-button"  data-toggle="popover" data-placement="top" 
+              data-content="<b>Description:</b> Global Positioning Systems" >
+                <label>
+                  <a class="kw-btn" href="/dataset_search?free_text=GPS">
+                    <span>GPS</span>
+                  </a>
+                </label>
+              </div>
+            
+              <div id="kw_button_div" class="ck-button" >
+                <label>
+                  <a class="kw-btn" href="/dataset_search?free_text=Iceberg">
+                    <span>Iceberg</span>
+                  </a>
+                </label>
+              </div>
+            
+              <div id="kw_button_div" class="ck-button" >
+                <label>
+                  <a class="kw-btn" href="/dataset_search?free_text=Meteorology">
+                    <span>Meteorology</span>
+                  </a>
+                </label>
+              </div>
+            
+              <div id="kw_button_div" class="ck-button" >
+                <label>
+                  <a class="kw-btn" href="/dataset_search?free_text=Oceans">
+                    <span>Oceans</span>
+                  </a>
+                </label>
+              </div>
+            
+              <div id="kw_button_div" class="ck-button" >
+                <label>
+                  <a class="kw-btn" href="/dataset_search?free_text=Ross+Sea">
+                    <span>Ross Sea</span>
+                  </a>
+                </label>
+              </div>
+            
+              <div id="kw_button_div" class="ck-button" >
+                <label>
+                  <a class="kw-btn" href="/dataset_search?free_text=Sea+Ice">
+                    <span>Sea Ice</span>
+                  </a>
+                </label>
+              </div>
+            
+              <div id="kw_button_div" class="ck-button" >
+                <label>
+                  <a class="kw-btn" href="/dataset_search?free_text=Southern+Ocean">
+                    <span>Southern Ocean</span>
+                  </a>
+                </label>
+              </div>
+            
+              <div id="kw_button_div" class="ck-button" >
+                <label>
+                  <a class="kw-btn" href="/dataset_search?free_text=Weatherstation">
+                    <span>Weatherstation</span>
+                  </a>
+                </label>
+              </div>
+            
+          </div>
+        </div>
+        
+
+      </td>
+
+      
+      <td valign="top">
+        <div id="map"></div>
+      </td>
+      
+
+    </tr>
+  </table>
+
+  
+  <div id="supplement">
+    <div class="header small">
+      Supplemental Docs
+    </div>
+    <div class="lprow2">
+      <div class="col1">
+        <div class="download readme_download" data-url="/readme/609350">
+          View
+        </div>      
+      </div>
+      <div class="col2_short">
+        <div class="download readme_download" data-url="/readme-download/609350">
+          Download
+        </div>  
+      </div>
+      <div class="col3">
+        nsidc0350_UG.pdf
+      </div>
+    </div>
+  </div>
+  
+
+  <div id="files">
+    <div class="header small">
+      Data Files
+    </div>
+
+    
+
+    <form action="/zip/usapdc_609350_download_20261127_173722.zip" method="post" name="multifile_download" id="multifile_download">
+        <div id="file-rows">
+            
+            <div class="lprow2" style="height:60px">
+                <div class="col1" onclick="setMultifile(true)">
+                    <button type="button" style="border:none" class="download data_download" id="dl_zip_btn" disabled>
+                        Download Selected (ZIP)
+                    </button><br>
+                </div>
+                <div class="col2"><p id="selected_size">Selected:<br>0 B</p></div>
+                <div class="col3"><div id="select_all" class="download" type="button" onclick="toggleSelectAll()">Select All</div></div>
+            </div>
+            
+            
+            <div class="lprow2" id="row_B15A_Wanderer_2008.txt">
+                <div class="col1" style="display:flex">
+                    <div class="download data_download"  data-url="https://www.usap-dc.org/dataset/nsidc/macayeal_nsidc_0350/B15A_Wanderer_2008.txt"  data-id="609350"  >
+                        
+                        Download
+                        
+                    </div>
+                    
+                    <div class="download data_preview"  data-url="https://www.usap-dc.org/preview/dataset/nsidc/macayeal_nsidc_0350/B15A_Wanderer_2008.txt" >
+                        Preview
+                    </div>
+                    
+                </div>
+    
+    
+                <div class="col2">
+                    20.4 MB
+                </div>
+    
+                <div class="col3">
+                    
+                     <input type="checkbox" 
+                        id="cbx_B15A_Wanderer_2008.txt" name="dl_checkbox" value="https://www.usap-dc.org/dataset/nsidc/macayeal_nsidc_0350/B15A_Wanderer_2008.txt" onchange="checkboxToggle()"> &nbsp;<label for="cbx_B15A_Wanderer_2008.txt">B15A_Wanderer_2008.txt</label> 
+                    <br>
+                    
+                    <p class="file_info"><b>MD5 Checksum:</b> 012bd2686c6773b04a38dff88211ac43 <b>File Type:</b>
+                        Text File
+                    </p>
+                    
+                </div>
+            </div>
+    
+            
+            <div class="lprow2" id="row_B15J_M1_2008.txt">
+                <div class="col1" style="display:flex">
+                    <div class="download data_download"  data-url="https://www.usap-dc.org/dataset/nsidc/macayeal_nsidc_0350/B15J_M1_2008.txt"  data-id="609350"  >
+                        
+                        Download
+                        
+                    </div>
+                    
+                    <div class="download data_preview"  data-url="https://www.usap-dc.org/preview/dataset/nsidc/macayeal_nsidc_0350/B15J_M1_2008.txt" >
+                        Preview
+                    </div>
+                    
+                </div>
+    
+    
+                <div class="col2">
+                    30.9 MB
+                </div>
+    
+                <div class="col3">
+                    
+                     <input type="checkbox" 
+                        id="cbx_B15J_M1_2008.txt" name="dl_checkbox" value="https://www.usap-dc.org/dataset/nsidc/macayeal_nsidc_0350/B15J_M1_2008.txt" onchange="checkboxToggle()"> &nbsp;<label for="cbx_B15J_M1_2008.txt">B15J_M1_2008.txt</label> 
+                    <br>
+                    
+                    <p class="file_info"><b>MD5 Checksum:</b> 22d7402ae3d073e01ac41fc5f451fd58 <b>File Type:</b>
+                        Text File
+                    </p>
+                    
+                </div>
+            </div>
+    
+            
+            <div class="lprow2" id="row_B15J_M2_2008.txt">
+                <div class="col1" style="display:flex">
+                    <div class="download data_download"  data-url="https://www.usap-dc.org/dataset/nsidc/macayeal_nsidc_0350/B15J_M2_2008.txt"  data-id="609350"  >
+                        
+                        Download
+                        
+                    </div>
+                    
+                    <div class="download data_preview"  data-url="https://www.usap-dc.org/preview/dataset/nsidc/macayeal_nsidc_0350/B15J_M2_2008.txt" >
+                        Preview
+                    </div>
+                    
+                </div>
+    
+    
+                <div class="col2">
+                    31.0 MB
+                </div>
+    
+                <div class="col3">
+                    
+                     <input type="checkbox" 
+                        id="cbx_B15J_M2_2008.txt" name="dl_checkbox" value="https://www.usap-dc.org/dataset/nsidc/macayeal_nsidc_0350/B15J_M2_2008.txt" onchange="checkboxToggle()"> &nbsp;<label for="cbx_B15J_M2_2008.txt">B15J_M2_2008.txt</label> 
+                    <br>
+                    
+                    <p class="file_info"><b>MD5 Checksum:</b> db9eed67ac1d7604efd3401f5e5587e7 <b>File Type:</b>
+                        Text File
+                    </p>
+                    
+                </div>
+            </div>
+    
+            
+            <div class="lprow2" id="row_B15K_2008.txt">
+                <div class="col1" style="display:flex">
+                    <div class="download data_download"  data-url="https://www.usap-dc.org/dataset/nsidc/macayeal_nsidc_0350/B15K_2008.txt"  data-id="609350"  >
+                        
+                        Download
+                        
+                    </div>
+                    
+                    <div class="download data_preview"  data-url="https://www.usap-dc.org/preview/dataset/nsidc/macayeal_nsidc_0350/B15K_2008.txt" >
+                        Preview
+                    </div>
+                    
+                </div>
+    
+    
+                <div class="col2">
+                    10.4 MB
+                </div>
+    
+                <div class="col3">
+                    
+                     <input type="checkbox" 
+                        id="cbx_B15K_2008.txt" name="dl_checkbox" value="https://www.usap-dc.org/dataset/nsidc/macayeal_nsidc_0350/B15K_2008.txt" onchange="checkboxToggle()"> &nbsp;<label for="cbx_B15K_2008.txt">B15K_2008.txt</label> 
+                    <br>
+                    
+                    <p class="file_info"><b>MD5 Checksum:</b> c390ae8d2be8971377b69c70a37d6ee6 <b>File Type:</b>
+                        Text File
+                    </p>
+                    
+                </div>
+            </div>
+    
+            
+            <div class="lprow2" id="row_C16_2008.txt">
+                <div class="col1" style="display:flex">
+                    <div class="download data_download"  data-url="https://www.usap-dc.org/dataset/nsidc/macayeal_nsidc_0350/C16_2008.txt"  data-id="609350"  >
+                        
+                        Download
+                        
+                    </div>
+                    
+                    <div class="download data_preview"  data-url="https://www.usap-dc.org/preview/dataset/nsidc/macayeal_nsidc_0350/C16_2008.txt" >
+                        Preview
+                    </div>
+                    
+                </div>
+    
+    
+                <div class="col2">
+                    12.2 MB
+                </div>
+    
+                <div class="col3">
+                    
+                     <input type="checkbox" 
+                        id="cbx_C16_2008.txt" name="dl_checkbox" value="https://www.usap-dc.org/dataset/nsidc/macayeal_nsidc_0350/C16_2008.txt" onchange="checkboxToggle()"> &nbsp;<label for="cbx_C16_2008.txt">C16_2008.txt</label> 
+                    <br>
+                    
+                    <p class="file_info"><b>MD5 Checksum:</b> 46193d435a4523ac422440fa9d00da1c <b>File Type:</b>
+                        Text File
+                    </p>
+                    
+                </div>
+            </div>
+    
+            
+            <div class="lprow2" id="row_Drygalski_C25_2008.txt">
+                <div class="col1" style="display:flex">
+                    <div class="download data_download"  data-url="https://www.usap-dc.org/dataset/nsidc/macayeal_nsidc_0350/Drygalski_C25_2008.txt"  data-id="609350"  >
+                        
+                        Download
+                        
+                    </div>
+                    
+                    <div class="download data_preview"  data-url="https://www.usap-dc.org/preview/dataset/nsidc/macayeal_nsidc_0350/Drygalski_C25_2008.txt" >
+                        Preview
+                    </div>
+                    
+                </div>
+    
+    
+                <div class="col2">
+                    4.2 MB
+                </div>
+    
+                <div class="col3">
+                    
+                     <input type="checkbox" 
+                        id="cbx_Drygalski_C25_2008.txt" name="dl_checkbox" value="https://www.usap-dc.org/dataset/nsidc/macayeal_nsidc_0350/Drygalski_C25_2008.txt" onchange="checkboxToggle()"> &nbsp;<label for="cbx_Drygalski_C25_2008.txt">Drygalski_C25_2008.txt</label> 
+                    <br>
+                    
+                    <p class="file_info"><b>MD5 Checksum:</b> 7c1b66f374ad7f7d41e6eb727cea518e <b>File Type:</b>
+                        Text File
+                    </p>
+                    
+                </div>
+            </div>
+    
+            
+            <div class="lprow2" id="row_Nascent_2008.txt">
+                <div class="col1" style="display:flex">
+                    <div class="download data_download"  data-url="https://www.usap-dc.org/dataset/nsidc/macayeal_nsidc_0350/Nascent_2008.txt"  data-id="609350"  >
+                        
+                        Download
+                        
+                    </div>
+                    
+                    <div class="download data_preview"  data-url="https://www.usap-dc.org/preview/dataset/nsidc/macayeal_nsidc_0350/Nascent_2008.txt" >
+                        Preview
+                    </div>
+                    
+                </div>
+    
+    
+                <div class="col2">
+                    16.7 MB
+                </div>
+    
+                <div class="col3">
+                    
+                     <input type="checkbox" 
+                        id="cbx_Nascent_2008.txt" name="dl_checkbox" value="https://www.usap-dc.org/dataset/nsidc/macayeal_nsidc_0350/Nascent_2008.txt" onchange="checkboxToggle()"> &nbsp;<label for="cbx_Nascent_2008.txt">Nascent_2008.txt</label> 
+                    <br>
+                    
+                    <p class="file_info"><b>MD5 Checksum:</b> d40b7ef7b1d85ebf31225f1a973229bd <b>File Type:</b>
+                        Text File
+                    </p>
+                    
+                </div>
+            </div>
+    
+            
+            <div class="lprow2" id="row_trajectory_overview.jpg">
+                <div class="col1" style="display:flex">
+                    <div class="download data_download"  data-url="https://www.usap-dc.org/dataset/nsidc/macayeal_nsidc_0350/trajectory_overview.jpg"  data-id="609350"  >
+                        
+                        Download
+                        
+                    </div>
+                    
+                    <div class="download data_preview"  data-url="https://www.usap-dc.org/preview/dataset/nsidc/macayeal_nsidc_0350/trajectory_overview.jpg" >
+                        Preview
+                    </div>
+                    
+                </div>
+    
+    
+                <div class="col2">
+                    35.3 kB
+                </div>
+    
+                <div class="col3">
+                    
+                     <input type="checkbox" 
+                        id="cbx_trajectory_overview.jpg" name="dl_checkbox" value="https://www.usap-dc.org/dataset/nsidc/macayeal_nsidc_0350/trajectory_overview.jpg" onchange="checkboxToggle()"> &nbsp;<label for="cbx_trajectory_overview.jpg">trajectory_overview.jpg</label> 
+                    <br>
+                    
+                    <p class="file_info"><b>MD5 Checksum:</b> 8b4f425d9e3c0c7120b40f16754bf620 <b>File Type:</b>
+                        JPEG Image
+                    </p>
+                    
+                </div>
+            </div>
+    
+            
+        </div>
+    </form>
+  
+ </div>
+ <div id="recaptcha_modal" class="modal">
+   <div class="modal-content">
+    <span class="close" id="modal_close">&times;</span>
+    <br>
+    <div id="recaptcha"> <div class="g-recaptcha" data-sitekey="6LdtOwoUAAAAAOxlnGMLBJlC9xWpC4-vuXO5xbUU"/></div>
+    <div id="recaptcha_alert" hidden><br><p style="color:red">Please complete the reCAPTCHA check</p></div>
+    <br>
+    <button id="complete_download" type="btn" class="download" data-attr="" data-id="">Complete Download</button>
+    <button id="complete_multifile_download" type="submit" class="download"  data-attr="" data-id="" hidden form="multifile_download">Complete Download</button>
+    <br><br>
+  </div>
+ </div>
+ </div>
+
+
+<div class="field">
+  <p>
+    <!-- <br> -->
+    This dataset has been downloaded 0 times since March 2017 (based on unique date-IP combinations)
+  </p>
+</div>
+
+</div>
+
+
+    </div>
+    
+
+    <div id="footer">
+      <table style="width: 80%; border-left:20%; border-style: none; ">
+        <tr style="border-style: none; ">        
+          <td  style="border-style: none; width: 15%" ></td>
+          <td  style="border-style: none; width: 60%"  >  
+            <p> Hosted at <a href="https://www.ldeo.columbia.edu">Lamont-Doherty Earth Observatory</a> of <a href="https://www.columbia.edu">Columbia University</a>.</p> 
+            <p>Site licensed under <a href="/legal">Creative Commons Attribution-Noncommercial-Share Alike 3.0</a> </p>
+            <p><a href="/legal">Acknowledgments</a> | <a href="/privacy">Privacy</a> | <a class="noline" href="/contact">Contact</a></p>
+          </td> 
+          <td style="border-style: none; width: 5%; ">
+            <a href="https://www.nsf.gov"><img id="nsf_logo" alt="NSF logo" src="/static/imgs/nsf1.gif" width="60"/></a>
+          </td>
+          <td style="border-style: none; width: 20%" >
+            Funded by the <a href="https://www.nsf.gov">US National Science Foundation (NSF)</a>
+          </td>
+        </tr>
+      </table>
+    </div>
+
+   </body>
+  </html>

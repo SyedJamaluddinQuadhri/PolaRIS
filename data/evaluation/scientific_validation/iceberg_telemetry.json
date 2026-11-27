@@ -1,0 +1,1051 @@
+{
+  "source_manifest_sha256": "457d7368631d776dd081996f455d25631ace91d369c5aad67ede428f2b13effd",
+  "ross_station_exports": {
+    "B15A_Wanderer_2008.txt": {
+      "preview_numeric_lines": 46,
+      "processing": "interpolated common time line",
+      "scope": "This represents the \"common time line\" time series data from the AWS/GPS station installed on B15A on 1 November 2003. Prior to the"
+    },
+    "B15J_M1_2008.txt": {
+      "preview_numeric_lines": 77,
+      "processing": "interpolated common time line",
+      "scope": "This represents the \"common time line\" time series data from the AWS/GPS station called \"M1\" installed on B15A on 25 January 2001.  B15A split into B15A and B15J on 8 October 2003, with the two"
+    },
+    "B15J_M2_2008.txt": {
+      "preview_numeric_lines": 63,
+      "processing": "interpolated common time line",
+      "scope": "This represents the \"common time line\" time series data from the AWS/GPS station called \"M2\" installed on B15A on 25 January 2001.  B15A split into B15A and B15J on 8 October 2003, with the two"
+    },
+    "B15K_2008.txt": {
+      "preview_numeric_lines": 96,
+      "processing": "interpolated common time line",
+      "scope": "This represents the \"common time line\" time series data from the AWS/GPS station installed on B15K on 5 November 2004.  This station failed to operate relatively soon after installation, thus the time series is short."
+    },
+    "C16_2008.txt": {
+      "preview_numeric_lines": 66,
+      "processing": "interpolated common time line",
+      "scope": "This represents the \"common time line\" time series data from the AWS/GPS station installed on C16 on 1 November, 2005.  A station was also installed on C16 for the period from 21 December 2001 to"
+    },
+    "Drygalski_C25_2008.txt": {
+      "preview_numeric_lines": 62,
+      "processing": "interpolated common time line",
+      "scope": "This represents the \"common time line\" time series data from the AWS/GPS station installed on the Drygalski Ice Tongue on 20 October 2005.  This station remained near the tip of the ice tongue"
+    },
+    "Nascent_2008.txt": {
+      "preview_numeric_lines": 56,
+      "processing": "interpolated common time line",
+      "scope": "This represents the \"common time line\" time series data from the AWS/GPS station installed on the Ross Ice Shelf at a place called Nascent Iceberg on 2 November 2004.  This piece of the ice shelf has"
+    }
+  },
+  "catalog_files": [
+    "B15A_Wanderer_2008.txt",
+    "B15J_M1_2008.txt",
+    "B15J_M2_2008.txt",
+    "B15K_2008.txt",
+    "C16_2008.txt",
+    "Drygalski_C25_2008.txt",
+    "Nascent_2008.txt",
+    "trajectory_overview.jpg"
+  ],
+  "native_mat_files_listed": [],
+  "deployment_count": 51,
+  "distinct_transmitters": 39,
+  "reused_transmitter_count": 12,
+  "unflagged_deployment_pairs": 49,
+  "matched_calendar_days_to_ordinals": {
+    "1": [],
+    "2": [],
+    "3": [
+      49
+    ]
+  },
+  "both_endpoints_in_frozen_region": 3,
+  "endpoints": [
+    {
+      "ordinal": 1,
+      "transmitter": "9803",
+      "deployment": "1999-01-15",
+      "last_transmission": "1999-03-25",
+      "calendar_days": 69,
+      "endpoint_displacement_km": 1149.752140392553,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        0.353,
+        -54.752
+      ],
+      "end_lonlat": [
+        17.955,
+        -53.746
+      ]
+    },
+    {
+      "ordinal": 2,
+      "transmitter": "9802",
+      "deployment": "1999-01-15",
+      "last_transmission": "1999-02-08",
+      "calendar_days": 24,
+      "endpoint_displacement_km": 365.8895204220171,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -0.927,
+        -55.617
+      ],
+      "end_lonlat": [
+        4.845,
+        -56.146
+      ]
+    },
+    {
+      "ordinal": 4,
+      "transmitter": "9665",
+      "deployment": "1999-01-20",
+      "last_transmission": "1999-12-21",
+      "calendar_days": 335,
+      "endpoint_displacement_km": 143.63831309547817,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -9.482,
+        -70.375
+      ],
+      "end_lonlat": [
+        -12.4,
+        -71.233
+      ]
+    },
+    {
+      "ordinal": 5,
+      "transmitter": "9782",
+      "deployment": "1999-01-23",
+      "last_transmission": "2001-01-17",
+      "calendar_days": 725,
+      "endpoint_displacement_km": 1343.4996373496801,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -11.243,
+        -70.263
+      ],
+      "end_lonlat": [
+        -13.548,
+        -58.251
+      ]
+    },
+    {
+      "ordinal": 6,
+      "transmitter": "9834",
+      "deployment": "1999-01-23",
+      "last_transmission": "2001-02-07",
+      "calendar_days": 746,
+      "endpoint_displacement_km": 1450.8374601697305,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -11.493,
+        -70.5
+      ],
+      "end_lonlat": [
+        -0.146,
+        -58.389
+      ]
+    },
+    {
+      "ordinal": 7,
+      "transmitter": "9667",
+      "deployment": "1999-01-29",
+      "last_transmission": "2003-02-18",
+      "calendar_days": 1481,
+      "endpoint_displacement_km": null,
+      "both_endpoints_inside_study_box": null,
+      "coordinate_status": "publisher_flagged_or_missing",
+      "time_precision": "day"
+    },
+    {
+      "ordinal": 8,
+      "transmitter": "9831",
+      "deployment": "1999-01-30",
+      "last_transmission": "2000-05-05",
+      "calendar_days": 461,
+      "endpoint_displacement_km": 2275.5763318458153,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -51.59,
+        -75.266
+      ],
+      "end_lonlat": [
+        -16.611,
+        -59.178
+      ]
+    },
+    {
+      "ordinal": 9,
+      "transmitter": "9781",
+      "deployment": "1999-01-31",
+      "last_transmission": "2000-12-25",
+      "calendar_days": 694,
+      "endpoint_displacement_km": 2139.5955508433026,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -53.652,
+        -75.214
+      ],
+      "end_lonlat": [
+        -34.818,
+        -57.358
+      ]
+    },
+    {
+      "ordinal": 10,
+      "transmitter": "8069",
+      "deployment": "1999-02-01",
+      "last_transmission": "2002-03-10",
+      "calendar_days": 1133,
+      "endpoint_displacement_km": 1348.5149628498257,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -55.123,
+        -75.446
+      ],
+      "end_lonlat": [
+        -44.065,
+        -63.933
+      ]
+    },
+    {
+      "ordinal": 11,
+      "transmitter": "9832",
+      "deployment": "1999-02-05",
+      "last_transmission": "1999-11-10",
+      "calendar_days": 278,
+      "endpoint_displacement_km": 448.47126224504507,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -52.832,
+        -75.325
+      ],
+      "end_lonlat": [
+        -58.73,
+        -71.668
+      ]
+    },
+    {
+      "ordinal": 12,
+      "transmitter": "8057",
+      "deployment": "1999-03-01",
+      "last_transmission": "2001-03-04",
+      "calendar_days": 734,
+      "endpoint_displacement_km": 1436.6205791845307,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -10.226,
+        -70.364
+      ],
+      "end_lonlat": [
+        -39.421,
+        -63.903
+      ]
+    },
+    {
+      "ordinal": 13,
+      "transmitter": "14956",
+      "deployment": "2000-01-18",
+      "last_transmission": "2001-03-18",
+      "calendar_days": 425,
+      "endpoint_displacement_km": 917.6648214208552,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -4.948,
+        -69.168
+      ],
+      "end_lonlat": [
+        -1.449,
+        -61.067
+      ]
+    },
+    {
+      "ordinal": 14,
+      "transmitter": "9803",
+      "deployment": "2000-01-18",
+      "last_transmission": "2002-05-30",
+      "calendar_days": 863,
+      "endpoint_displacement_km": 1770.9720090466049,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -4.758,
+        -69.801
+      ],
+      "end_lonlat": [
+        30.805,
+        -62.419
+      ]
+    },
+    {
+      "ordinal": 15,
+      "transmitter": "9835",
+      "deployment": "2000-01-18",
+      "last_transmission": "2001-04-15",
+      "calendar_days": 453,
+      "endpoint_displacement_km": 1118.7201099758904,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -6.163,
+        -69.737
+      ],
+      "end_lonlat": [
+        -8.147,
+        -59.737
+      ]
+    },
+    {
+      "ordinal": 16,
+      "transmitter": "14954",
+      "deployment": "2000-01-20",
+      "last_transmission": "2001-02-21",
+      "calendar_days": 398,
+      "endpoint_displacement_km": 1277.9405387529991,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -7.931,
+        -70.152
+      ],
+      "end_lonlat": [
+        -14.781,
+        -59.055
+      ]
+    },
+    {
+      "ordinal": 17,
+      "transmitter": "14959",
+      "deployment": "2000-02-01",
+      "last_transmission": "2001-02-25",
+      "calendar_days": 390,
+      "endpoint_displacement_km": 715.1771628190322,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -10.828,
+        -68.401
+      ],
+      "end_lonlat": [
+        -8.395,
+        -62.067
+      ]
+    },
+    {
+      "ordinal": 18,
+      "transmitter": "14961",
+      "deployment": "2000-02-01",
+      "last_transmission": "2000-06-10",
+      "calendar_days": 130,
+      "endpoint_displacement_km": 255.4864204620112,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -9.633,
+        -68.573
+      ],
+      "end_lonlat": [
+        -14.24,
+        -67.082
+      ]
+    },
+    {
+      "ordinal": 19,
+      "transmitter": "9802",
+      "deployment": "2000-02-07",
+      "last_transmission": "2002-02-25",
+      "calendar_days": 749,
+      "endpoint_displacement_km": 1189.0091439827988,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        22.128,
+        -69.724
+      ],
+      "end_lonlat": [
+        1.425,
+        -62.914
+      ]
+    },
+    {
+      "ordinal": 20,
+      "transmitter": "14958",
+      "deployment": "2000-02-08",
+      "last_transmission": "2001-04-02",
+      "calendar_days": 419,
+      "endpoint_displacement_km": 1772.0453824743083,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        16.461,
+        -69.133
+      ],
+      "end_lonlat": [
+        -16.574,
+        -60.944
+      ]
+    },
+    {
+      "ordinal": 21,
+      "transmitter": "9372",
+      "deployment": "2000-02-15",
+      "last_transmission": "2000-03-12",
+      "calendar_days": 26,
+      "endpoint_displacement_km": 1514.6314348910773,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        16.7,
+        -66.185
+      ],
+      "end_lonlat": [
+        51.096,
+        -66.761
+      ]
+    },
+    {
+      "ordinal": 22,
+      "transmitter": "25719",
+      "deployment": "2000-12-14",
+      "last_transmission": "2001-02-03",
+      "calendar_days": 51,
+      "endpoint_displacement_km": 121.5065727573327,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -4.49,
+        -66.283
+      ],
+      "end_lonlat": [
+        -7.147,
+        -66.514
+      ]
+    },
+    {
+      "ordinal": 23,
+      "transmitter": "25926",
+      "deployment": "2000-12-14",
+      "last_transmission": "2001-01-07",
+      "calendar_days": 24,
+      "endpoint_displacement_km": 110.49000892998866,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -4.386,
+        -66.363
+      ],
+      "end_lonlat": [
+        -6.855,
+        -66.396
+      ]
+    },
+    {
+      "ordinal": 24,
+      "transmitter": "25649",
+      "deployment": "2000-12-14",
+      "last_transmission": "2001-05-16",
+      "calendar_days": 153,
+      "endpoint_displacement_km": 492.30640961515104,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -5.783,
+        -66.966
+      ],
+      "end_lonlat": [
+        -14.272,
+        -64.275
+      ]
+    },
+    {
+      "ordinal": 25,
+      "transmitter": "25887",
+      "deployment": "2000-12-15",
+      "last_transmission": "2003-02-28",
+      "calendar_days": 805,
+      "endpoint_displacement_km": 1617.7619452632532,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -6.435,
+        -69.666
+      ],
+      "end_lonlat": [
+        7.487,
+        -56.505
+      ]
+    },
+    {
+      "ordinal": 26,
+      "transmitter": "25827",
+      "deployment": "2000-12-15",
+      "last_transmission": "2003-02-28",
+      "calendar_days": 805,
+      "endpoint_displacement_km": 1854.7077275454385,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -5.776,
+        -69.752
+      ],
+      "end_lonlat": [
+        -51.221,
+        -66.905
+      ]
+    },
+    {
+      "ordinal": 27,
+      "transmitter": "25718",
+      "deployment": "2000-12-16",
+      "last_transmission": "2001-02-27",
+      "calendar_days": 73,
+      "endpoint_displacement_km": 1705.0153400426927,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -7.822,
+        -70.348
+      ],
+      "end_lonlat": [
+        6.519,
+        -56.371
+      ]
+    },
+    {
+      "ordinal": 28,
+      "transmitter": "25886",
+      "deployment": "2000-12-16",
+      "last_transmission": "2002-02-20",
+      "calendar_days": 431,
+      "endpoint_displacement_km": 596.7362567956266,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -7.975,
+        -69.994
+      ],
+      "end_lonlat": [
+        -10.565,
+        -64.736
+      ]
+    },
+    {
+      "ordinal": 29,
+      "transmitter": "25650",
+      "deployment": "2000-12-16",
+      "last_transmission": "2001-03-03",
+      "calendar_days": 77,
+      "endpoint_displacement_km": 413.7010694432486,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -9.425,
+        -69.983
+      ],
+      "end_lonlat": [
+        -20.118,
+        -70.99
+      ]
+    },
+    {
+      "ordinal": 30,
+      "transmitter": "14957",
+      "deployment": "2000-12-19",
+      "last_transmission": "2002-08-31",
+      "calendar_days": 620,
+      "endpoint_displacement_km": 1365.3430750441987,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -5.294,
+        -69.48
+      ],
+      "end_lonlat": [
+        -28.365,
+        -61.62
+      ]
+    },
+    {
+      "ordinal": 31,
+      "transmitter": "25826",
+      "deployment": "2000-12-21",
+      "last_transmission": "2001-03-02",
+      "calendar_days": 71,
+      "endpoint_displacement_km": 484.7759842968997,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -0.834,
+        -68.45
+      ],
+      "end_lonlat": [
+        -12.642,
+        -69.389
+      ]
+    },
+    {
+      "ordinal": 32,
+      "transmitter": "25925",
+      "deployment": "2000-12-22",
+      "last_transmission": "2001-03-28",
+      "calendar_days": 96,
+      "endpoint_displacement_km": 258.34704594232124,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -0.186,
+        -66.904
+      ],
+      "end_lonlat": [
+        -5.986,
+        -67.451
+      ]
+    },
+    {
+      "ordinal": 33,
+      "transmitter": "8067",
+      "deployment": "2001-12-12",
+      "last_transmission": "2003-03-20",
+      "calendar_days": 463,
+      "endpoint_displacement_km": 1165.5510246070062,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -6.885,
+        -69.71
+      ],
+      "end_lonlat": [
+        -27.883,
+        -63.312
+      ]
+    },
+    {
+      "ordinal": 34,
+      "transmitter": "9366",
+      "deployment": "2001-12-27",
+      "last_transmission": "2002-09-01",
+      "calendar_days": 248,
+      "endpoint_displacement_km": 959.2557179822953,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        0.099,
+        -68.74
+      ],
+      "end_lonlat": [
+        -18.086,
+        -64.074
+      ]
+    },
+    {
+      "ordinal": 35,
+      "transmitter": "9367",
+      "deployment": "2002-01-04",
+      "last_transmission": "2002-09-01",
+      "calendar_days": 240,
+      "endpoint_displacement_km": 1262.6927283459656,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -41.878,
+        -71.005
+      ],
+      "end_lonlat": [
+        -33.355,
+        -60.215
+      ]
+    },
+    {
+      "ordinal": 36,
+      "transmitter": "9832",
+      "deployment": "2002-01-07",
+      "last_transmission": "2002-09-01",
+      "calendar_days": 237,
+      "endpoint_displacement_km": 300.57780928436796,
+      "both_endpoints_inside_study_box": true,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -56.182,
+        -68.961
+      ],
+      "end_lonlat": [
+        -58.534,
+        -66.418
+      ]
+    },
+    {
+      "ordinal": 37,
+      "transmitter": "9665",
+      "deployment": "2002-01-07",
+      "last_transmission": "2002-09-01",
+      "calendar_days": 237,
+      "endpoint_displacement_km": 246.7109366673358,
+      "both_endpoints_inside_study_box": true,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -55.992,
+        -68.612
+      ],
+      "end_lonlat": [
+        -58.656,
+        -66.646
+      ]
+    },
+    {
+      "ordinal": 38,
+      "transmitter": "8068",
+      "deployment": "2002-01-09",
+      "last_transmission": "2003-02-12",
+      "calendar_days": 399,
+      "endpoint_displacement_km": 2040.9966723965688,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -55.792,
+        -68.114
+      ],
+      "end_lonlat": [
+        -38.264,
+        -51.862
+      ]
+    },
+    {
+      "ordinal": 39,
+      "transmitter": "8057",
+      "deployment": "2002-01-09",
+      "last_transmission": "2002-09-01",
+      "calendar_days": 235,
+      "endpoint_displacement_km": 264.4772139972297,
+      "both_endpoints_inside_study_box": true,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -56.623,
+        -68.009
+      ],
+      "end_lonlat": [
+        -57.967,
+        -65.697
+      ]
+    },
+    {
+      "ordinal": 40,
+      "transmitter": "8066",
+      "deployment": "2002-01-10",
+      "last_transmission": "2003-03-20",
+      "calendar_days": 434,
+      "endpoint_displacement_km": 1326.9968811836168,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -55.246,
+        -67.217
+      ],
+      "end_lonlat": [
+        -40.841,
+        -57.307
+      ]
+    },
+    {
+      "ordinal": 41,
+      "transmitter": "8061",
+      "deployment": "2002-01-11",
+      "last_transmission": "2003-02-01",
+      "calendar_days": 386,
+      "endpoint_displacement_km": 633.3309103768892,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -52.305,
+        -66.891
+      ],
+      "end_lonlat": [
+        -54.661,
+        -61.303
+      ]
+    },
+    {
+      "ordinal": 42,
+      "transmitter": "9831",
+      "deployment": "2002-01-15",
+      "last_transmission": "2002-09-01",
+      "calendar_days": 229,
+      "endpoint_displacement_km": 762.6948700906928,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -54.12,
+        -66.344
+      ],
+      "end_lonlat": [
+        -50.288,
+        -59.723
+      ]
+    },
+    {
+      "ordinal": 43,
+      "transmitter": "9360",
+      "deployment": "2002-12-11",
+      "last_transmission": "2003-01-17",
+      "calendar_days": 37,
+      "endpoint_displacement_km": 135.3328377131347,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -2.482,
+        -65.953
+      ],
+      "end_lonlat": [
+        -5.3465,
+        -66.309
+      ]
+    },
+    {
+      "ordinal": 44,
+      "transmitter": "14959",
+      "deployment": "2002-12-13",
+      "last_transmission": "2004-03-05",
+      "calendar_days": 448,
+      "endpoint_displacement_km": 1748.4946166508582,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -8.341,
+        -70.348
+      ],
+      "end_lonlat": [
+        -51.8125,
+        -67.252
+      ]
+    },
+    {
+      "ordinal": 45,
+      "transmitter": "14958",
+      "deployment": "2002-12-13",
+      "last_transmission": "2004-03-05",
+      "calendar_days": 448,
+      "endpoint_displacement_km": 1333.6250972131,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -7.95,
+        -70.227
+      ],
+      "end_lonlat": [
+        -37.9341,
+        -65.743
+      ]
+    },
+    {
+      "ordinal": 46,
+      "transmitter": "14960",
+      "deployment": "2002-12-14",
+      "last_transmission": "2004-03-06",
+      "calendar_days": 448,
+      "endpoint_displacement_km": 1042.400544422813,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        -9.664,
+        -70.277
+      ],
+      "end_lonlat": [
+        -29.4136,
+        -64.679
+      ]
+    },
+    {
+      "ordinal": 47,
+      "transmitter": "14956",
+      "deployment": "2002-12-16",
+      "last_transmission": "2004-03-07",
+      "calendar_days": 447,
+      "endpoint_displacement_km": 1173.8013260337914,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        0.497,
+        -69.101
+      ],
+      "end_lonlat": [
+        -23.5693,
+        -64.381
+      ]
+    },
+    {
+      "ordinal": 48,
+      "transmitter": "8056",
+      "deployment": "2002-12-18",
+      "last_transmission": "2003-02-17",
+      "calendar_days": 61,
+      "endpoint_displacement_km": 141.77988371159583,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        0.413,
+        -66.121
+      ],
+      "end_lonlat": [
+        -2.6913,
+        -66.34
+      ]
+    },
+    {
+      "ordinal": 49,
+      "transmitter": "14955",
+      "deployment": "2002-12-19",
+      "last_transmission": "2002-12-22",
+      "calendar_days": 3,
+      "endpoint_displacement_km": 17.032380240536998,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        0.283,
+        -64.868
+      ],
+      "end_lonlat": [
+        0.5078,
+        -64.749
+      ]
+    },
+    {
+      "ordinal": 50,
+      "transmitter": "9835",
+      "deployment": "2002-12-23",
+      "last_transmission": "2003-01-10",
+      "calendar_days": 18,
+      "endpoint_displacement_km": 72.37139490771408,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        8.284,
+        -64.022
+      ],
+      "end_lonlat": [
+        7.2639,
+        -64.496
+      ]
+    },
+    {
+      "ordinal": 51,
+      "transmitter": "14954",
+      "deployment": "2002-12-29",
+      "last_transmission": "2004-03-07",
+      "calendar_days": 434,
+      "endpoint_displacement_km": null,
+      "both_endpoints_inside_study_box": null,
+      "coordinate_status": "publisher_flagged_or_missing",
+      "time_precision": "day"
+    },
+    {
+      "ordinal": 52,
+      "transmitter": "14961",
+      "deployment": "2002-12-29",
+      "last_transmission": "2004-03-07",
+      "calendar_days": 434,
+      "endpoint_displacement_km": 473.87289030941827,
+      "both_endpoints_inside_study_box": false,
+      "coordinate_status": "unflagged",
+      "time_precision": "day",
+      "start_lonlat": [
+        21.578,
+        -69.401
+      ],
+      "end_lonlat": [
+        9.4345,
+        -69.835
+      ]
+    }
+  ],
+  "endpoint_sic": [
+    {
+      "ordinal": 49,
+      "start": {
+        "day": "2002-12-19",
+        "file": "sic_pss25_20021219_F13_v06r00.nc",
+        "created_at": "2025-10-01T02:01:30Z",
+        "cell_yx": [
+          63,
+          158
+        ],
+        "water": true,
+        "qa_flag": 0,
+        "temporal_flag": 0,
+        "sic_fraction": 0.23
+      },
+      "end": {
+        "day": "2002-12-22",
+        "file": "sic_pss25_20021222_F13_v06r00.nc",
+        "created_at": "2025-10-01T02:01:31Z",
+        "cell_yx": [
+          62,
+          158
+        ],
+        "water": true,
+        "qa_flag": 3,
+        "temporal_flag": 0,
+        "sic_fraction": 0.0
+      }
+    }
+  ],
+  "ancillary_sha256": "49b874d22f3f4dc12a6c8c47f7b86b9498c0d96b19d2f918e837091e6ee7566f",
+  "sampling_rule_sha256": "eb3daac9656536088505829becde349f9a909a6a4adfd48496003f23af628281"
+}

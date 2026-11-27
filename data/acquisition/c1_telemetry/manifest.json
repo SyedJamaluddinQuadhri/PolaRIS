@@ -1,0 +1,134 @@
+{
+  "usap_catalog.html": {
+    "url": "https://www.usap-dc.org/view/dataset/609350",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T17:37:22.619781+00:00",
+    "bytes": 58593,
+    "sha256": "eebef531ac06a15129fa6c09f39429358dc67a0e7408d6cf092894da3ae66f8d"
+  },
+  "guide.pdf": {
+    "url": "https://www.usap-dc.org/readme/609350",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": "Sun, 30 Apr 2017 19:56:57 GMT",
+    "etag": null,
+    "retrieved_at": "2026-11-27T17:37:22.759547+00:00",
+    "bytes": 178323,
+    "sha256": "fbf5030d6010d846201a29020e1936aaaf97b6ea7529a9d636c7fecebd6fe8e4"
+  },
+  "wendpoints.tab": {
+    "url": "https://doi.pangaea.de/10.1594/PANGAEA.854974?format=textfile",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T17:37:23.443582+00:00",
+    "bytes": 8410,
+    "sha256": "63b3cbc536e9c66e71c2be57f64eb6a1d3b40afdf9004a2c5e3202cfd5f0b197"
+  },
+  "B15A_Wanderer_2008.txt.html": {
+    "url": "https://www.usap-dc.org/preview/dataset/nsidc/macayeal_nsidc_0350/B15A_Wanderer_2008.txt",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T17:37:23.542895+00:00",
+    "bytes": 13962,
+    "sha256": "0fecfbd53798faa986a6e2b3811cb777f23b705e97a01c9b0ca89a63dd2ec591"
+  },
+  "B15J_M1_2008.txt.html": {
+    "url": "https://www.usap-dc.org/preview/dataset/nsidc/macayeal_nsidc_0350/B15J_M1_2008.txt",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T17:37:23.601550+00:00",
+    "bytes": 15282,
+    "sha256": "cf255bf793a21423fd52120fedda6cc3589b8d0f71c56a50b7482cb882fa1090"
+  },
+  "B15J_M2_2008.txt.html": {
+    "url": "https://www.usap-dc.org/preview/dataset/nsidc/macayeal_nsidc_0350/B15J_M2_2008.txt",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T17:37:23.715526+00:00",
+    "bytes": 14667,
+    "sha256": "af92869fc1c9da9e1400837a46f1b55bb1b46a3a1bb4b34e5b495faac09f57d2"
+  },
+  "B15K_2008.txt.html": {
+    "url": "https://www.usap-dc.org/preview/dataset/nsidc/macayeal_nsidc_0350/B15K_2008.txt",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T17:37:23.821794+00:00",
+    "bytes": 16012,
+    "sha256": "5f634d4f21c0216735e26ca92c73d7384f5c111eb667f70ff6acff3a58c6431d"
+  },
+  "C16_2008.txt.html": {
+    "url": "https://www.usap-dc.org/preview/dataset/nsidc/macayeal_nsidc_0350/C16_2008.txt",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T17:37:23.945870+00:00",
+    "bytes": 14823,
+    "sha256": "d0212d3cc3ed2e62de5bd7a1d25b3f9d70bbee431bf5bfacfd10e21355bab361"
+  },
+  "Drygalski_C25_2008.txt.html": {
+    "url": "https://www.usap-dc.org/preview/dataset/nsidc/macayeal_nsidc_0350/Drygalski_C25_2008.txt",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T17:37:24.061022+00:00",
+    "bytes": 14741,
+    "sha256": "36f20f344a9fb03867980784d8255b9cd3fcd06171492e0540cb6459b60f0561"
+  },
+  "Nascent_2008.txt.html": {
+    "url": "https://www.usap-dc.org/preview/dataset/nsidc/macayeal_nsidc_0350/Nascent_2008.txt",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-27T17:37:24.147641+00:00",
+    "bytes": 14413,
+    "sha256": "1370ba3288f850e6d7db154698e1354cc1e1ce17bd579c49f16c8dcffaf77907"
+  },
+  "sic_pss25_20021219_F13_v06r00.nc": {
+    "url": "https://noaadata.apps.nsidc.org/NOAA/G02202_V6/south/daily/2002/sic_pss25_20021219_F13_v06r00.nc",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": "Thu, 18 Dec 2025 21:24:09 GMT",
+    "etag": "\"694470f9-61826\"",
+    "retrieved_at": "2026-11-27T17:39:42.648945+00:00",
+    "bytes": 399398,
+    "sha256": "a68641644853e0f5e73957db5ed4dfe14025af6bc19bb2487d86307dca726a1d"
+  },
+  "sic_pss25_20021222_F13_v06r00.nc": {
+    "url": "https://noaadata.apps.nsidc.org/NOAA/G02202_V6/south/daily/2002/sic_pss25_20021222_F13_v06r00.nc",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": "Thu, 18 Dec 2025 21:24:13 GMT",
+    "etag": "\"694470fd-5f47c\"",
+    "retrieved_at": "2026-11-27T17:39:42.851224+00:00",
+    "bytes": 390268,
+    "sha256": "1e7513e5de81906fd71cff9eb7d7058da4d71413f5f38b1c17b9de79aaa5f1f2"
+  }
+}

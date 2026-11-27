@@ -1,0 +1,219 @@
+<html>
+    <head>
+        
+        <style>
+            .textline {
+                margin:-1px;
+            }
+            .plaintext {
+                font-family:'Courier New', Courier, monospace;
+            }
+        </style>
+        <script>
+            function toggleFixedWidth() {
+                textLines = document.getElementsByClassName("textline");
+                for(let tl of textLines) {
+                    if(tl.classList.contains("plaintext")) {
+                        tl.classList.remove("plaintext")
+                    }
+                    else {
+                        tl.classList.add("plaintext")
+                    }
+                }
+            }
+        </script>
+        
+    </head>
+    <body>
+        
+        <p>To read the entire file, you will need to download it.</p>
+        <label for="FW_checkbox">View in fixed width font</label>
+        <input type="checkbox" name="FW_checkbox" id="FW_checkbox" onclick="toggleFixedWidth()">
+        
+        <p class="textline">This represents the &#34;common time line&#34; time series data from the AWS/GPS station installed on C16 on 1 November, 2005.  A station was also installed on C16 for the period from 21 December 2001 to</p>
+        
+        <p class="textline">the end of October, 2005, however this data is less interesting, because the iceberg was grounded at the time.  Users interested in this data should find it in the matlab file</p>
+        
+        <p class="textline">associated with this data archive as iceberg.C16.epoch1</p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline">The columns of this file consist of the following variables</p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline">year, month, day, hour, minute  latitude (decimal deg.), longitude, orientation (radians), bottom temperature, top temperature (deg. C), </p>
+        
+        <p class="textline">Relative Humidity (%), wind direction (radians), wind speed (m/s), barometer (mbar), solar flux (W/m^2) </p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline">The &#34;original&#34; data, not interpolated to a common time line, is to be found in the matlab *.mat file that is associated with this </p>
+        
+        <p class="textline">text file.  Users are cautioned against relying on the wind direction data that has been interpolated to common time line. Orientation</p>
+        
+        <p class="textline">data (magnetic compass readings on the iceberg of an arbitrary initial direction) is also suspect.</p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline">The data was written with this matlab command:</p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline">%% Make a comma delimited file:</p>
+        
+        <p class="textline">[yr mo day hr mm jjunk]=datevec(t_com);</p>
+        
+        <p class="textline">m=[yr,mo,day,hr,mm,lat_com,lon_com FTS.orientation.common.data*pi/180 FTS.T.bottom.common.data FTS.T.top.common.data FTS.RH.common.data ...</p>
+        
+        <p class="textline">    FTS.winddirection.common.data FTS.windspeed.common.data FTS.pressure.common.data FTS.solar.common.data ];</p>
+        
+        <p class="textline">%save B15J_2006.mat m</p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline">dlmwrite(&#39;C16_2008.txt&#39;, m, &#39;precision&#39;, &#39;%4i %2i %2i %2i %2i  %3.9f %5.9f %3.8f %3.6f %3.6f %5.7f %5.7f %3.6f %5.7f %5.7f &#39;)</p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline"></p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   0 ,   0 , NaN , NaN , NaN ,   0 ,   0 , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   0 ,  20 , NaN , NaN , NaN ,   0 ,   0 , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   0 ,  40 , NaN , NaN , NaN ,   0 ,   0 , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   1 ,   0 , NaN , NaN , NaN ,   0 ,   0 , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   1 ,  19 , NaN , NaN , NaN ,   0 ,   0 , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   1 ,  40 , NaN , NaN , NaN ,   0 ,   0 , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   2 ,   0 , NaN , NaN , NaN ,   0 ,   0 , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   2 ,  20 , NaN , NaN , NaN ,   0 ,   0 , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   2 ,  40 , NaN , NaN , NaN ,   0 ,   0 , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   3 ,   0 , NaN , NaN , NaN ,   0 ,   0 , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   3 ,  20 , NaN , NaN , NaN ,   0 ,   0 , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   3 ,  40 , NaN , NaN , NaN ,   0 ,   0 , NaN , NaN , NaN , NaN , NaN </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   4 ,   0 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.079244e+01 , NaN , NaN ,9.618319e+02 ,5.483706e-03 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   4 ,  19 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.077289e+01 , NaN , NaN ,9.617412e+02 ,1.715117e-02 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   4 ,  40 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.075908e+01 , NaN , NaN ,9.616764e+02 ,2.881863e-02 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   5 ,   0 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.075174e+01 , NaN , NaN ,9.616410e+02 ,4.048609e-02 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   5 ,  20 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.074440e+01 , NaN , NaN ,9.616055e+02 ,5.215355e-02 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   5 ,  40 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.073706e+01 , NaN , NaN ,9.615700e+02 ,6.382101e-02 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   6 ,   0 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.072973e+01 , NaN , NaN ,9.615345e+02 ,7.548846e-02 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   6 ,  20 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.072114e+01 , NaN , NaN ,9.614793e+02 ,8.715592e-02 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   6 ,  40 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.071098e+01 , NaN , NaN ,9.613991e+02 ,9.882338e-02 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   7 ,   0 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.070289e+01 , NaN , NaN ,9.613472e+02 ,1.104908e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   7 ,  19 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.069712e+01 , NaN , NaN ,9.613272e+02 ,1.221583e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   7 ,  40 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.069136e+01 , NaN , NaN ,9.613072e+02 ,1.338258e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   8 ,   0 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.068559e+01 , NaN , NaN ,9.612872e+02 ,1.454932e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   8 ,  20 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.067237e+01 , NaN , NaN ,9.612727e+02 ,1.571607e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   8 ,  40 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.066000e+01 , NaN ,1.557250e-02 ,9.612535e+02 ,1.688281e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   9 ,   0 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.065625e+01 , NaN ,1.952760e-02 ,9.612410e+02 ,1.804956e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   9 ,  20 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.064444e+01 , NaN ,2.348270e-02 ,9.612103e+02 ,1.921631e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,   9 ,  40 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.063001e+01 , NaN ,2.743780e-02 ,9.611611e+02 ,2.038305e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  10 ,   0 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.061736e+01 , NaN ,3.139290e-02 ,9.611423e+02 ,2.154980e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  10 ,  19 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.059696e+01 , NaN ,3.970083e-02 ,9.611351e+02 ,2.271654e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  10 ,  40 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.056211e+01 , NaN ,5.257437e-02 ,9.611723e+02 ,2.360493e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  11 ,   0 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.054044e+01 , NaN ,5.515881e-02 ,9.612382e+02 ,2.382808e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  11 ,  20 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.053148e+01 , NaN ,5.774325e-02 ,9.612780e+02 ,2.405122e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  11 ,  40 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.052534e+01 , NaN ,6.032768e-02 ,9.612915e+02 ,2.427437e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  12 ,   0 , NaN ,1.680180e+02 , NaN ,   0 ,   0 ,3.052236e+01 , NaN ,6.291212e-02 ,9.612754e+02 ,2.449752e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  12 ,  20 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.051938e+01 ,5.719444e+00 ,6.549655e-02 ,9.612592e+02 ,2.472067e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  12 ,  40 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.051640e+01 ,5.719444e+00 ,6.808099e-02 ,9.612430e+02 ,2.494381e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  13 ,   0 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.049556e+01 ,5.719444e+00 ,7.066543e-02 ,9.611655e+02 ,2.516696e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  13 ,  19 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.047427e+01 ,5.719444e+00 ,7.324986e-02 ,9.610588e+02 ,2.539011e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  13 ,  40 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.051863e+01 ,5.719444e+00 ,7.583430e-02 ,9.611210e+02 ,2.561326e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  14 ,   0 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.057032e+01 ,5.719444e+00 ,7.841873e-02 ,9.612682e+02 ,2.583640e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  14 ,  20 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.056554e+01 ,5.719444e+00 ,8.100317e-02 ,9.613358e+02 ,2.605955e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  14 ,  40 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.056076e+01 ,5.719444e+00 ,8.358761e-02 ,9.614035e+02 ,2.628270e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  15 ,   0 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.058219e+01 ,5.719444e+00 ,8.617204e-02 ,9.616656e+02 ,2.650585e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  15 ,  20 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.059429e+01 ,5.719444e+00 ,8.875648e-02 ,9.621938e+02 ,2.672899e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  15 ,  40 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.056871e+01 ,5.719444e+00 ,9.134091e-02 ,9.625770e+02 ,2.695214e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  16 ,   0 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.055336e+01 ,5.719444e+00 ,9.392535e-02 ,9.627201e+02 ,2.717529e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  16 ,  19 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.053801e+01 ,5.719444e+00 ,9.650979e-02 ,9.628633e+02 ,2.739844e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  16 ,  40 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.052265e+01 ,5.719444e+00 ,9.909422e-02 ,9.630064e+02 ,2.762158e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  17 ,   0 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.050909e+01 ,5.719444e+00 ,1.016787e-01 ,9.631346e+02 ,2.784473e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  17 ,  20 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.049794e+01 ,5.719444e+00 ,1.042631e-01 ,9.632427e+02 ,2.806788e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  17 ,  40 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.048679e+01 ,5.719444e+00 ,1.068475e-01 ,9.633509e+02 ,2.829103e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  18 ,   0 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.047564e+01 ,5.719444e+00 ,1.094320e-01 ,9.634591e+02 ,2.851417e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  18 ,  20 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.046448e+01 ,5.719444e+00 ,1.120164e-01 ,9.635672e+02 ,2.873732e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  18 ,  40 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.045739e+01 ,5.719444e+00 ,1.146008e-01 ,9.637660e+02 ,2.896047e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  19 ,   0 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.045488e+01 ,5.719444e+00 ,1.171853e-01 ,9.640670e+02 ,2.918362e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  19 ,  19 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.045238e+01 ,5.719444e+00 ,1.197697e-01 ,9.643680e+02 ,2.940677e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  19 ,  40 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.046050e+01 ,5.719444e+00 ,1.223541e-01 ,9.650335e+02 ,2.962991e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  20 ,   0 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.046778e+01 ,5.719444e+00 ,1.233658e-01 ,9.656277e+02 ,2.985306e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  20 ,  20 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.046058e+01 ,5.719444e+00 ,1.226038e-01 ,9.656781e+02 ,3.007621e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  20 ,  40 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.045258e+01 ,5.719444e+00 ,1.218418e-01 ,9.657286e+02 ,3.029936e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  21 ,   0 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.043924e+01 ,5.719444e+00 ,1.210799e-01 ,9.657790e+02 ,3.052250e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  21 ,  20 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,   0 ,3.042590e+01 ,5.719444e+00 ,1.203179e-01 ,9.658295e+02 ,3.074565e-01 </p>
+        
+        <p class="textline">2005 ,  11 ,   1 ,  21 ,  40 , NaN ,1.680180e+02 ,5.719444e+00 ,   0 ,…</p>
+        
+        
+    </body>
+</html>

@@ -1,0 +1,78 @@
+/* DATA DESCRIPTION:
+Citation:	Schodlok, Michael P; Hellmer, Hartmut H; Rohardt, Gerd; Fahrbach, Eberhard (2006): (Table 1) Iceberg characteristics and start and end date and location of iceberg buoys in the Weddell Sea [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.854974, 
+	Supplement to: Schodlok, MP et al. (2006): Weddell Sea iceberg drift: Five years of observations. Journal of Geophysical Research, 111(C6), https://doi.org/10.1029/2004JC002661
+Abstract:	The drift of 52 icebergs tagged with GPS buoys in the Weddell Sea since 1999 has been investigated with respect to prevalent drift tracks, sea ice/iceberg interaction, and freshwater fluxes. Buoys were deployed on small- to medium-sized icebergs (edge lengths <= 5 km) in the southwestern and eastern Weddell Sea. The basin-scale iceberg drift of this size class was established. In the western Weddell Sea, icebergs followed a northward course with little deviation and mean daily drift rates up to 9.5 ± 7.3 km/d. To the west of 40°W the drift of iceberg and sea ice was coherent. In the highly consolidated perennial sea ice cover of 95% the sea ice exerted a steering influence on the icebergs and was thus responsible for the coherence of the drift tracks. The northward drift of buoys to the east of 40°W was interrupted by large deviations due to the passage of low-pressure systems. Mean daily drift rates in this area were 11.5 ± 7.2 km/d. A lower threshold of 86% sea ice concentration for coherent sea ice/iceberg movement was determined by examining the sea ice concentration derived from Special Sensor Microwave Imager (SSM/I) and Advanced Microwave Scanning Radiometer for EOS (AMSR-E) satellite data. The length scale of coherent movement was estimated to be at least 200 km, about half the value found for the Arctic Ocean but twice as large as previously suggested. The freshwater fluxes estimated from three iceberg export scenarios deduced from the iceberg drift pattern were highly variable. Assuming a transit time in the Weddell Sea of 1 year, the iceberg meltwater input of 31 Gt which is about a third of the basal meltwater input from the Filchner Ronne Ice Shelf but spreads across the entire Weddell Sea. Iceberg meltwater export of 14.2 × 103 m3 s-1, if all icebergs are exported, is in the lower range of freshwater export by sea ice.
+Project(s):	Priority Programme 1158 Antarctic Research with Comparable Investigations in Arctic Sea Ice Areas (SPP1158) (URI: https://gepris.dfg.de/project/5472008)
+	Sea Ice Physics @ AWI (AWI_SeaIce) (URI: https://www.awi.de/en/science/climate-sciences/sea-ice-physics.html)
+Funding:	German Research Foundation (DFG) (URI: http://www.dfg.de/en/), grant/award no. 5472008: Priority Programme 1158 Antarctic Research with Comparable Investigations in Arctic Sea Ice Areas (URI: https://gepris.dfg.de/project/5472008)
+Coverage:	MEDIAN LATITUDE: -68.753118 * MEDIAN LONGITUDE: -14.912294 * SOUTH-BOUND LATITUDE: -75.446000 * WEST-BOUND LONGITUDE: -56.623000 * NORTH-BOUND LATITUDE: -54.752000 * EAST-BOUND LONGITUDE: 22.534000
+	MINIMUM ORDINAL NUMBER: 1 * MAXIMUM ORDINAL NUMBER: 52
+Comment:	Note: Two positions (ordinal number 7 and 51, parameters: latitude 2 and longitude 2) given by the authors seem to be wrong and are therefore labelled with a "?".
+Parameter(s):	ORDINAL NUMBER (Ord No) * GEOCODE * PI: Schodlok, Michael P
+	Identification (ID) * PI: Schodlok, Michael P
+	Date/time start (Date/time start) * PI: Schodlok, Michael P * COMMENT: date of deployment
+	Length [m] (l) * PI: Schodlok, Michael P
+	Width [m] (w) * PI: Schodlok, Michael P
+	Freeboard [m] (Freeboard) * PI: Schodlok, Michael P
+	Freeboard [m] (Freeboard) * PI: Schodlok, Michael P * COMMENT: min
+	Freeboard [m] (Freeboard) * PI: Schodlok, Michael P * COMMENT: max
+	LATITUDE (Latitude) * GEOCODE * PI: Schodlok, Michael P
+	LONGITUDE (Longitude) * GEOCODE * PI: Schodlok, Michael P
+	Date/time end (Date/time end) * PI: Schodlok, Michael P * COMMENT: last date of transmission
+	Latitude 2 (Latitude 2) * PI: Schodlok, Michael P
+	Longitude 2 (Longitude 2) * PI: Schodlok, Michael P
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	422 data points
+*/
+Ord No	ID	Date/time start (date of deployment)	l [m]	w [m]	Freeboard [m]	Freeboard [m] (min)	Freeboard [m] (max)	Latitude	Longitude	Date/time end (last date of transmission)	Latitude 2	Longitude 2
+1	9803	1999-01-15	250	250	40.0			-54.752	0.353	1999-03-25	-53.746	17.9550
+2	9802	1999-01-15	1830	530	50.0			-55.617	-0.927	1999-02-08	-56.146	4.8450
+4	9665	1999-01-20	600	300	30.0			-70.375	-9.482	1999-12-21	-71.233	-12.4000
+5	9782	1999-01-23	650	280	35.0	30	40	-70.263	-11.243	2001-01-17	-58.251	-13.5480
+6	9834	1999-01-23	740	280	30.0	25	35	-70.500	-11.493	2001-02-07	-58.389	-0.1460
+7	9667	1999-01-29	370	100	20.0	15	25	-75.120	-47.162	2003-02-18	?-61.270	?-82.7300
+8	9831	1999-01-30	520	220	40.0	30	50	-75.266	-51.590	2000-05-05	-59.178	-16.6110
+9	9781	1999-01-31	750	350	27.5	20	35	-75.214	-53.652	2000-12-25	-57.358	-34.8180
+10	8069	1999-02-01	1200	280	52.5	45	60	-75.446	-55.123	2002-03-10	-63.933	-44.0650
+11	9832	1999-02-05	7000	4000	37.0	9	65	-75.325	-52.832	1999-11-10	-71.668	-58.7300
+12	8057	1999-03-01	650	370	45.0			-70.364	-10.226	2001-03-04	-63.903	-39.4210
+13	14956	2000-01-18	380	290	35.0			-69.168	-4.948	2001-03-18	-61.067	-1.4490
+14	9803	2000-01-18	1100	550	45.0			-69.801	-4.758	2002-05-30	-62.419	30.8050
+15	9835	2000-01-18	380	380	45.0			-69.737	-6.163	2001-04-15	-59.737	-8.1470
+16	14954	2000-01-20	1400	600	65.0			-70.152	-7.931	2001-02-21	-59.055	-14.7810
+17	14959	2000-02-01	740	350	45.0			-68.401	-10.828	2001-02-25	-62.067	-8.3950
+18	14961	2000-02-01	1300	600	12.0			-68.573	-9.633	2000-06-10	-67.082	-14.2400
+19	9802	2000-02-07	480	220	30.0			-69.724	22.128	2002-02-25	-62.914	1.4250
+20	14958	2000-02-08	1100	200	50.0			-69.133	16.461	2001-04-02	-60.944	-16.5740
+21	9372	2000-02-15	350	350	50.0			-66.185	16.700	2000-03-12	-66.761	51.0960
+22	25719	2000-12-14	370	180	25.0			-66.283	-4.490	2001-02-03	-66.514	-7.1470
+23	25926	2000-12-14	180	180	25.0			-66.363	-4.386	2001-01-07	-66.396	-6.8550
+24	25649	2000-12-14	370	180	20.0			-66.966	-5.783	2001-05-16	-64.275	-14.2720
+25	25887	2000-12-15	750	370	30.0			-69.666	-6.435	2003-02-28	-56.505	7.4870
+26	25827	2000-12-15	1100	750	42.0			-69.752	-5.776	2003-02-28	-66.905	-51.2210
+27	25718	2000-12-16	400	200	25.0			-70.348	-7.822	2001-02-27	-56.371	6.5190
+28	25886	2000-12-16	360	360	36.0			-69.994	-7.975	2002-02-20	-64.736	-10.5650
+29	25650	2000-12-16	180	180	20.0			-69.983	-9.425	2001-03-03	-70.990	-20.1180
+30	14957	2000-12-19	360	360	35.0			-69.480	-5.294	2002-08-31	-61.620	-28.3650
+31	25826	2000-12-21	750	370	12.0			-68.450	-0.834	2001-03-02	-69.389	-12.6420
+32	25925	2000-12-22	440	180	30.0			-66.904	-0.186	2001-03-28	-67.451	-5.9860
+33	8067	2001-12-12	550	550	60.0			-69.710	-6.885	2003-03-20	-63.312	-27.8830
+34	9366	2001-12-27	740	370	45.0			-68.740	0.099	2002-09-01	-64.074	-18.0860
+35	9367	2002-01-04	250	50	25.0			-71.005	-41.878	2002-09-01	-60.215	-33.3550
+36	9832	2002-01-07	1900	500	60.0			-68.961	-56.182	2002-09-01	-66.418	-58.5340
+37	9665	2002-01-07	15000	2700	70.0			-68.612	-55.992	2002-09-01	-66.646	-58.6560
+38	8068	2002-01-09	40000	17000	50.0			-68.114	-55.792	2003-02-12	-51.862	-38.2640
+39	8057	2002-01-09	2900	1440	60.0			-68.009	-56.623	2002-09-01	-65.697	-57.9670
+40	8066	2002-01-10	8000	8000	60.0			-67.217	-55.246	2003-03-20	-57.307	-40.8410
+41	8061	2002-01-11	1200	800	60.0			-66.891	-52.305	2003-02-01	-61.303	-54.6610
+42	9831	2002-01-15	10000	3000	45.0			-66.344	-54.120	2002-09-01	-59.723	-50.2880
+43	9360	2002-12-11	200	200	26.0			-65.953	-2.482	2003-01-17	-66.309	-5.3465
+44	14959	2002-12-13	1600	750	40.0			-70.348	-8.341	2004-03-05	-67.252	-51.8125
+45	14958	2002-12-13	380	380	25.0			-70.227	-7.950	2004-03-05	-65.743	-37.9341
+46	14960	2002-12-14	380	380	40.0			-70.277	-9.664	2004-03-06	-64.679	-29.4136
+47	14956	2002-12-16	380	380	20.0			-69.101	0.497	2004-03-07	-64.381	-23.5693
+48	8056	2002-12-18	180	180	10.0			-66.121	0.413	2003-02-17	-66.340	-2.6913
+49	14955	2002-12-19	180	150	50.0			-64.868	0.283	2002-12-22	-64.749	0.5078
+50	9835	2002-12-23	200	100	15.0			-64.022	8.284	2003-01-10	-64.496	7.2639
+51	14954	2002-12-29	1000	300	30.0			-69.183	22.534	2004-03-07	?-74.971	?-49.7205
+52	14961	2002-12-29	300	300	35.0			-69.401	21.578	2004-03-07	-69.835	9.4345
