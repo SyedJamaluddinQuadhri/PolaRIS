@@ -1,5 +1,13 @@
 # PolaRIS implementation status
 
+## Scientific validation 2 · Historical SIC-only evidence policies
+
+Completed the next feasible experiment in the protocol after eligibility checkpoint `054bec4`. Added `polaris/historical_policy.py`, `scripts/evaluate_historical_policy.py`, `tests/test_historical_policy.py`, the [case-level output](../data/evaluation/scientific_validation/c2_sic.json), and [scientific report](historical_sic_policy.md). Production forecasting, routing, evidence thresholds and historical metrics retain their existing implementations.
+
+B2 selected 52/156 routes, including 38 evidence-ineligible selections. B3 selected 14/156, all eligible, with 38 additional abstentions. All 14 jointly observed schedules agreed across the two policies. Exposure and planned ETA differences were zero on seven dates. This verifies the evidence gate and documents its abstention cost. It provides no measured improvement in observed navigation harm.
+
+`python -m scripts.evaluate_historical_policy` and a repeat with `--output /tmp/polaris-nov27-c2.json` produced byte-identical JSON (`cmp`). `pytest -q tests/test_historical_policy.py tests/test_historical_eligibility.py tests/test_historical_route_diagnostics.py` passed 16 tests. `ruff check .` and `mypy polaris scripts/evaluate_historical_policy.py --ignore-missing-imports` passed. The independent protocol tasks available next are descriptive forecast contrasts on the frozen SIC and prescribed drift cases.
+
 ## Scientific validation 1 · Historical eligibility
 
 The issue census and experimental design passed verification. The 71-row UTC ledger contains 26 held-out issue clocks on 13 dates. All 22 regional 2026 iceberg fixes overlap valid SIC. Zero same-berg origin–target pairs at 24/48/72 hours and unavailable issue-time joint forcing block C1. The separate prescribed drift archive supplies 11/7/5 test endpoints on two bergs. The SIC-only replay supplies seven paired issue dates under the release-aligned clock.
