@@ -1,0 +1,6 @@
+{
+  "study": "Retrospective dated endpoint coverage, development only",
+  "selection": "All Phase 1 pairs with original records on both dates, start in the existing 2023 train issue list and end no later than train.target_end. Preserve every original sensor alternative. Count a field as covered only when every original endpoint alternative has valid paired components or unfiltered SIC.",
+  "spatial": "Nearest centre of the frozen EPSG:3031 development grid, with half-cell tolerance on each axis; product-native nearest sampling as documented by its builder.",
+  "temporal": "Daily SIC composite, ERA5 at the archive's UTC sample clock, GLORYS daily mean. No temporal interpolation or assignment of an iceberg hour. No route or forecast scoring."
+}
