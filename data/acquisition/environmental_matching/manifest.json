@@ -1,0 +1,41 @@
+{
+  "pilot-wind.idx": {
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20230801/00/atmos/gfs.t00z.pgrb2.1p00.f072.idx",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": "Tue, 01 Aug 2023 03:50:54 GMT",
+    "etag": "\"06fd4f44fda42cdfdf655943ed8a2cfd\"",
+    "retrieved_at": "2026-11-29T13:58:37.005834+00:00",
+    "bytes": 40480,
+    "sha256": "4045bdec8e6d9def1fed3ec1ed7891cb39ffdb62694db7e2d048cb89e3b3821a"
+  },
+  "pilot-UGRD.grib2": {
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20230801/00/atmos/gfs.t00z.pgrb2.1p00.f072",
+    "method": "GET",
+    "range": [
+      34608789,
+      34688315
+    ],
+    "http_status": 206,
+    "last_modified": "Tue, 01 Aug 2023 03:50:52 GMT",
+    "etag": "\"dd5a7eaee9afa0f70621570fb5f035f0\"",
+    "retrieved_at": "2026-11-29T13:58:37.456154+00:00",
+    "bytes": 79527,
+    "sha256": "127ebafe52c7c26df034d75561231a08187303421573dd2df04805f41227aca4"
+  },
+  "pilot-VGRD.grib2": {
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20230801/00/atmos/gfs.t00z.pgrb2.1p00.f072",
+    "method": "GET",
+    "range": [
+      34688316,
+      34767964
+    ],
+    "http_status": 206,
+    "last_modified": "Tue, 01 Aug 2023 03:50:52 GMT",
+    "etag": "\"dd5a7eaee9afa0f70621570fb5f035f0\"",
+    "retrieved_at": "2026-11-29T13:58:37.740695+00:00",
+    "bytes": 79649,
+    "sha256": "2f7bc9711c0e41c58b2e9582de9b405a89b72f74133f03b5cdc702558695917e"
+  }
+}

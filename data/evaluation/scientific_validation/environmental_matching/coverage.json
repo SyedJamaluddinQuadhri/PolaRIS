@@ -1,0 +1,2722 @@
+{
+  "1405": {
+    "berg": "A23A",
+    "day": "2023-08-01",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.596",
+    "lon": "-55.1093",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      21,
+      18
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230801_F17_v06r00.nc",
+    "sic": 0.8100000023841858,
+    "wind": [
+      0.6060490608215332,
+      -0.1299593448638916
+    ],
+    "current": [
+      0.02075258642435074,
+      0.010986663401126862
+    ],
+    "forcing_label_utc": "2023-08-01T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1409": {
+    "berg": "A23A",
+    "day": "2023-08-04",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-66.57",
+    "lon": "-55.05",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      21,
+      18
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230804_F17_v06r00.nc",
+    "sic": 0.9200000166893005,
+    "wind": [
+      8.831618309020996,
+      4.112532138824463
+    ],
+    "current": [
+      0.02075258642435074,
+      0.04577776417136192
+    ],
+    "forcing_label_utc": "2023-08-04T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1414": {
+    "berg": "A23A",
+    "day": "2023-08-07",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.3181",
+    "lon": "-54.5514",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      23,
+      18
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230807_F17_v06r00.nc",
+    "sic": 0.800000011920929,
+    "wind": [
+      -2.7927513122558594,
+      -4.818444728851318
+    ],
+    "current": [
+      0.022583696991205215,
+      0.01342814415693283
+    ],
+    "forcing_label_utc": "2023-08-07T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1416": {
+    "berg": "A23A",
+    "day": "2023-08-08",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.2553",
+    "lon": "-54.5846",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      23,
+      18
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230808_F17_v06r00.nc",
+    "sic": 0.800000011920929,
+    "wind": [
+      4.208987236022949,
+      1.1211751699447632
+    ],
+    "current": [
+      0.019531846046447754,
+      0.0079348124563694
+    ],
+    "forcing_label_utc": "2023-08-08T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1418": {
+    "berg": "A23A",
+    "day": "2023-08-09",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.2223",
+    "lon": "-54.4695",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      23,
+      18
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230809_F17_v06r00.nc",
+    "sic": 0.7900000214576721,
+    "wind": [
+      -0.8026928901672363,
+      -5.997655391693115
+    ],
+    "current": [
+      0.059816278517246246,
+      -0.03418073058128357
+    ],
+    "forcing_label_utc": "2023-08-09T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1420": {
+    "berg": "A23A",
+    "day": "2023-08-10",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.2504",
+    "lon": "-54.2726",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      23,
+      18
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230810_F17_v06r00.nc",
+    "sic": 0.7400000095367432,
+    "wind": [
+      7.5946574211120605,
+      -17.407670974731445
+    ],
+    "current": [
+      0.06591998040676117,
+      0.05493331700563431
+    ],
+    "forcing_label_utc": "2023-08-10T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1422": {
+    "berg": "A23A",
+    "day": "2023-08-11",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.176",
+    "lon": "-54.3519",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      23,
+      18
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230811_F17_v06r00.nc",
+    "sic": 0.8199999928474426,
+    "wind": [
+      6.03059720993042,
+      0.0755729079246521
+    ],
+    "current": [
+      0.05493331700563431,
+      0.01831110566854477
+    ],
+    "forcing_label_utc": "2023-08-11T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1423": {
+    "berg": "A23A",
+    "day": "2023-08-11",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-66.25",
+    "lon": "-54.46",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      23,
+      18
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230811_F17_v06r00.nc",
+    "sic": 0.8199999928474426,
+    "wind": [
+      6.03059720993042,
+      0.0755729079246521
+    ],
+    "current": [
+      0.05493331700563431,
+      0.01831110566854477
+    ],
+    "forcing_label_utc": "2023-08-11T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1426": {
+    "berg": "A23A",
+    "day": "2023-08-13",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.1484",
+    "lon": "-54.2141",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      23,
+      18
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230813_F17_v06r00.nc",
+    "sic": 0.8299999833106995,
+    "wind": [
+      6.172493934631348,
+      -0.869317352771759
+    ],
+    "current": [
+      0.05737479776144028,
+      0.024414807558059692
+    ],
+    "forcing_label_utc": "2023-08-13T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1430": {
+    "berg": "A23A",
+    "day": "2023-08-15",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.0907",
+    "lon": "-54.1839",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      24,
+      18
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230815_F17_v06r00.nc",
+    "sic": 0.800000011920929,
+    "wind": [
+      5.073302268981934,
+      10.187378883361816
+    ],
+    "current": [
+      -0.009765923023223877,
+      0.023194067180156708
+    ],
+    "forcing_label_utc": "2023-08-15T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1432": {
+    "berg": "A23A",
+    "day": "2023-08-16",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.9889",
+    "lon": "-54.0856",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      24,
+      17
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230816_F17_v06r00.nc",
+    "sic": 0.8100000023841858,
+    "wind": [
+      0.8440802097320557,
+      -4.983129501342773
+    ],
+    "current": [
+      0.051271095871925354,
+      -0.0238044373691082
+    ],
+    "forcing_label_utc": "2023-08-16T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1434": {
+    "berg": "A23A",
+    "day": "2023-08-17",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.9889",
+    "lon": "-54.0856",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      24,
+      17
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230817_F17_v06r00.nc",
+    "sic": 0.8199999928474426,
+    "wind": [
+      3.4359898567199707,
+      -4.402743339538574
+    ],
+    "current": [
+      0.04211554303765297,
+      0.0048829615116119385
+    ],
+    "forcing_label_utc": "2023-08-17T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1436": {
+    "berg": "A23A",
+    "day": "2023-08-18",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.9691",
+    "lon": "-53.9354",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      24,
+      17
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230818_F17_v06r00.nc",
+    "sic": 0.8199999928474426,
+    "wind": [
+      0.8974454998970032,
+      -8.462647438049316
+    ],
+    "current": [
+      0.0555436871945858,
+      0.0024414807558059692
+    ],
+    "forcing_label_utc": "2023-08-18T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1437": {
+    "berg": "A23A",
+    "day": "2023-08-18",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-66.0",
+    "lon": "-54.0",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      24,
+      17
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230818_F17_v06r00.nc",
+    "sic": 0.8199999928474426,
+    "wind": [
+      0.8974454998970032,
+      -8.462647438049316
+    ],
+    "current": [
+      0.0555436871945858,
+      0.0024414807558059692
+    ],
+    "forcing_label_utc": "2023-08-18T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1438": {
+    "berg": "A23A",
+    "day": "2023-08-19",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.9691",
+    "lon": "-53.9354",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      24,
+      17
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230819_F17_v06r00.nc",
+    "sic": 0.800000011920929,
+    "wind": [
+      1.6449135541915894,
+      -2.0150022506713867
+    ],
+    "current": [
+      0.06469924002885818,
+      -0.001831110566854477
+    ],
+    "forcing_label_utc": "2023-08-19T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1442": {
+    "berg": "A23A",
+    "day": "2023-08-21",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.9277",
+    "lon": "-53.7971",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      25,
+      17
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230821_F17_v06r00.nc",
+    "sic": 0.7099999785423279,
+    "wind": [
+      2.8794984817504883,
+      -8.626104354858398
+    ],
+    "current": [
+      0.12329477816820145,
+      -0.012817773967981339
+    ],
+    "forcing_label_utc": "2023-08-21T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1446": {
+    "berg": "A23A",
+    "day": "2023-08-23",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.8664",
+    "lon": "-53.6081",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      25,
+      17
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230823_F17_v06r00.nc",
+    "sic": 0.7099999785423279,
+    "wind": [
+      0.17016220092773438,
+      -15.417627334594727
+    ],
+    "current": [
+      0.05615405738353729,
+      -0.04943998530507088
+    ],
+    "forcing_label_utc": "2023-08-23T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1448": {
+    "berg": "A23A",
+    "day": "2023-08-24",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.8664",
+    "lon": "-53.6081",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      25,
+      17
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230824_F17_v06r00.nc",
+    "sic": 0.7200000286102295,
+    "wind": [
+      -2.435926914215088,
+      -6.999715805053711
+    ],
+    "current": [
+      0.017700735479593277,
+      0.01342814415693283
+    ],
+    "forcing_label_utc": "2023-08-24T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1451": {
+    "berg": "A23A",
+    "day": "2023-08-25",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-66.0",
+    "lon": "-54.0",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      24,
+      17
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230825_F17_v06r00.nc",
+    "sic": 0.9800000190734863,
+    "wind": [
+      5.794164180755615,
+      5.390871047973633
+    ],
+    "current": [
+      0.019531846046447754,
+      0.04211554303765297
+    ],
+    "forcing_label_utc": "2023-08-25T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1452": {
+    "berg": "A23A",
+    "day": "2023-08-26",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.8664",
+    "lon": "-53.6081",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      25,
+      17
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230826_F17_v06r00.nc",
+    "sic": 0.7900000214576721,
+    "wind": [
+      -0.21703767776489258,
+      3.4406394958496094
+    ],
+    "current": [
+      -0.0030518509447574615,
+      0.04821924492716789
+    ],
+    "forcing_label_utc": "2023-08-26T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1458": {
+    "berg": "A23A",
+    "day": "2023-08-29",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.7356",
+    "lon": "-53.5302",
+    "corridors": "weddell-crossing",
+    "observed_at": null,
+    "grid_yx": [
+      26,
+      17
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230829_F17_v06r00.nc",
+    "sic": 0.699999988079071,
+    "wind": [
+      6.617661476135254,
+      7.490760803222656
+    ],
+    "current": [
+      -0.025635547935962677,
+      0.10864589363336563
+    ],
+    "forcing_label_utc": "2023-08-29T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1460": {
+    "berg": "A23A",
+    "day": "2023-08-30",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.7356",
+    "lon": "-53.5302",
+    "corridors": "weddell-crossing",
+    "observed_at": null,
+    "grid_yx": [
+      26,
+      17
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230830_F17_v06r00.nc",
+    "sic": 0.7300000190734863,
+    "wind": [
+      3.654482126235962,
+      9.178301811218262
+    ],
+    "current": [
+      -0.015259254723787308,
+      0.022583696991205215
+    ],
+    "forcing_label_utc": "2023-08-30T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1462": {
+    "berg": "A23A",
+    "day": "2023-08-31",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.7106",
+    "lon": "-53.5274",
+    "corridors": "weddell-crossing",
+    "observed_at": null,
+    "grid_yx": [
+      26,
+      17
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230831_F17_v06r00.nc",
+    "sic": 0.7400000095367432,
+    "wind": [
+      -6.343806266784668,
+      -6.837612152099609
+    ],
+    "current": [
+      0.0048829615116119385,
+      -0.0714133083820343
+    ],
+    "forcing_label_utc": "2023-08-31T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1464": {
+    "berg": "A23A",
+    "day": "2023-09-01",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.7106",
+    "lon": "-53.5274",
+    "corridors": "weddell-crossing",
+    "observed_at": null,
+    "grid_yx": [
+      26,
+      17
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230901_F17_v06r00.nc",
+    "sic": 0.7400000095367432,
+    "wind": [
+      -4.168285369873047,
+      -10.996610641479492
+    ],
+    "current": [
+      0.05737479776144028,
+      0.04455702379345894
+    ],
+    "forcing_label_utc": "2023-09-01T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1465": {
+    "berg": "A23A",
+    "day": "2023-09-01",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-65.72",
+    "lon": "-53.48",
+    "corridors": "weddell-crossing",
+    "observed_at": null,
+    "grid_yx": [
+      26,
+      17
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230901_F17_v06r00.nc",
+    "sic": 0.7400000095367432,
+    "wind": [
+      -4.168285369873047,
+      -10.996610641479492
+    ],
+    "current": [
+      0.05737479776144028,
+      0.04455702379345894
+    ],
+    "forcing_label_utc": "2023-09-01T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "1468": {
+    "berg": "A23A",
+    "day": "2023-09-03",
+    "source_member": "updated7_consol/a23a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.6424",
+    "lon": "-53.6054",
+    "corridors": "weddell-crossing",
+    "observed_at": null,
+    "grid_yx": [
+      26,
+      17
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230903_F17_v06r00.nc",
+    "sic": 0.7900000214576721,
+    "wind": [
+      1.1820355653762817,
+      6.83896541595459
+    ],
+    "current": [
+      -0.02075258642435074,
+      0.04821924492716789
+    ],
+    "forcing_label_utc": "2023-09-03T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "42445": {
+    "berg": "A74B",
+    "day": "2023-08-01",
+    "source_member": "updated7_consol/a74b.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-71.1048",
+    "lon": "-54.6428",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      10,
+      35
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230801_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      3.4825100898742676,
+      5.963436126708984
+    ],
+    "current": [
+      -0.011597033590078354,
+      0.038453321903944016
+    ],
+    "forcing_label_utc": "2023-08-01T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "42449": {
+    "berg": "A74B",
+    "day": "2023-08-04",
+    "source_member": "updated7_consol/a74b.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-71.02",
+    "lon": "-54.73",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      10,
+      35
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230804_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      -6.482306957244873,
+      2.4393417835235596
+    ],
+    "current": [
+      -0.04699850454926491,
+      0.0030518509447574615
+    ],
+    "forcing_label_utc": "2023-08-04T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "42463": {
+    "berg": "A74B",
+    "day": "2023-08-11",
+    "source_member": "updated7_consol/a74b.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-71.07",
+    "lon": "-55.09",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      9,
+      35
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230811_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      9.115554809570312,
+      10.297650337219238
+    ],
+    "current": [
+      -0.017700735479593277,
+      0.040894802659749985
+    ],
+    "forcing_label_utc": "2023-08-11T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "42466": {
+    "berg": "A74B",
+    "day": "2023-08-13",
+    "source_member": "updated7_consol/a74b.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-70.7571",
+    "lon": "-55.0798",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      10,
+      34
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230813_F17_v06r00.nc",
+    "sic": 0.9800000190734863,
+    "wind": [
+      4.95013427734375,
+      3.3279976844787598
+    ],
+    "current": [
+      -0.008545182645320892,
+      0.019531846046447754
+    ],
+    "forcing_label_utc": "2023-08-13T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "43996": {
+    "berg": "A76B",
+    "day": "2023-08-01",
+    "source_member": "updated7_consol/a76b.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.7021",
+    "lon": "-59.8986",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230801_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      -3.961214303970337,
+      -6.562014579772949
+    ],
+    "current": [
+      0.008545182645320892,
+      0.020142216235399246
+    ],
+    "forcing_label_utc": "2023-08-01T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "44003": {
+    "berg": "A76B",
+    "day": "2023-08-04",
+    "source_member": "updated7_consol/a76b.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-65.65",
+    "lon": "-59.81",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230804_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      4.855961322784424,
+      2.3442249298095703
+    ],
+    "current": [
+      0.04150517284870148,
+      0.11780144274234772
+    ],
+    "forcing_label_utc": "2023-08-04T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "44012": {
+    "berg": "A76B",
+    "day": "2023-08-09",
+    "source_member": "updated7_consol/a76b.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.62",
+    "lon": "-59.7",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230809_F17_v06r00.nc",
+    "sic": 0.9900000095367432,
+    "wind": [
+      -0.49503207206726074,
+      -4.194541931152344
+    ],
+    "current": [
+      0.012207403779029846,
+      -0.04699850454926491
+    ],
+    "forcing_label_utc": "2023-08-09T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "44014": {
+    "berg": "A76B",
+    "day": "2023-08-10",
+    "source_member": "updated7_consol/a76b.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.62",
+    "lon": "-59.7",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230810_F17_v06r00.nc",
+    "sic": 0.7300000190734863,
+    "wind": [
+      -0.6028604507446289,
+      -8.739758491516113
+    ],
+    "current": [
+      0.04272591322660446,
+      -0.025025177747011185
+    ],
+    "forcing_label_utc": "2023-08-10T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "44016": {
+    "berg": "A76B",
+    "day": "2023-08-11",
+    "source_member": "updated7_consol/a76b.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.62",
+    "lon": "-59.7",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230811_F17_v06r00.nc",
+    "sic": 0.8100000023841858,
+    "wind": [
+      3.171184778213501,
+      -2.63822340965271
+    ],
+    "current": [
+      0.04028443247079849,
+      -0.0030518509447574615
+    ],
+    "forcing_label_utc": "2023-08-11T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "44017": {
+    "berg": "A76B",
+    "day": "2023-08-11",
+    "source_member": "updated7_consol/a76b.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-65.62",
+    "lon": "-59.7",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230811_F17_v06r00.nc",
+    "sic": 0.8100000023841858,
+    "wind": [
+      3.171184778213501,
+      -2.63822340965271
+    ],
+    "current": [
+      0.04028443247079849,
+      -0.0030518509447574615
+    ],
+    "forcing_label_utc": "2023-08-11T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "44020": {
+    "berg": "A76B",
+    "day": "2023-08-13",
+    "source_member": "updated7_consol/a76b.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.6147",
+    "lon": "-59.5966",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230813_F17_v06r00.nc",
+    "sic": 0.800000011920929,
+    "wind": [
+      2.973457098007202,
+      -5.429555416107178
+    ],
+    "current": [
+      0.04211554303765297,
+      -0.03234962001442909
+    ],
+    "forcing_label_utc": "2023-08-13T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "44028": {
+    "berg": "A76B",
+    "day": "2023-08-17",
+    "source_member": "updated7_consol/a76b.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.57",
+    "lon": "-59.41",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      17,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230817_F17_v06r00.nc",
+    "sic": 0.8100000023841858,
+    "wind": [
+      5.221163749694824,
+      -4.000848770141602
+    ],
+    "current": [
+      -0.0006103701889514923,
+      -0.05249183624982834
+    ],
+    "forcing_label_utc": "2023-08-17T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "44030": {
+    "berg": "A76B",
+    "day": "2023-08-18",
+    "source_member": "updated7_consol/a76b.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.57",
+    "lon": "-59.41",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      17,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230818_F17_v06r00.nc",
+    "sic": 0.7099999785423279,
+    "wind": [
+      2.1164956092834473,
+      -6.007433891296387
+    ],
+    "current": [
+      -0.0048829615116119385,
+      -0.11597033590078354
+    ],
+    "forcing_label_utc": "2023-08-18T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "44031": {
+    "berg": "A76B",
+    "day": "2023-08-18",
+    "source_member": "updated7_consol/a76b.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-65.57",
+    "lon": "-59.41",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      17,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230818_F17_v06r00.nc",
+    "sic": 0.7099999785423279,
+    "wind": [
+      2.1164956092834473,
+      -6.007433891296387
+    ],
+    "current": [
+      -0.0048829615116119385,
+      -0.11597033590078354
+    ],
+    "forcing_label_utc": "2023-08-18T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "44032": {
+    "berg": "A76B",
+    "day": "2023-08-19",
+    "source_member": "updated7_consol/a76b.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.57",
+    "lon": "-59.41",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      17,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230819_F17_v06r00.nc",
+    "sic": 0.6800000071525574,
+    "wind": [
+      1.4438990354537964,
+      -7.693299293518066
+    ],
+    "current": [
+      -0.023194067180156708,
+      -0.17761772871017456
+    ],
+    "forcing_label_utc": "2023-08-19T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "45303": {
+    "berg": "A76C",
+    "day": "2023-08-01",
+    "source_member": "updated7_consol/a76c.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.5744",
+    "lon": "-60.1645",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230801_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      -3.961214303970337,
+      -6.562014579772949
+    ],
+    "current": [
+      0.008545182645320892,
+      0.020142216235399246
+    ],
+    "forcing_label_utc": "2023-08-01T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "45310": {
+    "berg": "A76C",
+    "day": "2023-08-04",
+    "source_member": "updated7_consol/a76c.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-65.6",
+    "lon": "-60.2",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      15,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230804_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      4.591766834259033,
+      3.380997896194458
+    ],
+    "current": [
+      0.019531846046447754,
+      0.014038514345884323
+    ],
+    "forcing_label_utc": "2023-08-04T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "45317": {
+    "berg": "A76C",
+    "day": "2023-08-08",
+    "source_member": "updated7_consol/a76c.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.5744",
+    "lon": "-60.1645",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230808_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      2.5964467525482178,
+      -1.9229683876037598
+    ],
+    "current": [
+      0.0158696249127388,
+      0.0024414807558059692
+    ],
+    "forcing_label_utc": "2023-08-08T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "45319": {
+    "berg": "A76C",
+    "day": "2023-08-09",
+    "source_member": "updated7_consol/a76c.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.5744",
+    "lon": "-60.1645",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230809_F17_v06r00.nc",
+    "sic": 0.9900000095367432,
+    "wind": [
+      -0.49503207206726074,
+      -4.194541931152344
+    ],
+    "current": [
+      0.012207403779029846,
+      -0.04699850454926491
+    ],
+    "forcing_label_utc": "2023-08-09T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "45321": {
+    "berg": "A76C",
+    "day": "2023-08-10",
+    "source_member": "updated7_consol/a76c.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.5744",
+    "lon": "-60.1645",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230810_F17_v06r00.nc",
+    "sic": 0.7300000190734863,
+    "wind": [
+      -0.6028604507446289,
+      -8.739758491516113
+    ],
+    "current": [
+      0.04272591322660446,
+      -0.025025177747011185
+    ],
+    "forcing_label_utc": "2023-08-10T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "45323": {
+    "berg": "A76C",
+    "day": "2023-08-11",
+    "source_member": "updated7_consol/a76c.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.609",
+    "lon": "-60.1006",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230811_F17_v06r00.nc",
+    "sic": 0.8100000023841858,
+    "wind": [
+      3.171184778213501,
+      -2.63822340965271
+    ],
+    "current": [
+      0.04028443247079849,
+      -0.0030518509447574615
+    ],
+    "forcing_label_utc": "2023-08-11T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "45324": {
+    "berg": "A76C",
+    "day": "2023-08-11",
+    "source_member": "updated7_consol/a76c.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-65.59",
+    "lon": "-60.13",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230811_F17_v06r00.nc",
+    "sic": 0.8100000023841858,
+    "wind": [
+      3.171184778213501,
+      -2.63822340965271
+    ],
+    "current": [
+      0.04028443247079849,
+      -0.0030518509447574615
+    ],
+    "forcing_label_utc": "2023-08-11T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "45327": {
+    "berg": "A76C",
+    "day": "2023-08-13",
+    "source_member": "updated7_consol/a76c.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.609",
+    "lon": "-60.1006",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230813_F17_v06r00.nc",
+    "sic": 0.800000011920929,
+    "wind": [
+      2.973457098007202,
+      -5.429555416107178
+    ],
+    "current": [
+      0.04211554303765297,
+      -0.03234962001442909
+    ],
+    "forcing_label_utc": "2023-08-13T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "45333": {
+    "berg": "A76C",
+    "day": "2023-08-16",
+    "source_member": "updated7_consol/a76c.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.609",
+    "lon": "-60.1006",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230816_F17_v06r00.nc",
+    "sic": 0.9300000071525574,
+    "wind": [
+      -1.1802726984024048,
+      -4.774735927581787
+    ],
+    "current": [
+      0.023194067180156708,
+      -0.010986663401126862
+    ],
+    "forcing_label_utc": "2023-08-16T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "45335": {
+    "berg": "A76C",
+    "day": "2023-08-17",
+    "source_member": "updated7_consol/a76c.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.609",
+    "lon": "-60.1006",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230817_F17_v06r00.nc",
+    "sic": 0.7900000214576721,
+    "wind": [
+      5.008224964141846,
+      -4.5644989013671875
+    ],
+    "current": [
+      0.03357036039233208,
+      -0.02685628831386566
+    ],
+    "forcing_label_utc": "2023-08-17T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "45337": {
+    "berg": "A76C",
+    "day": "2023-08-18",
+    "source_member": "updated7_consol/a76c.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.5747",
+    "lon": "-59.9672",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230818_F17_v06r00.nc",
+    "sic": 0.7200000286102295,
+    "wind": [
+      1.758657455444336,
+      -6.823023796081543
+    ],
+    "current": [
+      0.05066072568297386,
+      -0.04150517284870148
+    ],
+    "forcing_label_utc": "2023-08-18T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "45338": {
+    "berg": "A76C",
+    "day": "2023-08-18",
+    "source_member": "updated7_consol/a76c.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-65.59",
+    "lon": "-59.96",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230818_F17_v06r00.nc",
+    "sic": 0.7200000286102295,
+    "wind": [
+      1.758657455444336,
+      -6.823023796081543
+    ],
+    "current": [
+      0.05066072568297386,
+      -0.04150517284870148
+    ],
+    "forcing_label_utc": "2023-08-18T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "45339": {
+    "berg": "A76C",
+    "day": "2023-08-19",
+    "source_member": "updated7_consol/a76c.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-65.5747",
+    "lon": "-59.9672",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      10
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230819_F17_v06r00.nc",
+    "sic": 0.6499999761581421,
+    "wind": [
+      0.9706438779830933,
+      -7.355286598205566
+    ],
+    "current": [
+      0.043336283415555954,
+      -0.06897182762622833
+    ],
+    "forcing_label_utc": "2023-08-19T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "47914": {
+    "berg": "A80A",
+    "day": "2023-08-01",
+    "source_member": "updated7_consol/a80a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.5574",
+    "lon": "-59.0768",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      15,
+      14
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230801_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      -6.212440490722656,
+      -4.028249263763428
+    ],
+    "current": [
+      0.017700735479593277,
+      0.051881466060876846
+    ],
+    "forcing_label_utc": "2023-08-01T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "47918": {
+    "berg": "A80A",
+    "day": "2023-08-04",
+    "source_member": "updated7_consol/a80a.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-66.61",
+    "lon": "-59.03",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      15,
+      15
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230804_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      9.261465072631836,
+      5.809933662414551
+    ],
+    "current": [
+      0.0,
+      0.1110873743891716
+    ],
+    "forcing_label_utc": "2023-08-04T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "47941": {
+    "berg": "A80A",
+    "day": "2023-08-16",
+    "source_member": "updated7_consol/a80a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.4856",
+    "lon": "-58.4045",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      15
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230816_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      -0.5263664722442627,
+      -6.05051326751709
+    ],
+    "current": [
+      0.06469924002885818,
+      0.019531846046447754
+    ],
+    "forcing_label_utc": "2023-08-16T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "47946": {
+    "berg": "A80A",
+    "day": "2023-08-18",
+    "source_member": "updated7_consol/a80a.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-66.47",
+    "lon": "-58.36",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      15
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230818_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      5.198254108428955,
+      -9.795791625976562
+    ],
+    "current": [
+      0.08911404758691788,
+      0.03234962001442909
+    ],
+    "forcing_label_utc": "2023-08-18T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "47947": {
+    "berg": "A80A",
+    "day": "2023-08-19",
+    "source_member": "updated7_consol/a80a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.4872",
+    "lon": "-58.2011",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      17,
+      15
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230819_F17_v06r00.nc",
+    "sic": 0.9200000166893005,
+    "wind": [
+      1.7612489461898804,
+      -0.6823570728302002
+    ],
+    "current": [
+      0.06775109469890594,
+      0.0
+    ],
+    "forcing_label_utc": "2023-08-19T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "49065": {
+    "berg": "A80D",
+    "day": "2023-08-01",
+    "source_member": "updated7_consol/a80d.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.9015",
+    "lon": "-58.9539",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      14,
+      16
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230801_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      -6.152395248413086,
+      -1.5142602920532227
+    ],
+    "current": [
+      -0.005493331700563431,
+      0.07019257545471191
+    ],
+    "forcing_label_utc": "2023-08-01T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "49069": {
+    "berg": "A80D",
+    "day": "2023-08-04",
+    "source_member": "updated7_consol/a80d.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-66.76",
+    "lon": "-58.84",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      15,
+      15
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230804_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      9.261465072631836,
+      5.809933662414551
+    ],
+    "current": [
+      0.0,
+      0.1110873743891716
+    ],
+    "forcing_label_utc": "2023-08-04T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "49076": {
+    "berg": "A80D",
+    "day": "2023-08-08",
+    "source_member": "updated7_consol/a80d.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.7013",
+    "lon": "-58.493",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      16
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230808_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      4.212034225463867,
+      0.28694969415664673
+    ],
+    "current": [
+      0.03357036039233208,
+      0.027466658502817154
+    ],
+    "forcing_label_utc": "2023-08-08T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "49078": {
+    "berg": "A80D",
+    "day": "2023-08-09",
+    "source_member": "updated7_consol/a80d.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.7013",
+    "lon": "-58.493",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      16
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230809_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      -1.2566704750061035,
+      -4.288264751434326
+    ],
+    "current": [
+      0.05615405738353729,
+      -0.003662221133708954
+    ],
+    "forcing_label_utc": "2023-08-09T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "49080": {
+    "berg": "A80D",
+    "day": "2023-08-10",
+    "source_member": "updated7_consol/a80d.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.7013",
+    "lon": "-58.493",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      16
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230810_F17_v06r00.nc",
+    "sic": 0.9700000286102295,
+    "wind": [
+      1.6706814765930176,
+      -15.08637523651123
+    ],
+    "current": [
+      0.07080294191837311,
+      0.08423108607530594
+    ],
+    "forcing_label_utc": "2023-08-10T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "49082": {
+    "berg": "A80D",
+    "day": "2023-08-11",
+    "source_member": "updated7_consol/a80d.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.6887",
+    "lon": "-58.3845",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      16
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230811_F17_v06r00.nc",
+    "sic": 0.9900000095367432,
+    "wind": [
+      5.188746452331543,
+      -0.022748231887817383
+    ],
+    "current": [
+      0.08178960531949997,
+      0.046388134360313416
+    ],
+    "forcing_label_utc": "2023-08-11T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "49083": {
+    "berg": "A80D",
+    "day": "2023-08-11",
+    "source_member": "updated7_consol/a80d.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-66.77",
+    "lon": "-58.76",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      15,
+      16
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230811_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      4.741085052490234,
+      -0.46917933225631714
+    ],
+    "current": [
+      0.07385478913784027,
+      0.059205908328294754
+    ],
+    "forcing_label_utc": "2023-08-11T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "49086": {
+    "berg": "A80D",
+    "day": "2023-08-13",
+    "source_member": "updated7_consol/a80d.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.6118",
+    "lon": "-58.2372",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      15
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230813_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      5.04506778717041,
+      -4.141549110412598
+    ],
+    "current": [
+      0.07324442267417908,
+      0.04211554303765297
+    ],
+    "forcing_label_utc": "2023-08-13T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "49092": {
+    "berg": "A80D",
+    "day": "2023-08-16",
+    "source_member": "updated7_consol/a80d.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.6118",
+    "lon": "-58.2372",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      15
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230816_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      -0.5263664722442627,
+      -6.05051326751709
+    ],
+    "current": [
+      0.06469924002885818,
+      0.019531846046447754
+    ],
+    "forcing_label_utc": "2023-08-16T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "49095": {
+    "berg": "A80D",
+    "day": "2023-08-18",
+    "source_member": "updated7_consol/a80d.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-66.63",
+    "lon": "-58.11",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      16,
+      16
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230818_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      5.645363807678223,
+      -9.724026679992676
+    ],
+    "current": [
+      0.07629626989364624,
+      0.025025177747011185
+    ],
+    "forcing_label_utc": "2023-08-18T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "62325": {
+    "berg": "D20A",
+    "day": "2023-08-01",
+    "source_member": "updated7_consol/d20a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.8165",
+    "lon": "-53.3002",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      23,
+      21
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230801_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      4.3145670890808105,
+      2.710329294204712
+    ],
+    "current": [
+      0.010986663401126862,
+      -0.005493331700563431
+    ],
+    "forcing_label_utc": "2023-08-01T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "62329": {
+    "berg": "D20A",
+    "day": "2023-08-04",
+    "source_member": "updated7_consol/d20a.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-66.79",
+    "lon": "-53.24",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      23,
+      21
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230804_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      5.97730016708374,
+      0.6113705039024353
+    ],
+    "current": [
+      -0.011597033590078354,
+      0.0048829615116119385
+    ],
+    "forcing_label_utc": "2023-08-04T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "62336": {
+    "berg": "D20A",
+    "day": "2023-08-08",
+    "source_member": "updated7_consol/d20a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.6187",
+    "lon": "-53.2007",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      24,
+      21
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230808_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      2.3725039958953857,
+      -0.8535876870155334
+    ],
+    "current": [
+      0.007324442267417908,
+      0.006714072078466415
+    ],
+    "forcing_label_utc": "2023-08-08T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "62338": {
+    "berg": "D20A",
+    "day": "2023-08-09",
+    "source_member": "updated7_consol/d20a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.6187",
+    "lon": "-53.2007",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      24,
+      21
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230809_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      -0.5432770252227783,
+      -5.250670909881592
+    ],
+    "current": [
+      0.05737479776144028,
+      -0.024414807558059692
+    ],
+    "forcing_label_utc": "2023-08-09T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "62343": {
+    "berg": "D20A",
+    "day": "2023-08-11",
+    "source_member": "updated7_consol/d20a.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-66.63",
+    "lon": "-53.13",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      24,
+      21
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230811_F17_v06r00.nc",
+    "sic": 0.9300000071525574,
+    "wind": [
+      7.3214802742004395,
+      0.9564772248268127
+    ],
+    "current": [
+      0.0476088747382164,
+      0.0238044373691082
+    ],
+    "forcing_label_utc": "2023-08-11T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "62346": {
+    "berg": "D20A",
+    "day": "2023-08-13",
+    "source_member": "updated7_consol/d20a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.4609",
+    "lon": "-52.6281",
+    "corridors": "",
+    "observed_at": null,
+    "grid_yx": [
+      25,
+      21
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230813_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      7.453728675842285,
+      0.6534777283668518
+    ],
+    "current": [
+      0.04699850454926491,
+      0.03357036039233208
+    ],
+    "forcing_label_utc": "2023-08-13T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "62352": {
+    "berg": "D20A",
+    "day": "2023-08-16",
+    "source_member": "updated7_consol/d20a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.3625",
+    "lon": "-52.1004",
+    "corridors": "weddell-crossing",
+    "observed_at": null,
+    "grid_yx": [
+      26,
+      21
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230816_F17_v06r00.nc",
+    "sic": 1.0,
+    "wind": [
+      1.047851800918579,
+      -3.0269863605499268
+    ],
+    "current": [
+      0.04577776417136192,
+      -0.0158696249127388
+    ],
+    "forcing_label_utc": "2023-08-16T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "62354": {
+    "berg": "D20A",
+    "day": "2023-08-17",
+    "source_member": "updated7_consol/d20a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.3625",
+    "lon": "-52.1004",
+    "corridors": "weddell-crossing",
+    "observed_at": null,
+    "grid_yx": [
+      26,
+      21
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230817_F17_v06r00.nc",
+    "sic": 0.9599999785423279,
+    "wind": [
+      3.1177268028259277,
+      -7.312917709350586
+    ],
+    "current": [
+      0.039674062281847,
+      0.010986663401126862
+    ],
+    "forcing_label_utc": "2023-08-17T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "62356": {
+    "berg": "D20A",
+    "day": "2023-08-18",
+    "source_member": "updated7_consol/d20a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.3418",
+    "lon": "-51.8088",
+    "corridors": "weddell-crossing",
+    "observed_at": null,
+    "grid_yx": [
+      26,
+      21
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230818_F17_v06r00.nc",
+    "sic": 0.9800000190734863,
+    "wind": [
+      2.245527505874634,
+      -8.269304275512695
+    ],
+    "current": [
+      0.051271095871925354,
+      0.0079348124563694
+    ],
+    "forcing_label_utc": "2023-08-18T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "62357": {
+    "berg": "D20A",
+    "day": "2023-08-18",
+    "source_member": "updated7_consol/d20a.csv",
+    "sensor": "nic",
+    "flag": "1.0",
+    "lat": "-66.38",
+    "lon": "-52.15",
+    "corridors": "weddell-crossing",
+    "observed_at": null,
+    "grid_yx": [
+      26,
+      21
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230818_F17_v06r00.nc",
+    "sic": 0.9800000190734863,
+    "wind": [
+      2.245527505874634,
+      -8.269304275512695
+    ],
+    "current": [
+      0.051271095871925354,
+      0.0079348124563694
+    ],
+    "forcing_label_utc": "2023-08-18T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  },
+  "62358": {
+    "berg": "D20A",
+    "day": "2023-08-19",
+    "source_member": "updated7_consol/d20a.csv",
+    "sensor": "ascat",
+    "flag": "1.0",
+    "lat": "-66.3418",
+    "lon": "-51.8088",
+    "corridors": "weddell-crossing",
+    "observed_at": null,
+    "grid_yx": [
+      26,
+      21
+    ],
+    "surface_code": 50,
+    "qa": 0,
+    "temporal_flag": 0,
+    "weather_filtered": false,
+    "sic_source": "sic_pss25_20230819_F17_v06r00.nc",
+    "sic": 0.9700000286102295,
+    "wind": [
+      3.672471046447754,
+      -1.4044761657714844
+    ],
+    "current": [
+      0.051881466060876846,
+      0.0048829615116119385
+    ],
+    "forcing_label_utc": "2023-08-19T00:00:00Z",
+    "wind_cycle": null,
+    "current_cycle": null,
+    "forcing_available_at": null,
+    "current_depth_m": 0.49402499198913574
+  }
+}

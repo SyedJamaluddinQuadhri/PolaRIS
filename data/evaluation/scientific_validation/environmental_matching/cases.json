@@ -1,0 +1,2337 @@
+[
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-01",
+    "end_day": "2023-08-04",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      1405
+    ],
+    "end_refs": [
+      1409
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-04",
+    "end_day": "2023-08-07",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      1409
+    ],
+    "end_refs": [
+      1414
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-07",
+    "end_day": "2023-08-08",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      1414
+    ],
+    "end_refs": [
+      1416
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-07",
+    "end_day": "2023-08-09",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      1414
+    ],
+    "end_refs": [
+      1418
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-07",
+    "end_day": "2023-08-10",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      1414
+    ],
+    "end_refs": [
+      1420
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-08",
+    "end_day": "2023-08-09",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      1416
+    ],
+    "end_refs": [
+      1418
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-08",
+    "end_day": "2023-08-10",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      1416
+    ],
+    "end_refs": [
+      1420
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-08",
+    "end_day": "2023-08-11",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      1416
+    ],
+    "end_refs": [
+      1422,
+      1423
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-09",
+    "end_day": "2023-08-10",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      1418
+    ],
+    "end_refs": [
+      1420
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-09",
+    "end_day": "2023-08-11",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      1418
+    ],
+    "end_refs": [
+      1422,
+      1423
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-10",
+    "end_day": "2023-08-11",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      1420
+    ],
+    "end_refs": [
+      1422,
+      1423
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-10",
+    "end_day": "2023-08-13",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      1420
+    ],
+    "end_refs": [
+      1426
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-11",
+    "end_day": "2023-08-13",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      1422,
+      1423
+    ],
+    "end_refs": [
+      1426
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-13",
+    "end_day": "2023-08-15",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      1426
+    ],
+    "end_refs": [
+      1430
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-13",
+    "end_day": "2023-08-16",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      1426
+    ],
+    "end_refs": [
+      1432
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-15",
+    "end_day": "2023-08-16",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      1430
+    ],
+    "end_refs": [
+      1432
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-15",
+    "end_day": "2023-08-17",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      1430
+    ],
+    "end_refs": [
+      1434
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-15",
+    "end_day": "2023-08-18",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      1430
+    ],
+    "end_refs": [
+      1436,
+      1437
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-16",
+    "end_day": "2023-08-17",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      1432
+    ],
+    "end_refs": [
+      1434
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-16",
+    "end_day": "2023-08-18",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      1432
+    ],
+    "end_refs": [
+      1436,
+      1437
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-16",
+    "end_day": "2023-08-19",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      1432
+    ],
+    "end_refs": [
+      1438
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-17",
+    "end_day": "2023-08-18",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      1434
+    ],
+    "end_refs": [
+      1436,
+      1437
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-17",
+    "end_day": "2023-08-19",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      1434
+    ],
+    "end_refs": [
+      1438
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-18",
+    "end_day": "2023-08-19",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      1436,
+      1437
+    ],
+    "end_refs": [
+      1438
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-18",
+    "end_day": "2023-08-21",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      1436,
+      1437
+    ],
+    "end_refs": [
+      1442
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-19",
+    "end_day": "2023-08-21",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      1438
+    ],
+    "end_refs": [
+      1442
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-21",
+    "end_day": "2023-08-23",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      1442
+    ],
+    "end_refs": [
+      1446
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-21",
+    "end_day": "2023-08-24",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      1442
+    ],
+    "end_refs": [
+      1448
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-23",
+    "end_day": "2023-08-24",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      1446
+    ],
+    "end_refs": [
+      1448
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-23",
+    "end_day": "2023-08-25",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      1446
+    ],
+    "end_refs": [
+      1451
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-23",
+    "end_day": "2023-08-26",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      1446
+    ],
+    "end_refs": [
+      1452
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-24",
+    "end_day": "2023-08-25",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      1448
+    ],
+    "end_refs": [
+      1451
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-24",
+    "end_day": "2023-08-26",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      1448
+    ],
+    "end_refs": [
+      1452
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-25",
+    "end_day": "2023-08-26",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      1451
+    ],
+    "end_refs": [
+      1452
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-26",
+    "end_day": "2023-08-29",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      1452
+    ],
+    "end_refs": [
+      1458
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-29",
+    "end_day": "2023-08-30",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      1458
+    ],
+    "end_refs": [
+      1460
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-29",
+    "end_day": "2023-08-31",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      1458
+    ],
+    "end_refs": [
+      1462
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-29",
+    "end_day": "2023-09-01",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      1458
+    ],
+    "end_refs": [
+      1464,
+      1465
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-30",
+    "end_day": "2023-08-31",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      1460
+    ],
+    "end_refs": [
+      1462
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-30",
+    "end_day": "2023-09-01",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      1460
+    ],
+    "end_refs": [
+      1464,
+      1465
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-31",
+    "end_day": "2023-09-01",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      1462
+    ],
+    "end_refs": [
+      1464,
+      1465
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A23A",
+    "start_day": "2023-08-31",
+    "end_day": "2023-09-03",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      1462
+    ],
+    "end_refs": [
+      1468
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A74B",
+    "start_day": "2023-08-01",
+    "end_day": "2023-08-04",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      42445
+    ],
+    "end_refs": [
+      42449
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A74B",
+    "start_day": "2023-08-11",
+    "end_day": "2023-08-13",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      42463
+    ],
+    "end_refs": [
+      42466
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76B",
+    "start_day": "2023-08-01",
+    "end_day": "2023-08-04",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      43996
+    ],
+    "end_refs": [
+      44003
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76B",
+    "start_day": "2023-08-09",
+    "end_day": "2023-08-10",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      44012
+    ],
+    "end_refs": [
+      44014
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76B",
+    "start_day": "2023-08-09",
+    "end_day": "2023-08-11",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      44012
+    ],
+    "end_refs": [
+      44016,
+      44017
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76B",
+    "start_day": "2023-08-10",
+    "end_day": "2023-08-11",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      44014
+    ],
+    "end_refs": [
+      44016,
+      44017
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76B",
+    "start_day": "2023-08-10",
+    "end_day": "2023-08-13",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      44014
+    ],
+    "end_refs": [
+      44020
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76B",
+    "start_day": "2023-08-11",
+    "end_day": "2023-08-13",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      44016,
+      44017
+    ],
+    "end_refs": [
+      44020
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76B",
+    "start_day": "2023-08-17",
+    "end_day": "2023-08-18",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      44028
+    ],
+    "end_refs": [
+      44030,
+      44031
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76B",
+    "start_day": "2023-08-17",
+    "end_day": "2023-08-19",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      44028
+    ],
+    "end_refs": [
+      44032
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76B",
+    "start_day": "2023-08-18",
+    "end_day": "2023-08-19",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      44030,
+      44031
+    ],
+    "end_refs": [
+      44032
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76C",
+    "start_day": "2023-08-01",
+    "end_day": "2023-08-04",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      45303
+    ],
+    "end_refs": [
+      45310
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76C",
+    "start_day": "2023-08-08",
+    "end_day": "2023-08-09",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      45317
+    ],
+    "end_refs": [
+      45319
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76C",
+    "start_day": "2023-08-08",
+    "end_day": "2023-08-10",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      45317
+    ],
+    "end_refs": [
+      45321
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76C",
+    "start_day": "2023-08-08",
+    "end_day": "2023-08-11",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      45317
+    ],
+    "end_refs": [
+      45323,
+      45324
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76C",
+    "start_day": "2023-08-09",
+    "end_day": "2023-08-10",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      45319
+    ],
+    "end_refs": [
+      45321
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76C",
+    "start_day": "2023-08-09",
+    "end_day": "2023-08-11",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      45319
+    ],
+    "end_refs": [
+      45323,
+      45324
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76C",
+    "start_day": "2023-08-10",
+    "end_day": "2023-08-11",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      45321
+    ],
+    "end_refs": [
+      45323,
+      45324
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76C",
+    "start_day": "2023-08-10",
+    "end_day": "2023-08-13",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      45321
+    ],
+    "end_refs": [
+      45327
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76C",
+    "start_day": "2023-08-11",
+    "end_day": "2023-08-13",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      45323,
+      45324
+    ],
+    "end_refs": [
+      45327
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76C",
+    "start_day": "2023-08-13",
+    "end_day": "2023-08-16",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      45327
+    ],
+    "end_refs": [
+      45333
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76C",
+    "start_day": "2023-08-16",
+    "end_day": "2023-08-17",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      45333
+    ],
+    "end_refs": [
+      45335
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76C",
+    "start_day": "2023-08-16",
+    "end_day": "2023-08-18",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      45333
+    ],
+    "end_refs": [
+      45337,
+      45338
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76C",
+    "start_day": "2023-08-16",
+    "end_day": "2023-08-19",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      45333
+    ],
+    "end_refs": [
+      45339
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76C",
+    "start_day": "2023-08-17",
+    "end_day": "2023-08-18",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      45335
+    ],
+    "end_refs": [
+      45337,
+      45338
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76C",
+    "start_day": "2023-08-17",
+    "end_day": "2023-08-19",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      45335
+    ],
+    "end_refs": [
+      45339
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A76C",
+    "start_day": "2023-08-18",
+    "end_day": "2023-08-19",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      45337,
+      45338
+    ],
+    "end_refs": [
+      45339
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A80A",
+    "start_day": "2023-08-01",
+    "end_day": "2023-08-04",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      47914
+    ],
+    "end_refs": [
+      47918
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A80A",
+    "start_day": "2023-08-16",
+    "end_day": "2023-08-18",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      47941
+    ],
+    "end_refs": [
+      47946
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A80A",
+    "start_day": "2023-08-16",
+    "end_day": "2023-08-19",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      47941
+    ],
+    "end_refs": [
+      47947
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A80A",
+    "start_day": "2023-08-18",
+    "end_day": "2023-08-19",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      47946
+    ],
+    "end_refs": [
+      47947
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A80D",
+    "start_day": "2023-08-01",
+    "end_day": "2023-08-04",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      49065
+    ],
+    "end_refs": [
+      49069
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A80D",
+    "start_day": "2023-08-08",
+    "end_day": "2023-08-09",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      49076
+    ],
+    "end_refs": [
+      49078
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A80D",
+    "start_day": "2023-08-08",
+    "end_day": "2023-08-10",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      49076
+    ],
+    "end_refs": [
+      49080
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A80D",
+    "start_day": "2023-08-08",
+    "end_day": "2023-08-11",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      49076
+    ],
+    "end_refs": [
+      49082,
+      49083
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A80D",
+    "start_day": "2023-08-09",
+    "end_day": "2023-08-10",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      49078
+    ],
+    "end_refs": [
+      49080
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A80D",
+    "start_day": "2023-08-09",
+    "end_day": "2023-08-11",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      49078
+    ],
+    "end_refs": [
+      49082,
+      49083
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A80D",
+    "start_day": "2023-08-10",
+    "end_day": "2023-08-11",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      49080
+    ],
+    "end_refs": [
+      49082,
+      49083
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A80D",
+    "start_day": "2023-08-10",
+    "end_day": "2023-08-13",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      49080
+    ],
+    "end_refs": [
+      49086
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A80D",
+    "start_day": "2023-08-11",
+    "end_day": "2023-08-13",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      49082,
+      49083
+    ],
+    "end_refs": [
+      49086
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A80D",
+    "start_day": "2023-08-13",
+    "end_day": "2023-08-16",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      49086
+    ],
+    "end_refs": [
+      49092
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "A80D",
+    "start_day": "2023-08-16",
+    "end_day": "2023-08-18",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      49092
+    ],
+    "end_refs": [
+      49095
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "D20A",
+    "start_day": "2023-08-01",
+    "end_day": "2023-08-04",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      62325
+    ],
+    "end_refs": [
+      62329
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "D20A",
+    "start_day": "2023-08-08",
+    "end_day": "2023-08-09",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      62336
+    ],
+    "end_refs": [
+      62338
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "D20A",
+    "start_day": "2023-08-08",
+    "end_day": "2023-08-11",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      62336
+    ],
+    "end_refs": [
+      62343
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "D20A",
+    "start_day": "2023-08-09",
+    "end_day": "2023-08-11",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      62338
+    ],
+    "end_refs": [
+      62343
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "D20A",
+    "start_day": "2023-08-11",
+    "end_day": "2023-08-13",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      62343
+    ],
+    "end_refs": [
+      62346
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "D20A",
+    "start_day": "2023-08-13",
+    "end_day": "2023-08-16",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      62346
+    ],
+    "end_refs": [
+      62352
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "D20A",
+    "start_day": "2023-08-16",
+    "end_day": "2023-08-17",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      62352
+    ],
+    "end_refs": [
+      62354
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "D20A",
+    "start_day": "2023-08-16",
+    "end_day": "2023-08-18",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      62352
+    ],
+    "end_refs": [
+      62356,
+      62357
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "D20A",
+    "start_day": "2023-08-16",
+    "end_day": "2023-08-19",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 72,
+    "start_refs": [
+      62352
+    ],
+    "end_refs": [
+      62358
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "D20A",
+    "start_day": "2023-08-17",
+    "end_day": "2023-08-18",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      62354
+    ],
+    "end_refs": [
+      62356,
+      62357
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "D20A",
+    "start_day": "2023-08-17",
+    "end_day": "2023-08-19",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 48,
+    "start_refs": [
+      62354
+    ],
+    "end_refs": [
+      62358
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  },
+  {
+    "berg": "D20A",
+    "start_day": "2023-08-18",
+    "end_day": "2023-08-19",
+    "issue_at": null,
+    "target_at": null,
+    "nominal_hours": 24,
+    "start_refs": [
+      62356,
+      62357
+    ],
+    "end_refs": [
+      62358
+    ],
+    "sic": true,
+    "wind": true,
+    "current": true,
+    "strict": false,
+    "exact_retrospective": false,
+    "reasons": [
+      "UNKNOWN_OBSERVATION_HOURS",
+      "UNKNOWN_ORIGIN_RELEASE",
+      "PRESCRIBED_FORCING"
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://noaa-nws-rtofs-pds.s3.amazonaws.com/rtofs.20230801/rtofs_glo.t00z.f72.archs.b",
+    "method": "HEAD",
+    "status": 404,
+    "last_modified": null,
+    "retrieved_at": "2026-11-29T13:59:41.206586+00:00"
+  },
+  {
+    "url": "https://noaa-nws-rtofs-pds.s3.amazonaws.com/rtofs.20230801/rtofs_glo_2ds_f072_prog.nc",
+    "method": "HEAD",
+    "status": 404,
+    "last_modified": null,
+    "retrieved_at": "2026-11-29T13:59:41.423155+00:00"
+  },
+  {
+    "url": "https://noaa-nws-rtofs-pds.s3.amazonaws.com/rtofs.20230801/rtofs_glo_2ds_f072_diag.nc",
+    "method": "HEAD",
+    "status": 404,
+    "last_modified": null,
+    "retrieved_at": "2026-11-29T13:59:41.599397+00:00"
+  }
+]
