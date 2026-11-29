@@ -1,5 +1,35 @@
 # PolaRIS implementation status
 
+## Scientific validation Phase 2 · Environmental acquisition and matching · 29 November 2026
+
+### Phase completed
+
+Registered the development study at `d44eb6f`. Checkpoint `bfa8446` contains acquisition, offline matching, masked field adapters, endpoint ledgers, tests and an independent native-grid SIC sensitivity analysis. [Report and reproduction instructions](ENVIRONMENTAL_DATA_ACQUISITION.md)
+
+### Root cause
+
+All Phase 1 original-position pairs have calendar-day precision. Their origin and target clocks and contemporaneous origin release are unknown. Reanalysis and final SIC provide retrospective environmental context only.
+
+### Code changes
+
+Added `configs/environmental_matching.json`, `scripts/match_environment.py`, `scripts/check_endpoint_sampling.py`, `tests/test_environmental_matching.py`, source and evaluation directories named `environmental_matching`, the environmental report and the protocol amendment. No forecasting or routing algorithms changed.
+
+### Verification
+
+Executed from the repository root with `/workspace/work/venv/bin` executables. `python -m scripts.match_environment --acquire` retained 199,656 bytes of original GFS messages and index and reused verified SIC and prescribed forcing. `python -m scripts.match_environment --output /tmp/env-verify --acquire` and an offline default run produced byte-identical counts, cases, coverage and manifest (four successful `cmp` checks). Two runs of `python -m scripts.check_endpoint_sampling` matched by SHA-256. `pytest -q` passed 146 tests in 34.78 s with five existing deprecation warnings. `ruff check .` passed. `mypy --explicit-package-bases --ignore-missing-imports polaris scripts/match_environment.py scripts/check_endpoint_sampling.py` passed on 30 files, and the two new scripts passed with `--check-untyped-defs`.
+
+### Scientific implications
+
+The 96 selected pairs from seven IDs had valid paired-date endpoint coverage for SIC, ERA5 10 m winds and GLORYS near-surface currents. None qualified for exact-hour retrospective evaluation or strict replay. Native and regional SIC sampling differed by up to 18 percentage points at the same reported coordinates. The archived GFS pilot established authentic model values and clocks for one development calendar pair and six corridor endpoints.
+
+### Remaining issues
+
+Coverage outside the selected development dates is unassessed. Original track times, release evidence and time-resolved route-wide forcing are missing. No historical B1/B2 result can be calculated. The independent December 3 period is unscored.
+
+### Next priority
+
+Verify provider-native iceberg acquisition times and release provenance for a development trajectory, then evaluate an exact-lead drift baseline before considering route decisions.
+
 ## Historical iceberg eligibility census · 29 November 2026
 
 ### Phase completed
