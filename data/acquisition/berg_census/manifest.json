@@ -1,0 +1,222 @@
+{
+  "byu.html": {
+    "url": "https://www.scp.byu.edu/data/iceberg/database1.html",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": "Fri, 08 May 2026 19:52:40 GMT",
+    "etag": "\"6a2b-65153bd519c78\"",
+    "retrieved_at": "2026-11-29T13:33:03.824885+00:00",
+    "bytes": 27179,
+    "sha256": "9302e900f4119ef8bb404dcf128f7e0753c2d19a09fa125efd2acec2694064f5"
+  },
+  "usap.html": {
+    "url": "https://www.usap-dc.org/view/dataset/609350",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:07.154523+00:00",
+    "bytes": 58593,
+    "sha256": "74da6209c78842f4227b8831759d68ae86ec98ffa772cd09368ed408670a26b2"
+  },
+  "usnic.html": {
+    "url": "https://usicecenter.gov/Products/Antarcicebergs",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:07.654694+00:00",
+    "bytes": 24363,
+    "sha256": "73c69fe634433a4e0d2b55606e65779b33d0eeb4086eb86ce0c3d6f6e784da28"
+  },
+  "bulletins.html": {
+    "url": "https://usicecenter.gov/Products/DisplaySearchResults?searchText=IcebergProducts&searchProduct=Antarctic+Icebergs+CSV&startDate=08%2F18%2F2026&endDate=11%2F29%2F2026",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:07.984656+00:00",
+    "bytes": 5161,
+    "sha256": "5b37ea0b32a038520ddf0f1077d538731bc24710dee48129883d9f02e4996fde"
+  },
+  "AntarcticIcebergs_20260820.csv": {
+    "url": "https://usicecenter.gov/File/DownloadArchive?prd=13408202026",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:08.147029+00:00",
+    "bytes": 1896,
+    "sha256": "aa4c4751db623b161d8347d4f3b65991cfbd7bc93f146012412bf8ae2098b610"
+  },
+  "AntarcticIcebergs_20260827.csv": {
+    "url": "https://usicecenter.gov/File/DownloadArchive?prd=13408272026",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:08.364657+00:00",
+    "bytes": 1897,
+    "sha256": "8d02d0697f9f07d032dbad7141531b3a926d05c83b65b28fdc564d398fc2fb50"
+  },
+  "AntarcticIcebergs_20260904.csv": {
+    "url": "https://usicecenter.gov/File/DownloadArchive?prd=13409042026",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:08.652455+00:00",
+    "bytes": 1897,
+    "sha256": "160d96d89ce9f29d5cdf3f79406f8f5dbe75806b73d8f49e1c5d8d8b3126a015"
+  },
+  "AntarcticIcebergs_20260910.csv": {
+    "url": "https://usicecenter.gov/File/DownloadArchive?prd=13409102026",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:08.887047+00:00",
+    "bytes": 1897,
+    "sha256": "b6fcd7c262a7aaf65ab520939eb372dc3887c431249487528880e1b17f2ab74c"
+  },
+  "AntarcticIcebergs_20260918.csv": {
+    "url": "https://usicecenter.gov/File/DownloadArchive?prd=13409182026",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:09.072629+00:00",
+    "bytes": 1897,
+    "sha256": "fb96e4f63683b3b7fafecf159547b0b5accb0406f1a3bc7020301f5a1eda270f"
+  },
+  "AntarcticIcebergs_20260924.csv": {
+    "url": "https://usicecenter.gov/File/DownloadArchive?prd=13409242026",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:09.160900+00:00",
+    "bytes": 1893,
+    "sha256": "4a2d2b6528d2519ff99bb71268747cf12dc3b30e7786fe62860fb2537ac975ab"
+  },
+  "AntarcticIcebergs_20261001.csv": {
+    "url": "https://usicecenter.gov/File/DownloadArchive?prd=13410012026",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:09.353621+00:00",
+    "bytes": 1894,
+    "sha256": "f512ce937a1a78f37acd5bbf513a35d6104c477728664a2fdf264110555e7507"
+  },
+  "AntarcticIcebergs_20261009.csv": {
+    "url": "https://usicecenter.gov/File/DownloadArchive?prd=13410092026",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:09.407751+00:00",
+    "bytes": 1949,
+    "sha256": "07177bc78fdb7478a2cc2825d5ad961a368dc83f0be18dc6ff3847c567977548"
+  },
+  "AntarcticIcebergs_20261015.csv": {
+    "url": "https://usicecenter.gov/File/DownloadArchive?prd=13410152026",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:09.705593+00:00",
+    "bytes": 1951,
+    "sha256": "9061b7ec6235da72540ae01c69c3159e7239d327ea48494bbb640eb972d94738"
+  },
+  "AntarcticIcebergs_20261022.csv": {
+    "url": "https://usicecenter.gov/File/DownloadArchive?prd=13410222026",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:09.761328+00:00",
+    "bytes": 1948,
+    "sha256": "44ee5926b7d89180348f1ec212b7f1782840e915ccd45325261a70a42f57d431"
+  },
+  "AntarcticIcebergs_20261030.csv": {
+    "url": "https://usicecenter.gov/File/DownloadArchive?prd=13410302026",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:09.819997+00:00",
+    "bytes": 2004,
+    "sha256": "9e83bb1f705cb528d441435b2e39dfb348916f8ff4991564243b6aa2a10d332c"
+  },
+  "AntarcticIcebergs_20261106.csv": {
+    "url": "https://usicecenter.gov/File/DownloadArchive?prd=13411062026",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:10.010929+00:00",
+    "bytes": 2007,
+    "sha256": "f7e640032185a85babd785da08995467909332b372a66c196f14abdf5a651e8b"
+  },
+  "AntarcticIcebergs_20261113.csv": {
+    "url": "https://usicecenter.gov/File/DownloadArchive?prd=13411132026",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:10.157303+00:00",
+    "bytes": 1952,
+    "sha256": "c67bf6cc8bbdd6578c0affdc116954e9b7d1ffcf75e8a738e087494461a8a48d"
+  },
+  "AntarcticIcebergs_20261120.csv": {
+    "url": "https://usicecenter.gov/File/DownloadArchive?prd=13411202026",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:10.215262+00:00",
+    "bytes": 1897,
+    "sha256": "0b98014c65c6798ef5b2bb2d476366fe1d13281741323ce9c504d01dbcd0ad8d"
+  },
+  "AntarcticIcebergs_20261126.csv": {
+    "url": "https://usicecenter.gov/File/DownloadArchive?prd=13411262026",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": null,
+    "etag": null,
+    "retrieved_at": "2026-11-29T13:33:10.284361+00:00",
+    "bytes": 1896,
+    "sha256": "d60c60a3da708a15aa4b1be94f210a4b86fcceaf44f03db2988a42fc70cb6414"
+  },
+  "consolplot.m": {
+    "url": "https://www.scp.byu.edu/data/iceberg/consolplot.m",
+    "method": "GET",
+    "range": null,
+    "http_status": 200,
+    "last_modified": "Sat, 16 Dec 2017 15:48:43 GMT",
+    "etag": "\"27c9-560770d47614e\"",
+    "retrieved_at": "2026-11-29T13:33:46.481126+00:00",
+    "bytes": 10185,
+    "sha256": "7df392ccf4267166435c70860782090e8ef3ea279d2bcc8172259e205d76dc55"
+  }
+}

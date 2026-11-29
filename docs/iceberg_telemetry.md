@@ -32,3 +32,23 @@ cmp data/evaluation/scientific_validation/iceberg_telemetry.json /tmp/telemetry-
 ```
 
 The next requirement for an exact-lead archival drift benchmark is the native, non-interpolated time/position series with quality flags and station lineage. A contemporaneous release record plus matched as-issued forcing would also be required for historical C1 replay. The 3 December 2026 independent reservation remains open.
+
+## Frozen-region observation census, 29 November 2026
+
+The full BYU consolidated v8 archive and 15 USNIC CSV bulletins returned for 18 August–29 November 2026 yielded **116,720 distinct original-position date pairs across 162 archive iceberg IDs**. The pairs span 23 July 1978–30 April 2026. This is a census of positions reported on calendar dates. The exact UTC observation times and original per-fix release clocks are unknown. Consequently no pair verifies an exact 24-, 48- or 72-hour trajectory and none supports strict replay. [Summary](../data/evaluation/scientific_validation/berg_census/summary.json)
+
+| Days between reported positions | Original pairs | Maximum nonoverlapping pairs within IDs | Both endpoints near the same corridor | Exact retrospective cases | Strict replay |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 39,367 | 20,367 | 871 | 0 | 0 |
+| 2 | 38,848 | 14,063 | 729 | 0 | 0 |
+| 3 | 38,505 | 10,766 | 624 | 0 | 0 |
+
+Across all leads together, at most **21,177** intervals have no shared date within an iceberg ID. Counts by lead cannot be added to obtain this number. Environmental dependence across different icebergs and repeated visits prevents interpreting this as a statistically independent sample size.
+
+The ledger covers all 647 CSV members in the retained BYU archive, including unnamed tracks with source-assigned identifiers. Of 78,229 regional position rows, 49,562 carry the original-position flag, 28,637 carry flag zero and 30 are USNIC bulletin positions. Source-reported fixes can themselves be analyst- or satellite-derived estimates. Positional uncertainty is unquantified. Multiple sensors on one berg-day can disagree. They remain separate linked records; no sensor average or daily UTC hour was assigned.
+
+The compressed pair table enumerates **163,727** same-ID date pairs one to three days apart with both endpoints inside the frozen box. Both original and interpolation-only candidates are retained. Each row links to its endpoint records by one-based data-row number in the positions table (header excluded). A pair counts once when each day has at least one original regional position. The two endpoint sources may differ. A position's source member identifies the original CSV or bulletin, and the sensor field identifies the source column. In the two timed eligibility columns, zero means excluded. [Pairs](../data/evaluation/scientific_validation/berg_census/pairs.csv.gz) · [Positions](../data/evaluation/scientific_validation/berg_census/positions.csv.gz)
+
+**Source accounting.** The new [acquisition manifest](../data/acquisition/berg_census/manifest.json) records original URLs, SHA-256 digests, retrieval clocks and available HTTP metadata for all three official catalog pages, the USNIC search response and dated bulletins, and BYU's reader. The [original BYU v8 ZIP and digest](../data/acquisition/c1_v1/manifest.json) and the [USAP station previews and guide](../data/acquisition/c1_telemetry/manifest.json) were already available. BYU's page asserts university copyright and reserves rights. No broader redistribution grant was established. USAP-DC lists CC BY-NC 4.0 for the Ross dataset. A product-specific license grant for the USNIC CSVs was not established from the archived listing. The dated bulletin filenames identify product vintages. Current web metadata and file modification times do not prove per-observation historical release.
+
+The BYU catalog advertises coverage through 22 April 2025. The actual v8 ZIP contains later regional observations. Respectively 721, 705 and 719 original pairs at one, two and three days end after the advertised limit. The counts above include those rows, retaining their source dates for sensitivity analysis. USAP's seven interpolated Ross station exports remain outside this geographic census. The catalog still lists no native MATLAB download. [BYU](https://www.scp.byu.edu/data/iceberg/database1.html) · [USNIC](https://usicecenter.gov/Products/Antarcicebergs) · [USAP-DC](https://www.usap-dc.org/view/dataset/609350)
