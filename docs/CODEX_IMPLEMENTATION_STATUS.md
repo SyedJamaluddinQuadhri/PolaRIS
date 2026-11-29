@@ -1,5 +1,35 @@
 # PolaRIS implementation status
 
+## Historical iceberg eligibility census · 29 November 2026
+
+### Phase completed
+
+From base `69fce63`, checkpoint `fecc169` records the 647-member BYU v8 census, dated USNIC acquisitions, USAP catalog check, source metadata, protocol amendment, offline ledgers and regression tests. [Scientific results and licenses](iceberg_telemetry.md#frozen-region-observation-census-29-november-2026)
+
+### Root cause
+
+Calendar-day positions are plentiful. Exact observation UTC and contemporaneous per-fix availability are missing. Multiple sensors and overlapping date windows can inflate apparent replication.
+
+### Code changes
+
+Added `scripts/census_iceberg_pairs.py`, `tests/test_census_iceberg_pairs.py`, the `berg_census` source and evaluation directories, and updated the telemetry report and validation protocol.
+
+### Verification
+
+Executed with `/workspace/work/venv/bin` executables. Acquisition and replay used `python -m scripts.census_iceberg_pairs --acquire` and `python -m scripts.census_iceberg_pairs`. Repeated offline output passed `sha256sum -c /tmp/berg-result-digests` for all three artifacts. `pytest -q` gave 134 passed in 32.64 s with five existing deprecation warnings. `ruff check .` passed. `mypy --explicit-package-bases --ignore-missing-imports polaris scripts/census_iceberg_pairs.py` passed on 29 files. The additional `mypy --explicit-package-bases --ignore-missing-imports --check-untyped-defs scripts/census_iceberg_pairs.py` passed after annotating the interval accumulator. Focused tests passed again (2/2).
+
+### Scientific implications
+
+116,720 distinct original-position date pairs across 162 IDs; 21,177 intervals can be selected without sharing dates within an ID. Zero exact-hour retrospective cases and zero strict historical replay cases at each lead. No coupled route outcome was evaluated.
+
+### Remaining issues
+
+The catalog end date disagrees with the source bytes. The ledger retains both provenance and the affected subset counts. The regional records still need native observation timestamps, documented measurement lineage and original release clocks. The Ross GPS material belongs to a separate study.
+
+### Next priority
+
+Obtain original region-overlapping source-scene or analyst records keyed to BYU/USNIC iceberg IDs, carrying acquisition and first-public-release clocks. Retain the December reservation. The observation gate for joint environmental matching is still open.
+
 ## Scientific validation · Tagged iceberg telemetry and endpoint SIC · 27 November 2026
 
 ### Phase completed
