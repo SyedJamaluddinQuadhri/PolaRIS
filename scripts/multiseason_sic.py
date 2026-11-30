@@ -32,8 +32,8 @@ def read(path):
     return json.loads(path.read_text())
 
 
-def windows():
-    blocks = [date.fromisoformat(v) for group in ("calibration", "evaluation") for v in CFG[group]]
+def windows(settings=CFG):
+    blocks = [date.fromisoformat(v) for group in ("calibration", "evaluation") for v in settings[group]]
     if blocks[0] - timedelta(days=2) <= date(2023, 10, 15) or any(
         (b - a).days <= 10 for a, b in zip(blocks, blocks[1:])
     ):
@@ -41,11 +41,11 @@ def windows():
     return blocks
 
 
-def acquire(group):
-    windows()
-    if group == "evaluation" and not (OUT / "fit.json").exists():
+def acquire(group, settings=CFG, directory=OUT):
+    windows(settings)
+    if group == "evaluation" and not (directory / "fit.json").exists():
         raise ValueError("Freeze calibration first")
-    OUT.mkdir(parents=True, exist_ok=True)
+    directory.mkdir(parents=True, exist_ok=True)
     surface_file = PACK / "surface-mask.nc"
     if sha256(surface_file) != read(PACK / "manifest.json")[surface_file.name]["sha256"]:
         raise ValueError("Changed surface mask")
@@ -54,8 +54,8 @@ def acquire(group):
         native_x, native_y = ds.x.values, ds.y.values
     with xr.open_dataset(ROOT / "data/archive/feature_cube.nc", engine="h5netcdf") as ds:
         xs, ys = ds.x.values, ds.y.values
-    for origin in CFG[group]:
-        path = OUT / (origin + ".npz")
+    for origin in settings[group]:
+        path = directory / (origin + ".npz")
         metadata = path.with_suffix(".json")
         if metadata.exists():
             if sha256(path) != read(metadata)["sha256"]:
@@ -88,8 +88,8 @@ def acquire(group):
         print("Retained", origin, flush=True)
 
 
-def predictions(group):
-    windows()
+def predictions(group, settings=CFG, directory=OUT):
+    windows(settings)
     if sha256(MODEL) != "acfd9dfd3ff1ffd3731cb8dae056eeb8b145c99c02f5caab6c9c72d2ea317dd5":
         raise ValueError("CNN checkpoint changed")
     torch.set_num_threads(2)
@@ -97,12 +97,12 @@ def predictions(group):
     model.load_state_dict(torch.load(MODEL, map_location="cpu", weights_only=True))
     model.eval()
     output = {}
-    for block in CFG[group]:
-        path = OUT / (block + ".npz")
+    for block in settings[group]:
+        path = directory / (block + ".npz")
         if sha256(path) != read(path.with_suffix(".json"))["sha256"]:
             raise ValueError("Regional input checksum mismatch")
         with np.load(path) as data:
-            x, y, valid = cases(data["sic"], [2 + offset for offset in CFG["origin_day_offsets"]])
+            x, y, valid = cases(data["sic"], [2 + offset for offset in settings["origin_day_offsets"]])
         with torch.no_grad():
             cnn = model(x).numpy()
         truth = np.where(valid.numpy(), y.numpy(), np.nan)
