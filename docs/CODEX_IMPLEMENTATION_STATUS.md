@@ -1,5 +1,13 @@
 # PolaRIS implementation status
 
+## Scientific validation Phase 4A extension · 30 November 2026
+
+Verified that the checkout descends from `cfb6fc2` and that Phase 3 result files match that checkpoint. Registered four additional seasonal windows at `2ad3c49` and froze calibration at `33eb4b3`. The existing symmetric method won selection. The asymmetric secondary comparison gave narrower intervals and better aggregate scores at all horizons while mixed-ice undercoverage worsened. Persistence beat the frozen CNN on MAE and RMSE at all horizons in this extension. [Multi-season validation](MULTISEASON_SIC_VALIDATION.md)
+
+Added an evaluation script, per-regime machine-readable scores, 43 archived regional SIC grids across four bundles with source manifests, and three regression tests. Acquisition with `python -m scripts.extend_multiseason_sic evaluation --acquire` initially stopped on HTTP 404 for 9 August 2026. The retry retained the frozen calendar and masked the unavailable target, with seven available origins at 168 h. Offline calibration and evaluation reproduced the fit and result JSON byte-for-byte. The full `pytest -q` suite passed 159 tests with five existing dependency deprecation warnings. `ruff check .` passed and mypy passed on 30 files using the command in the report.
+
+The completed Phase 4B controlled runs below remain synthetic mechanism evidence. The seasonal extension adds no basis for operational route-risk calibration or historical joint validation. The next experiment is preregistered multi-season issue-time SIC replay with verified releases and enough mixed-ice support. December 3 remains reserved.
+
 ## Scientific validation Phase 4B · Controlled synthetic coupling · 30 November 2026
 
 ### Phase completed

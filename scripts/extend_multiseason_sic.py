@@ -188,5 +188,5 @@ if __name__ == "__main__":
         calibrate()
     else:
         if args.acquire:
-            acquire("evaluation", SETTINGS, DEST)
+            acquire("evaluation", SETTINGS, DEST, allow_missing=True)
         evaluate()

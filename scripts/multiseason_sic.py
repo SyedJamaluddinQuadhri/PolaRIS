@@ -6,6 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from urllib.error import HTTPError
 
 import numpy as np
 import torch
@@ -41,7 +42,7 @@ def windows(settings=CFG):
     return blocks
 
 
-def acquire(group, settings=CFG, directory=OUT):
+def acquire(group, settings=CFG, directory=OUT, *, allow_missing=False):
     windows(settings)
     if group == "evaluation" and not (directory / "fit.json").exists():
         raise ValueError("Freeze calibration first")
@@ -68,13 +69,23 @@ def acquire(group, settings=CFG, directory=OUT):
                 sensor = "F17" if day.year <= 2024 else "am2"
                 name = f"sic_pss25_{day:%Y%m%d}_{sensor}_v06r00.nc"
                 local = Path(tmp) / name
-                rec = fetch(f"{NSIDC}south/daily/{day.year}/{name}", local, "NSIDC G02202 SIC", "v06r00")
+                url = f"{NSIDC}south/daily/{day.year}/{name}"
+                try:
+                    rec = fetch(url, local, "NSIDC G02202 SIC", "v06r00")
+                except HTTPError as error:
+                    if error.code != 404 or not allow_missing:
+                        raise
+                    return day, None, {"url": url, "http_status": error.code}
                 return day, local, rec
 
             with ThreadPoolExecutor(max_workers=4) as pool:
                 files = list(pool.map(download, dates))
             grids, records = [], []
             for d, local, r in files:
+                if local is None:
+                    grids.append(np.full((len(ys), len(xs)), np.nan, dtype=np.float32))
+                    records.append(dict(r, date=str(d)))
+                    continue
                 with xr.open_dataset(local, engine="h5netcdf") as ds:
                     if not np.array_equal(ds.x, native_x) or not np.array_equal(ds.y, native_y):
                         raise ValueError("Native grid and surface mask differ")

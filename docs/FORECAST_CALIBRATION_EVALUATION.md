@@ -1,5 +1,7 @@
 # Forecast calibration evaluation
 
+The separate [multi-season validation](MULTISEASON_SIC_VALIDATION.md) scores both symmetric and asymmetric intervals on final-product composites. The asymmetric candidate lost calibration selection. Held-out aggregate score improved while mixed-ice coverage deteriorated. The issue-time metrics below retain their original inputs, masks and fitted parameters.
+
 ## STRICT HISTORICAL REPLAY
 
 Registration `5d511cf` fixed the holdout, methods and primary contrast before acquisition. 13, 12 and 8 calibration issues at the respective horizons had labels available by 16 October 00 UTC. Every method uses the same valid test pixels. Water cells must pass all QA flags and temporal-interpolation checks. This selection changes the verified population relative to the older published benchmark.

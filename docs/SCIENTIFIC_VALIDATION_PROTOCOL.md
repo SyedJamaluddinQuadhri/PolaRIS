@@ -112,4 +112,6 @@ Registration `5d511cf` fixed November 16–22 midnight UTC issue dates, horizons
 
 ## Phase 4A seasonal SIC comparison
 
+The second seasonal holdout uses registration `2ad3c49` and frozen fit `33eb4b3`. Retain the scheduled dates after a 404 and mask the missing grid. Count only paired valid observations and report per-regime support by window. The December 3 reservation remains outside this experiment. [Multi-season validation](MULTISEASON_SIC_VALIDATION.md)
+
 Registration `f6dce4d` fixes eight observation-date windows, the common mask, the interval-score selection rule and temporal blocking. The calibration-only selection was sealed at `b55d597`. Final-product results carry the RETROSPECTIVE HINDCAST label. December 3 remains independently reserved. [Protocol and results](MULTISEASON_SIC_EVALUATION.md)
