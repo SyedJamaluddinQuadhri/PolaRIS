@@ -278,12 +278,15 @@ def run(stage, out):
             ),
         )
         print(json.dumps(dict(summary=summary, paired=paired), indent=2))
-        write_json(out / "runtime.json", {
-            "distinct_searches": len(timing),
-            "median_ms": float(1000 * np.median(timing)),
-            "p95_ms": float(1000 * np.quantile(timing, .95)),
-            "max_ms": 1000 * max(timing),
-        })
+        write_json(
+            out / "runtime.json",
+            {
+                "distinct_searches": len(timing),
+                "median_ms": float(1000 * np.median(timing)),
+                "p95_ms": float(1000 * np.quantile(timing, 0.95)),
+                "max_ms": 1000 * max(timing),
+            },
+        )
 
 
 if __name__ == "__main__":

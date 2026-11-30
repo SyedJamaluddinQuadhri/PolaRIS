@@ -121,3 +121,7 @@ Registration `f6dce4d` fixes eight observation-date windows, the common mask, th
 ## Independent C2 observation-gap episodes
 
 Registration `6304d85` and development checkpoint `7786b77` govern the matched-menu C2 comparison. Stratify bootstrap resampling by degradation regime, retain abstentions, compare identical accepted cases, and keep hypothetical decision cost distinct from realized severity. Do not treat source-quality compliance or simulated feasibility as Antarctic safety validation. December 3 remains independently reserved. [C2 protocol and results](C2_EVIDENCE_AWARE_VALIDATION.md)
+
+## Phase 6 sequential navigation
+
+Registration `abe6788` and the development lock at `426c733` govern the paired waypoint experiment. Gate forecast cycles by release time, condition each decision on current known state, score executed segments against separate truth, and resample whole voyages within registered strata. Preserve incomplete voyages with their fixed remaining-cost penalty. December 3 remains independently reserved. [Sequential protocol](DYNAMIC_REPLANNING_VALIDATION.md)

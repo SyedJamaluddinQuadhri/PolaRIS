@@ -574,6 +574,25 @@ def route_by_id(route_id: str):
     return {"route_id": route_id, **item.route.public(item.grid, item.mode)}
 
 
+@lru_cache(maxsize=1)
+def sequential_validation_report():
+    path = ROOT / "data/evaluation/scientific_validation/sequential/results.json"
+    if not path.is_file():
+        raise HTTPException(503, "Sequential simulation replay is unavailable.")
+    return json.loads(path.read_text())
+
+
+@app.get("/validation/sequential/{episode_id}/{policy}")
+def sequential_validation_replay(episode_id: str, policy: Literal["R0", "R1", "R2", "R3", "R4"]):
+    """Read a verified synthetic voyage with its release schedule and decision history."""
+    report = sequential_validation_report()
+    episode = next((item for item in report["episodes"] if item["episode"] == episode_id), None)
+    if episode is None:
+        raise HTTPException(404, "Unknown sequential simulation episode.")
+    return {"provenance": report["label"], "episode": episode_id, "policy": policy,
+            "family": episode["family"], "releases": episode["releases"], "voyage": episode["policies"][policy]}
+
+
 MODEL_FILES: dict[str, tuple[str, Path, list[str]]] = {
     "historical-baselines": (
         "archival-observation-date", ROOT / "data/archive/baseline_metrics.json",

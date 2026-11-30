@@ -1,5 +1,13 @@
 # PolaRIS implementation status
 
+## Scientific validation Phase 6 · Sequential replanning · 30 November 2026
+
+Registered at `abe6788` and froze the development choice at `426c733`. Across 184 held-out voyages, R4 increased mean cumulative proxy loss by 0.55993 versus R0, with a paired 95% interval for R0 minus R4 of −0.63207 to −0.49633. Completion and violations tied. R1 completed one more voyage at slightly higher mean loss. The main R4 cost came from evidence waits. [Paired statistics](SEQUENTIAL_NAVIGATION_EVALUATION.md)
+
+Added a waypoint simulator and a synthetic replay API. Offline replay reproduced the development and held-out scientific artifacts byte-for-byte. The full suite passed 176 tests with five existing dependency deprecation warnings and no skips. The focused suite passed 60 tests. Ruff and mypy passed on the documented commands. Mypy noted that it skips untyped bodies by default. The nine-grid benchmark's message against the older pre-refinement Phase 5 archive reads false. Scientific fixture values match the Phase 4B benchmark exactly outside timing. The shifted-origin check found a 0.4773% maximum gap for physical search and floating-point ties for strict search. [Commands and benchmark](DYNAMIC_REPLANNING_VALIDATION.md)
+
+The replay shows evidence, forecast outage and timeout dispositions. Timeouts use the registered simulator delay proxy. Live search cancellation and verified Antarctic voyages remain outside the evidence. Phase 7 should preregister an observation-acquisition experiment with explicit update costs and independent truth. December 3 remains reserved. [Operational robustness](REPLANNING_OPERATIONAL_ROBUSTNESS.md)
+
 ## Scientific validation Phase 5 · C2 evidence-aware routing · 30 November 2026
 
 Registered the shared-menu episode experiment at `6304d85` and froze the development choice at `7786b77`. B3 and its explanatory B4 disposition reduced unsupported selections from 215/336 to 64/336 and reduced recommendations from 320/336 to 169/336. All 169 paired accepted routes were identical. Equal-coverage rankings favored B3 at some coverage levels and B2 at the highest common coverage. Backup age gates exposed additional coverage or eligibility tradeoffs. [Validation and reproduction](C2_EVIDENCE_AWARE_VALIDATION.md) · [Risk–coverage results](C2_RISK_COVERAGE_EVALUATION.md)
