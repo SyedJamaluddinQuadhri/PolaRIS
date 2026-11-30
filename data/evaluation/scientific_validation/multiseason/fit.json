@@ -1,0 +1,168 @@
+{
+  "selected": "baseline",
+  "folds": [
+    {
+      "baseline": 0.18802097016371963,
+      "floor": 0.18802097016371963
+    },
+    {
+      "baseline": 0.18805899016976707,
+      "floor": 0.18805899016976707
+    },
+    {
+      "baseline": 0.16957877817342384,
+      "floor": 0.16957877817342384
+    },
+    {
+      "baseline": 0.12321966976270515,
+      "floor": 0.12321966976270515
+    }
+  ],
+  "parameters": {
+    "24_cnn": {
+      "open": {
+        "baseline": 0.04566580057144165,
+        "floor": 0.0,
+        "valid": 0,
+        "zero_fraction": null,
+        "fallback": true
+      },
+      "mixed": {
+        "baseline": 0.10815978050231934,
+        "floor": 0.03665849566459656,
+        "valid": 1196,
+        "zero_fraction": 0.0,
+        "fallback": false
+      },
+      "compact": {
+        "baseline": 0.03960597515106201,
+        "floor": 0.01668873429298401,
+        "valid": 6500,
+        "zero_fraction": 0.5156923076923077,
+        "fallback": false
+      }
+    },
+    "24_persistence": {
+      "open": {
+        "baseline": 0.04999995231628418,
+        "floor": 0.0,
+        "valid": 0,
+        "zero_fraction": null,
+        "fallback": true
+      },
+      "mixed": {
+        "baseline": 0.08000001311302185,
+        "floor": 0.030000030994415283,
+        "valid": 1196,
+        "zero_fraction": 0.08110367892976589,
+        "fallback": false
+      },
+      "compact": {
+        "baseline": 0.04000002145767212,
+        "floor": 0.020000040531158447,
+        "valid": 6500,
+        "zero_fraction": 0.6586153846153846,
+        "fallback": false
+      }
+    },
+    "72_cnn": {
+      "open": {
+        "baseline": 0.06560266017913818,
+        "floor": 0.0,
+        "valid": 0,
+        "zero_fraction": null,
+        "fallback": true
+      },
+      "mixed": {
+        "baseline": 0.18912255764007568,
+        "floor": 0.06194010376930237,
+        "valid": 1185,
+        "zero_fraction": 0.0,
+        "fallback": false
+      },
+      "compact": {
+        "baseline": 0.05514633655548096,
+        "floor": 0.02164420485496521,
+        "valid": 6500,
+        "zero_fraction": 0.3763076923076923,
+        "fallback": false
+      }
+    },
+    "72_persistence": {
+      "open": {
+        "baseline": 0.06000000238418579,
+        "floor": 0.0,
+        "valid": 0,
+        "zero_fraction": null,
+        "fallback": true
+      },
+      "mixed": {
+        "baseline": 0.13999998569488525,
+        "floor": 0.06000000238418579,
+        "valid": 1185,
+        "zero_fraction": 0.046413502109704644,
+        "fallback": false
+      },
+      "compact": {
+        "baseline": 0.050000011920928955,
+        "floor": 0.030000030994415283,
+        "valid": 6500,
+        "zero_fraction": 0.6136923076923076,
+        "fallback": false
+      }
+    },
+    "168_cnn": {
+      "open": {
+        "baseline": 0.10297942161560059,
+        "floor": 0.0,
+        "valid": 0,
+        "zero_fraction": null,
+        "fallback": true
+      },
+      "mixed": {
+        "baseline": 0.27515172958374023,
+        "floor": 0.10918289422988892,
+        "valid": 1180,
+        "zero_fraction": 0.0,
+        "fallback": false
+      },
+      "compact": {
+        "baseline": 0.06398093700408936,
+        "floor": 0.012520253658294678,
+        "valid": 6500,
+        "zero_fraction": 0.03246153846153846,
+        "fallback": false
+      }
+    },
+    "168_persistence": {
+      "open": {
+        "baseline": 0.11000001430511475,
+        "floor": 0.0,
+        "valid": 0,
+        "zero_fraction": null,
+        "fallback": true
+      },
+      "mixed": {
+        "baseline": 0.3100000023841858,
+        "floor": 0.12999999523162842,
+        "valid": 1180,
+        "zero_fraction": 0.017796610169491526,
+        "fallback": false
+      },
+      "compact": {
+        "baseline": 0.06000000238418579,
+        "floor": 0.029999971389770508,
+        "valid": 6500,
+        "zero_fraction": 0.5415384615384615,
+        "fallback": false
+      }
+    }
+  },
+  "config_sha256": "bf4b62faf2ab966eb0f372ecfaaae82c5beb96db9a44c9341e05ee4254123a63",
+  "blocks": [
+    "2023-11-15",
+    "2024-02-15",
+    "2024-05-15",
+    "2024-08-15"
+  ]
+}
