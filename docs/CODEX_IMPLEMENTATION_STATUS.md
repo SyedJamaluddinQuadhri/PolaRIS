@@ -1,5 +1,47 @@
 # PolaRIS implementation status
 
+## Scientific validation Phase 3 · Historical forecast verification · 30 November 2026
+
+### Phase completed
+
+Froze the SIC forward evaluation in `5d511cf` and committed the offline inputs, case outputs, scoring code and reports at `8b861ac`. [Forecast verification](HISTORICAL_FORECAST_VERIFICATION.md) · [Calibration](FORECAST_CALIBRATION_EVALUATION.md)
+
+### Root cause
+
+The fitted 80% regime intervals collapse to zero width in compact ice on this holdout. Their 72 h coverage was 48.3% there, and compact ice accounted for 5,721 of 6,228 scored cells. Separate iceberg verification is blocked by missing measurement clocks and initial release evidence.
+
+### Code changes
+
+Added a versioned configuration, SIC vintage acquisition and QA masking, a forecast verifier, a report renderer and five regression tests. Extended the protocol. The forecast verification directory contains the November HTTP manifest, source hashes, retained regional arrays, fits, scored predictions, per-issue table and geodesic endpoint results. Used the existing calibration, CNN and integration implementations.
+
+### Verification
+
+Executed from the repository root with `/workspace/work/venv/bin` on PATH.
+
+| Command | Result |
+|---|---|
+| `python -m scripts.prepare_verification_sic` | 103 daily vintages. Thirteen November files acquired (5,021,453 bytes). The 29 November target was unavailable. Rebuilt from the retained vintages. |
+| `python -m scripts.evaluate_forecast_calibration --output /tmp/phase3-old-cal` | Reproduced the original 80% coverage of 48.8%, 55.0% and 65.1% under its original QA rule. |
+| `python -m scripts.verify_historical_forecasts` | Scored six strict SIC period/horizon combinations, retrospective diagnostics and separate simulation scores. |
+| `python -m scripts.verify_historical_forecasts --output /tmp/polaris-phase3-final` | Each of the seven generated files compared byte-identical to its retained counterpart with cmp. |
+| `python -m scripts.report_forecast_verification` | Generated both research reports. |
+| `pytest -q tests/test_historical_forecast_verification.py` | 5 passed in 3.03 s, including two deterministic offline executions. |
+| `pytest -q` | 151 passed in 37.17 s. Five existing dependency deprecation warnings. |
+| `ruff check .` | Passed. |
+| `mypy --explicit-package-bases --ignore-missing-imports polaris scripts/prepare_verification_sic.py scripts/verify_historical_forecasts.py scripts/report_forecast_verification.py` | Passed on 31 files after correcting type narrowing in the interval scorer. |
+
+### Scientific implications
+
+Twenty distinct strict SIC issue dates comprise 13 previously examined issues and seven forward holdout issues. Independent event count is unknown. The 72 h primary score improved slightly while coverage declined and width increased. No general calibration gain is established. The retrospective CNN had higher MAE than persistence at all three horizons.
+
+### Remaining issues
+
+There are zero strict or exact retrospective joint cases. The archived date-only drift test has two icebergs. Historical CRPS requires a full predictive distribution. A single forward temporal block precludes a defensible event-level confidence interval. The December 3 reservation was preserved.
+
+### Next priority
+
+Preregister a multi-season SIC replication on disjoint event windows. Historical B1 versus B2 route testing requires time-qualified Weddell observations, archived forecast forcing and independently verifiable route outcomes.
+
 ## Scientific validation Phase 2 · Environmental acquisition and matching · 29 November 2026
 
 ### Phase completed
