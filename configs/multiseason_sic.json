@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "category": "RETROSPECTIVE HINDCAST",
+  "source": "G02202 V6 Southern Hemisphere final daily product. Use provider-named F17 through 2024 and am2 for 2025 after inventory verification. No substitutions for missing dates.",
+  "development": "Frozen CNN and prior 2023 archive, last target 2023-10-15. November 2026 findings motivated this retrospective design but no November estimates or fitted parameters enter the comparison.",
+  "calibration": ["2023-11-15","2024-02-15","2024-05-15","2024-08-15"],
+  "evaluation": ["2024-11-15","2025-02-15","2025-05-15","2025-08-15"],
+  "origin_day_offsets": [0, 1],
+  "leads_hours": [24,72,168],
+  "nominal": 0.8,
+  "mask": "Phase 3 water, QA zero, temporal interpolation zero; common finite origin and target. CNN receives the three consecutive daily maps and their validity masks.",
+  "methods": "Persistence equals the existing PolaRIS point baseline. Frozen temporal CNN. For each point model use existing regime-block absolute-error radii fitted on calibration only. Candidate adds a per-regime radius floor equal to the median finite strictly positive absolute calibration error in that regime, zero if none. Regimes use origin SIC for both point models. Clip to [0,1].",
+  "selection": "On persistence at 72 h compare paired mean interval score in leave-one-season-window-out calibration folds. Choose floor only if equal-window mean score is strictly lower; otherwise keep baseline. Freeze one policy for all leads and both models before acquiring evaluation maps. Report baseline plus selected policy on test. No post-test changes.",
+  "statistics": "Mean metrics per window then equal-weight windows, shared cells per origin and lead. RMSE is mean of window RMSEs. Report per-window results, signed paired score differences and range. Four quarterly blocks, two adjacent issues each. No IID pixel inference, CI or storm independence claim. CRPS unavailable for interval-only models."
+}
