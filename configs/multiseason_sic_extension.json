@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "category": "RETROSPECTIVE HINDCAST",
+  "calibration": ["2023-11-15", "2024-02-15", "2024-05-15", "2024-08-15"],
+  "evaluation": ["2025-11-01", "2026-02-01", "2026-05-01", "2026-08-01"],
+  "history_days": 2,
+  "origin_day_offsets": [0, 1],
+  "leads_hours": [24, 72, 168],
+  "nominal": 0.8,
+  "selection": "For persistence, equally average paired interval score differences over four leave-one-window-out calibration folds and three horizons. Select asymmetric only if this difference is strictly negative. Freeze fits and the decision before fetching evaluation maps. Score both prespecified methods once, reporting the unselected method as secondary.",
+  "candidate": "Use signed target-minus-prediction 10th and 90th empirical quantiles. Weight each contributing seasonal window equally within each horizon and origin SIC regime. Require three supported windows for a regime, with at least five paired pixels per window, else pool regimes. Clip endpoints to physical SIC range.",
+  "statistics": "Use identical paired pixels and equal-weight windows for comparison, preserving separate horizons, models and regimes. With four windows, report individual block effects and their range; no inferential confidence intervals or exchangeability guarantees.",
+  "source": "NOAA/NSIDC final G02202 V6 daily Antarctic composites, same frozen regional grid, water-only QA-zero and temporal-interpolation-zero rules and CNN as original experiment. No input from October/November 2026 or December 3. Final composites do not establish issue-time availability."
+}
