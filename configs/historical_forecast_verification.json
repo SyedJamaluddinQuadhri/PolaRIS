@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "holdout_issues_utc": ["2026-11-16","2026-11-22"],
+  "retrieval_cutoff_utc": "2026-11-30T23:59:59+00:00",
+  "levels": [0.5,0.8,0.9,0.95],
+  "leads_hours": [24,72,168],
+  "fit": "Existing validation issue list, labels available before first October test midnight. Preserve existing pooled, issue-block and regime-block estimators. Apply stricter Phase 2 masks during fit and scoring.",
+  "selection": "No model selection or tuning. Primary paired contrast: regime-block minus pooled mean interval score at 72 h and 80%. Report width and coverage alongside.",
+  "uncertainty": "Use consecutive nonoverlapping seven-issue calendar blocks to summarize issue-level scores descriptively. No inferential CI without independently identified weather events. Do not pool horizons or bootstrap pixels.",
+  "seed": 26059
+}
