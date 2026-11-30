@@ -1,0 +1,2764 @@
+{
+  "strict_sic": {
+    "archived_test_24": {
+      "category": "STRICT HISTORICAL REPLAY",
+      "issues": 13,
+      "excluded": [],
+      "point": {
+        "n": 12800,
+        "mae": 0.045143745839595795,
+        "rmse": 0.10448257625102997,
+        "bias": 0.027601562440395355
+      },
+      "by_regime": {
+        "open": {
+          "n": 0,
+          "mae": null,
+          "rmse": null,
+          "bias": null
+        },
+        "mixed": {
+          "n": 1071,
+          "mae": 0.1383100003004074,
+          "rmse": 0.17767640948295593,
+          "bias": 0.05916899815201759
+        },
+        "compact": {
+          "n": 11729,
+          "mae": 0.03663653880357742,
+          "rmse": 0.09503054618835449,
+          "bias": 0.02471907250583172
+        }
+      },
+      "intervals": {
+        "0.5": {
+          "pooled": {
+            "n": 12800,
+            "coverage": 0.473046875,
+            "mean_width": 0.0,
+            "mean_interval_score": 0.18057498335838318,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 1071,
+                "coverage": 0.02707749766573296,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.5532400012016296
+              },
+              "compact": {
+                "n": 11729,
+                "coverage": 0.5137692897945264,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.1465461552143097
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.1731061488389969,
+              0.18980606645345688
+            ]
+          },
+          "issue_block": {
+            "n": 12800,
+            "coverage": 0.473046875,
+            "mean_width": 0.0,
+            "mean_interval_score": 0.18057498335838318,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 1071,
+                "coverage": 0.02707749766573296,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.5532400012016296
+              },
+              "compact": {
+                "n": 11729,
+                "coverage": 0.5137692897945264,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.1465461552143097
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.1731061488389969,
+              0.18980606645345688
+            ]
+          },
+          "regime_block": {
+            "n": 12800,
+            "coverage": 0.50203125,
+            "mean_width": 0.011714061303064228,
+            "mean_interval_score": 0.17322030797135085,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 1071,
+                "coverage": 0.3734827264239029,
+                "mean_width": 0.13999998569488525,
+                "mean_interval_score": 0.4653408098287609
+              },
+              "compact": {
+                "n": 11729,
+                "coverage": 0.5137692897945264,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.14654616205189597
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.16400710074022132,
+              0.1846549590372718
+            ]
+          }
+        },
+        "0.8": {
+          "pooled": {
+            "n": 12800,
+            "coverage": 0.473046875,
+            "mean_width": 0.0,
+            "mean_interval_score": 0.45143744349479675,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 1071,
+                "coverage": 0.02707749766573296,
+                "mean_width": 0.0,
+                "mean_interval_score": 1.383099913597107
+              },
+              "compact": {
+                "n": 11729,
+                "coverage": 0.5137692897945264,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.36636537313461304
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.43276537316186087,
+              0.4745151499907176
+            ]
+          },
+          "issue_block": {
+            "n": 12800,
+            "coverage": 0.555234375,
+            "mean_width": 0.013238268904387951,
+            "mean_interval_score": 0.4119805097579956,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 1071,
+                "coverage": 0.08123249299719888,
+                "mean_width": 0.01999998651444912,
+                "mean_interval_score": 1.3058077096939087
+              },
+              "compact": {
+                "n": 11729,
+                "coverage": 0.5985164975701254,
+                "mean_width": 0.012620842084288597,
+                "mean_interval_score": 0.3303632438182831
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.396205335855484,
+              0.43146273990472156
+            ]
+          },
+          "regime_block": {
+            "n": 12800,
+            "coverage": 0.53078125,
+            "mean_width": 0.031795312101021406,
+            "mean_interval_score": 0.39170154999941587,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 1071,
+                "coverage": 0.7170868347338936,
+                "mean_width": 0.3799999952316284,
+                "mean_interval_score": 0.6691690039456614
+              },
+              "compact": {
+                "n": 11729,
+                "coverage": 0.5137692897945264,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.3663654051297401
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.35703060639605144,
+              0.4348991359628336
+            ]
+          }
+        },
+        "0.9": {
+          "pooled": {
+            "n": 12800,
+            "coverage": 0.745234375,
+            "mean_width": 0.050425805151462555,
+            "mean_interval_score": 0.6227225661277771,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 1071,
+                "coverage": 0.23716153127917833,
+                "mean_width": 0.08000003546476364,
+                "mean_interval_score": 2.134528160095215
+              },
+              "compact": {
+                "n": 11729,
+                "coverage": 0.7916275897348453,
+                "mean_width": 0.04772531986236572,
+                "mean_interval_score": 0.4846763610839844
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.5998788390840802,
+              0.650965561469396
+            ]
+          },
+          "issue_block": {
+            "n": 12800,
+            "coverage": 0.8290625,
+            "mean_width": 0.07364141196012497,
+            "mean_interval_score": 0.5532663464546204,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 1071,
+                "coverage": 0.3333333333333333,
+                "mean_width": 0.12000000476837158,
+                "mean_interval_score": 1.8796639442443848
+              },
+              "compact": {
+                "n": 11729,
+                "coverage": 0.8743285872623412,
+                "mean_width": 0.06940830498933792,
+                "mean_interval_score": 0.4321502149105072
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.5322584126676831,
+              0.5792932758728663
+            ]
+          },
+          "regime_block": {
+            "n": 12800,
+            "coverage": 0.799765625,
+            "mean_width": 0.09294455299736,
+            "mean_interval_score": 0.5041632247308735,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 1071,
+                "coverage": 0.8888888888888888,
+                "mean_width": 0.588160616523968,
+                "mean_interval_score": 0.7175723557629171
+              },
+              "compact": {
+                "n": 11729,
+                "coverage": 0.7916275897348453,
+                "mean_width": 0.047725318276838465,
+                "mean_interval_score": 0.48467638191943874
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.4433532813074753,
+              0.5799741535648916
+            ]
+          }
+        },
+        "0.95": {
+          "pooled": {
+            "n": 12800,
+            "coverage": 0.886953125,
+            "mean_width": 0.10727113485336304,
+            "mean_interval_score": 0.894458532333374,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 1071,
+                "coverage": 0.4565826330532213,
+                "mean_width": 0.18000006675720215,
+                "mean_interval_score": 2.953482151031494
+              },
+              "compact": {
+                "n": 11729,
+                "coverage": 0.9262511723079546,
+                "mean_width": 0.10063009709119797,
+                "mean_interval_score": 0.7064446806907654
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.846929132938385,
+              0.9536135594050089
+            ]
+          },
+          "issue_block": {
+            "n": 12800,
+            "coverage": 0.92953125,
+            "mean_width": 0.20625317096710205,
+            "mean_interval_score": 0.6640657186508179,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 1071,
+                "coverage": 0.7021475256769374,
+                "mean_width": 0.36000001430511475,
+                "mean_interval_score": 1.6354435682296753
+              },
+              "compact": {
+                "n": 11729,
+                "coverage": 0.9502941427231648,
+                "mean_width": 0.1922142058610916,
+                "mean_interval_score": 0.5753670930862427
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.610706056867327,
+              0.7310102780659994
+            ]
+          },
+          "regime_block": {
+            "n": 12800,
+            "coverage": 0.92953125,
+            "mean_width": 0.15417966511682607,
+            "mean_interval_score": 0.7106484932324377,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 1071,
+                "coverage": 0.9822595704948646,
+                "mean_width": 0.7406256276380225,
+                "mean_interval_score": 0.7566853628800808
+              },
+              "compact": {
+                "n": 11729,
+                "coverage": 0.9247165146218774,
+                "mean_width": 0.10063003378762482,
+                "mean_interval_score": 0.7064447684995001
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.5968084295668757,
+              0.8526957121354032
+            ]
+          }
+        }
+      }
+    },
+    "forward_holdout_24": {
+      "category": "STRICT HISTORICAL REPLAY",
+      "issues": 7,
+      "excluded": [],
+      "point": {
+        "n": 6293,
+        "mae": 0.03739551827311516,
+        "rmse": 0.08380159735679626,
+        "bias": 0.01915302686393261
+      },
+      "by_regime": {
+        "open": {
+          "n": 0,
+          "mae": null,
+          "rmse": null,
+          "bias": null
+        },
+        "mixed": {
+          "n": 570,
+          "mae": 0.08621052652597427,
+          "rmse": 0.12182098627090454,
+          "bias": 0.028315788134932518
+        },
+        "compact": {
+          "n": 5723,
+          "mae": 0.03253363072872162,
+          "rmse": 0.07901952415704727,
+          "bias": 0.01824043318629265
+        }
+      },
+      "intervals": {
+        "0.5": {
+          "pooled": {
+            "n": 6293,
+            "coverage": 0.46623232162720485,
+            "mean_width": 0.0,
+            "mean_interval_score": 0.14958207309246063,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 570,
+                "coverage": 0.0456140350877193,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.3448421061038971
+              },
+              "compact": {
+                "n": 5723,
+                "coverage": 0.5081251092084571,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.13013452291488647
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.14976165337221964
+            ]
+          },
+          "issue_block": {
+            "n": 6293,
+            "coverage": 0.46623232162720485,
+            "mean_width": 0.0,
+            "mean_interval_score": 0.14958207309246063,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 570,
+                "coverage": 0.0456140350877193,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.3448421061038971
+              },
+              "compact": {
+                "n": 5723,
+                "coverage": 0.5081251092084571,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.13013452291488647
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.14976165337221964
+            ]
+          },
+          "regime_block": {
+            "n": 6293,
+            "coverage": 0.5154934053710472,
+            "mean_width": 0.012680755100283584,
+            "mean_interval_score": 0.14511360957136446,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 570,
+                "coverage": 0.5894736842105263,
+                "mean_width": 0.13999998569488525,
+                "mean_interval_score": 0.29550876606974685
+              },
+              "compact": {
+                "n": 5723,
+                "coverage": 0.5081251092084571,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.13013453579815495
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.14528485772036656
+            ]
+          }
+        },
+        "0.8": {
+          "pooled": {
+            "n": 6293,
+            "coverage": 0.46623232162720485,
+            "mean_width": 0.0,
+            "mean_interval_score": 0.3739551603794098,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 570,
+                "coverage": 0.0456140350877193,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.8621051907539368
+              },
+              "compact": {
+                "n": 5723,
+                "coverage": 0.5081251092084571,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.3253363370895386
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.37440412810870577
+            ]
+          },
+          "issue_block": {
+            "n": 6293,
+            "coverage": 0.574129985698395,
+            "mean_width": 0.013917039148509502,
+            "mean_interval_score": 0.3344954550266266,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 570,
+                "coverage": 0.12105263157894737,
+                "mean_width": 0.019999992102384567,
+                "mean_interval_score": 0.7866666316986084
+              },
+              "compact": {
+                "n": 5723,
+                "coverage": 0.6192556351563865,
+                "mean_width": 0.013311188668012619,
+                "mean_interval_score": 0.28946009278297424
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.3349775416510446
+            ]
+          },
+          "regime_block": {
+            "n": 6293,
+            "coverage": 0.5426664547910377,
+            "mean_width": 0.03441919550008393,
+            "mean_interval_score": 0.33905925118788693,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 570,
+                "coverage": 0.8894736842105263,
+                "mean_width": 0.3799999952316284,
+                "mean_interval_score": 0.476842099637316
+              },
+              "compact": {
+                "n": 5723,
+                "coverage": 0.5081251092084571,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.3253363394953875
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.3393875586705225
+            ]
+          }
+        },
+        "0.9": {
+          "pooled": {
+            "n": 6293,
+            "coverage": 0.7884951533449865,
+            "mean_width": 0.051720984280109406,
+            "mean_interval_score": 0.48906397819519043,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 570,
+                "coverage": 0.4368421052631579,
+                "mean_width": 0.08000004291534424,
+                "mean_interval_score": 1.1596488952636719
+              },
+              "compact": {
+                "n": 5723,
+                "coverage": 0.8235191333216845,
+                "mean_width": 0.04890444129705429,
+                "mean_interval_score": 0.42227497696876526
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.4901735314301082
+            ]
+          },
+          "issue_block": {
+            "n": 6293,
+            "coverage": 0.8496742412204036,
+            "mean_width": 0.0748593732714653,
+            "mean_interval_score": 0.43408387899398804,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 570,
+                "coverage": 0.5526315789473685,
+                "mean_width": 0.11999998986721039,
+                "mean_interval_score": 0.9870175123214722
+              },
+              "compact": {
+                "n": 5723,
+                "coverage": 0.8792591298270138,
+                "mean_width": 0.07036344707012177,
+                "mean_interval_score": 0.37901273369789124
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.43519333004951477
+            ]
+          },
+          "regime_block": {
+            "n": 6293,
+            "coverage": 0.8364849833147943,
+            "mean_width": 0.09744956765496142,
+            "mean_interval_score": 0.44138721280402565,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 570,
+                "coverage": 0.9666666666666667,
+                "mean_width": 0.5848596692608113,
+                "mean_interval_score": 0.6332807096995805
+              },
+              "compact": {
+                "n": 5723,
+                "coverage": 0.8235191333216845,
+                "mean_width": 0.04890444133741215,
+                "mean_interval_score": 0.4222749826396947
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.4420780633621354
+            ]
+          }
+        },
+        "0.95": {
+          "pooled": {
+            "n": 6293,
+            "coverage": 0.8909899888765295,
+            "mean_width": 0.10843797773122787,
+            "mean_interval_score": 0.6678531169891357,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 570,
+                "coverage": 0.6701754385964912,
+                "mean_width": 0.18000006675720215,
+                "mean_interval_score": 1.4270172119140625
+              },
+              "compact": {
+                "n": 5723,
+                "coverage": 0.912982701380395,
+                "mean_width": 0.10131052881479263,
+                "mean_interval_score": 0.5922418236732483
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.6699485353061131
+            ]
+          },
+          "issue_block": {
+            "n": 6293,
+            "coverage": 0.9431113936119497,
+            "mean_width": 0.20774990320205688,
+            "mean_interval_score": 0.46708565950393677,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 570,
+                "coverage": 0.8771929824561403,
+                "mean_width": 0.36000001430511475,
+                "mean_interval_score": 0.7964911460876465
+              },
+              "compact": {
+                "n": 5723,
+                "coverage": 0.9496767429669754,
+                "mean_width": 0.19258607923984528,
+                "mean_interval_score": 0.4342775046825409
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.46848163434437345
+            ]
+          },
+          "regime_block": {
+            "n": 6293,
+            "coverage": 0.9191164786270459,
+            "mean_width": 0.15872713479710823,
+            "mean_interval_score": 0.6069077454044424,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 570,
+                "coverage": 0.987719298245614,
+                "mean_width": 0.7352105746143742,
+                "mean_interval_score": 0.7541579249658082
+              },
+              "compact": {
+                "n": 5723,
+                "coverage": 0.9122837672549362,
+                "mean_width": 0.10131047208597042,
+                "mean_interval_score": 0.5922419053992041
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.6081883775480419
+            ]
+          }
+        }
+      }
+    },
+    "archived_test_72": {
+      "category": "STRICT HISTORICAL REPLAY",
+      "issues": 13,
+      "excluded": [],
+      "point": {
+        "n": 12623,
+        "mae": 0.04906044900417328,
+        "rmse": 0.11576893925666809,
+        "bias": 0.03183950111269951
+      },
+      "by_regime": {
+        "open": {
+          "n": 0,
+          "mae": null,
+          "rmse": null,
+          "bias": null
+        },
+        "mixed": {
+          "n": 929,
+          "mae": 0.14533905684947968,
+          "rmse": 0.18799319863319397,
+          "bias": 0.05668460950255394
+        },
+        "compact": {
+          "n": 11694,
+          "mae": 0.041411835700273514,
+          "rmse": 0.1079794391989708,
+          "bias": 0.029865743592381477
+        }
+      },
+      "intervals": {
+        "0.5": {
+          "pooled": {
+            "n": 12623,
+            "coverage": 0.46811376059573795,
+            "mean_width": 0.0,
+            "mean_interval_score": 0.19624179601669312,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 929,
+                "coverage": 0.01829924650161464,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.5813562273979187
+              },
+              "compact": {
+                "n": 11694,
+                "coverage": 0.5038481272447409,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.16564734280109406
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.19832746897424972,
+              0.19362879792849222
+            ]
+          },
+          "issue_block": {
+            "n": 12623,
+            "coverage": 0.46811376059573795,
+            "mean_width": 0.0,
+            "mean_interval_score": 0.19624179601669312,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 929,
+                "coverage": 0.01829924650161464,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.5813562273979187
+              },
+              "compact": {
+                "n": 11694,
+                "coverage": 0.5038481272447409,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.16564734280109406
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.19832746897424972,
+              0.19362879792849222
+            ]
+          },
+          "regime_block": {
+            "n": 12623,
+            "coverage": 0.49085003564921176,
+            "mean_width": 0.008831498410030674,
+            "mean_interval_score": 0.19008159233255847,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 929,
+                "coverage": 0.32723358449946177,
+                "mean_width": 0.12000000476837158,
+                "mean_interval_score": 0.49765339060671493
+              },
+              "compact": {
+                "n": 11694,
+                "coverage": 0.5038481272447409,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.16564733539766097
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.19114834468019803,
+              0.18878207368718314
+            ]
+          }
+        },
+        "0.8": {
+          "pooled": {
+            "n": 12623,
+            "coverage": 0.5497900657529906,
+            "mean_width": 0.013156923465430737,
+            "mean_interval_score": 0.4505728483200073,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 929,
+                "coverage": 0.0688912809472551,
+                "mean_width": 0.019999980926513672,
+                "mean_interval_score": 1.375220775604248
+              },
+              "compact": {
+                "n": 11694,
+                "coverage": 0.5879938429964084,
+                "mean_width": 0.012613292783498764,
+                "mean_interval_score": 0.37711647152900696
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.4562673142978123,
+              0.44339215755462646
+            ]
+          },
+          "issue_block": {
+            "n": 12623,
+            "coverage": 0.5497900657529906,
+            "mean_width": 0.013156923465430737,
+            "mean_interval_score": 0.4505728483200073,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 929,
+                "coverage": 0.0688912809472551,
+                "mean_width": 0.019999980926513672,
+                "mean_interval_score": 1.375220775604248
+              },
+              "compact": {
+                "n": 11694,
+                "coverage": 0.5879938429964084,
+                "mean_width": 0.012613292783498764,
+                "mean_interval_score": 0.37711647152900696
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.4562673142978123,
+              0.44339215755462646
+            ]
+          },
+          "regime_block": {
+            "n": 12623,
+            "coverage": 0.5223005624653411,
+            "mean_width": 0.03379307457915881,
+            "mean_interval_score": 0.4343555300004186,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 929,
+                "coverage": 0.7545748116254036,
+                "mean_width": 0.45917113069184246,
+                "mean_interval_score": 0.6890958071524925
+              },
+              "compact": {
+                "n": 11694,
+                "coverage": 0.5038481272447409,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.4141183384941526
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.427474224578348,
+              0.44342435263566865
+            ]
+          }
+        },
+        "0.9": {
+          "pooled": {
+            "n": 12623,
+            "coverage": 0.787847579814624,
+            "mean_width": 0.06170008331537247,
+            "mean_interval_score": 0.6571369171142578,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 929,
+                "coverage": 0.2798708288482239,
+                "mean_width": 0.10000002384185791,
+                "mean_interval_score": 2.1322925090789795
+              },
+              "compact": {
+                "n": 11694,
+                "coverage": 0.8282024970070121,
+                "mean_width": 0.0586574412882328,
+                "mean_interval_score": 0.539946973323822
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.6629536662782941,
+              0.6494954327742258
+            ]
+          },
+          "issue_block": {
+            "n": 12623,
+            "coverage": 0.8582745781509942,
+            "mean_width": 0.0843072161078453,
+            "mean_interval_score": 0.6028685569763184,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 929,
+                "coverage": 0.3681377825618945,
+                "mean_width": 0.13999998569488525,
+                "mean_interval_score": 1.8939290046691895
+              },
+              "compact": {
+                "n": 11694,
+                "coverage": 0.8972122455960322,
+                "mean_width": 0.07988283783197403,
+                "mean_interval_score": 0.5003035664558411
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.6049853563308716,
+              0.5997855067253113
+            ]
+          },
+          "regime_block": {
+            "n": 12623,
+            "coverage": 0.7870553751089282,
+            "mean_width": 0.08739208009388824,
+            "mean_interval_score": 0.5877643392005851,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 929,
+                "coverage": 0.8568353067814855,
+                "mean_width": 0.5871043809808879,
+                "mean_interval_score": 0.7776318794463243
+              },
+              "compact": {
+                "n": 11694,
+                "coverage": 0.7815118864374893,
+                "mean_width": 0.04769371105643119,
+                "mean_interval_score": 0.5726807967952242
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.568611051428929,
+              0.6123738269203455
+            ]
+          }
+        },
+        "0.95": {
+          "pooled": {
+            "n": 12623,
+            "coverage": 0.8984393567297789,
+            "mean_width": 0.13931159675121307,
+            "mean_interval_score": 0.9382657408714294,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 929,
+                "coverage": 0.5435952637244349,
+                "mean_width": 0.24000005424022675,
+                "mean_interval_score": 2.6585140228271484
+              },
+              "compact": {
+                "n": 11694,
+                "coverage": 0.926629040533607,
+                "mean_width": 0.13131265342235565,
+                "mean_interval_score": 0.8016049861907959
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.9301979116031102,
+              0.9479481478532156
+            ]
+          },
+          "issue_block": {
+            "n": 12623,
+            "coverage": 0.9359106393091975,
+            "mean_width": 0.2581985592842102,
+            "mean_interval_score": 0.6923900246620178,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 929,
+                "coverage": 0.7621097954790097,
+                "mean_width": 0.45917120575904846,
+                "mean_interval_score": 1.3788695335388184
+              },
+              "compact": {
+                "n": 11694,
+                "coverage": 0.9497178040020523,
+                "mean_width": 0.2422327995300293,
+                "mean_interval_score": 0.6378543972969055
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.6701406240463257,
+              0.720495601495107
+            ]
+          },
+          "regime_block": {
+            "n": 12623,
+            "coverage": 0.9402677651905252,
+            "mean_width": 0.23529667400368456,
+            "mean_interval_score": 0.6985463119590559,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 929,
+                "coverage": 0.9203444564047363,
+                "mean_width": 0.6518514099399548,
+                "mean_interval_score": 0.8555113402615321
+              },
+              "compact": {
+                "n": 11694,
+                "coverage": 0.9418505216350265,
+                "mean_width": 0.20220454558870293,
+                "mean_interval_score": 0.6860766256846419
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.6567651511477267,
+              0.7515038419655301
+            ]
+          }
+        }
+      }
+    },
+    "forward_holdout_72": {
+      "category": "STRICT HISTORICAL REPLAY",
+      "issues": 7,
+      "excluded": [],
+      "point": {
+        "n": 6228,
+        "mae": 0.043145470321178436,
+        "rmse": 0.09566746652126312,
+        "bias": 0.027166025713086128
+      },
+      "by_regime": {
+        "open": {
+          "n": 0,
+          "mae": null,
+          "rmse": null,
+          "bias": null
+        },
+        "mixed": {
+          "n": 507,
+          "mae": 0.10901381075382233,
+          "rmse": 0.14223837852478027,
+          "bias": 0.062268245965242386
+        },
+        "compact": {
+          "n": 5721,
+          "mae": 0.037308160215616226,
+          "rmse": 0.09039020538330078,
+          "bias": 0.02405523508787155
+        }
+      },
+      "intervals": {
+        "0.5": {
+          "pooled": {
+            "n": 6228,
+            "coverage": 0.4471740526653821,
+            "mean_width": 0.0,
+            "mean_interval_score": 0.17258188128471375,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 507,
+                "coverage": 0.03944773175542406,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.4360552430152893
+              },
+              "compact": {
+                "n": 5721,
+                "coverage": 0.48330711414088445,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.1492326408624649
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.17281039910657064
+            ]
+          },
+          "issue_block": {
+            "n": 6228,
+            "coverage": 0.4471740526653821,
+            "mean_width": 0.0,
+            "mean_interval_score": 0.17258188128471375,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 507,
+                "coverage": 0.03944773175542406,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.4360552430152893
+              },
+              "compact": {
+                "n": 5721,
+                "coverage": 0.48330711414088445,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.1492326408624649
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.17281039910657064
+            ]
+          },
+          "regime_block": {
+            "n": 6228,
+            "coverage": 0.47848426461143223,
+            "mean_width": 0.009768786515344314,
+            "mean_interval_score": 0.16676942085369933,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 507,
+                "coverage": 0.4240631163708087,
+                "mean_width": 0.12000000476837158,
+                "mean_interval_score": 0.3646548272825087
+              },
+              "compact": {
+                "n": 5721,
+                "coverage": 0.48330711414088445,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.14923264388124585
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.16699772915941666
+            ]
+          }
+        },
+        "0.8": {
+          "pooled": {
+            "n": 6228,
+            "coverage": 0.5499357739242132,
+            "mean_width": 0.013855156488716602,
+            "mean_interval_score": 0.39002731442451477,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 507,
+                "coverage": 0.08481262327416174,
+                "mean_width": 0.019999979063868523,
+                "mean_interval_score": 1.014082908630371
+              },
+              "compact": {
+                "n": 5721,
+                "coverage": 0.5911553924139137,
+                "mean_width": 0.013310597278177738,
+                "mean_interval_score": 0.33472299575805664
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.39062224115644184
+            ]
+          },
+          "issue_block": {
+            "n": 6228,
+            "coverage": 0.5499357739242132,
+            "mean_width": 0.013855156488716602,
+            "mean_interval_score": 0.39002731442451477,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 507,
+                "coverage": 0.08481262327416174,
+                "mean_width": 0.019999979063868523,
+                "mean_interval_score": 1.014082908630371
+              },
+              "compact": {
+                "n": 5721,
+                "coverage": 0.5911553924139137,
+                "mean_width": 0.013310597278177738,
+                "mean_interval_score": 0.33472299575805664
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.39062224115644184
+            ]
+          },
+          "regime_block": {
+            "n": 6228,
+            "coverage": 0.51669877970456,
+            "mean_width": 0.037381180087744464,
+            "mean_interval_score": 0.3864980544978675,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 507,
+                "coverage": 0.893491124260355,
+                "mean_width": 0.4591913009595119,
+                "mean_interval_score": 0.5378895351108479
+              },
+              "compact": {
+                "n": 5721,
+                "coverage": 0.48330711414088445,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.3730816097031148
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.3869587836989155
+            ]
+          }
+        },
+        "0.9": {
+          "pooled": {
+            "n": 6228,
+            "coverage": 0.8082851637764933,
+            "mean_width": 0.06302506476640701,
+            "mean_interval_score": 0.5510789752006531,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 507,
+                "coverage": 0.35700197238658776,
+                "mean_width": 0.10000002384185791,
+                "mean_interval_score": 1.4518736600875854
+              },
+              "compact": {
+                "n": 5721,
+                "coverage": 0.8482782730291907,
+                "mean_width": 0.05974830687046051,
+                "mean_interval_score": 0.4712497889995575
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.5522845046860831
+            ]
+          },
+          "issue_block": {
+            "n": 6228,
+            "coverage": 0.853082851637765,
+            "mean_width": 0.08560693264007568,
+            "mean_interval_score": 0.502530574798584,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 507,
+                "coverage": 0.4477317554240631,
+                "mean_width": 0.13999998569488525,
+                "mean_interval_score": 1.2480868101119995
+              },
+              "compact": {
+                "n": 5721,
+                "coverage": 0.8890054186331061,
+                "mean_width": 0.0807865709066391,
+                "mean_interval_score": 0.43645864725112915
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.5036976039409637
+            ]
+          },
+          "regime_block": {
+            "n": 6228,
+            "coverage": 0.8233782915863841,
+            "mean_width": 0.09243739607840222,
+            "mean_interval_score": 0.5092966764753801,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 507,
+                "coverage": 0.9566074950690335,
+                "mean_width": 0.5837080573306751,
+                "mean_interval_score": 0.635779079424559
+              },
+              "compact": {
+                "n": 5721,
+                "coverage": 0.8115714036007691,
+                "mean_width": 0.048900562438321395,
+                "mean_interval_score": 0.4980876958259773
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.5102256186392572
+            ]
+          }
+        },
+        "0.95": {
+          "pooled": {
+            "n": 6228,
+            "coverage": 0.8917790622992935,
+            "mean_width": 0.14068080484867096,
+            "mean_interval_score": 0.7171739935874939,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 507,
+                "coverage": 0.6429980276134122,
+                "mean_width": 0.24000003933906555,
+                "mean_interval_score": 1.522839903831482
+              },
+              "compact": {
+                "n": 5721,
+                "coverage": 0.9138262541513721,
+                "mean_width": 0.1318790465593338,
+                "mean_interval_score": 0.6457751989364624
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.7192234524658748
+            ]
+          },
+          "issue_block": {
+            "n": 6228,
+            "coverage": 0.951669877970456,
+            "mean_width": 0.2602809965610504,
+            "mean_interval_score": 0.48507222533226013,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 507,
+                "coverage": 0.8974358974358975,
+                "mean_width": 0.45919135212898254,
+                "mean_interval_score": 0.7739842534065247
+              },
+              "compact": {
+                "n": 5721,
+                "coverage": 0.9564761405348715,
+                "mean_width": 0.24265339970588684,
+                "mean_interval_score": 0.4594686031341553
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.48613459297588896
+            ]
+          },
+          "regime_block": {
+            "n": 6228,
+            "coverage": 0.9431599229287091,
+            "mean_width": 0.2387893307013778,
+            "mean_interval_score": 0.5194572942545569,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 507,
+                "coverage": 0.9763313609467456,
+                "mean_width": 0.6468244177349926,
+                "mean_interval_score": 0.694950677469167
+              },
+              "compact": {
+                "n": 5721,
+                "coverage": 0.9402202412165706,
+                "mean_width": 0.20262890610322318,
+                "mean_interval_score": 0.5039049178710912
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.5205345560030622
+            ]
+          }
+        }
+      }
+    },
+    "archived_test_168": {
+      "category": "STRICT HISTORICAL REPLAY",
+      "issues": 13,
+      "excluded": [],
+      "point": {
+        "n": 12272,
+        "mae": 0.051742177456617355,
+        "rmse": 0.12500984966754913,
+        "bias": 0.033587027341127396
+      },
+      "by_regime": {
+        "open": {
+          "n": 0,
+          "mae": null,
+          "rmse": null,
+          "bias": null
+        },
+        "mixed": {
+          "n": 688,
+          "mae": 0.15472383797168732,
+          "rmse": 0.1893705278635025,
+          "bias": 0.03297965228557587
+        },
+        "compact": {
+          "n": 11584,
+          "mae": 0.04562586173415184,
+          "rmse": 0.12010717391967773,
+          "bias": 0.0336230993270874
+        }
+      },
+      "intervals": {
+        "0.5": {
+          "pooled": {
+            "n": 12272,
+            "coverage": 0.4772653194263364,
+            "mean_width": 0.0,
+            "mean_interval_score": 0.20696870982646942,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 688,
+                "coverage": 0.015988372093023256,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.6188953518867493
+              },
+              "compact": {
+                "n": 11584,
+                "coverage": 0.5046616022099447,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.18250344693660736
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.20791541039943695,
+              0.20568265517552695
+            ]
+          },
+          "issue_block": {
+            "n": 12272,
+            "coverage": 0.4772653194263364,
+            "mean_width": 0.0,
+            "mean_interval_score": 0.20696870982646942,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 688,
+                "coverage": 0.015988372093023256,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.6188953518867493
+              },
+              "compact": {
+                "n": 11584,
+                "coverage": 0.5046616022099447,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.18250344693660736
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.20791541039943695,
+              0.20568265517552695
+            ]
+          },
+          "regime_block": {
+            "n": 12272,
+            "coverage": 0.4986147327249022,
+            "mean_width": 0.011212515628944009,
+            "mean_interval_score": 0.20010103828806766,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 688,
+                "coverage": 0.39680232558139533,
+                "mean_width": 0.19999998807907104,
+                "mean_interval_score": 0.4963953560001628
+              },
+              "compact": {
+                "n": 11584,
+                "coverage": 0.5046616022099447,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.18250344759522222
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.20090478089992722,
+              0.19902164847814796
+            ]
+          }
+        },
+        "0.8": {
+          "pooled": {
+            "n": 12272,
+            "coverage": 0.6289928292046936,
+            "mean_width": 0.02556467428803444,
+            "mean_interval_score": 0.4467267394065857,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 688,
+                "coverage": 0.08575581395348837,
+                "mean_width": 0.039999961853027344,
+                "mean_interval_score": 1.3947967290878296
+              },
+              "compact": {
+                "n": 11584,
+                "coverage": 0.6612569060773481,
+                "mean_width": 0.024707332253456116,
+                "mean_interval_score": 0.3904187083244324
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.4423882578100477,
+              0.45161446432272595
+            ]
+          },
+          "issue_block": {
+            "n": 12272,
+            "coverage": 0.6289928292046936,
+            "mean_width": 0.02556467428803444,
+            "mean_interval_score": 0.4467267394065857,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 688,
+                "coverage": 0.08575581395348837,
+                "mean_width": 0.039999961853027344,
+                "mean_interval_score": 1.3947967290878296
+              },
+              "compact": {
+                "n": 11584,
+                "coverage": 0.6612569060773481,
+                "mean_width": 0.024707332253456116,
+                "mean_interval_score": 0.3904187083244324
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.4423882578100477,
+              0.45161446432272595
+            ]
+          },
+          "regime_block": {
+            "n": 12272,
+            "coverage": 0.5255867014341591,
+            "mean_width": 0.03288869071033002,
+            "mean_interval_score": 0.4673166435486315,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 688,
+                "coverage": 0.877906976744186,
+                "mean_width": 0.5866424598796076,
+                "mean_interval_score": 0.6535029175453061
+              },
+              "compact": {
+                "n": 11584,
+                "coverage": 0.5046616022099447,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.4562586189880557
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.4721174605083868,
+              0.4613908123155481
+            ]
+          }
+        },
+        "0.9": {
+          "pooled": {
+            "n": 12272,
+            "coverage": 0.8296121251629727,
+            "mean_width": 0.07207382470369339,
+            "mean_interval_score": 0.6880777478218079,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 688,
+                "coverage": 0.24854651162790697,
+                "mean_width": 0.11999999731779099,
+                "mean_interval_score": 2.1525580883026123
+              },
+              "compact": {
+                "n": 11584,
+                "coverage": 0.8641229281767956,
+                "mean_width": 0.06922738254070282,
+                "mean_interval_score": 0.601098895072937
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.6591008986745562,
+              0.7224250535170237
+            ]
+          },
+          "issue_block": {
+            "n": 12272,
+            "coverage": 0.9166395045632334,
+            "mean_width": 0.2118685096502304,
+            "mean_interval_score": 0.5364447236061096,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 688,
+                "coverage": 0.6700581395348837,
+                "mean_width": 0.3799999952316284,
+                "mean_interval_score": 1.0204070806503296
+              },
+              "compact": {
+                "n": 11584,
+                "coverage": 0.9312845303867403,
+                "mean_width": 0.20188277959823608,
+                "mean_interval_score": 0.5077011585235596
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.5048585278647286,
+              0.5742003420988718
+            ]
+          },
+          "regime_block": {
+            "n": 12272,
+            "coverage": 0.9119132985658409,
+            "mean_width": 0.12613427416680106,
+            "mean_interval_score": 0.5829139683101778,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 688,
+                "coverage": 0.9869186046511628,
+                "mean_width": 0.7328052734089798,
+                "mean_interval_score": 0.744142476231033
+              },
+              "compact": {
+                "n": 11584,
+                "coverage": 0.9074585635359116,
+                "mean_width": 0.09010270929468271,
+                "mean_interval_score": 0.573338242011011
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.5573524523185867,
+              0.6134578933245752
+            ]
+          }
+        },
+        "0.95": {
+          "pooled": {
+            "n": 12272,
+            "coverage": 0.9080019556714471,
+            "mean_width": 0.1906420737504959,
+            "mean_interval_score": 0.9098078608512878,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 688,
+                "coverage": 0.6002906976744186,
+                "mean_width": 0.3399999439716339,
+                "mean_interval_score": 1.9132566452026367
+              },
+              "compact": {
+                "n": 11584,
+                "coverage": 0.9262776243093923,
+                "mean_width": 0.18177135288715363,
+                "mean_interval_score": 0.8502107858657837
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.8423716851643154,
+              0.9904593825340271
+            ]
+          },
+          "issue_block": {
+            "n": 12272,
+            "coverage": 0.9452411994784876,
+            "mean_width": 0.316923052072525,
+            "mean_interval_score": 0.6866427063941956,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 688,
+                "coverage": 0.8633720930232558,
+                "mean_width": 0.5697383880615234,
+                "mean_interval_score": 0.8918313384056091
+              },
+              "compact": {
+                "n": 11584,
+                "coverage": 0.950103591160221,
+                "mean_width": 0.3019077777862549,
+                "mean_interval_score": 0.6744561195373535
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.6401795063699994,
+              0.7423344651858012
+            ]
+          },
+          "regime_block": {
+            "n": 12272,
+            "coverage": 0.9473598435462842,
+            "mean_width": 0.2991134195905446,
+            "mean_interval_score": 0.7116949308112338,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 688,
+                "coverage": 0.9927325581395349,
+                "mean_width": 0.7571802499465817,
+                "mean_interval_score": 0.7717151319348189
+              },
+              "compact": {
+                "n": 11584,
+                "coverage": 0.9446650552486188,
+                "mean_width": 0.27190779292575235,
+                "mean_interval_score": 0.7081301951091424
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.6626016156397581,
+              0.7704294277308118
+            ]
+          }
+        }
+      }
+    },
+    "forward_holdout_168": {
+      "category": "STRICT HISTORICAL REPLAY",
+      "issues": 6,
+      "excluded": [
+        "2026-11-22"
+      ],
+      "point": {
+        "n": 5274,
+        "mae": 0.0550910085439682,
+        "rmse": 0.11776784062385559,
+        "bias": 0.04179180786013603
+      },
+      "by_regime": {
+        "open": {
+          "n": 0,
+          "mae": null,
+          "rmse": null,
+          "bias": null
+        },
+        "mixed": {
+          "n": 385,
+          "mae": 0.14072726666927338,
+          "rmse": 0.17253044247627258,
+          "bias": 0.10166233777999878
+        },
+        "compact": {
+          "n": 4889,
+          "mae": 0.04834730923175812,
+          "rmse": 0.11232704669237137,
+          "bias": 0.03707711771130562
+        }
+      },
+      "intervals": {
+        "0.5": {
+          "pooled": {
+            "n": 5274,
+            "coverage": 0.4076602199469094,
+            "mean_width": 0.0,
+            "mean_interval_score": 0.2203640341758728,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 385,
+                "coverage": 0.01038961038961039,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.5629090666770935
+              },
+              "compact": {
+                "n": 4889,
+                "coverage": 0.4389445694416036,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.19338923692703247
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.22039102266232172
+            ]
+          },
+          "issue_block": {
+            "n": 5274,
+            "coverage": 0.4076602199469094,
+            "mean_width": 0.0,
+            "mean_interval_score": 0.2203640341758728,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 385,
+                "coverage": 0.01038961038961039,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.5629090666770935
+              },
+              "compact": {
+                "n": 4889,
+                "coverage": 0.4389445694416036,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.19338923692703247
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.22039102266232172
+            ]
+          },
+          "regime_block": {
+            "n": 5274,
+            "coverage": 0.43856655290102387,
+            "mean_width": 0.014599923286014857,
+            "mean_interval_score": 0.21183162037061387,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 385,
+                "coverage": 0.43376623376623374,
+                "mean_width": 0.19999998807907104,
+                "mean_interval_score": 0.44602597162321017
+              },
+              "compact": {
+                "n": 4889,
+                "coverage": 0.4389445694416036,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.19338923435460864
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.2118579594419372
+            ]
+          }
+        },
+        "0.8": {
+          "pooled": {
+            "n": 5274,
+            "coverage": 0.5860826697004171,
+            "mean_width": 0.027038276195526123,
+            "mean_interval_score": 0.4695487916469574,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 385,
+                "coverage": 0.06753246753246753,
+                "mean_width": 0.039999961853027344,
+                "mean_interval_score": 1.252987027168274
+              },
+              "compact": {
+                "n": 4889,
+                "coverage": 0.626917570055226,
+                "mean_width": 0.0260175671428442,
+                "mean_interval_score": 0.4078543782234192
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.4696166018644969
+            ]
+          },
+          "issue_block": {
+            "n": 5274,
+            "coverage": 0.5860826697004171,
+            "mean_width": 0.027038276195526123,
+            "mean_interval_score": 0.4695487916469574,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 385,
+                "coverage": 0.06753246753246753,
+                "mean_width": 0.039999961853027344,
+                "mean_interval_score": 1.252987027168274
+              },
+              "compact": {
+                "n": 4889,
+                "coverage": 0.626917570055226,
+                "mean_width": 0.0260175671428442,
+                "mean_interval_score": 0.4078543782234192
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.4696166018644969
+            ]
+          },
+          "regime_block": {
+            "n": 5274,
+            "coverage": 0.47402351156617367,
+            "mean_width": 0.042599546435230104,
+            "mean_interval_score": 0.49360445958050453,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 385,
+                "coverage": 0.9194805194805195,
+                "mean_width": 0.583558462076373,
+                "mean_interval_score": 0.6222597478659122
+              },
+              "compact": {
+                "n": 4889,
+                "coverage": 0.4389445694416036,
+                "mean_width": 0.0,
+                "mean_interval_score": 0.4834730858865218
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.49367379742349965
+            ]
+          }
+        },
+        "0.9": {
+          "pooled": {
+            "n": 5274,
+            "coverage": 0.7963594994311718,
+            "mean_width": 0.07428137958049774,
+            "mean_interval_score": 0.7093970775604248,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 385,
+                "coverage": 0.2701298701298701,
+                "mean_width": 0.12000000476837158,
+                "mean_interval_score": 1.8774025440216064
+              },
+              "compact": {
+                "n": 4889,
+                "coverage": 0.8377991409286153,
+                "mean_width": 0.0706811174750328,
+                "mean_interval_score": 0.6174187064170837
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.7095206131537756
+            ]
+          },
+          "issue_block": {
+            "n": 5274,
+            "coverage": 0.9055745164960182,
+            "mean_width": 0.21572810411453247,
+            "mean_interval_score": 0.4861869215965271,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 385,
+                "coverage": 0.7194805194805195,
+                "mean_width": 0.3800000548362732,
+                "mean_interval_score": 0.8646754026412964
+              },
+              "compact": {
+                "n": 4889,
+                "coverage": 0.9202290857025976,
+                "mean_width": 0.2027920037508011,
+                "mean_interval_score": 0.4563816785812378
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.4862561623255412
+            ]
+          },
+          "regime_block": {
+            "n": 5274,
+            "coverage": 0.8794084186575654,
+            "mean_width": 0.13806786545251054,
+            "mean_interval_score": 0.589376215740705,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 385,
+                "coverage": 0.9922077922077922,
+                "mean_width": 0.7310909568102328,
+                "mean_interval_score": 0.7383636755989743
+              },
+              "compact": {
+                "n": 4889,
+                "coverage": 0.8705256698711393,
+                "mean_width": 0.09136835836052383,
+                "mean_interval_score": 0.5776437199244984
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.5894996960679827
+            ]
+          }
+        },
+        "0.95": {
+          "pooled": {
+            "n": 5274,
+            "coverage": 0.8892681076981418,
+            "mean_width": 0.19416947662830353,
+            "mean_interval_score": 0.8173021078109741,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 385,
+                "coverage": 0.6597402597402597,
+                "mean_width": 0.3399999141693115,
+                "mean_interval_score": 1.550390362739563
+              },
+              "compact": {
+                "n": 4889,
+                "coverage": 0.9073430149314788,
+                "mean_width": 0.18268556892871857,
+                "mean_interval_score": 0.7595726847648621
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.8174578249454498
+            ]
+          },
+          "issue_block": {
+            "n": 5274,
+            "coverage": 0.9529768676526356,
+            "mean_width": 0.3220970928668976,
+            "mean_interval_score": 0.5735949277877808,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 385,
+                "coverage": 0.9142857142857143,
+                "mean_width": 0.5670129656791687,
+                "mean_interval_score": 0.7561038136482239
+              },
+              "compact": {
+                "n": 4889,
+                "coverage": 0.9560237267334833,
+                "mean_width": 0.3028103709220886,
+                "mean_interval_score": 0.5592226386070251
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.5736796408891678
+            ]
+          },
+          "regime_block": {
+            "n": 5274,
+            "coverage": 0.9505119453924915,
+            "mean_width": 0.3081835323311092,
+            "mean_interval_score": 0.6026848813954698,
+            "regimes": {
+              "open": {
+                "n": 0,
+                "coverage": null,
+                "mean_width": null,
+                "mean_interval_score": null
+              },
+              "mixed": {
+                "n": 385,
+                "coverage": 0.9948051948051948,
+                "mean_width": 0.7573766458731193,
+                "mean_interval_score": 0.765688326258164
+              },
+              "compact": {
+                "n": 4889,
+                "coverage": 0.9470239312742892,
+                "mean_width": 0.2728103785749885,
+                "mean_interval_score": 0.5898486518450223
+              }
+            },
+            "seven_issue_block_mean_scores": [
+              0.6027905148902866
+            ]
+          }
+        }
+      }
+    }
+  },
+  "historical_baselines": {
+    "category": "RETROSPECTIVE HINDCAST",
+    "cnn_test_issues": 12,
+    "sic": {
+      "24": {
+        "cnn": {
+          "n": 12755,
+          "mae": 0.013769797049462795,
+          "rmse": 0.027832191437482834,
+          "bias": -0.0002618048747535795
+        },
+        "persistence": {
+          "n": 12755,
+          "mae": 0.012805173173546791,
+          "rmse": 0.02813154272735119,
+          "bias": 0.0011281849583610892
+        }
+      },
+      "72": {
+        "cnn": {
+          "n": 12685,
+          "mae": 0.02470887452363968,
+          "rmse": 0.049813881516456604,
+          "bias": -0.003559841774404049
+        },
+        "persistence": {
+          "n": 12685,
+          "mae": 0.021139927208423615,
+          "rmse": 0.048950351774692535,
+          "bias": 0.0012219155905768275
+        }
+      },
+      "168": {
+        "cnn": {
+          "n": 12658,
+          "mae": 0.0350036546587944,
+          "rmse": 0.06955450028181076,
+          "bias": -0.010034916922450066
+        },
+        "persistence": {
+          "n": 12658,
+          "mae": 0.02734002098441124,
+          "rmse": 0.06705724447965622,
+          "bias": -0.0012253116583451629
+        }
+      }
+    },
+    "dated_radial_regions": {
+      "24": {
+        "n": 11,
+        "test_icebergs": [
+          "A23A",
+          "A76C"
+        ],
+        "models": {
+          "position_persistence": {
+            "fde_km": 5.7231778582866895,
+            "median_error_km": 4.381769397269319,
+            "paired_delta_vs_velocity_km": -1.1601574725776411,
+            "calibration_n": 3,
+            "regions": {
+              "80": {
+                "radius_km": 9.791524912815571,
+                "test_coverage": 0.8181818181818182,
+                "absolute_coverage_error": 0.018181818181818188
+              },
+              "95": {
+                "radius_km": 9.791524912815571,
+                "test_coverage": 0.8181818181818182,
+                "absolute_coverage_error": 0.13181818181818172
+              }
+            }
+          },
+          "constant_velocity": {
+            "fde_km": 6.8833353308643295,
+            "median_error_km": 3.146983354024356,
+            "paired_delta_vs_velocity_km": 0.0,
+            "calibration_n": 3,
+            "regions": {
+              "80": {
+                "radius_km": 5.382508140521917,
+                "test_coverage": 0.7272727272727273,
+                "absolute_coverage_error": 0.07272727272727275
+              },
+              "95": {
+                "radius_km": 5.382508140521917,
+                "test_coverage": 0.7272727272727273,
+                "absolute_coverage_error": 0.22272727272727266
+              }
+            }
+          },
+          "current_only": {
+            "fde_km": 5.134387746675623,
+            "median_error_km": 3.3784081227148275,
+            "paired_delta_vs_velocity_km": -1.7489475841887059,
+            "calibration_n": 3,
+            "regions": {
+              "80": {
+                "radius_km": 5.078341826084036,
+                "test_coverage": 0.7272727272727273,
+                "absolute_coverage_error": 0.07272727272727275
+              },
+              "95": {
+                "radius_km": 5.078341826084036,
+                "test_coverage": 0.7272727272727273,
+                "absolute_coverage_error": 0.22272727272727266
+              }
+            }
+          },
+          "wind_current": {
+            "fde_km": 12.313233733826166,
+            "median_error_km": 14.046029017641146,
+            "paired_delta_vs_velocity_km": 5.429898402961835,
+            "calibration_n": 3,
+            "regions": {
+              "80": {
+                "radius_km": 9.285096589582826,
+                "test_coverage": 0.2727272727272727,
+                "absolute_coverage_error": 0.5272727272727273
+              },
+              "95": {
+                "radius_km": 9.285096589582826,
+                "test_coverage": 0.2727272727272727,
+                "absolute_coverage_error": 0.6772727272727272
+              }
+            }
+          }
+        }
+      },
+      "48": {
+        "n": 7,
+        "test_icebergs": [
+          "A23A",
+          "A76C"
+        ],
+        "models": {
+          "position_persistence": {
+            "fde_km": 4.845708721590759,
+            "median_error_km": 2.382306444251579,
+            "paired_delta_vs_velocity_km": -1.3551225470293686,
+            "calibration_n": 2,
+            "regions": {
+              "80": {
+                "radius_km": 14.430566641540873,
+                "test_coverage": 0.8571428571428571,
+                "absolute_coverage_error": 0.05714285714285705
+              },
+              "95": {
+                "radius_km": 14.430566641540873,
+                "test_coverage": 0.8571428571428571,
+                "absolute_coverage_error": 0.09285714285714286
+              }
+            }
+          },
+          "constant_velocity": {
+            "fde_km": 6.200831268620127,
+            "median_error_km": 5.904352993255436,
+            "paired_delta_vs_velocity_km": 0.0,
+            "calibration_n": 2,
+            "regions": {
+              "80": {
+                "radius_km": 6.011704619592366,
+                "test_coverage": 0.5714285714285714,
+                "absolute_coverage_error": 0.22857142857142865
+              },
+              "95": {
+                "radius_km": 6.011704619592366,
+                "test_coverage": 0.5714285714285714,
+                "absolute_coverage_error": 0.37857142857142856
+              }
+            }
+          },
+          "current_only": {
+            "fde_km": 6.506514524899321,
+            "median_error_km": 3.615910685147493,
+            "paired_delta_vs_velocity_km": 0.30568325627919296,
+            "calibration_n": 2,
+            "regions": {
+              "80": {
+                "radius_km": 9.588781058316847,
+                "test_coverage": 0.8571428571428571,
+                "absolute_coverage_error": 0.05714285714285705
+              },
+              "95": {
+                "radius_km": 9.588781058316847,
+                "test_coverage": 0.8571428571428571,
+                "absolute_coverage_error": 0.09285714285714286
+              }
+            }
+          },
+          "wind_current": {
+            "fde_km": 21.89805261636248,
+            "median_error_km": 23.19657634065669,
+            "paired_delta_vs_velocity_km": 15.697221347742357,
+            "calibration_n": 2,
+            "regions": {
+              "80": {
+                "radius_km": 14.036960824301657,
+                "test_coverage": 0.14285714285714285,
+                "absolute_coverage_error": 0.6571428571428573
+              },
+              "95": {
+                "radius_km": 14.036960824301657,
+                "test_coverage": 0.14285714285714285,
+                "absolute_coverage_error": 0.8071428571428572
+              }
+            }
+          }
+        }
+      },
+      "72": {
+        "n": 5,
+        "test_icebergs": [
+          "A23A",
+          "A76C"
+        ],
+        "models": {
+          "position_persistence": {
+            "fde_km": 4.533404029652589,
+            "median_error_km": 2.9524024510783824,
+            "paired_delta_vs_velocity_km": -6.344876213903208,
+            "calibration_n": 3,
+            "regions": {
+              "80": {
+                "radius_km": 16.89489329074057,
+                "test_coverage": 1.0,
+                "absolute_coverage_error": 0.19999999999999996
+              },
+              "95": {
+                "radius_km": 16.89489329074057,
+                "test_coverage": 1.0,
+                "absolute_coverage_error": 0.050000000000000044
+              }
+            }
+          },
+          "constant_velocity": {
+            "fde_km": 10.878280243555798,
+            "median_error_km": 9.822806904613206,
+            "paired_delta_vs_velocity_km": 0.0,
+            "calibration_n": 3,
+            "regions": {
+              "80": {
+                "radius_km": 14.041464302696848,
+                "test_coverage": 0.8,
+                "absolute_coverage_error": 0.0
+              },
+              "95": {
+                "radius_km": 14.041464302696848,
+                "test_coverage": 0.8,
+                "absolute_coverage_error": 0.1499999999999999
+              }
+            }
+          },
+          "current_only": {
+            "fde_km": 3.7465318584633858,
+            "median_error_km": 3.837992396488988,
+            "paired_delta_vs_velocity_km": -7.131748385092412,
+            "calibration_n": 3,
+            "regions": {
+              "80": {
+                "radius_km": 14.178652790168456,
+                "test_coverage": 1.0,
+                "absolute_coverage_error": 0.19999999999999996
+              },
+              "95": {
+                "radius_km": 14.178652790168456,
+                "test_coverage": 1.0,
+                "absolute_coverage_error": 0.050000000000000044
+              }
+            }
+          },
+          "wind_current": {
+            "fde_km": 32.906983542839,
+            "median_error_km": 32.712167829755984,
+            "paired_delta_vs_velocity_km": 22.028703299283205,
+            "calibration_n": 3,
+            "regions": {
+              "80": {
+                "radius_km": 20.662734762185988,
+                "test_coverage": 0.0,
+                "absolute_coverage_error": 0.8
+              },
+              "95": {
+                "radius_km": 20.662734762185988,
+                "test_coverage": 0.0,
+                "absolute_coverage_error": 0.95
+              }
+            }
+          }
+        }
+      }
+    },
+    "wind_common_subset": {
+      "24": {
+        "pairs": 11,
+        "position_persistence": 5.723177858286591,
+        "constant_velocity": 6.883335330864202,
+        "current_only": 5.134387746675558,
+        "wind_current": 12.313233733826197,
+        "wind_only": 12.074256237138485
+      },
+      "48": {
+        "pairs": 7,
+        "position_persistence": 4.845708721590657,
+        "constant_velocity": 6.200831268620076,
+        "current_only": 6.506514524899205,
+        "wind_current": 21.898052616362527,
+        "wind_only": 21.2098566030654
+      },
+      "72": {
+        "pairs": 5,
+        "position_persistence": 4.533404029652448,
+        "constant_velocity": 10.878280243555636,
+        "current_only": 3.746531858463173,
+        "wind_current": 32.9069835428395,
+        "wind_only": 32.76928600918263
+      }
+    },
+    "dated_endpoint_distance_km": {
+      "24": {
+        "endpoints": 11,
+        "bergs": 2,
+        "position_persistence": 5.723177858286591,
+        "constant_velocity": 6.883335330864202,
+        "current_only": 5.134387746675558,
+        "wind_current": 12.313233733826197
+      },
+      "48": {
+        "endpoints": 7,
+        "bergs": 2,
+        "position_persistence": 4.845708721590657,
+        "constant_velocity": 6.200831268620076,
+        "current_only": 6.506514524899205,
+        "wind_current": 21.898052616362527
+      },
+      "72": {
+        "endpoints": 5,
+        "bergs": 2,
+        "position_persistence": 4.533404029652448,
+        "constant_velocity": 10.878280243555636,
+        "current_only": 3.746531858463173,
+        "wind_current": 32.9069835428395
+      }
+    }
+  },
+  "exact_drift": [
+    {
+      "hours": 24,
+      "date_pairs": 32,
+      "ids": 6,
+      "strict_joint": 0,
+      "retrospective_joint": 0,
+      "exact_trajectory_strict": 0,
+      "exact_trajectory_retrospective": 0,
+      "status": "NOT EVALUABLE"
+    },
+    {
+      "hours": 48,
+      "date_pairs": 32,
+      "ids": 7,
+      "strict_joint": 0,
+      "retrospective_joint": 0,
+      "exact_trajectory_strict": 0,
+      "exact_trajectory_retrospective": 0,
+      "status": "NOT EVALUABLE"
+    },
+    {
+      "hours": 72,
+      "date_pairs": 32,
+      "ids": 7,
+      "strict_joint": 0,
+      "retrospective_joint": 0,
+      "exact_trajectory_strict": 0,
+      "exact_trajectory_retrospective": 0,
+      "status": "NOT EVALUABLE"
+    }
+  ],
+  "synthetic": {
+    "category": "SYNTHETIC / SIMULATION",
+    "historical_cases": 0,
+    "truth_realizations": 24,
+    "conditional_on_one_issue": true,
+    "sic_ensemble_crps": {
+      "24": 0.017176320028556815,
+      "48": 0.03222703101039166,
+      "72": 0.025408610123519696
+    }
+  }
+}

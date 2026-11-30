@@ -98,3 +98,14 @@ Report original-position date pairs separately from exact-hour hindcast and issu
 ## Environmental matching, 29 November 2026
 
 Checkpoint `d44eb6f` registered a separate retrospective development-only endpoint coverage diagnostic. Use the existing training issue dates, native quality flags, a complete pair of geographic vector components and both endpoints for counting. Preserve date-only telemetry as date-only. Never use reanalysis, the later final SIC vintage or a forecast initialization clock as proof of decision-time availability. Numerical endpoint coverage and exact-hour eligibility are reported separately. Direct native-grid SIC resampling is a sensitivity analysis on the identical positions. The joint route experiment remains blocked. [Selection, counts and limitations](ENVIRONMENTAL_DATA_ACQUISITION.md)
+
+## Scientific Validation Phase 3 · Historical forecast verification
+
+Registration `5d511cf` fixed November 16–22 midnight UTC issue dates, horizons, interval levels, the primary paired contrast and blocking rule before fetching the forward targets. The October issues remain a previously examined replication set. December 3 remains independently reserved.
+
+- **STRICT HISTORICAL REPLAY** uses the Weddell G10016 retained vintage with the latest completed measurement window released at each issue. A missing target day excludes that case. Match the daily composite on the exact target date and require release by the evaluation cutoff. Apply the same water, QA and interpolation masks to every competitor. Use calibration labels released by October 16 at 00 UTC. Classify regimes from the input SIC at 0.15 and 0.80.
+- **RETROSPECTIVE HINDCAST** uses a frozen CNN checkpoint and persistence on the same 2023 final-product test cells. Keep the exploratory date-spaced iceberg distances and validation-fitted radial regions in their own tables. Only genuine time-qualified observations may enter exact forecast-horizon drift metrics.
+- **SYNTHETIC / SIMULATION** scores the existing 24-member SIC distribution on its separate configured simulator blocks. Report empirical CRPS here. Historical interval endpoints alone leave the full predictive distribution unidentified.
+- The primary 72 h, 80% comparison uses mean interval score and reports coverage and width on exactly the same cases. Grid-cell counts describe spatial coverage. Seven consecutive November issues give one calendar block, insufficient for event-based confidence bounds. Freeze any multi-season replication before inspecting its targets.
+
+[Historical forecast verification](HISTORICAL_FORECAST_VERIFICATION.md) · [Calibration results](FORECAST_CALIBRATION_EVALUATION.md)
