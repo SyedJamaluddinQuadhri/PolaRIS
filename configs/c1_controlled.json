@@ -1,0 +1,28 @@
+{
+  "label": "SYNTHETIC / CONTROLLED SIMULATION",
+  "study": "Test whether shared convergence and southward drift dependence improves balanced routing over independently pairing the same marginal forecasts.",
+  "regimes": {"opposing": -0.8, "near_independent": 0.0, "weak": 0.2, "moderate": 0.55, "strong": 0.9},
+  "episode_count_per_regime": 48,
+  "members": 24,
+  "development_seed": 59,
+  "forecast_seed": 49621,
+  "truth_seed": 80713,
+  "permutation_seed": 30223,
+  "bootstrap_seed": 57439,
+  "bootstrap_replicates": 10000,
+  "simulator": "Original Weddell geometry and forcing coefficients, zero-start Gaussian AR(1) coefficient 0.89 and innovation SD 0.456. SIC convergence driver rho*forcing + sqrt(1-rho^2)*independent. Wind, current and iceberg trajectory share the forcing driver. B1 permutes the intact wind-current-iceberg bundle independently of SIC. B0 uses original deterministic scenario.",
+  "corridors": [
+    {"id": "east_west", "case": "update", "start": [7, 2], "goal": [7, 21], "departure_hours": 2},
+    {"id": "northeast_short", "case": "initial", "start": [5, 3], "goal": [9, 16], "departure_hours": 4}
+  ],
+  "vessels": ["research", "ice-capable"],
+  "candidate_rule": "Before episodic replay, freeze the union of cell paths from the existing route_candidates search on the original 24-member coupled and deterministic development fixtures for each corridor and vessel. Independently replay all geometries with the existing strict gates and require intersection of feasible geometries for B0/B1/B2. B1/B2 timings must coincide. Sort by geometry and use existing balanced score and deterministic lexical tie-break. Forecast horizon is a last-arrival lead gate.",
+  "horizons_hours": [48, 72],
+  "tail_multipliers": [0, 1, 3],
+  "cvar_level": 0.9,
+  "forecast_sic_spread_factors": [0.7, 1.0, 1.3],
+  "sensitivity_design": "One factor at a time relative to east_west, research, 72 h, tail multiplier 1, spread factor 1. Strong regime reference is confirmatory; remaining strata exploratory. Phase 4A historical calibration excluded because issue-time reliability is unestablished. Perturb only forecast SIC deviations around the member mean at each cell/time and clip; truths unchanged.",
+  "primary": "Equal-weight mean of per-episode B1 minus B2 realized severity-hours at strong dependence under reference settings, among common-feasible attempts. Compare the two selected timed routes on the same independent single truth. Use a two-sided percentile paired bootstrap on episodes at 95%. No imputed losses for abstentions.",
+  "secondary": "Report median, sign fractions, choice differences, realized CVaR contrast, observed violations separately, predicted CVaR, distance/ETA, relative objective and runtime diagnostics. Interval only for primary. Retain every scenario and all abstentions.",
+  "realized_loss": "Existing realize() trapezoid coherent edge exposure evaluated on the forecast schedule. Hindcast constraint violation is separate, with no penalty or invented collision probability."
+}
