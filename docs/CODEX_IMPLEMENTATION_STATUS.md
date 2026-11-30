@@ -1,5 +1,15 @@
 # PolaRIS implementation status
 
+## Scientific validation Phase 4B · Independent paired simulation episodes · 30 November 2026
+
+Registered five dependence settings at `31e4eba` and froze four development route menus at `a1e250d`. Ran 240 independent evaluation episodes, each with 24 forecast members and independent truth. Exact marginal checks cover the entire SIC fields and joint wind–current–iceberg bundles. The strong-dependence reference changed five of 48 timed routes. Mean B1 minus B2 realized loss was +0.003482 severity-hours with a 95% paired interval of −0.000992 to +0.011788. Realized CVaR was identical. Results varied with dependence strength, spread and the tail objective. [Experiment](C1_CONTROLLED_COUPLING_EXPERIMENT.md) · [Statistical report](C1_STATISTICAL_EVALUATION.md)
+
+Executed `python -m scripts.evaluate_c1_controlled`, repeated it with `--output /tmp/polaris-c1-repeat`, regenerated the candidate menu with `--freeze-menu --output /tmp/polaris-c1-menu`, and compared both scientific outputs byte-for-byte with `cmp`. Ran `python -m scripts.benchmark_route_optimization --output /tmp/polaris-c1-exact.json`. The search matched 30/32 feasible exact objectives with a 17.44% maximum gap. All 36 feasibility decisions and all archived post-optimization fixture outputs matched. The experimental reranking uses one shared feasible menu with independent complete-route CVaR checks.
+
+`pytest -q tests/test_c1_controlled.py tests/test_coupling_ablation.py tests/test_evidence_routing.py tests/test_engine_regressions.py tests/test_science.py` passed 62 tests. The full `pytest -q` run passed 163 with five existing dependency deprecation warnings. The first runs detected an overly strict test assertion for integrated drift. The revised test checks the size of the registered forcing effect and the direction of the weaker displacement response. The experiment and frozen results were unchanged. `ruff check .` passed. `mypy --explicit-package-bases --ignore-missing-imports polaris scripts/evaluate_c1_controlled.py` passed on 29 files.
+
+Phase 4A's symmetric fit received no new operational endorsement. Strict historical joint eligibility remains zero. For Phase 5, extend the C2 stress tests with independently drawn, preregistered observation gaps and report abstention, replanning and paired exposure on the same route menus. Preserve the December 3 reservation.
+
 ## Scientific validation Phase 4A extension · 30 November 2026
 
 Verified that the checkout descends from `cfb6fc2` and that Phase 3 result files match that checkpoint. Registered four additional seasonal windows at `2ad3c49` and froze calibration at `33eb4b3`. The existing symmetric method won selection. The asymmetric secondary comparison gave narrower intervals and better aggregate scores at all horizons while mixed-ice undercoverage worsened. Persistence beat the frozen CNN on MAE and RMSE at all horizons in this extension. [Multi-season validation](MULTISEASON_SIC_VALIDATION.md)

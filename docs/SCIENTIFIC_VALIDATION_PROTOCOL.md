@@ -1,5 +1,7 @@
 # Scientific validation protocol for historical Antarctic navigation data
 
+The supplemental C1 experiment registered at `31e4eba` uses separate forecast and truth seed streams, five dependence regimes, and a route menu frozen at `a1e250d`. Its primary contrast is strong-regime B1 minus B2 realized severity-hours at the episode level. The historical contrast defined below retains its original direction. December 3 remains independently reserved. [Controlled simulation design](C1_CONTROLLED_COUPLING_EXPERIMENT.md) · [Statistical evaluation](C1_STATISTICAL_EVALUATION.md)
+
 **Eligibility decision, 24 November 2026.** The retained archives support issue-time SIC forecast verification, a small SIC-only route replay, and a separate prescribed-forcing drift hindcast. They supply **zero issue-time cases for a historical joint sea-ice and iceberg navigation experiment**. Even before checking publication or vessel reachability, the 2026 archive has zero same-berg origin–target day pairs at 24, 48 or 72 hours. The next feasible experiment is a descriptive SIC-only evidence-policy comparison on frozen issues and corridors.
 
 The issue ledger contains 71 UTC timestamps, with a separate decision column per corridor and objective. The summary also contains a 55-day 2023 origin ledger. Those origins have calendar dates only. [2026 eligibility table](../data/evaluation/scientific_validation/historical_issues.csv) · [Counts, source hashes and 2023 ledger](../data/evaluation/scientific_validation/eligibility_summary.json)

@@ -1,0 +1,17 @@
+{
+  "B0": {
+    "observations": 3120,
+    "total_seconds": 11.197114939150197,
+    "median_component_ms": 0.11970100058533717
+  },
+  "B1": {
+    "observations": 3120,
+    "total_seconds": 26.315110880055727,
+    "median_component_ms": 0.1174355002149241
+  },
+  "B2": {
+    "observations": 3120,
+    "total_seconds": 26.606175428107235,
+    "median_component_ms": 0.10951549847959541
+  }
+}
