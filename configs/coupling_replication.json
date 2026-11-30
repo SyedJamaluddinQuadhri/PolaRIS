@@ -1,0 +1,6 @@
+{
+  "category": "SYNTHETIC / SIMULATION",
+  "base": "coupling_ablation",
+  "forecast_seeds": [59, 26059],
+  "contrast": "Change only the forecast ensemble seed between runs. Retain the original held-out 24 simulator realizations, permutations, vessels, corridors, objectives and constraints. Within each run compare matched marginal forecasts and paired paths. Report both seeds regardless of sign. Seeds reuse the same truth and are not independent deployments."
+}
