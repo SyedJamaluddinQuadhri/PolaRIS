@@ -1,0 +1,83 @@
+{
+  "protocol": {
+    "category": "SYNTHETIC / SIMULATION",
+    "base": "coupling_ablation",
+    "forecast_seeds": [
+      59,
+      26059
+    ],
+    "contrast": "Change only the forecast ensemble seed between runs. Retain the original held-out 24 simulator realizations, permutations, vessels, corridors, objectives and constraints. Within each run compare matched marginal forecasts and paired paths. Report both seeds regardless of sign. Seeds reuse the same truth and are not independent deployments."
+  },
+  "paired_results": {
+    "59": {
+      "counts": {
+        "tied": 71,
+        "comparisons": 72,
+        "different_timed_path": 1,
+        "different_native_timed_path": 1,
+        "lower": 1
+      },
+      "by_tail_weight_multiplier": {
+        "0": {
+          "tied": 24,
+          "comparisons": 24,
+          "different_timed_path": 0,
+          "different_native_timed_path": 0
+        },
+        "1": {
+          "tied": 24,
+          "comparisons": 24,
+          "different_timed_path": 0,
+          "different_native_timed_path": 0
+        },
+        "3": {
+          "tied": 23,
+          "comparisons": 24,
+          "different_timed_path": 1,
+          "different_native_timed_path": 1,
+          "lower": 1
+        }
+      },
+      "mean_paired_realized_exposure_delta": -0.004971977037137163,
+      "conditional_block_bootstrap_95_interval": [
+        -0.006062188711259386,
+        -0.0038638186537438314
+      ]
+    },
+    "26059": {
+      "counts": {
+        "tied": 71,
+        "comparisons": 72,
+        "different_timed_path": 1,
+        "different_native_timed_path": 1,
+        "lower": 1
+      },
+      "by_tail_weight_multiplier": {
+        "0": {
+          "tied": 24,
+          "comparisons": 24,
+          "different_timed_path": 0,
+          "different_native_timed_path": 0
+        },
+        "1": {
+          "tied": 24,
+          "comparisons": 24,
+          "different_timed_path": 0,
+          "different_native_timed_path": 0
+        },
+        "3": {
+          "tied": 23,
+          "comparisons": 24,
+          "different_timed_path": 1,
+          "different_native_timed_path": 1,
+          "lower": 1
+        }
+      },
+      "mean_paired_realized_exposure_delta": -0.004971977037137163,
+      "conditional_block_bootstrap_95_interval": [
+        -0.006062188711259386,
+        -0.0038638186537438314
+      ]
+    }
+  }
+}

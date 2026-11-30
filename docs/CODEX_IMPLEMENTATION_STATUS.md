@@ -1,5 +1,74 @@
 # PolaRIS implementation status
 
+## Scientific validation Phase 4B · Controlled synthetic coupling · 30 November 2026
+
+### Phase completed
+
+Executed the registered 24-member permutation control and a separate 12-member composition sensitivity experiment. [Paired results and interpretation](CONTROLLED_COUPLING_REPLICATION.md)
+
+### Root cause
+
+At 24 members, the generator samples its entire fitting pool without replacement. Seed changes can alter independent pairings but leave the coupled empirical distribution invariant. At 12 members the seeds select different subsets.
+
+### Code changes
+
+Added two versioned replication configurations, a runner reusing the existing C1 ablation, a composition regression test and four full output reports. Forecasting, hazard, evidence and routing code remain at the verified baseline.
+
+### Verification
+
+Ran `python -m scripts.replicate_coupling` and `python -m scripts.replicate_coupling --subset`. Each produced two reports with 72 matched comparisons per report. Confirmed exact marginal preservation in every recorded pairing. `pytest -q tests/test_coupling_ablation.py` passed four tests. Final `pytest -q` passed 156 tests in 50.08 s with five dependency deprecation warnings. `ruff check .` passed. `mypy --explicit-package-bases --ignore-missing-imports polaris scripts/multiseason_sic.py scripts/replicate_coupling.py scripts/diagnose_compact_sic.py` passed on 31 files.
+
+### Scientific implications
+
+At 24 members both seeds gave 71 ties and one lower realized exposure for B2. At 12 members one seed gave 72 ties; the other gave 69 ties, two lower and one higher B2 exposure. Route changes concentrated at the highest tail-risk weight.
+
+### Remaining issues
+
+The comparisons share 24 simulated truths. Historical C1 route verification remains blocked by absent exact joint cases. The retrospective multi-season SIC results do not address operational input latency.
+
+### Next priority
+
+Preregister a bounded multi-season as-issued SIC archive study. Verify release availability and input age before opening verification targets; retain the December 3 reservation.
+
+## Scientific validation Phase 4A · Multi-season SIC verification · 30 November 2026
+
+### Phase completed
+
+Started at `cfb6fc2`. Registered the partitions, QA, estimators and selection rule at `f6dce4d`. Locked the fit at `b55d597` before acquiring any outcomes for the four test windows. Scored the selected policy once and checkpointed results at `62ed41a`. [Scientific report](MULTISEASON_SIC_EVALUATION.md)
+
+### Root cause
+
+The prior 72 h compact-ice calibration sample had 9,683 exact zeros in 11,487 residuals. Eleven of twelve issue-level 80th percentiles were zero. The two-stage estimator exactly reproduced the zero radius.
+
+### Code changes
+
+Added a seasonal registration, staged acquisition and evaluation script, retrospective regional arrays, source manifests, per-window metrics and tests. Added an offline diagnostic for the original compact-ice fit. Extended the scientific protocol. The original November artifacts are preserved.
+
+### Verification
+
+From the repository root with `/workspace/work/venv/bin` on PATH:
+
+| Command | Outcome |
+|---|---|
+| `python -m scripts.multiseason_sic calibration --acquire` | Acquired four calibration windows and selected baseline on four tied folds. |
+| `python -m scripts.multiseason_sic evaluation --acquire` | Acquired four held-out windows and scored 24 window/model/horizon combinations. Both partitions together used 88 source files, 32,669,454 bytes. |
+| `python -m scripts.diagnose_compact_sic` | Reproduced 72 h compact radius zero from archived calibration vintages. |
+| `pytest -q tests/test_multiseason_sic.py` | 4 passed in 1.80 s. |
+| `pytest -q` | 155 passed in 34.95 s before the supplementary synthetic control; five dependency warnings. |
+| `git diff --exit-code cfb6fc2 -- polaris data/evaluation/scientific_validation/forecast_verification configs/coupling_ablation.json` | Exit 0. |
+
+### Scientific implications
+
+Persistence beat the frozen CNN on MAE at 24, 72 and 168 h. Both methods exceeded 80% coverage on the equal-window aggregate. The candidate floor added no calibration-fold benefit. The four retrospective evaluation blocks cannot establish that the strict November calibration has improved.
+
+### Remaining issues
+
+Eight test origins are nested in four seasonal windows. Independent storm count is unknown. Final-product availability and sensor transition limit interpretation. No historical CRPS or joint route validation is supported. December 3 remains reserved.
+
+### Next priority
+
+Execute controlled C1 pairing comparisons against common held-out simulation truths.
+
 ## Scientific validation Phase 3 · Historical forecast verification · 30 November 2026
 
 ### Phase completed

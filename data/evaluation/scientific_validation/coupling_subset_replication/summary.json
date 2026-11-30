@@ -1,0 +1,84 @@
+{
+  "protocol": {
+    "category": "SYNTHETIC / SIMULATION",
+    "base": "coupling_ablation",
+    "forecast_seeds": [
+      59,
+      26059
+    ],
+    "contrast": "Supplementary analysis specified after the 24-member control. Within this experiment fix ensemble size at 12 and vary only the forecast seed, allowing actual subsets of the 24 fitting blocks. Reuse all designs and truths. Report both seeds and keep the 24-member results.",
+    "member_count": 12
+  },
+  "paired_results": {
+    "59": {
+      "counts": {
+        "tied": 72,
+        "comparisons": 72,
+        "different_timed_path": 0,
+        "different_native_timed_path": 0
+      },
+      "by_tail_weight_multiplier": {
+        "0": {
+          "tied": 24,
+          "comparisons": 24,
+          "different_timed_path": 0,
+          "different_native_timed_path": 0
+        },
+        "1": {
+          "tied": 24,
+          "comparisons": 24,
+          "different_timed_path": 0,
+          "different_native_timed_path": 0
+        },
+        "3": {
+          "tied": 24,
+          "comparisons": 24,
+          "different_timed_path": 0,
+          "different_native_timed_path": 0
+        }
+      },
+      "mean_paired_realized_exposure_delta": 0.0,
+      "conditional_block_bootstrap_95_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "26059": {
+      "counts": {
+        "tied": 69,
+        "comparisons": 72,
+        "different_timed_path": 3,
+        "different_native_timed_path": 5,
+        "lower": 2,
+        "higher": 1
+      },
+      "by_tail_weight_multiplier": {
+        "0": {
+          "tied": 24,
+          "comparisons": 24,
+          "different_timed_path": 0,
+          "different_native_timed_path": 0
+        },
+        "1": {
+          "tied": 24,
+          "comparisons": 24,
+          "different_timed_path": 0,
+          "different_native_timed_path": 2
+        },
+        "3": {
+          "tied": 21,
+          "comparisons": 24,
+          "different_timed_path": 3,
+          "different_native_timed_path": 3,
+          "lower": 2,
+          "higher": 1
+        }
+      },
+      "mean_paired_realized_exposure_delta": -0.00913967223261711,
+      "conditional_block_bootstrap_95_interval": [
+        -0.011339485501446485,
+        -0.006869610578198434
+      ]
+    }
+  }
+}
