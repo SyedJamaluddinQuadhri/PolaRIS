@@ -80,7 +80,8 @@ def exact_fixture(spec: dict) -> HazardField:
     return field(scenario, VESSELS[spec["vessel"]])
 
 
-def exact_case(spec: dict, *, strict: bool = True, evidence_gap: bool = False) -> dict:
+def exact_case(spec: dict, *, strict: bool = True, evidence_gap: bool = False,
+               start_cell: tuple[int, int] = (1, 0)) -> dict:
     """Exhaust all first-arrival walks under the production discrete edge model."""
     grid = exact_fixture(spec)
     if evidence_gap:
@@ -90,7 +91,7 @@ def exact_case(spec: dict, *, strict: bool = True, evidence_gap: bool = False) -
     vessel, scenario = grid.vessel, grid.scenario
     last_bin = spec["last_bin"]
     graph = RouteGraph(grid, strict=strict)
-    start, goal = (1, 0), (1, graph.columns - 1)
+    start, goal = start_cell, (1, graph.columns - 1)
     best: dict[RouteMode, tuple[float, Route]] = {}
     count = 0
 
