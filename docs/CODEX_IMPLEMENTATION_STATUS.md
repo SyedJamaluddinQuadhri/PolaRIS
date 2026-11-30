@@ -1,5 +1,13 @@
 # PolaRIS implementation status
 
+## Scientific validation Phase 5 · C2 evidence-aware routing · 30 November 2026
+
+Registered the shared-menu episode experiment at `6304d85` and froze the development choice at `7786b77`. B3 and its explanatory B4 disposition reduced unsupported selections from 215/336 to 64/336 and reduced recommendations from 320/336 to 169/336. All 169 paired accepted routes were identical. Equal-coverage rankings favored B3 at some coverage levels and B2 at the highest common coverage. Backup age gates exposed additional coverage or eligibility tradeoffs. [Validation and reproduction](C2_EVIDENCE_AWARE_VALIDATION.md) · [Risk–coverage results](C2_RISK_COVERAGE_EVALUATION.md)
+
+The retrospective audit verified 71 historical clock records. Strict joint eligibility remains zero. The two new exact-routing checks showed no feasibility discrepancy and a larger maximum approximation gap under an evidence mask. The production router remains unchanged. Six regression cases cover metadata timing, matched decisions, missingness, and abstention bookkeeping. Full suite 169 passed with five existing dependency warnings, focused suite 60 passed, Ruff and mypy passed, and the scientific outputs reproduced byte-for-byte. [Evidence and robustness audit](C2_OPERATIONAL_ROBUSTNESS.md)
+
+For Phase 6, preregister dynamic replanning with observation arrival, expiry, and loss using immutable issue snapshots. Compare retaining, rerouting, and requesting updates under explicit delay costs. Track forecast infeasibility, missing evidence, and verification feasibility separately.
+
 ## Scientific validation Phase 4B · Independent paired simulation episodes · 30 November 2026
 
 Registered five dependence settings at `31e4eba` and froze four development route menus at `a1e250d`. Ran 240 independent evaluation episodes, each with 24 forecast members and independent truth. Exact marginal checks cover the entire SIC fields and joint wind–current–iceberg bundles. The strong-dependence reference changed five of 48 timed routes. Mean B1 minus B2 realized loss was +0.003482 severity-hours with a 95% paired interval of −0.000992 to +0.011788. Realized CVaR was identical. Results varied with dependence strength, spread and the tail objective. [Experiment](C1_CONTROLLED_COUPLING_EXPERIMENT.md) · [Statistical report](C1_STATISTICAL_EVALUATION.md)

@@ -117,3 +117,7 @@ Registration `5d511cf` fixed November 16–22 midnight UTC issue dates, horizons
 The second seasonal holdout uses registration `2ad3c49` and frozen fit `33eb4b3`. Retain the scheduled dates after a 404 and mask the missing grid. Count only paired valid observations and report per-regime support by window. The December 3 reservation remains outside this experiment. [Multi-season validation](MULTISEASON_SIC_VALIDATION.md)
 
 Registration `f6dce4d` fixes eight observation-date windows, the common mask, the interval-score selection rule and temporal blocking. The calibration-only selection was sealed at `b55d597`. Final-product results carry the RETROSPECTIVE HINDCAST label. December 3 remains independently reserved. [Protocol and results](MULTISEASON_SIC_EVALUATION.md)
+
+## Independent C2 observation-gap episodes
+
+Registration `6304d85` and development checkpoint `7786b77` govern the matched-menu C2 comparison. Stratify bootstrap resampling by degradation regime, retain abstentions, compare identical accepted cases, and keep hypothetical decision cost distinct from realized severity. Do not treat source-quality compliance or simulated feasibility as Antarctic safety validation. December 3 remains independently reserved. [C2 protocol and results](C2_EVIDENCE_AWARE_VALIDATION.md)
