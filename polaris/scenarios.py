@@ -127,16 +127,20 @@ def initial_iceberg_position(case: Case) -> np.ndarray:
 
 def simulated_environment(blocks: np.ndarray, case: Case) -> tuple[np.ndarray, ...]:
     data = fixture()
-    observed, _, _ = observed_grid()
     common = data["common"][blocks]
-    ice_noise = data["sic_residual"][blocks]
-    berg_noise = data["berg_residual"][blocks]
+    return forcing_environment(common, common, data["sic_residual"][blocks], data["berg_residual"][blocks], case)
+
+
+def forcing_environment(common: np.ndarray, convergence: np.ndarray, ice_noise: np.ndarray,
+                        berg_noise: np.ndarray, case: Case) -> tuple[np.ndarray, ...]:
+    """Map coherent forcing and convergence histories to the Weddell fixture."""
+    observed, _, _ = observed_grid()
     progress = np.sqrt(LEADS / 72)
     # Shared ice convergence / drift driver, plus contiguous variable-specific residuals.
     wind = np.stack([2.8 + .95 * common, 2.1 + 1.7 * common], axis=-1)
     current = np.stack([.05 + .022 * common, -.23 - .095 * common], axis=-1)
     sensitivity = .35 + .65 * np.exp(-(((X - 13) / 8.0) ** 2 + ((Y - 7.5) / 4.5) ** 2))
-    anomaly = (.103 * common + .041 * ice_noise) * progress[None]
+    anomaly = (.103 * convergence + .041 * ice_noise) * progress[None]
     sic = persistence(observed, LEADS)[None] + anomaly[..., None, None] * sensitivity
     sic = np.clip(sic, 0, 1)
     # Projected m/s residual drift. Integrating it keeps adjacent positions consistent
