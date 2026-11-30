@@ -1,0 +1,21 @@
+{
+  "label": "SYNTHETIC / CONTROLLED SIMULATION",
+  "development_seed": 92351,
+  "evaluation_seed": 62387,
+  "bootstrap_seed": 38381,
+  "development_per_regime": 8,
+  "evaluation_per_regime": 16,
+  "members": 24,
+  "rho": 0.55,
+  "corridor": "east_west",
+  "vessel": "research",
+  "departure_hours": 2,
+  "horizon_hours": 72,
+  "cvar": 0.9,
+  "thresholds": [[120, 96], [96, 72], [144, 120]],
+  "regimes": ["fresh", "review_age", "boundary_age", "severe_age", "unknown_clock", "late_release", "missing_berg", "missing_sic", "local_gap", "partial_metadata", "quality_flag", "derived_sic", "missing_forcing_metadata", "missing_forcing_numbers", "moderate_conflict", "strong_conflict", "contradiction", "multiple", "random_quality", "high_hazard_fresh", "high_hazard_low_quality"],
+  "rule": "Use Phase 4B frozen east-west research geometries and independent forecast/truth streams. Hold forecast fields identical across policies per episode. Freeze production B3 as primary. Explore age gates on development using unsupported acceptances plus opportunity-missed cases relative to the fixed audit; select minimum mean count, ties favor production. Evaluate all three gates descriptively. B4 explains B3 dispositions.",
+  "unsupported": "Timed occupied and diagonal clearance cells require direct unflagged observations and observed/released UTC timestamps at or before issue, SIC age <=120h, iceberg age <=96h, forcing metadata and no unresolved strong or contradictory source conflict. Moderate conflict triggers audit caution only. The fixed audit applies to all policies including development alternatives.",
+  "delimiters": "Local gap covers rows 7-9 at columns 11-13. Stale and quality modifiers affect observations only. High-hazard scenarios add 0.20 SIC to forecast and truth with clipping. Random quality chooses fresh or severe by a separate stream.",
+  "metrics": "Bootstrap paired episode differences within regime with 5000 samples for rates and joint realized loss (ratio of bootstrapped paired sum and joint selections). Report rates over all attempts and selections. Rank accepted routes by predicted CVaR for exact matched coverage subject to availability. Utility sensitivity uses abstention costs [1,3,6,10] severity-hour equivalents. No physical loss for abstentions."
+}
