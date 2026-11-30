@@ -1,0 +1,138 @@
+{
+  "sha256": "6cd5f740bbe0bd0959c019151e20d5ab4448c1c8ac3f97b8d5f2f1124caaaaf8",
+  "records": [
+    {
+      "product": "NSIDC G02202 SIC",
+      "version": "v06r00",
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02202_V6/south/daily/2024/sic_pss25_20241113_F17_v06r00.nc",
+      "retrieved_at": "2026-11-30T05:08:25.226270+00:00",
+      "http_last_modified": "Thu, 18 Dec 2025 21:18:00 GMT",
+      "sha256": "153d36295adabf15923cce303035bed9debde6f99f17351e537263c9c2799df9",
+      "bytes": 411891,
+      "filename": "sic_pss25_20241113_F17_v06r00.nc",
+      "date": "2024-11-13",
+      "created": "2025-10-01T02:05:50Z"
+    },
+    {
+      "product": "NSIDC G02202 SIC",
+      "version": "v06r00",
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02202_V6/south/daily/2024/sic_pss25_20241114_F17_v06r00.nc",
+      "retrieved_at": "2026-11-30T05:08:25.080472+00:00",
+      "http_last_modified": "Thu, 18 Dec 2025 21:17:52 GMT",
+      "sha256": "15f432d9744b69d2d790b1ecc8e7223f7ea3bc5eb30690cc0c961a574c2e192b",
+      "bytes": 406920,
+      "filename": "sic_pss25_20241114_F17_v06r00.nc",
+      "date": "2024-11-14",
+      "created": "2025-10-01T02:05:51Z"
+    },
+    {
+      "product": "NSIDC G02202 SIC",
+      "version": "v06r00",
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02202_V6/south/daily/2024/sic_pss25_20241115_F17_v06r00.nc",
+      "retrieved_at": "2026-11-30T05:08:25.153195+00:00",
+      "http_last_modified": "Thu, 18 Dec 2025 21:18:00 GMT",
+      "sha256": "409258dbf39c409012e1d1a8f6f7805fb757030bb111d74d516c8de31fa5c4b9",
+      "bytes": 409082,
+      "filename": "sic_pss25_20241115_F17_v06r00.nc",
+      "date": "2024-11-15",
+      "created": "2025-10-01T02:05:51Z"
+    },
+    {
+      "product": "NSIDC G02202 SIC",
+      "version": "v06r00",
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02202_V6/south/daily/2024/sic_pss25_20241116_F17_v06r00.nc",
+      "retrieved_at": "2026-11-30T05:08:25.164635+00:00",
+      "http_last_modified": "Thu, 18 Dec 2025 21:17:55 GMT",
+      "sha256": "84e419f1a839fb5e52d66bbc2546d4452dd54c51f705c6646fe282ac9dbcabc7",
+      "bytes": 409450,
+      "filename": "sic_pss25_20241116_F17_v06r00.nc",
+      "date": "2024-11-16",
+      "created": "2025-10-01T02:05:51Z"
+    },
+    {
+      "product": "NSIDC G02202 SIC",
+      "version": "v06r00",
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02202_V6/south/daily/2024/sic_pss25_20241117_F17_v06r00.nc",
+      "retrieved_at": "2026-11-30T05:08:25.302211+00:00",
+      "http_last_modified": "Thu, 18 Dec 2025 21:17:57 GMT",
+      "sha256": "51072c1d50ce7585300b35b57ef62bb8d4ff72b4fc23d77f2eaeeff615e6f6df",
+      "bytes": 409196,
+      "filename": "sic_pss25_20241117_F17_v06r00.nc",
+      "date": "2024-11-17",
+      "created": "2025-10-01T02:05:51Z"
+    },
+    {
+      "product": "NSIDC G02202 SIC",
+      "version": "v06r00",
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02202_V6/south/daily/2024/sic_pss25_20241118_F17_v06r00.nc",
+      "retrieved_at": "2026-11-30T05:08:25.251918+00:00",
+      "http_last_modified": "Thu, 18 Dec 2025 21:17:55 GMT",
+      "sha256": "61e2a7bcf0625a02abddaa64fbc6a02abbb00c2f0e9f5dd9d85de1270c140e3a",
+      "bytes": 408886,
+      "filename": "sic_pss25_20241118_F17_v06r00.nc",
+      "date": "2024-11-18",
+      "created": "2025-10-01T02:05:52Z"
+    },
+    {
+      "product": "NSIDC G02202 SIC",
+      "version": "v06r00",
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02202_V6/south/daily/2024/sic_pss25_20241119_F17_v06r00.nc",
+      "retrieved_at": "2026-11-30T05:08:25.301015+00:00",
+      "http_last_modified": "Thu, 18 Dec 2025 21:17:46 GMT",
+      "sha256": "1d87a5acc2bc0a2e2302f7dedf46d829933a32710200b839668aec0dfe51298a",
+      "bytes": 403427,
+      "filename": "sic_pss25_20241119_F17_v06r00.nc",
+      "date": "2024-11-19",
+      "created": "2025-10-01T02:05:52Z"
+    },
+    {
+      "product": "NSIDC G02202 SIC",
+      "version": "v06r00",
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02202_V6/south/daily/2024/sic_pss25_20241120_F17_v06r00.nc",
+      "retrieved_at": "2026-11-30T05:08:25.337681+00:00",
+      "http_last_modified": "Thu, 18 Dec 2025 21:17:49 GMT",
+      "sha256": "c50675a75ed60cf0483af1fcad689f731514ac0b8870657312c980c0e805f75f",
+      "bytes": 403548,
+      "filename": "sic_pss25_20241120_F17_v06r00.nc",
+      "date": "2024-11-20",
+      "created": "2025-10-01T02:05:52Z"
+    },
+    {
+      "product": "NSIDC G02202 SIC",
+      "version": "v06r00",
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02202_V6/south/daily/2024/sic_pss25_20241121_F17_v06r00.nc",
+      "retrieved_at": "2026-11-30T05:08:25.379588+00:00",
+      "http_last_modified": "Thu, 18 Dec 2025 21:18:01 GMT",
+      "sha256": "204cc67126d107d7f12ccd7fc82230680626ddbc27ee8cf55e224a4c2d5195da",
+      "bytes": 402660,
+      "filename": "sic_pss25_20241121_F17_v06r00.nc",
+      "date": "2024-11-21",
+      "created": "2025-10-01T02:05:52Z"
+    },
+    {
+      "product": "NSIDC G02202 SIC",
+      "version": "v06r00",
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02202_V6/south/daily/2024/sic_pss25_20241122_F17_v06r00.nc",
+      "retrieved_at": "2026-11-30T05:08:25.468434+00:00",
+      "http_last_modified": "Thu, 18 Dec 2025 21:17:58 GMT",
+      "sha256": "9855716f99d8d735b1f50600831c081641ceb6c08b2ef1d3132da94ba1dec898",
+      "bytes": 402017,
+      "filename": "sic_pss25_20241122_F17_v06r00.nc",
+      "date": "2024-11-22",
+      "created": "2025-10-01T02:05:53Z"
+    },
+    {
+      "product": "NSIDC G02202 SIC",
+      "version": "v06r00",
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02202_V6/south/daily/2024/sic_pss25_20241123_F17_v06r00.nc",
+      "retrieved_at": "2026-11-30T05:08:25.416054+00:00",
+      "http_last_modified": "Thu, 18 Dec 2025 21:17:52 GMT",
+      "sha256": "c23094b05da4e224834d2c6833d9633ed6a0984f89e2023ab592fcb65c4c9160",
+      "bytes": 405003,
+      "filename": "sic_pss25_20241123_F17_v06r00.nc",
+      "date": "2024-11-23",
+      "created": "2025-10-01T02:05:53Z"
+    }
+  ],
+  "mask_sha256": "49b874d22f3f4dc12a6c8c47f7b86b9498c0d96b19d2f918e837091e6ee7566f"
+}

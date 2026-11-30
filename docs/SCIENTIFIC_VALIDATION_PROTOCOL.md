@@ -109,3 +109,7 @@ Registration `5d511cf` fixed November 16–22 midnight UTC issue dates, horizons
 - The primary 72 h, 80% comparison uses mean interval score and reports coverage and width on exactly the same cases. Grid-cell counts describe spatial coverage. Seven consecutive November issues give one calendar block, insufficient for event-based confidence bounds. Freeze any multi-season replication before inspecting its targets.
 
 [Historical forecast verification](HISTORICAL_FORECAST_VERIFICATION.md) · [Calibration results](FORECAST_CALIBRATION_EVALUATION.md)
+
+## Phase 4A seasonal SIC comparison
+
+Registration `f6dce4d` fixes eight observation-date windows, the common mask, the interval-score selection rule and temporal blocking. The calibration-only selection was sealed at `b55d597`. Final-product results carry the RETROSPECTIVE HINDCAST label. December 3 remains independently reserved. [Protocol and results](MULTISEASON_SIC_EVALUATION.md)
