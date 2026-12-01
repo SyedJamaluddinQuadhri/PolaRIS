@@ -1,0 +1,10 @@
+{
+  "baseline_commit":"a5bddd6", "category":"SYNTHETIC / CONTROLLED SIMULATION",
+  "heldout_seed":832019, "per_family":4, "bootstrap_seed":832021, "bootstrap_draws":5000,
+  "families":{"stable":"stable","increasing":"ice_rise","moving_berg":"berg_approach","dependence":"strong_coupling","missing_sic":"missing_sic","missing_berg":"missing_berg","unreliable":"conflict","late":"late_release","blockage":"physical_barrier","no_route":"forecast_bias","expensive":"moving_edge","adverse":"underdispersed","outage":"outage","timeout":"timeout","independent":"near_independent"},
+  "design":"New independent worlds per family. No tuning. Use all phase6_sequential geography, vessel, timing, search limits and objective settings and phase7_voi service models and frozen development thresholds. Use same member permutation across releases. S0 component means fixed; S1 shuffled forcing bundle fixed; S2 coupled fixed; S3 strict coupled fixed; S4 strict periodic; S5 S4 plus V5. All receive current bridge guard. Forecast-bias stratum challenges feasibility without guaranteeing failure. Combined effects arise from the baseline shared forcing and perturbations.",
+  "ablations":["independent","permissive","fixed","no_query=S4","tail_zero","heuristic=V2"],
+  "ablation_scope":"tail_zero removes tail term from balanced route ranking, retains the shared candidate generator. fixed disables periodic review; an acquired product may still authorize a changed suffix.",
+  "loss":"Phase 6 exposure, wait, switch, violation and noncompletion charges plus phase7 request cost plus 0.002 per executed km and 0.01 per elapsed hour. All prices synthetic. Report arrivals conditional on completion.",
+  "analysis":"Primary mean comparator minus S5. Equal-weight families, stratified paired episode bootstrap 95% percentile. Secondary descriptive including empirical fractional CVaR90, p95, counts above loss 10. Preserve all episodes and prior historical boundaries. Development inherited from frozen previous studies."
+}
