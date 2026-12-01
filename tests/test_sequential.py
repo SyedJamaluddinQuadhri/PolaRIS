@@ -51,3 +51,29 @@ def test_sequential_replay_is_explicitly_synthetic():
     assert response.json()["voyage"]["events"]
     assert client.get("/validation/sequential/unknown/R4").status_code == 404
     assert client.get("/validation/sequential/0-0/R5").status_code == 422
+
+
+def test_voyage_waits_when_the_initial_forecast_is_late():
+    from dataclasses import replace
+
+    truth, releases = world("stable", np.random.SeedSequence(99992))
+    first = replace(releases[0], available_hour=2)
+    trip = voyage("R0", (first, *releases[1:]), truth, CFG, 0.035, {})
+    missed, accepted = trip["events"][:2]
+    assert missed["status"] == "forecast_unavailable"
+    assert missed["forecast_issue"] is None
+    assert missed["position"] == missed["next_position"] == tuple(CFG["start"])
+    assert accepted["hour"] == 2 and accepted["status"] == "route_accepted"
+
+
+def test_search_timeout_holds_at_current_waypoint(monkeypatch):
+    truth, releases = world("stable", np.random.SeedSequence(99992))
+
+    def timeout(*args):
+        raise TimeoutError
+
+    monkeypatch.setattr("polaris.sequential.route_candidates", timeout)
+    trip = voyage("R4", releases, truth, CFG, 0.035, {})
+    assert not trip["completed"]
+    assert trip["distance_km"] == 0
+    assert all(e["status"] == "replanning_timed_out" for e in trip["events"])

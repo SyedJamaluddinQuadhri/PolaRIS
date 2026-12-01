@@ -59,7 +59,7 @@ def distance(graph, a, b):
 
 
 def plan(graph, start, goal, depart, cache):
-    key = (graph, start, depart)
+    key = (graph, start, goal, depart)
     if key not in cache:
         started = perf_counter()
         routes = route_candidates(graph, start, goal, depart)
@@ -100,7 +100,10 @@ def choose(
         return active, "continue_current_route" if active else "mandatory_safety_stop", [], reasons, None
     if release.compute_hours > cfg["max_compute_proxy_hours"]:
         return None, "replanning_timed_out", [], reasons, None
-    candidates = plan(graph, position, goal, now, cache)
+    try:
+        candidates = plan(graph, position, goal, now, cache)
+    except TimeoutError:
+        return None, "replanning_timed_out", [], reasons, None
     if not candidates:
         return (
             active,
@@ -139,10 +142,8 @@ def voyage(policy, releases, truth, cfg, margin, cache):
     start, goal = tuple(cfg["start"]), tuple(cfg["goal"])
     origin = truth.grid.scenario.issue_time
     position: Cell = start
-    initial = latest(releases, 0)
-    assert initial is not None and initial.graph is not None
-    first = plan(initial.graph, start, goal, origin, cache)
-    suffix = cells(first[0]) if first else None
+    suffix = None
+    initial_search_completed = False
     previous_release = None
     exposure = km = waiting = 0.0
     switches = violations = hour = reviews = 0
@@ -152,14 +153,12 @@ def voyage(policy, releases, truth, cfg, margin, cache):
     while position != goal and hour < cfg["deadline_hours"]:
         now = origin + timedelta(hours=hour)
         release = latest(releases, hour)
-        assert release is not None
         selected: Route | None = None
         candidates: list[Route] = []
         reasons: list[str] = []
         gain = None
         status = "forecast_unavailable"
-        active_path = suffix
-        if release.graph is not None:
+        if release is not None and release.graph is not None:
             physical = cache.setdefault(
                 ("physical", release.graph), RouteGraph(release.graph.grid, strict=False)
             )
@@ -171,8 +170,20 @@ def voyage(policy, releases, truth, cfg, margin, cache):
                 previous = cache.setdefault(
                     ("physical", previous), RouteGraph(previous.grid, strict=False)
                 )
-            if hour == 0 and first:
-                selected, status = first[0], "route_accepted"
+            if not initial_search_completed:
+                try:
+                    if release.compute_hours > cfg["max_compute_proxy_hours"]:
+                        raise TimeoutError
+                    first = plan(release.graph, position, goal, now, cache)
+                except TimeoutError:
+                    status = "replanning_timed_out"
+                else:
+                    initial_search_completed = True
+                    if first:
+                        selected, status = first[0], "route_accepted"
+                        suffix = cells(selected)
+                    else:
+                        status = "no_feasible_alternative"
             else:
                 selected, status, candidates, reasons, gain = choose(
                     policy,
@@ -197,6 +208,7 @@ def voyage(policy, releases, truth, cfg, margin, cache):
             if selected is None and policy in ("R3", "R4") and suffix and physical.replay(suffix, now):
                 if status != "replanning_timed_out":
                     status = "updated_evidence_required"
+        active_path = suffix
         event = {
             "utc": now.isoformat(),
             "hour": hour,
@@ -204,10 +216,10 @@ def voyage(policy, releases, truth, cfg, margin, cache):
             "active": active_path,
             "remaining_km": distance(truth, position, goal),
             "vessel_top_speed_kmh": truth.grid.vessel.speed_kmh,
-            "forecast_issue": release.issued_hour,
-            "forecast_available": release.available_hour,
-            "compute_proxy_hours": release.compute_hours,
-            "source_advisory": release.advisory,
+            "forecast_issue": release.issued_hour if release else None,
+            "forecast_available": release.available_hour if release else None,
+            "compute_proxy_hours": release.compute_hours if release else None,
+            "source_advisory": release.advisory if release else None,
             "status": status,
             "triggers": reasons,
             "candidates": [cells(r) for r in candidates],
