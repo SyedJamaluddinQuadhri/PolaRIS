@@ -125,3 +125,7 @@ Registration `6304d85` and development checkpoint `7786b77` govern the matched-m
 ## Phase 6 sequential navigation
 
 Registration `abe6788` and the development lock at `426c733` govern the paired waypoint experiment. Gate forecast cycles by release time, condition each decision on current known state, score executed segments against separate truth, and resample whole voyages within registered strata. Preserve incomplete voyages with their fixed remaining-cost penalty. December 3 remains independently reserved. [Sequential protocol](DYNAMIC_REPLANNING_VALIDATION.md)
+
+## Phase 7 observation acquisition
+
+Registration `03ebee7`, common evidence-gate clarification `0134aeb` and development lock `fd433de` define a separate synthetic sequential study. Preserve request, measurement, release and decision clocks. Count fulfilled and erased requests in cost, retain incomplete voyages, and bootstrap paired independent voyages within each registered family. Historical joint eligibility remains zero, and December 3 remains reserved. [VOI method](VOI_DECISION_THEORY.md) · [Paired results](VOI_CONTROLLED_VALIDATION.md)

@@ -1,5 +1,13 @@
 # PolaRIS implementation status
 
+## Scientific validation Phase 7 · Observation acquisition · 1 December 2026
+
+Registered at `03ebee7`, clarified the common evidence gate at `0134aeb`, and froze development at `fd433de`. On 120 held-out paired synthetic voyages, V0 minus V5 loss was −0.3860 with a 95% paired interval of −0.4330 to −0.3262. V5 requested 16 updates and 15 released a supported continuation, but every request voyage had higher total loss than its no-query pair. All policies completed 113 voyages. Exact posterior integration and synthetic replay were added to the sequential simulator. [Results](VOI_CONTROLLED_VALIDATION.md) · [Decision theory](VOI_DECISION_THEORY.md)
+
+Ran the development and held-out acquisition scripts twice and matched both scientific JSON artifacts byte-for-byte. The earlier `python -m scripts.evaluate_voi_ablation --output /tmp/phase7-legacy` succeeded. Full `pytest -q` passed 184 tests with five existing dependency deprecation warnings and no skips. `ruff check .` passed. Mypy passed on 31 source files with its default untyped-body notes. Previous frozen Phase 6 and C2 result files were verified unchanged. [Commands and limitations](VOI_OPERATIONAL_ROBUSTNESS.md)
+
+Historical joint eligibility remains zero and December 3 remains reserved. The recommended Phase 8 integrated test should explicitly model routine future releases in the acquisition comparison and use a mock observation service to verify no-query, outage and delivery behavior.
+
 ## Scientific validation Phase 6 · Sequential replanning · 30 November 2026
 
 On 1 December, verified the published `4fbee0a` baseline and added startup recovery and timeout regression coverage. A voyage holds while its first forecast is unavailable and handles a search-raised timeout at its current waypoint. The rank cache now includes the destination. Ran the documented development and held-out commands with `--output /tmp/phase6-verification`. Both scientific JSON files matched the registered artifacts byte-for-byte. The full suite passed 178 tests with five existing warnings and no skips, and the focused suite passed 62 with one existing warning. Ruff and mypy passed. [Operational robustness](REPLANNING_OPERATIONAL_ROBUSTNESS.md)

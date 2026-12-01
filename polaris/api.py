@@ -593,6 +593,27 @@ def sequential_validation_replay(episode_id: str, policy: Literal["R0", "R1", "R
             "family": episode["family"], "releases": episode["releases"], "voyage": episode["policies"][policy]}
 
 
+@lru_cache(maxsize=1)
+def observation_validation_report():
+    directory = ROOT / "data/evaluation/scientific_validation/observation_acquisition"
+    if not (directory / "results.json").is_file():
+        raise HTTPException(503, "Observation acquisition replay is unavailable.")
+    report = json.loads((directory / "results.json").read_text())
+    runtime_path = directory / "runtime.json"
+    return report, json.loads(runtime_path.read_text()) if runtime_path.is_file() else None
+
+
+@app.get("/validation/observations/{episode_id}/{policy}")
+def observation_validation_replay(episode_id: str, policy: Literal["V0", "V1", "V2", "V3", "V4", "V5"]):
+    """Read an offline synthetic observation decision and its voyage history."""
+    report, runtime = observation_validation_report()
+    episode = next((item for item in report["episodes"] if item["episode"] == episode_id), None)
+    if episode is None:
+        raise HTTPException(404, "Unknown observation acquisition episode.")
+    return {"provenance": report["label"], "episode": episode_id, "policy": policy,
+            "family": episode["family"], "voyage": episode["policies"][policy], "study_runtime": runtime}
+
+
 MODEL_FILES: dict[str, tuple[str, Path, list[str]]] = {
     "historical-baselines": (
         "archival-observation-date", ROOT / "data/archive/baseline_metrics.json",
