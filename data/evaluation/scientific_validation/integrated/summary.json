@@ -1,0 +1,401 @@
+{
+  "category": "SYNTHETIC / CONTROLLED SIMULATION",
+  "episodes": 60,
+  "systems": {
+    "S0": {
+      "mean": 6.02860003912643,
+      "median": 5.187987197550567,
+      "p95": 11.456272035184146,
+      "cvar90": 12.167419382915762,
+      "extreme": 6,
+      "completed": 58,
+      "requests": 0,
+      "arrival_hours": 13.827586206896552,
+      "statuses": {
+        "route_accepted": 60,
+        "continue_current_route": 345,
+        "mandatory_safety_stop": 3,
+        "forecast_unavailable": 24
+      },
+      "reviews": 0,
+      "switches": 0,
+      "violations": 0,
+      "exposure": 312.0329075522644,
+      "distance_km": 11926.828996322964,
+      "waiting_hours": 54.0
+    },
+    "S1": {
+      "mean": 5.960523365763076,
+      "median": 5.187987197550567,
+      "p95": 11.456272035184146,
+      "cvar90": 11.520562540812609,
+      "extreme": 4,
+      "completed": 58,
+      "requests": 0,
+      "arrival_hours": 13.827586206896552,
+      "statuses": {
+        "route_accepted": 60,
+        "continue_current_route": 348,
+        "mandatory_safety_stop": 3,
+        "forecast_unavailable": 24
+      },
+      "reviews": 0,
+      "switches": 0,
+      "violations": 0,
+      "exposure": 308.08010909892926,
+      "distance_km": 11970.762979144982,
+      "waiting_hours": 54.0
+    },
+    "S2": {
+      "mean": 5.960523365763076,
+      "median": 5.187987197550567,
+      "p95": 11.456272035184146,
+      "cvar90": 11.520562540812609,
+      "extreme": 4,
+      "completed": 58,
+      "requests": 0,
+      "arrival_hours": 13.827586206896552,
+      "statuses": {
+        "route_accepted": 60,
+        "continue_current_route": 348,
+        "mandatory_safety_stop": 3,
+        "forecast_unavailable": 24
+      },
+      "reviews": 0,
+      "switches": 0,
+      "violations": 0,
+      "exposure": 308.08010909892926,
+      "distance_km": 11970.762979144982,
+      "waiting_hours": 54.0
+    },
+    "S3": {
+      "mean": 6.532133680132531,
+      "median": 5.250274192949815,
+      "p95": 11.55579837695672,
+      "cvar90": 12.268224082018056,
+      "extreme": 6,
+      "completed": 58,
+      "requests": 0,
+      "arrival_hours": 15.517241379310345,
+      "statuses": {
+        "route_accepted": 60,
+        "continue_current_route": 348,
+        "mandatory_safety_stop": 3,
+        "updated_evidence_required": 48,
+        "forecast_unavailable": 24
+      },
+      "reviews": 0,
+      "switches": 0,
+      "violations": 0,
+      "exposure": 333.7167279610965,
+      "distance_km": 11970.762979144982,
+      "waiting_hours": 150.0
+    },
+    "S4": {
+      "mean": 6.570080763522288,
+      "median": 5.361707647266696,
+      "p95": 11.55579837695672,
+      "cvar90": 12.210053683723581,
+      "extreme": 6,
+      "completed": 58,
+      "requests": 0,
+      "arrival_hours": 15.655172413793103,
+      "statuses": {
+        "route_accepted": 60,
+        "continue_current_route": 348,
+        "mandatory_safety_stop": 3,
+        "updated_evidence_required": 48,
+        "forecast_unavailable": 24,
+        "replan_recommended": 1,
+        "replanning_timed_out": 4
+      },
+      "reviews": 112,
+      "switches": 1,
+      "violations": 0,
+      "exposure": 335.0942636426006,
+      "distance_km": 11985.407640085654,
+      "waiting_hours": 158.0
+    },
+    "S5": {
+      "mean": 6.851309060096243,
+      "median": 5.361707647266696,
+      "p95": 12.680534594257729,
+      "cvar90": 13.193737490642997,
+      "extreme": 10,
+      "completed": 58,
+      "requests": 8,
+      "arrival_hours": 15.379310344827585,
+      "statuses": {
+        "route_accepted": 60,
+        "continue_current_route": 342,
+        "mandatory_safety_stop": 3,
+        "awaiting_observation": 8,
+        "observation_route_accepted": 7,
+        "updated_evidence_required": 33,
+        "forecast_unavailable": 24,
+        "replan_recommended": 1,
+        "replanning_timed_out": 4
+      },
+      "reviews": 97,
+      "switches": 2,
+      "violations": 0,
+      "exposure": 352.1886721151566,
+      "distance_km": 12000.052301026326,
+      "waiting_hours": 144.0
+    },
+    "independent": {
+      "mean": 6.851309060096243,
+      "median": 5.361707647266696,
+      "p95": 12.680534594257729,
+      "cvar90": 13.193737490642997,
+      "extreme": 10,
+      "completed": 58,
+      "requests": 8,
+      "arrival_hours": 15.379310344827585,
+      "statuses": {
+        "route_accepted": 60,
+        "continue_current_route": 342,
+        "mandatory_safety_stop": 3,
+        "awaiting_observation": 8,
+        "observation_route_accepted": 7,
+        "updated_evidence_required": 33,
+        "forecast_unavailable": 24,
+        "replan_recommended": 1,
+        "replanning_timed_out": 4
+      },
+      "reviews": 97,
+      "switches": 2,
+      "violations": 0,
+      "exposure": 352.1886721151566,
+      "distance_km": 12000.052301026326,
+      "waiting_hours": 144.0
+    },
+    "permissive": {
+      "mean": 5.993908810795874,
+      "median": 5.197903477260892,
+      "p95": 11.124700764905633,
+      "cvar90": 11.462392142518132,
+      "extreme": 4,
+      "completed": 58,
+      "requests": 0,
+      "arrival_hours": 13.96551724137931,
+      "statuses": {
+        "route_accepted": 60,
+        "continue_current_route": 348,
+        "mandatory_safety_stop": 3,
+        "replan_recommended": 2,
+        "forecast_unavailable": 24,
+        "replanning_timed_out": 4
+      },
+      "reviews": 72,
+      "switches": 2,
+      "violations": 0,
+      "exposure": 309.0046571571345,
+      "distance_km": 12000.052301026326,
+      "waiting_hours": 62.0
+    },
+    "fixed": {
+      "mean": 6.813361976706486,
+      "median": 5.250274192949815,
+      "p95": 12.680534594257729,
+      "cvar90": 13.193737490642997,
+      "extreme": 10,
+      "completed": 58,
+      "requests": 8,
+      "arrival_hours": 15.241379310344827,
+      "statuses": {
+        "route_accepted": 60,
+        "continue_current_route": 342,
+        "mandatory_safety_stop": 3,
+        "awaiting_observation": 8,
+        "observation_route_accepted": 7,
+        "updated_evidence_required": 33,
+        "forecast_unavailable": 24
+      },
+      "reviews": 0,
+      "switches": 1,
+      "violations": 0,
+      "exposure": 350.81113643365245,
+      "distance_km": 11985.407640085654,
+      "waiting_hours": 136.0
+    },
+    "tail_zero": {
+      "mean": 6.893868397965808,
+      "median": 5.361707647266696,
+      "p95": 12.884637624834216,
+      "cvar90": 13.335346960170257,
+      "extreme": 12,
+      "completed": 58,
+      "requests": 8,
+      "arrival_hours": 15.379310344827585,
+      "statuses": {
+        "route_accepted": 60,
+        "continue_current_route": 339,
+        "mandatory_safety_stop": 4,
+        "awaiting_observation": 8,
+        "observation_route_accepted": 7,
+        "updated_evidence_required": 33,
+        "forecast_unavailable": 24,
+        "replan_recommended": 1,
+        "replanning_timed_out": 4
+      },
+      "reviews": 97,
+      "switches": 2,
+      "violations": 0,
+      "exposure": 354.38261562542067,
+      "distance_km": 11945.762979144982,
+      "waiting_hours": 146.0
+    },
+    "heuristic": {
+      "mean": 7.236471068213868,
+      "median": 6.448416906612074,
+      "p95": 11.17077811191735,
+      "cvar90": 12.231006450063825,
+      "extreme": 7,
+      "completed": 58,
+      "requests": 56,
+      "arrival_hours": 17.413793103448278,
+      "statuses": {
+        "route_accepted": 60,
+        "continue_current_route": 298,
+        "awaiting_observation": 64,
+        "observation_route_accepted": 39,
+        "mandatory_safety_stop": 1,
+        "updated_evidence_required": 43,
+        "replan_recommended": 5,
+        "forecast_unavailable": 24,
+        "replanning_timed_out": 4
+      },
+      "reviews": 94,
+      "switches": 5,
+      "violations": 0,
+      "exposure": 359.54697124597675,
+      "distance_km": 11820.762979144982,
+      "waiting_hours": 272.0
+    }
+  },
+  "comparator_minus_S5": {
+    "S0": {
+      "mean": -0.8227090209698132,
+      "median": 0.0,
+      "ci95": [
+        -0.9798193791402418,
+        -0.6698574926877051
+      ],
+      "better": 4,
+      "worse": 12,
+      "tied": 44
+    },
+    "S1": {
+      "mean": -0.8907856943331669,
+      "median": 0.0,
+      "ci95": [
+        -1.0390169516191339,
+        -0.7407523601719097
+      ],
+      "better": 1,
+      "worse": 12,
+      "tied": 47
+    },
+    "S2": {
+      "mean": -0.8907856943331669,
+      "median": 0.0,
+      "ci95": [
+        -1.0390169516191339,
+        -0.7407523601719097
+      ],
+      "better": 1,
+      "worse": 12,
+      "tied": 47
+    },
+    "S3": {
+      "mean": -0.319175379963712,
+      "median": 0.0,
+      "ci95": [
+        -0.40722234844873295,
+        -0.23413492842536732
+      ],
+      "better": 1,
+      "worse": 12,
+      "tied": 47
+    },
+    "S4": {
+      "mean": -0.281228296573955,
+      "median": 0.0,
+      "ci95": [
+        -0.36841121738361077,
+        -0.1958712459178934
+      ],
+      "better": 0,
+      "worse": 8,
+      "tied": 52
+    },
+    "S5": {
+      "mean": 0.0,
+      "median": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "better": 0,
+      "worse": 0,
+      "tied": 60
+    },
+    "independent": {
+      "mean": 0.0,
+      "median": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "better": 0,
+      "worse": 0,
+      "tied": 60
+    },
+    "permissive": {
+      "mean": -0.8574002493003678,
+      "median": 0.0,
+      "ci95": [
+        -1.001574724156669,
+        -0.7125400457312737
+      ],
+      "better": 0,
+      "worse": 8,
+      "tied": 52
+    },
+    "fixed": {
+      "mean": -0.03794708338975701,
+      "median": 0.0,
+      "ci95": [
+        -0.04721627970311142,
+        -0.025632638818381657
+      ],
+      "better": 1,
+      "worse": 4,
+      "tied": 55
+    },
+    "tail_zero": {
+      "mean": 0.04255933786956575,
+      "median": 0.0,
+      "ci95": [
+        0.014160946952725873,
+        0.059713381857182994
+      ],
+      "better": 3,
+      "worse": 0,
+      "tied": 57
+    },
+    "heuristic": {
+      "mean": 0.3851620081176245,
+      "median": 0.6905481025422282,
+      "ci95": [
+        0.2736524368731473,
+        0.5040175140525198
+      ],
+      "better": 46,
+      "worse": 10,
+      "tied": 4
+    }
+  },
+  "voyage_sha256": "f8063246da91867220c3979172a809f424a582a23e4053d074f5327d9a0b9b1d"
+}

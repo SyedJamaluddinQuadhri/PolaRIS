@@ -1,0 +1,981 @@
+{
+  "category": "SYNTHETIC / CONTROLLED SIMULATION",
+  "design": "Exploratory matched ice-capable vessel; same 60 worlds.",
+  "episodes": [
+    {
+      "family": "stable",
+      "seed": [
+        832019,
+        0,
+        0
+      ],
+      "S0": {
+        "total": 4.571912531120993,
+        "completed": true
+      },
+      "S5": {
+        "total": 4.200291110096449,
+        "completed": true
+      }
+    },
+    {
+      "family": "stable",
+      "seed": [
+        832019,
+        0,
+        1
+      ],
+      "S0": {
+        "total": 2.6463447378747187,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.6463447378747187,
+        "completed": true
+      }
+    },
+    {
+      "family": "stable",
+      "seed": [
+        832019,
+        0,
+        2
+      ],
+      "S0": {
+        "total": 4.391564006590497,
+        "completed": true
+      },
+      "S5": {
+        "total": 4.024530027747597,
+        "completed": true
+      }
+    },
+    {
+      "family": "stable",
+      "seed": [
+        832019,
+        0,
+        3
+      ],
+      "S0": {
+        "total": 3.027507810386093,
+        "completed": true
+      },
+      "S5": {
+        "total": 3.027507810386093,
+        "completed": true
+      }
+    },
+    {
+      "family": "increasing",
+      "seed": [
+        832019,
+        1,
+        0
+      ],
+      "S0": {
+        "total": 3.108461619458425,
+        "completed": true
+      },
+      "S5": {
+        "total": 3.108461619458425,
+        "completed": true
+      }
+    },
+    {
+      "family": "increasing",
+      "seed": [
+        832019,
+        1,
+        1
+      ],
+      "S0": {
+        "total": 2.9764127322869283,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.9764127322869283,
+        "completed": true
+      }
+    },
+    {
+      "family": "increasing",
+      "seed": [
+        832019,
+        1,
+        2
+      ],
+      "S0": {
+        "total": 4.403808989032159,
+        "completed": true
+      },
+      "S5": {
+        "total": 4.012072404089959,
+        "completed": true
+      }
+    },
+    {
+      "family": "increasing",
+      "seed": [
+        832019,
+        1,
+        3
+      ],
+      "S0": {
+        "total": 2.66684492997522,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.66684492997522,
+        "completed": true
+      }
+    },
+    {
+      "family": "moving_berg",
+      "seed": [
+        832019,
+        2,
+        0
+      ],
+      "S0": {
+        "total": 5.006410558566301,
+        "completed": true
+      },
+      "S5": {
+        "total": 5.006410558566301,
+        "completed": true
+      }
+    },
+    {
+      "family": "moving_berg",
+      "seed": [
+        832019,
+        2,
+        1
+      ],
+      "S0": {
+        "total": 3.418661252165273,
+        "completed": true
+      },
+      "S5": {
+        "total": 3.418661252165273,
+        "completed": true
+      }
+    },
+    {
+      "family": "moving_berg",
+      "seed": [
+        832019,
+        2,
+        2
+      ],
+      "S0": {
+        "total": 4.341404279298939,
+        "completed": true
+      },
+      "S5": {
+        "total": 4.341404279298939,
+        "completed": true
+      }
+    },
+    {
+      "family": "moving_berg",
+      "seed": [
+        832019,
+        2,
+        3
+      ],
+      "S0": {
+        "total": 4.789789473200909,
+        "completed": true
+      },
+      "S5": {
+        "total": 4.789789473200909,
+        "completed": true
+      }
+    },
+    {
+      "family": "dependence",
+      "seed": [
+        832019,
+        3,
+        0
+      ],
+      "S0": {
+        "total": 4.7073189891444605,
+        "completed": true
+      },
+      "S5": {
+        "total": 4.311972818195459,
+        "completed": true
+      }
+    },
+    {
+      "family": "dependence",
+      "seed": [
+        832019,
+        3,
+        1
+      ],
+      "S0": {
+        "total": 2.7537213103541034,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.7537213103541034,
+        "completed": true
+      }
+    },
+    {
+      "family": "dependence",
+      "seed": [
+        832019,
+        3,
+        2
+      ],
+      "S0": {
+        "total": 2.763502858528525,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.763502858528525,
+        "completed": true
+      }
+    },
+    {
+      "family": "dependence",
+      "seed": [
+        832019,
+        3,
+        3
+      ],
+      "S0": {
+        "total": 2.5368319501827794,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.5368319501827794,
+        "completed": true
+      }
+    },
+    {
+      "family": "missing_sic",
+      "seed": [
+        832019,
+        4,
+        0
+      ],
+      "S0": {
+        "total": 3.111573018372436,
+        "completed": true
+      },
+      "S5": {
+        "total": 4.097040401376263,
+        "completed": true
+      }
+    },
+    {
+      "family": "missing_sic",
+      "seed": [
+        832019,
+        4,
+        1
+      ],
+      "S0": {
+        "total": 2.736525935481147,
+        "completed": true
+      },
+      "S5": {
+        "total": 3.5173877080386013,
+        "completed": true
+      }
+    },
+    {
+      "family": "missing_sic",
+      "seed": [
+        832019,
+        4,
+        2
+      ],
+      "S0": {
+        "total": 5.047323203285294,
+        "completed": true
+      },
+      "S5": {
+        "total": 6.284246101336936,
+        "completed": true
+      }
+    },
+    {
+      "family": "missing_sic",
+      "seed": [
+        832019,
+        4,
+        3
+      ],
+      "S0": {
+        "total": 2.83904106043259,
+        "completed": true
+      },
+      "S5": {
+        "total": 3.710198073682892,
+        "completed": true
+      }
+    },
+    {
+      "family": "missing_berg",
+      "seed": [
+        832019,
+        5,
+        0
+      ],
+      "S0": {
+        "total": 2.775398992125391,
+        "completed": true
+      },
+      "S5": {
+        "total": 7.4748402579741295,
+        "completed": true
+      }
+    },
+    {
+      "family": "missing_berg",
+      "seed": [
+        832019,
+        5,
+        1
+      ],
+      "S0": {
+        "total": 3.0265299528835357,
+        "completed": true
+      },
+      "S5": {
+        "total": 4.020740620771653,
+        "completed": true
+      }
+    },
+    {
+      "family": "missing_berg",
+      "seed": [
+        832019,
+        5,
+        2
+      ],
+      "S0": {
+        "total": 4.563649890632589,
+        "completed": true
+      },
+      "S5": {
+        "total": 8.798883015930082,
+        "completed": true
+      }
+    },
+    {
+      "family": "missing_berg",
+      "seed": [
+        832019,
+        5,
+        3
+      ],
+      "S0": {
+        "total": 3.2370602926949017,
+        "completed": true
+      },
+      "S5": {
+        "total": 6.918619557013141,
+        "completed": true
+      }
+    },
+    {
+      "family": "unreliable",
+      "seed": [
+        832019,
+        6,
+        0
+      ],
+      "S0": {
+        "total": 2.9979850415364457,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.9979850415364457,
+        "completed": true
+      }
+    },
+    {
+      "family": "unreliable",
+      "seed": [
+        832019,
+        6,
+        1
+      ],
+      "S0": {
+        "total": 4.852824202749918,
+        "completed": true
+      },
+      "S5": {
+        "total": 4.446314826563695,
+        "completed": true
+      }
+    },
+    {
+      "family": "unreliable",
+      "seed": [
+        832019,
+        6,
+        2
+      ],
+      "S0": {
+        "total": 2.298678376736107,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.298678376736107,
+        "completed": true
+      }
+    },
+    {
+      "family": "unreliable",
+      "seed": [
+        832019,
+        6,
+        3
+      ],
+      "S0": {
+        "total": 4.452374917801591,
+        "completed": true
+      },
+      "S5": {
+        "total": 4.0769625999491135,
+        "completed": true
+      }
+    },
+    {
+      "family": "late",
+      "seed": [
+        832019,
+        7,
+        0
+      ],
+      "S0": {
+        "total": 2.7189894887485804,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.7189894887485804,
+        "completed": true
+      }
+    },
+    {
+      "family": "late",
+      "seed": [
+        832019,
+        7,
+        1
+      ],
+      "S0": {
+        "total": 3.2612899972439258,
+        "completed": true
+      },
+      "S5": {
+        "total": 3.2612899972439258,
+        "completed": true
+      }
+    },
+    {
+      "family": "late",
+      "seed": [
+        832019,
+        7,
+        2
+      ],
+      "S0": {
+        "total": 3.105121946436086,
+        "completed": true
+      },
+      "S5": {
+        "total": 3.105121946436086,
+        "completed": true
+      }
+    },
+    {
+      "family": "late",
+      "seed": [
+        832019,
+        7,
+        3
+      ],
+      "S0": {
+        "total": 2.924100337051174,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.924100337051174,
+        "completed": true
+      }
+    },
+    {
+      "family": "blockage",
+      "seed": [
+        832019,
+        8,
+        0
+      ],
+      "S0": {
+        "total": 3.1627325595305993,
+        "completed": true
+      },
+      "S5": {
+        "total": 3.1627325595305993,
+        "completed": true
+      }
+    },
+    {
+      "family": "blockage",
+      "seed": [
+        832019,
+        8,
+        1
+      ],
+      "S0": {
+        "total": 3.923323345273859,
+        "completed": true
+      },
+      "S5": {
+        "total": 3.923323345273859,
+        "completed": true
+      }
+    },
+    {
+      "family": "blockage",
+      "seed": [
+        832019,
+        8,
+        2
+      ],
+      "S0": {
+        "total": 4.779406280299201,
+        "completed": true
+      },
+      "S5": {
+        "total": 4.3820815107336255,
+        "completed": true
+      }
+    },
+    {
+      "family": "blockage",
+      "seed": [
+        832019,
+        8,
+        3
+      ],
+      "S0": {
+        "total": 2.9503447288396423,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.9503447288396423,
+        "completed": true
+      }
+    },
+    {
+      "family": "no_route",
+      "seed": [
+        832019,
+        9,
+        0
+      ],
+      "S0": {
+        "total": 2.7532309485981705,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.7532309485981705,
+        "completed": true
+      }
+    },
+    {
+      "family": "no_route",
+      "seed": [
+        832019,
+        9,
+        1
+      ],
+      "S0": {
+        "total": 16.757583295179884,
+        "completed": false
+      },
+      "S5": {
+        "total": 7.266680515551001,
+        "completed": true
+      }
+    },
+    {
+      "family": "no_route",
+      "seed": [
+        832019,
+        9,
+        2
+      ],
+      "S0": {
+        "total": 2.6905149882874593,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.6905149882874593,
+        "completed": true
+      }
+    },
+    {
+      "family": "no_route",
+      "seed": [
+        832019,
+        9,
+        3
+      ],
+      "S0": {
+        "total": 2.8076630943910166,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.8076630943910166,
+        "completed": true
+      }
+    },
+    {
+      "family": "expensive",
+      "seed": [
+        832019,
+        10,
+        0
+      ],
+      "S0": {
+        "total": 3.8027817382545877,
+        "completed": true
+      },
+      "S5": {
+        "total": 3.8027817382545877,
+        "completed": true
+      }
+    },
+    {
+      "family": "expensive",
+      "seed": [
+        832019,
+        10,
+        1
+      ],
+      "S0": {
+        "total": 3.70513803638599,
+        "completed": true
+      },
+      "S5": {
+        "total": 3.70513803638599,
+        "completed": true
+      }
+    },
+    {
+      "family": "expensive",
+      "seed": [
+        832019,
+        10,
+        2
+      ],
+      "S0": {
+        "total": 3.557723583567566,
+        "completed": true
+      },
+      "S5": {
+        "total": 3.557723583567566,
+        "completed": true
+      }
+    },
+    {
+      "family": "expensive",
+      "seed": [
+        832019,
+        10,
+        3
+      ],
+      "S0": {
+        "total": 3.0156859153660354,
+        "completed": true
+      },
+      "S5": {
+        "total": 3.0156859153660354,
+        "completed": true
+      }
+    },
+    {
+      "family": "adverse",
+      "seed": [
+        832019,
+        11,
+        0
+      ],
+      "S0": {
+        "total": 4.608601878535221,
+        "completed": true
+      },
+      "S5": {
+        "total": 4.223433526788906,
+        "completed": true
+      }
+    },
+    {
+      "family": "adverse",
+      "seed": [
+        832019,
+        11,
+        1
+      ],
+      "S0": {
+        "total": 2.8931623650382634,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.8931623650382634,
+        "completed": true
+      }
+    },
+    {
+      "family": "adverse",
+      "seed": [
+        832019,
+        11,
+        2
+      ],
+      "S0": {
+        "total": 4.398460871348571,
+        "completed": true
+      },
+      "S5": {
+        "total": 4.000504083740213,
+        "completed": true
+      }
+    },
+    {
+      "family": "adverse",
+      "seed": [
+        832019,
+        11,
+        3
+      ],
+      "S0": {
+        "total": 2.9991155524030635,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.9991155524030635,
+        "completed": true
+      }
+    },
+    {
+      "family": "outage",
+      "seed": [
+        832019,
+        12,
+        0
+      ],
+      "S0": {
+        "total": 6.791970067587413,
+        "completed": true
+      },
+      "S5": {
+        "total": 6.791970067587413,
+        "completed": true
+      }
+    },
+    {
+      "family": "outage",
+      "seed": [
+        832019,
+        12,
+        1
+      ],
+      "S0": {
+        "total": 10.398718515590376,
+        "completed": true
+      },
+      "S5": {
+        "total": 9.918034291389633,
+        "completed": true
+      }
+    },
+    {
+      "family": "outage",
+      "seed": [
+        832019,
+        12,
+        2
+      ],
+      "S0": {
+        "total": 9.303256751324822,
+        "completed": true
+      },
+      "S5": {
+        "total": 8.858719807167981,
+        "completed": true
+      }
+    },
+    {
+      "family": "outage",
+      "seed": [
+        832019,
+        12,
+        3
+      ],
+      "S0": {
+        "total": 6.860698602843849,
+        "completed": true
+      },
+      "S5": {
+        "total": 6.860698602843849,
+        "completed": true
+      }
+    },
+    {
+      "family": "timeout",
+      "seed": [
+        832019,
+        13,
+        0
+      ],
+      "S0": {
+        "total": 2.777690951651888,
+        "completed": true
+      },
+      "S5": {
+        "total": 3.4862921253777666,
+        "completed": true
+      }
+    },
+    {
+      "family": "timeout",
+      "seed": [
+        832019,
+        13,
+        1
+      ],
+      "S0": {
+        "total": 4.419111886930962,
+        "completed": true
+      },
+      "S5": {
+        "total": 5.316625802761294,
+        "completed": true
+      }
+    },
+    {
+      "family": "timeout",
+      "seed": [
+        832019,
+        13,
+        2
+      ],
+      "S0": {
+        "total": 3.885652067796868,
+        "completed": true
+      },
+      "S5": {
+        "total": 4.806275948989881,
+        "completed": true
+      }
+    },
+    {
+      "family": "timeout",
+      "seed": [
+        832019,
+        13,
+        3
+      ],
+      "S0": {
+        "total": 2.6112664033646475,
+        "completed": true
+      },
+      "S5": {
+        "total": 3.3011235619318597,
+        "completed": true
+      }
+    },
+    {
+      "family": "independent",
+      "seed": [
+        832019,
+        14,
+        0
+      ],
+      "S0": {
+        "total": 3.044797640011123,
+        "completed": true
+      },
+      "S5": {
+        "total": 3.044797640011123,
+        "completed": true
+      }
+    },
+    {
+      "family": "independent",
+      "seed": [
+        832019,
+        14,
+        1
+      ],
+      "S0": {
+        "total": 2.5779592723342586,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.5779592723342586,
+        "completed": true
+      }
+    },
+    {
+      "family": "independent",
+      "seed": [
+        832019,
+        14,
+        2
+      ],
+      "S0": {
+        "total": 2.910417849195325,
+        "completed": true
+      },
+      "S5": {
+        "total": 2.910417849195325,
+        "completed": true
+      }
+    },
+    {
+      "family": "independent",
+      "seed": [
+        832019,
+        14,
+        3
+      ],
+      "S0": {
+        "total": 3.101934676988107,
+        "completed": true
+      },
+      "S5": {
+        "total": 3.101934676988107,
+        "completed": true
+      }
+    }
+  ],
+  "paired": {
+    "mean": -0.11328693021380311,
+    "median": 0.0,
+    "ci95": [
+      -0.3413120776976142,
+      0.19142199641694002
+    ],
+    "better": 12,
+    "worse": 12,
+    "tied": 36
+  },
+  "cvar90": {
+    "S0": 9.193258405968608,
+    "S5": 8.205962907504329
+  }
+}

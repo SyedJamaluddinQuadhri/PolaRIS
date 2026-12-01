@@ -1,0 +1,1652 @@
+[
+  {
+    "family": "stable",
+    "system": "S0",
+    "episodes": 4,
+    "mean": 5.033509628828613,
+    "empirical_cvar90": 5.418821341035221,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "stable",
+    "system": "S1",
+    "episodes": 4,
+    "mean": 5.033509628828613,
+    "empirical_cvar90": 5.418821341035221,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "stable",
+    "system": "S2",
+    "episodes": 4,
+    "mean": 5.033509628828613,
+    "empirical_cvar90": 5.418821341035221,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "stable",
+    "system": "S3",
+    "episodes": 4,
+    "mean": 5.033509628828613,
+    "empirical_cvar90": 5.418821341035221,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "stable",
+    "system": "S4",
+    "episodes": 4,
+    "mean": 5.033509628828613,
+    "empirical_cvar90": 5.418821341035221,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "stable",
+    "system": "S5",
+    "episodes": 4,
+    "mean": 5.033509628828613,
+    "empirical_cvar90": 5.418821341035221,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "stable",
+    "system": "fixed",
+    "episodes": 4,
+    "mean": 5.033509628828613,
+    "empirical_cvar90": 5.418821341035221,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "stable",
+    "system": "heuristic",
+    "episodes": 4,
+    "mean": 5.884044610867067,
+    "empirical_cvar90": 6.283564194988117,
+    "requests": 4,
+    "mean_operational_cost": 0.7421320343559641,
+    "completed": 4
+  },
+  {
+    "family": "stable",
+    "system": "independent",
+    "episodes": 4,
+    "mean": 5.033509628828613,
+    "empirical_cvar90": 5.418821341035221,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "stable",
+    "system": "permissive",
+    "episodes": 4,
+    "mean": 5.033509628828613,
+    "empirical_cvar90": 5.418821341035221,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "stable",
+    "system": "tail_zero",
+    "episodes": 4,
+    "mean": 5.033509628828613,
+    "empirical_cvar90": 5.418821341035221,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "increasing",
+    "system": "S0",
+    "episodes": 4,
+    "mean": 4.950545532399719,
+    "empirical_cvar90": 5.226349498060138,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "increasing",
+    "system": "S1",
+    "episodes": 4,
+    "mean": 4.950545532399719,
+    "empirical_cvar90": 5.226349498060138,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "increasing",
+    "system": "S2",
+    "episodes": 4,
+    "mean": 4.950545532399719,
+    "empirical_cvar90": 5.226349498060138,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "increasing",
+    "system": "S3",
+    "episodes": 4,
+    "mean": 4.950545532399719,
+    "empirical_cvar90": 5.226349498060138,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "increasing",
+    "system": "S4",
+    "episodes": 4,
+    "mean": 4.950545532399719,
+    "empirical_cvar90": 5.226349498060138,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "increasing",
+    "system": "S5",
+    "episodes": 4,
+    "mean": 4.950545532399719,
+    "empirical_cvar90": 5.226349498060138,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "increasing",
+    "system": "fixed",
+    "episodes": 4,
+    "mean": 4.950545532399719,
+    "empirical_cvar90": 5.226349498060138,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "increasing",
+    "system": "heuristic",
+    "episodes": 4,
+    "mean": 5.68848138339211,
+    "empirical_cvar90": 5.921494389372533,
+    "requests": 4,
+    "mean_operational_cost": 0.7421320343559641,
+    "completed": 4
+  },
+  {
+    "family": "increasing",
+    "system": "independent",
+    "episodes": 4,
+    "mean": 4.950545532399719,
+    "empirical_cvar90": 5.226349498060138,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "increasing",
+    "system": "permissive",
+    "episodes": 4,
+    "mean": 4.950545532399719,
+    "empirical_cvar90": 5.226349498060138,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "increasing",
+    "system": "tail_zero",
+    "episodes": 4,
+    "mean": 4.950545532399719,
+    "empirical_cvar90": 5.226349498060138,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "moving_berg",
+    "system": "S0",
+    "episodes": 4,
+    "mean": 8.229621858757884,
+    "empirical_cvar90": 11.531399233055978,
+    "requests": 0,
+    "mean_operational_cost": 0.6171320343559645,
+    "completed": 4
+  },
+  {
+    "family": "moving_berg",
+    "system": "S1",
+    "episodes": 4,
+    "mean": 8.229621858757884,
+    "empirical_cvar90": 11.531399233055978,
+    "requests": 0,
+    "mean_operational_cost": 0.6171320343559645,
+    "completed": 4
+  },
+  {
+    "family": "moving_berg",
+    "system": "S2",
+    "episodes": 4,
+    "mean": 8.229621858757884,
+    "empirical_cvar90": 11.531399233055978,
+    "requests": 0,
+    "mean_operational_cost": 0.6171320343559645,
+    "completed": 4
+  },
+  {
+    "family": "moving_berg",
+    "system": "S3",
+    "episodes": 4,
+    "mean": 8.229621858757884,
+    "empirical_cvar90": 11.531399233055978,
+    "requests": 0,
+    "mean_operational_cost": 0.6171320343559645,
+    "completed": 4
+  },
+  {
+    "family": "moving_berg",
+    "system": "S4",
+    "episodes": 4,
+    "mean": 8.229621858757884,
+    "empirical_cvar90": 11.531399233055978,
+    "requests": 0,
+    "mean_operational_cost": 0.6171320343559645,
+    "completed": 4
+  },
+  {
+    "family": "moving_berg",
+    "system": "S5",
+    "episodes": 4,
+    "mean": 8.229621858757884,
+    "empirical_cvar90": 11.531399233055978,
+    "requests": 0,
+    "mean_operational_cost": 0.6171320343559645,
+    "completed": 4
+  },
+  {
+    "family": "moving_berg",
+    "system": "fixed",
+    "episodes": 4,
+    "mean": 8.229621858757884,
+    "empirical_cvar90": 11.531399233055978,
+    "requests": 0,
+    "mean_operational_cost": 0.6171320343559645,
+    "completed": 4
+  },
+  {
+    "family": "moving_berg",
+    "system": "heuristic",
+    "episodes": 4,
+    "mean": 8.150604171668817,
+    "empirical_cvar90": 10.471542471312146,
+    "requests": 4,
+    "mean_operational_cost": 0.7871320343559645,
+    "completed": 4
+  },
+  {
+    "family": "moving_berg",
+    "system": "independent",
+    "episodes": 4,
+    "mean": 8.229621858757884,
+    "empirical_cvar90": 11.531399233055978,
+    "requests": 0,
+    "mean_operational_cost": 0.6171320343559645,
+    "completed": 4
+  },
+  {
+    "family": "moving_berg",
+    "system": "permissive",
+    "episodes": 4,
+    "mean": 8.229621858757884,
+    "empirical_cvar90": 11.531399233055978,
+    "requests": 0,
+    "mean_operational_cost": 0.6171320343559645,
+    "completed": 4
+  },
+  {
+    "family": "moving_berg",
+    "system": "tail_zero",
+    "episodes": 4,
+    "mean": 8.229621858757884,
+    "empirical_cvar90": 11.531399233055978,
+    "requests": 0,
+    "mean_operational_cost": 0.6171320343559645,
+    "completed": 4
+  },
+  {
+    "family": "dependence",
+    "system": "S0",
+    "episodes": 4,
+    "mean": 4.789254080601446,
+    "empirical_cvar90": 5.550949269199648,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "dependence",
+    "system": "S1",
+    "episodes": 4,
+    "mean": 4.789254080601446,
+    "empirical_cvar90": 5.550949269199648,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "dependence",
+    "system": "S2",
+    "episodes": 4,
+    "mean": 4.789254080601446,
+    "empirical_cvar90": 5.550949269199648,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "dependence",
+    "system": "S3",
+    "episodes": 4,
+    "mean": 4.789254080601446,
+    "empirical_cvar90": 5.550949269199648,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "dependence",
+    "system": "S4",
+    "episodes": 4,
+    "mean": 4.789254080601446,
+    "empirical_cvar90": 5.550949269199648,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "dependence",
+    "system": "S5",
+    "episodes": 4,
+    "mean": 4.789254080601446,
+    "empirical_cvar90": 5.550949269199648,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "dependence",
+    "system": "fixed",
+    "episodes": 4,
+    "mean": 4.789254080601446,
+    "empirical_cvar90": 5.550949269199648,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "dependence",
+    "system": "heuristic",
+    "episodes": 4,
+    "mean": 5.540186811142638,
+    "empirical_cvar90": 6.548487306645787,
+    "requests": 4,
+    "mean_operational_cost": 0.7421320343559641,
+    "completed": 4
+  },
+  {
+    "family": "dependence",
+    "system": "independent",
+    "episodes": 4,
+    "mean": 4.789254080601446,
+    "empirical_cvar90": 5.550949269199648,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "dependence",
+    "system": "permissive",
+    "episodes": 4,
+    "mean": 4.789254080601446,
+    "empirical_cvar90": 5.550949269199648,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "dependence",
+    "system": "tail_zero",
+    "episodes": 4,
+    "mean": 4.789254080601446,
+    "empirical_cvar90": 5.550949269199648,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "missing_sic",
+    "system": "S0",
+    "episodes": 4,
+    "mean": 5.096643494113154,
+    "empirical_cvar90": 5.939806346964155,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "missing_sic",
+    "system": "S1",
+    "episodes": 4,
+    "mean": 5.096643494113154,
+    "empirical_cvar90": 5.939806346964155,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "missing_sic",
+    "system": "S2",
+    "episodes": 4,
+    "mean": 5.096643494113154,
+    "empirical_cvar90": 5.939806346964155,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "missing_sic",
+    "system": "S3",
+    "episodes": 4,
+    "mean": 9.617764536526327,
+    "empirical_cvar90": 13.157292738349188,
+    "requests": 0,
+    "mean_operational_cost": 1.567132034355964,
+    "completed": 4
+  },
+  {
+    "family": "missing_sic",
+    "system": "S4",
+    "episodes": 4,
+    "mean": 9.617764536526327,
+    "empirical_cvar90": 13.157292738349188,
+    "requests": 0,
+    "mean_operational_cost": 1.567132034355964,
+    "completed": 4
+  },
+  {
+    "family": "missing_sic",
+    "system": "S5",
+    "episodes": 4,
+    "mean": 12.406456369391273,
+    "empirical_cvar90": 15.205646679183525,
+    "requests": 4,
+    "mean_operational_cost": 1.5021320343559648,
+    "completed": 4
+  },
+  {
+    "family": "missing_sic",
+    "system": "fixed",
+    "episodes": 4,
+    "mean": 12.406456369391273,
+    "empirical_cvar90": 15.205646679183525,
+    "requests": 4,
+    "mean_operational_cost": 1.5021320343559648,
+    "completed": 4
+  },
+  {
+    "family": "missing_sic",
+    "system": "heuristic",
+    "episodes": 4,
+    "mean": 9.697764536526327,
+    "empirical_cvar90": 13.237292738349188,
+    "requests": 4,
+    "mean_operational_cost": 1.6471320343559641,
+    "completed": 4
+  },
+  {
+    "family": "missing_sic",
+    "system": "independent",
+    "episodes": 4,
+    "mean": 12.406456369391273,
+    "empirical_cvar90": 15.205646679183525,
+    "requests": 4,
+    "mean_operational_cost": 1.5021320343559648,
+    "completed": 4
+  },
+  {
+    "family": "missing_sic",
+    "system": "permissive",
+    "episodes": 4,
+    "mean": 5.096643494113154,
+    "empirical_cvar90": 5.939806346964155,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "missing_sic",
+    "system": "tail_zero",
+    "episodes": 4,
+    "mean": 12.406456369391273,
+    "empirical_cvar90": 15.205646679183525,
+    "requests": 4,
+    "mean_operational_cost": 1.5021320343559648,
+    "completed": 4
+  },
+  {
+    "family": "missing_berg",
+    "system": "S0",
+    "episodes": 4,
+    "mean": 5.265991582871172,
+    "empirical_cvar90": 6.4625070831101,
+    "requests": 0,
+    "mean_operational_cost": 0.4871320343559642,
+    "completed": 4
+  },
+  {
+    "family": "missing_berg",
+    "system": "S1",
+    "episodes": 4,
+    "mean": 5.265991582871172,
+    "empirical_cvar90": 6.4625070831101,
+    "requests": 0,
+    "mean_operational_cost": 0.4871320343559642,
+    "completed": 4
+  },
+  {
+    "family": "missing_berg",
+    "system": "S2",
+    "episodes": 4,
+    "mean": 5.265991582871172,
+    "empirical_cvar90": 6.4625070831101,
+    "requests": 0,
+    "mean_operational_cost": 0.4871320343559642,
+    "completed": 4
+  },
+  {
+    "family": "missing_berg",
+    "system": "S3",
+    "episodes": 4,
+    "mean": 9.319025255999824,
+    "empirical_cvar90": 10.910450802995538,
+    "requests": 0,
+    "mean_operational_cost": 1.5671320343559647,
+    "completed": 4
+  },
+  {
+    "family": "missing_berg",
+    "system": "S4",
+    "episodes": 4,
+    "mean": 9.319025255999824,
+    "empirical_cvar90": 10.910450802995538,
+    "requests": 0,
+    "mean_operational_cost": 1.5671320343559647,
+    "completed": 4
+  },
+  {
+    "family": "missing_berg",
+    "system": "S5",
+    "episodes": 4,
+    "mean": 10.748757871744202,
+    "empirical_cvar90": 13.181012860231233,
+    "requests": 4,
+    "mean_operational_cost": 1.5769543648263014,
+    "completed": 4
+  },
+  {
+    "family": "missing_berg",
+    "system": "fixed",
+    "episodes": 4,
+    "mean": 10.748757871744202,
+    "empirical_cvar90": 13.181012860231233,
+    "requests": 4,
+    "mean_operational_cost": 1.5769543648263014,
+    "completed": 4
+  },
+  {
+    "family": "missing_berg",
+    "system": "heuristic",
+    "episodes": 4,
+    "mean": 9.399025255999824,
+    "empirical_cvar90": 10.990450802995538,
+    "requests": 4,
+    "mean_operational_cost": 1.6471320343559643,
+    "completed": 4
+  },
+  {
+    "family": "missing_berg",
+    "system": "independent",
+    "episodes": 4,
+    "mean": 10.748757871744202,
+    "empirical_cvar90": 13.181012860231233,
+    "requests": 4,
+    "mean_operational_cost": 1.5769543648263014,
+    "completed": 4
+  },
+  {
+    "family": "missing_berg",
+    "system": "permissive",
+    "episodes": 4,
+    "mean": 5.197567007516803,
+    "empirical_cvar90": 6.1888087816926225,
+    "requests": 0,
+    "mean_operational_cost": 0.5319543648263005,
+    "completed": 4
+  },
+  {
+    "family": "missing_berg",
+    "system": "tail_zero",
+    "episodes": 4,
+    "mean": 10.748757871744202,
+    "empirical_cvar90": 13.181012860231233,
+    "requests": 4,
+    "mean_operational_cost": 1.5769543648263014,
+    "completed": 4
+  },
+  {
+    "family": "unreliable",
+    "system": "S0",
+    "episodes": 4,
+    "mean": 4.968207450975132,
+    "empirical_cvar90": 5.667871562101204,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "unreliable",
+    "system": "S1",
+    "episodes": 4,
+    "mean": 4.968207450975132,
+    "empirical_cvar90": 5.667871562101204,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "unreliable",
+    "system": "S2",
+    "episodes": 4,
+    "mean": 4.968207450975132,
+    "empirical_cvar90": 5.667871562101204,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "unreliable",
+    "system": "S3",
+    "episodes": 4,
+    "mean": 4.968207450975132,
+    "empirical_cvar90": 5.667871562101204,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "unreliable",
+    "system": "S4",
+    "episodes": 4,
+    "mean": 4.968207450975132,
+    "empirical_cvar90": 5.667871562101204,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "unreliable",
+    "system": "S5",
+    "episodes": 4,
+    "mean": 4.968207450975132,
+    "empirical_cvar90": 5.667871562101204,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "unreliable",
+    "system": "fixed",
+    "episodes": 4,
+    "mean": 4.968207450975132,
+    "empirical_cvar90": 5.667871562101204,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "unreliable",
+    "system": "heuristic",
+    "episodes": 4,
+    "mean": 5.713476834736571,
+    "empirical_cvar90": 6.6399705177919,
+    "requests": 4,
+    "mean_operational_cost": 0.7421320343559642,
+    "completed": 4
+  },
+  {
+    "family": "unreliable",
+    "system": "independent",
+    "episodes": 4,
+    "mean": 4.968207450975132,
+    "empirical_cvar90": 5.667871562101204,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "unreliable",
+    "system": "permissive",
+    "episodes": 4,
+    "mean": 4.968207450975132,
+    "empirical_cvar90": 5.667871562101204,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "unreliable",
+    "system": "tail_zero",
+    "episodes": 4,
+    "mean": 4.968207450975132,
+    "empirical_cvar90": 5.667871562101204,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "late",
+    "system": "S0",
+    "episodes": 4,
+    "mean": 5.007616215457388,
+    "empirical_cvar90": 5.529555202687947,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "late",
+    "system": "S1",
+    "episodes": 4,
+    "mean": 5.007616215457388,
+    "empirical_cvar90": 5.529555202687947,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "late",
+    "system": "S2",
+    "episodes": 4,
+    "mean": 5.007616215457388,
+    "empirical_cvar90": 5.529555202687947,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "late",
+    "system": "S3",
+    "episodes": 4,
+    "mean": 5.007616215457388,
+    "empirical_cvar90": 5.529555202687947,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "late",
+    "system": "S4",
+    "episodes": 4,
+    "mean": 5.007616215457388,
+    "empirical_cvar90": 5.529555202687947,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "late",
+    "system": "S5",
+    "episodes": 4,
+    "mean": 5.007616215457388,
+    "empirical_cvar90": 5.529555202687947,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "late",
+    "system": "fixed",
+    "episodes": 4,
+    "mean": 5.007616215457388,
+    "empirical_cvar90": 5.529555202687947,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "late",
+    "system": "heuristic",
+    "episodes": 4,
+    "mean": 6.982081251294332,
+    "empirical_cvar90": 8.13557403703008,
+    "requests": 4,
+    "mean_operational_cost": 1.1021320343559642,
+    "completed": 4
+  },
+  {
+    "family": "late",
+    "system": "independent",
+    "episodes": 4,
+    "mean": 5.007616215457388,
+    "empirical_cvar90": 5.529555202687947,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "late",
+    "system": "permissive",
+    "episodes": 4,
+    "mean": 5.007616215457388,
+    "empirical_cvar90": 5.529555202687947,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "late",
+    "system": "tail_zero",
+    "episodes": 4,
+    "mean": 5.007616215457388,
+    "empirical_cvar90": 5.529555202687947,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "blockage",
+    "system": "S0",
+    "episodes": 4,
+    "mean": 5.3542928941317545,
+    "empirical_cvar90": 5.715954517784842,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "blockage",
+    "system": "S1",
+    "episodes": 4,
+    "mean": 5.3542928941317545,
+    "empirical_cvar90": 5.715954517784842,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "blockage",
+    "system": "S2",
+    "episodes": 4,
+    "mean": 5.3542928941317545,
+    "empirical_cvar90": 5.715954517784842,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "blockage",
+    "system": "S3",
+    "episodes": 4,
+    "mean": 5.3542928941317545,
+    "empirical_cvar90": 5.715954517784842,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "blockage",
+    "system": "S4",
+    "episodes": 4,
+    "mean": 5.3542928941317545,
+    "empirical_cvar90": 5.715954517784842,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "blockage",
+    "system": "S5",
+    "episodes": 4,
+    "mean": 5.3542928941317545,
+    "empirical_cvar90": 5.715954517784842,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "blockage",
+    "system": "fixed",
+    "episodes": 4,
+    "mean": 5.3542928941317545,
+    "empirical_cvar90": 5.715954517784842,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "blockage",
+    "system": "heuristic",
+    "episodes": 4,
+    "mean": 6.159568847134555,
+    "empirical_cvar90": 6.749214214879834,
+    "requests": 4,
+    "mean_operational_cost": 0.7421320343559641,
+    "completed": 4
+  },
+  {
+    "family": "blockage",
+    "system": "independent",
+    "episodes": 4,
+    "mean": 5.3542928941317545,
+    "empirical_cvar90": 5.715954517784842,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "blockage",
+    "system": "permissive",
+    "episodes": 4,
+    "mean": 5.3542928941317545,
+    "empirical_cvar90": 5.715954517784842,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "blockage",
+    "system": "tail_zero",
+    "episodes": 4,
+    "mean": 5.3542928941317545,
+    "empirical_cvar90": 5.715954517784842,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "no_route",
+    "system": "S0",
+    "episodes": 4,
+    "mean": 12.505199773075082,
+    "empirical_cvar90": 14.538501634498566,
+    "requests": 0,
+    "mean_operational_cost": 4.445925217846841,
+    "completed": 2
+  },
+  {
+    "family": "no_route",
+    "system": "S1",
+    "episodes": 4,
+    "mean": 11.484049672624778,
+    "empirical_cvar90": 14.538501634498566,
+    "requests": 0,
+    "mean_operational_cost": 4.412974730730328,
+    "completed": 2
+  },
+  {
+    "family": "no_route",
+    "system": "S2",
+    "episodes": 4,
+    "mean": 11.484049672624778,
+    "empirical_cvar90": 14.538501634498566,
+    "requests": 0,
+    "mean_operational_cost": 4.412974730730328,
+    "completed": 2
+  },
+  {
+    "family": "no_route",
+    "system": "S3",
+    "episodes": 4,
+    "mean": 11.484049672624778,
+    "empirical_cvar90": 14.538501634498566,
+    "requests": 0,
+    "mean_operational_cost": 4.412974730730328,
+    "completed": 2
+  },
+  {
+    "family": "no_route",
+    "system": "S4",
+    "episodes": 4,
+    "mean": 11.484049672624778,
+    "empirical_cvar90": 14.538501634498566,
+    "requests": 0,
+    "mean_operational_cost": 4.412974730730328,
+    "completed": 2
+  },
+  {
+    "family": "no_route",
+    "system": "S5",
+    "episodes": 4,
+    "mean": 11.484049672624778,
+    "empirical_cvar90": 14.538501634498566,
+    "requests": 0,
+    "mean_operational_cost": 4.412974730730328,
+    "completed": 2
+  },
+  {
+    "family": "no_route",
+    "system": "fixed",
+    "episodes": 4,
+    "mean": 11.484049672624778,
+    "empirical_cvar90": 14.538501634498566,
+    "requests": 0,
+    "mean_operational_cost": 4.412974730730328,
+    "completed": 2
+  },
+  {
+    "family": "no_route",
+    "system": "heuristic",
+    "episodes": 4,
+    "mean": 11.956907824925064,
+    "empirical_cvar90": 15.13051093206427,
+    "requests": 4,
+    "mean_operational_cost": 4.840652400259993,
+    "completed": 2
+  },
+  {
+    "family": "no_route",
+    "system": "independent",
+    "episodes": 4,
+    "mean": 11.484049672624778,
+    "empirical_cvar90": 14.538501634498566,
+    "requests": 0,
+    "mean_operational_cost": 4.412974730730328,
+    "completed": 2
+  },
+  {
+    "family": "no_route",
+    "system": "permissive",
+    "episodes": 4,
+    "mean": 11.484049672624778,
+    "empirical_cvar90": 14.538501634498566,
+    "requests": 0,
+    "mean_operational_cost": 4.412974730730328,
+    "completed": 2
+  },
+  {
+    "family": "no_route",
+    "system": "tail_zero",
+    "episodes": 4,
+    "mean": 12.122439740668263,
+    "empirical_cvar90": 14.538501634498566,
+    "requests": 0,
+    "mean_operational_cost": 4.502878921207783,
+    "completed": 2
+  },
+  {
+    "family": "expensive",
+    "system": "S0",
+    "episodes": 4,
+    "mean": 5.209517047124395,
+    "empirical_cvar90": 5.611736451039046,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "expensive",
+    "system": "S1",
+    "episodes": 4,
+    "mean": 5.209517047124395,
+    "empirical_cvar90": 5.611736451039046,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "expensive",
+    "system": "S2",
+    "episodes": 4,
+    "mean": 5.209517047124395,
+    "empirical_cvar90": 5.611736451039046,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "expensive",
+    "system": "S3",
+    "episodes": 4,
+    "mean": 5.209517047124395,
+    "empirical_cvar90": 5.611736451039046,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "expensive",
+    "system": "S4",
+    "episodes": 4,
+    "mean": 5.209517047124395,
+    "empirical_cvar90": 5.611736451039046,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "expensive",
+    "system": "S5",
+    "episodes": 4,
+    "mean": 5.209517047124395,
+    "empirical_cvar90": 5.611736451039046,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "expensive",
+    "system": "fixed",
+    "episodes": 4,
+    "mean": 5.209517047124395,
+    "empirical_cvar90": 5.611736451039046,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "expensive",
+    "system": "heuristic",
+    "episodes": 4,
+    "mean": 5.636389733873699,
+    "empirical_cvar90": 6.104693080513936,
+    "requests": 4,
+    "mean_operational_cost": 0.9021320343559641,
+    "completed": 4
+  },
+  {
+    "family": "expensive",
+    "system": "independent",
+    "episodes": 4,
+    "mean": 5.209517047124395,
+    "empirical_cvar90": 5.611736451039046,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "expensive",
+    "system": "permissive",
+    "episodes": 4,
+    "mean": 5.209517047124395,
+    "empirical_cvar90": 5.611736451039046,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "expensive",
+    "system": "tail_zero",
+    "episodes": 4,
+    "mean": 5.209517047124395,
+    "empirical_cvar90": 5.611736451039046,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "adverse",
+    "system": "S0",
+    "episodes": 4,
+    "mean": 5.001814984282204,
+    "empirical_cvar90": 5.430831363194131,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "adverse",
+    "system": "S1",
+    "episodes": 4,
+    "mean": 5.001814984282204,
+    "empirical_cvar90": 5.430831363194131,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "adverse",
+    "system": "S2",
+    "episodes": 4,
+    "mean": 5.001814984282204,
+    "empirical_cvar90": 5.430831363194131,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "adverse",
+    "system": "S3",
+    "episodes": 4,
+    "mean": 5.001814984282204,
+    "empirical_cvar90": 5.430831363194131,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "adverse",
+    "system": "S4",
+    "episodes": 4,
+    "mean": 5.001814984282204,
+    "empirical_cvar90": 5.430831363194131,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "adverse",
+    "system": "S5",
+    "episodes": 4,
+    "mean": 5.001814984282204,
+    "empirical_cvar90": 5.430831363194131,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "adverse",
+    "system": "fixed",
+    "episodes": 4,
+    "mean": 5.001814984282204,
+    "empirical_cvar90": 5.430831363194131,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "adverse",
+    "system": "heuristic",
+    "episodes": 4,
+    "mean": 5.810022738548523,
+    "empirical_cvar90": 6.369009696861914,
+    "requests": 4,
+    "mean_operational_cost": 0.7421320343559641,
+    "completed": 4
+  },
+  {
+    "family": "adverse",
+    "system": "independent",
+    "episodes": 4,
+    "mean": 5.001814984282204,
+    "empirical_cvar90": 5.430831363194131,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "adverse",
+    "system": "permissive",
+    "episodes": 4,
+    "mean": 5.001814984282204,
+    "empirical_cvar90": 5.430831363194131,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "adverse",
+    "system": "tail_zero",
+    "episodes": 4,
+    "mean": 5.001814984282204,
+    "empirical_cvar90": 5.430831363194131,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "outage",
+    "system": "S0",
+    "episodes": 4,
+    "mean": 9.52371753456927,
+    "empirical_cvar90": 11.45231797213826,
+    "requests": 0,
+    "mean_operational_cost": 1.5671320343559647,
+    "completed": 4
+  },
+  {
+    "family": "outage",
+    "system": "S1",
+    "episodes": 4,
+    "mean": 9.52371753456927,
+    "empirical_cvar90": 11.45231797213826,
+    "requests": 0,
+    "mean_operational_cost": 1.5671320343559647,
+    "completed": 4
+  },
+  {
+    "family": "outage",
+    "system": "S2",
+    "episodes": 4,
+    "mean": 9.52371753456927,
+    "empirical_cvar90": 11.45231797213826,
+    "requests": 0,
+    "mean_operational_cost": 1.5671320343559647,
+    "completed": 4
+  },
+  {
+    "family": "outage",
+    "system": "S3",
+    "episodes": 4,
+    "mean": 9.52371753456927,
+    "empirical_cvar90": 11.45231797213826,
+    "requests": 0,
+    "mean_operational_cost": 1.5671320343559647,
+    "completed": 4
+  },
+  {
+    "family": "outage",
+    "system": "S4",
+    "episodes": 4,
+    "mean": 9.436461937127557,
+    "empirical_cvar90": 11.103295582371404,
+    "requests": 0,
+    "mean_operational_cost": 1.6119543648263006,
+    "completed": 4
+  },
+  {
+    "family": "outage",
+    "system": "S5",
+    "episodes": 4,
+    "mean": 9.436461937127557,
+    "empirical_cvar90": 11.103295582371404,
+    "requests": 0,
+    "mean_operational_cost": 1.6119543648263006,
+    "completed": 4
+  },
+  {
+    "family": "outage",
+    "system": "fixed",
+    "episodes": 4,
+    "mean": 9.52371753456927,
+    "empirical_cvar90": 11.45231797213826,
+    "requests": 0,
+    "mean_operational_cost": 1.5671320343559647,
+    "completed": 4
+  },
+  {
+    "family": "outage",
+    "system": "heuristic",
+    "episodes": 4,
+    "mean": 9.436461937127557,
+    "empirical_cvar90": 11.103295582371404,
+    "requests": 0,
+    "mean_operational_cost": 1.6119543648263006,
+    "completed": 4
+  },
+  {
+    "family": "outage",
+    "system": "independent",
+    "episodes": 4,
+    "mean": 9.436461937127557,
+    "empirical_cvar90": 11.103295582371404,
+    "requests": 0,
+    "mean_operational_cost": 1.6119543648263006,
+    "completed": 4
+  },
+  {
+    "family": "outage",
+    "system": "permissive",
+    "episodes": 4,
+    "mean": 9.436461937127557,
+    "empirical_cvar90": 11.103295582371404,
+    "requests": 0,
+    "mean_operational_cost": 1.6119543648263006,
+    "completed": 4
+  },
+  {
+    "family": "outage",
+    "system": "tail_zero",
+    "episodes": 4,
+    "mean": 9.436461937127557,
+    "empirical_cvar90": 11.103295582371404,
+    "requests": 0,
+    "mean_operational_cost": 1.6119543648263006,
+    "completed": 4
+  },
+  {
+    "family": "timeout",
+    "system": "S0",
+    "episodes": 4,
+    "mean": 4.739957021695812,
+    "empirical_cvar90": 5.26152311638451,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "timeout",
+    "system": "S1",
+    "episodes": 4,
+    "mean": 4.739957021695812,
+    "empirical_cvar90": 5.26152311638451,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "timeout",
+    "system": "S2",
+    "episodes": 4,
+    "mean": 4.739957021695812,
+    "empirical_cvar90": 5.26152311638451,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "timeout",
+    "system": "S3",
+    "episodes": 4,
+    "mean": 4.739957021695812,
+    "empirical_cvar90": 5.26152311638451,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "timeout",
+    "system": "S4",
+    "episodes": 4,
+    "mean": 5.396418869983881,
+    "empirical_cvar90": 5.943498759947192,
+    "requests": 0,
+    "mean_operational_cost": 0.662132034355964,
+    "completed": 4
+  },
+  {
+    "family": "timeout",
+    "system": "S5",
+    "episodes": 4,
+    "mean": 5.396418869983881,
+    "empirical_cvar90": 5.943498759947192,
+    "requests": 0,
+    "mean_operational_cost": 0.662132034355964,
+    "completed": 4
+  },
+  {
+    "family": "timeout",
+    "system": "fixed",
+    "episodes": 4,
+    "mean": 4.739957021695812,
+    "empirical_cvar90": 5.26152311638451,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559643,
+    "completed": 4
+  },
+  {
+    "family": "timeout",
+    "system": "heuristic",
+    "episodes": 4,
+    "mean": 7.001448895186171,
+    "empirical_cvar90": 7.7430712323377096,
+    "requests": 4,
+    "mean_operational_cost": 0.9271320343559646,
+    "completed": 4
+  },
+  {
+    "family": "timeout",
+    "system": "independent",
+    "episodes": 4,
+    "mean": 5.396418869983881,
+    "empirical_cvar90": 5.943498759947192,
+    "requests": 0,
+    "mean_operational_cost": 0.662132034355964,
+    "completed": 4
+  },
+  {
+    "family": "timeout",
+    "system": "permissive",
+    "episodes": 4,
+    "mean": 5.396418869983881,
+    "empirical_cvar90": 5.943498759947192,
+    "requests": 0,
+    "mean_operational_cost": 0.662132034355964,
+    "completed": 4
+  },
+  {
+    "family": "timeout",
+    "system": "tail_zero",
+    "episodes": 4,
+    "mean": 5.396418869983881,
+    "empirical_cvar90": 5.943498759947192,
+    "requests": 0,
+    "mean_operational_cost": 0.662132034355964,
+    "completed": 4
+  },
+  {
+    "family": "independent",
+    "system": "S0",
+    "episodes": 4,
+    "mean": 4.753111488013415,
+    "empirical_cvar90": 5.000055790068619,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "independent",
+    "system": "S1",
+    "episodes": 4,
+    "mean": 4.753111488013415,
+    "empirical_cvar90": 5.000055790068619,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "independent",
+    "system": "S2",
+    "episodes": 4,
+    "mean": 4.753111488013415,
+    "empirical_cvar90": 5.000055790068619,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "independent",
+    "system": "S3",
+    "episodes": 4,
+    "mean": 4.753111488013415,
+    "empirical_cvar90": 5.000055790068619,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "independent",
+    "system": "S4",
+    "episodes": 4,
+    "mean": 4.753111488013415,
+    "empirical_cvar90": 5.000055790068619,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "independent",
+    "system": "S5",
+    "episodes": 4,
+    "mean": 4.753111488013415,
+    "empirical_cvar90": 5.000055790068619,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "independent",
+    "system": "fixed",
+    "episodes": 4,
+    "mean": 4.753111488013415,
+    "empirical_cvar90": 5.000055790068619,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "independent",
+    "system": "heuristic",
+    "episodes": 4,
+    "mean": 5.490601190784757,
+    "empirical_cvar90": 5.851537417375357,
+    "requests": 4,
+    "mean_operational_cost": 0.7421320343559641,
+    "completed": 4
+  },
+  {
+    "family": "independent",
+    "system": "independent",
+    "episodes": 4,
+    "mean": 4.753111488013415,
+    "empirical_cvar90": 5.000055790068619,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "independent",
+    "system": "permissive",
+    "episodes": 4,
+    "mean": 4.753111488013415,
+    "empirical_cvar90": 5.000055790068619,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  },
+  {
+    "family": "independent",
+    "system": "tail_zero",
+    "episodes": 4,
+    "mean": 4.753111488013415,
+    "empirical_cvar90": 5.000055790068619,
+    "requests": 0,
+    "mean_operational_cost": 0.4821320343559644,
+    "completed": 4
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "python": "3.12.14",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "torch": "2.10.0+cpu",
+    "xarray": "2025.12.0",
+    "pyproj": "3.7.2",
+    "fastapi": "0.141.1",
+    "pydantic": "2.13.4",
+    "pytest": "9.0.2",
+    "ruff": "0.15.5",
+    "mypy": "1.19.1",
+    "httpx": "0.28.1",
+    "h5netcdf": "1.7.3"
+  },
+  "node": "v24.22.3",
+  "npm": "11.19.1",
+  "chromium": "Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C"
+}

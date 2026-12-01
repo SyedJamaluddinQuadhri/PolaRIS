@@ -129,3 +129,7 @@ Registration `abe6788` and the development lock at `426c733` govern the paired w
 ## Phase 7 observation acquisition
 
 Registration `03ebee7`, common evidence-gate clarification `0134aeb` and development lock `fd433de` define a separate synthetic sequential study. Preserve request, measurement, release and decision clocks. Count fulfilled and erased requests in cost, retain incomplete voyages, and bootstrap paired independent voyages within each registered family. Historical joint eligibility remains zero, and December 3 remains reserved. [VOI method](VOI_DECISION_THEORY.md) · [Paired results](VOI_CONTROLLED_VALIDATION.md)
+
+## Phase 8 paired system evaluation
+
+Registration f512d0c fixed the research vessel, 60 fresh worlds, eleven variants, inherited Phase 6 and 7 settings, complete-voyage proxy loss and episode-stratified bootstrap. S0 minus S5 is the confirmatory contrast. Stratum-specific tails, alternative component settings and the ice-capable vessel are descriptive. The latter reuses the same worlds. Separate historical comparisons use the original masks, windows and vintage rules. The December 3 reservation remains intact. [Methods and results](PHASE8_END_TO_END_VALIDATION.md)

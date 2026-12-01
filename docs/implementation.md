@@ -44,3 +44,11 @@
 ## Remaining validation
 
 Joint issue-time replay still needs matched iceberg observations with defensible availability timestamps and regional decoding of the audited GFS/RTOFS payloads. The current paired scatterometer sample is too small for a defensible historical joint uncertainty calibration. Real-world H1–H5 claims require held-out navigation-decision evaluations beyond this pilot. The exploratory VOI and adaptive implementations retain separate fixture checks.
+
+## Phase 8 integrated data flow
+
+Archived NOAA/NSIDC grids and iceberg/forcing records → source manifests, masks, availability checks → historical forecast and eligibility reports. These outputs remain separate from the synthetic branch.
+
+Seeded shared forcing → SIC and iceberg member trajectories with wind/current bundles → dated releases → vessel-specific field and evidence masks → timed feasible route candidates → whole-member route CVaR ranking → committed suffix. The waypoint engine executes only the next leg and carries its end cell and UTC clock forward. Periodic review or an eligible acquisition may change the remaining suffix. A simulated product is checked on delivery; the evaluator separately replays the executed edge against the verifying world. Route, release, acquisition and realized-loss logs feed the offline digest-checked FastAPI replay. Distances are in projected EPSG:3031 meters at the field boundary, kilometers in the voyage log, and hours in the simulator. SIC is a fraction. The field receives ocean and wind vectors in m/s.
+
+[Integrated architecture and evaluation](PHASE8_END_TO_END_VALIDATION.md)

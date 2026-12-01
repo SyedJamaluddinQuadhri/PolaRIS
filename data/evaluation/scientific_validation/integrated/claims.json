@@ -1,0 +1,149 @@
+[
+  {
+    "claim": "Strict SIC point forecast improves on persistence",
+    "status": "unsupported",
+    "category": "STRICT HISTORICAL REPLAY",
+    "source": "G10016 V4 vintage verification",
+    "population": "20 issue dates across 2 windows",
+    "effect": "Paired MAE and RMSE differences zero; same point forecast.",
+    "ci95": null,
+    "limitations": "Daily targets overlap.",
+    "report": "HISTORICAL_FORECAST_VERIFICATION"
+  },
+  {
+    "claim": "Frozen CNN improves SIC MAE",
+    "status": "unsupported",
+    "category": "RETROSPECTIVE HINDCAST",
+    "source": "G02202 final composites",
+    "population": "12 test dates",
+    "effect": "CNN vs persistence MAE 0.0138/0.0128, 0.0247/0.0211, 0.0350/0.0273.",
+    "ci95": null,
+    "limitations": "Historical forcing and final-product availability differ from strict replay.",
+    "report": "HISTORICAL_FORECAST_VERIFICATION"
+  },
+  {
+    "claim": "80% SIC intervals are calibrated",
+    "status": "unsupported",
+    "category": "STRICT HISTORICAL REPLAY",
+    "source": "November vintage holdout",
+    "population": "7/7/6 issue dates",
+    "effect": "Coverage 54.3%, 51.7%, 47.4% by horizon.",
+    "ci95": null,
+    "limitations": "Retrospective seasonal improvements in aggregate interval score coexisted with worse mixed-ice coverage.",
+    "report": "FORECAST_CALIBRATION_EVALUATION"
+  },
+  {
+    "claim": "Measured iceberg drift verifies exact-hour skill",
+    "status": "not evaluable",
+    "category": "RETROSPECTIVE HINDCAST",
+    "source": "BYU position ledger and prescribed ERA5/GLORYS",
+    "population": "11/7/5 date-spaced endpoints from two test icebergs",
+    "effect": "Wind-plus-current errors 12.31, 21.90, 32.91 km. Stationary 5.72, 4.85, 4.53 km.",
+    "ci95": null,
+    "limitations": "Absent observation hours, missing release clocks, prescribed future forcing.",
+    "report": "HISTORICAL_FORECAST_VERIFICATION"
+  },
+  {
+    "claim": "Coupling reduces realized navigation loss",
+    "status": "unsupported",
+    "category": "SYNTHETIC / CONTROLLED SIMULATION",
+    "source": "Phase 4B held-out forcing worlds",
+    "population": "48 strong-dependence episodes / 240 across regimes",
+    "effect": "B1 minus B2 +0.003482 severity-hours; five route disagreements.",
+    "ci95": [
+      -0.000992,
+      0.011788
+    ],
+    "limitations": "Simulated forcing and restricted route menu.",
+    "report": "C1_STATISTICAL_EVALUATION"
+  },
+  {
+    "claim": "Evidence gating reduces unsupported selection",
+    "status": "partially supported",
+    "category": "SYNTHETIC / CONTROLLED SIMULATION",
+    "source": "Phase 5 matched metadata degradation",
+    "population": "336 attempts",
+    "effect": "Unsupported per attempt reduced 44.94 percentage points; availability fell equally.",
+    "ci95": [
+      43.75,
+      46.13
+    ],
+    "limitations": "64 residual unsupported strict selections. Same-route accepted loss unchanged.",
+    "report": "C2_RISK_COVERAGE_EVALUATION"
+  },
+  {
+    "claim": "Dynamic R4 reduces cumulative voyage loss",
+    "status": "unsupported",
+    "category": "SYNTHETIC / CONTROLLED SIMULATION",
+    "source": "Phase 6 waypoint voyages",
+    "population": "184 episodes",
+    "effect": "R0 minus R4 = -0.55993.",
+    "ci95": [
+      -0.63207,
+      -0.49633
+    ],
+    "limitations": "Wait penalties and sparse route switching dominate.",
+    "report": "SEQUENTIAL_NAVIGATION_EVALUATION"
+  },
+  {
+    "claim": "Active acquisition improves net voyage utility",
+    "status": "unsupported",
+    "category": "SYNTHETIC / CONTROLLED SIMULATION",
+    "source": "Phase 7 finite-observation worlds",
+    "population": "120 episodes",
+    "effect": "V0 minus V5 = -0.386.",
+    "ci95": [
+      -0.433,
+      -0.326
+    ],
+    "limitations": "Valuation ignores routine future releases in its terminal approximation.",
+    "report": "VOI_CONTROLLED_VALIDATION"
+  },
+  {
+    "claim": "Search optimizes whole-route CVaR globally",
+    "status": "unsupported",
+    "category": "ENGINEERING / EXACT SYNTHETIC REFERENCE",
+    "source": "Discrete exact enumeration",
+    "population": "32 feasible objectives, 9 grids",
+    "effect": "30 matched objectives, worst gap 17.44%.",
+    "ci95": null,
+    "limitations": "Separate evidence-mask stress case 20.48%; no global error bound.",
+    "report": "C2_EVIDENCE_AWARE_VALIDATION"
+  },
+  {
+    "claim": "Full system reduces held-out voyage loss",
+    "status": "unsupported",
+    "category": "SYNTHETIC / CONTROLLED SIMULATION",
+    "source": "Phase 8 integrated ensemble",
+    "population": "60 independent voyages",
+    "effect": "S0 minus S5 = -0.82271.",
+    "ci95": [
+      -0.97982,
+      -0.66986
+    ],
+    "limitations": "One research-vessel corridor; four episodes per family.",
+    "report": "PHASE8_END_TO_END_VALIDATION"
+  },
+  {
+    "claim": "Offline navigation supports an integrated demonstration",
+    "status": "supported",
+    "category": "ENGINEERING",
+    "source": "FastAPI, browser and frozen voyage replay",
+    "population": "60 worlds, 11 variants, 9 browser tests",
+    "effect": "58/60 completions in every variant. Explicit incomplete outcomes.",
+    "ci95": null,
+    "limitations": "Single host; no live acquisition, independent field trial or deployment load test.",
+    "report": "PHASE8_OPERATIONAL_ROBUSTNESS"
+  },
+  {
+    "claim": "Joint Antarctic route utility has been established",
+    "status": "not evaluable",
+    "category": "STRICT HISTORICAL REPLAY",
+    "source": "Frozen Weddell environmental matching",
+    "population": "96 date-spaced pairs, 7 IDs",
+    "effect": "Zero exact retrospective and zero strict joint cases.",
+    "ci95": null,
+    "limitations": "Independent verified route outcomes unavailable.",
+    "report": "HISTORICAL_FORECAST_VERIFICATION"
+  }
+]

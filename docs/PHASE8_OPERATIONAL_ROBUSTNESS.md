@@ -1,0 +1,18 @@
+# Failure handling and API integration
+
+The initial route response carries vessel, scenario, departure, risk and evidence warnings. The existing replan endpoint updates a pre-departure route. The sequential validation endpoints replay waypoint decisions after departure. The additive GET /validation/integrated/{episode}/{system} serves one of the six archived system voyages and its acquisition and movement history. A zero-based episode index avoids filesystem path substitution. Clients receive 404 for an absent episode, 422 for invalid system/index and 503 for missing or checksum-inconsistent replay data. The ledger is loaded from a fixed local path and cached once. The digest detects accidental corruption; it does not authenticate a publisher.
+
+| Condition | Observed behavior and scope |
+|---|---|
+| Invalid API times, cells or scenario identifiers | API tests exercise validation and explicit conflict responses. Unknown or incomplete numerical hazard fields return unavailable values. |
+| Missing cycles, local source outage, stale or conflicting evidence | The full-system ledger records 24 forecast-unavailable steps and 33 requests for updated evidence. A conflict advisory is diagnostic; provider conflict adjudication remains incomplete. |
+| Physical guard and search timeout | S5 recorded three mandatory stop steps and four signaled timeout steps. No traversed-edge truth violation was recorded. Live wall-clock cancellation is unverified. |
+| Delayed or missing acquisition | Pending requests hold the vessel; release, source validity, member alignment and budget gates precede route changes. One of eight requests did not authorize a route. |
+| Future clock, impossible movement or corrupt replay | Tests inject premature forecast release, nonadjacent movement, discontinuous clocks and damaged replay bytes. The runner checks each voyage against its source release schedule and reconciles exposure and switching logs. |
+| Public deployment load and credentials | Demo routes use a locked, bounded 256-item in-process registry. Cached scientific reports consume process memory. Multiworker session persistence, authentication, quotas, request deadlines and sustained concurrent memory usage require deployment validation. |
+
+The frontend production build and nine Chromium tests exercised vessel selection, route generation, evidence display, API-to-dashboard values and invalid requests. The final browser pass used the running Linux API with outbound connections blocked. The new replay endpoint was also read from that server. Routes, stored forecast inputs and experimental history are distinct interfaces. The dashboard has no live service for ordering observations.
+
+Dependency review used the installed Python environment and the offline npm advisory check. An offline response with zero listed advisories does not establish current vulnerability coverage. Source-bundle file selection trusts operator configuration. Deploy behind an access-controlled service, supply a reviewed bundle, verify current advisories and load-test the target environment before enabling external access.
+
+Two of the four biased-track voyages reached the horizon without arrival for each primary system. In the outage stratum all four S5 voyages eventually arrived after waiting. In the missing-SIC and missing-iceberg strata S5 requested four observations of each kind. It requested nothing in the other thirteen strata. All 60 primary voyages were included in the outcome distribution. Historical SIC, iceberg and ocean sources were exercised through cached inputs; live provider outages, corrupted third-party file schemas and concurrent production overload still require deployment-specific tests.

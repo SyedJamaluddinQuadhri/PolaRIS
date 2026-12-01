@@ -59,7 +59,8 @@ def distance(graph, a, b):
 
 
 def plan(graph, start, goal, depart, cache):
-    key = (graph, start, goal, depart)
+    tail = cache.get("tail_multiplier", 1.0)
+    key = (graph, start, goal, depart, tail)
     if key not in cache:
         started = perf_counter()
         routes = route_candidates(graph, start, goal, depart)
@@ -69,7 +70,7 @@ def plan(graph, start, goal, depart, cache):
             if abs(cvar(r.loss, Q) - reference_cvar(r.loss, Q)) > 1e-10:
                 raise ValueError("Independent route CVaR check failed")
         cache[key] = sorted(
-            routes, key=lambda r: (r.score("balanced", graph.grid.vessel.risk_preference), r.path)
+            routes, key=lambda r: (r.score("balanced", graph.grid.vessel.risk_preference, tail_multiplier=tail), r.path)
         )
     return cache[key]
 
@@ -114,7 +115,9 @@ def choose(
         )
     best = candidates[0]
     preference = graph.grid.vessel.risk_preference
-    gain = active.score("balanced", preference) - best.score("balanced", preference) if active else None
+    tail = cache.get("tail_multiplier", 1.0)
+    gain = (active.score("balanced", preference, tail_multiplier=tail)
+            - best.score("balanced", preference, tail_multiplier=tail)) if active else None
     barred = policy == "R4" and (
         hour - last_switch < cfg["cooldown_hours"] or (gain is not None and gain <= margin)
     )

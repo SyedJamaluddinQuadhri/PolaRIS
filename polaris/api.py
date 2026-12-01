@@ -1,5 +1,6 @@
 """FastAPI services for the frozen local PolaRIS demonstration."""
 
+import gzip
 import hashlib
 import json
 import logging
@@ -14,6 +15,7 @@ from typing import Annotated, Literal
 
 import numpy as np
 from fastapi import FastAPI, HTTPException, Query
+from fastapi import Path as PathParam
 from fastapi.openapi.docs import get_swagger_ui_html
 from fastapi.responses import FileResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
@@ -612,6 +614,29 @@ def observation_validation_replay(episode_id: str, policy: Literal["V0", "V1", "
         raise HTTPException(404, "Unknown observation acquisition episode.")
     return {"provenance": report["label"], "episode": episode_id, "policy": policy,
             "family": episode["family"], "voyage": episode["policies"][policy], "study_runtime": runtime}
+
+
+@lru_cache(maxsize=1)
+def integrated_voyages():
+    folder = ROOT / "data/evaluation/scientific_validation/integrated"
+    try:
+        summary = json.loads((folder / "summary.json").read_text())
+        blob = (folder / "voyages.json.gz").read_bytes()
+        if hashlib.sha256(blob).hexdigest() != summary["voyage_sha256"]:
+            raise ValueError("Voyage ledger checksum mismatch")
+        return json.loads(gzip.decompress(blob))
+    except (OSError, EOFError, KeyError, ValueError) as exc:
+        raise HTTPException(503, "Verified integrated voyage replay is unavailable.") from exc
+
+
+@app.get("/validation/integrated/{episode}/{system}")
+def integrated_replay(episode: Annotated[int, PathParam(ge=0)], system: Literal["S0", "S1", "S2", "S3", "S4", "S5"]):
+    rows = integrated_voyages()
+    if episode >= len(rows):
+        raise HTTPException(404, "Unknown integrated simulation episode.")
+    row = rows[episode]
+    return {"provenance": "SYNTHETIC / CONTROLLED SIMULATION", "seed": row["seed"],
+            "family": row["family"], "system": system, "voyage": row["systems"][system]}
 
 
 MODEL_FILES: dict[str, tuple[str, Path, list[str]]] = {

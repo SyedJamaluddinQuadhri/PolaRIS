@@ -1,0 +1,49 @@
+{
+  "route_reference": {
+    "feasibility_agreement": 36,
+    "comparisons": 36,
+    "feasible": 32,
+    "matched": 30,
+    "worst_relative_gap": 0.17439868741637582
+  },
+  "historical": {
+    "sic": 96,
+    "wind": 96,
+    "current": 96,
+    "strict": 0,
+    "exact_retrospective": 0,
+    "all_three": 96,
+    "pairs": 96,
+    "ids": 7,
+    "days": [
+      "2023-08-01",
+      "2023-08-04",
+      "2023-08-07",
+      "2023-08-08",
+      "2023-08-09",
+      "2023-08-10",
+      "2023-08-11",
+      "2023-08-13",
+      "2023-08-15",
+      "2023-08-16",
+      "2023-08-17",
+      "2023-08-18",
+      "2023-08-19",
+      "2023-08-21",
+      "2023-08-23",
+      "2023-08-24",
+      "2023-08-25",
+      "2023-08-26",
+      "2023-08-29",
+      "2023-08-30",
+      "2023-08-31",
+      "2023-09-01",
+      "2023-09-03"
+    ]
+  },
+  "matching_artifacts": {
+    "summary.json": "96ad51730569d7ccb8e60fb40aa4421c284e6f1b0a364d7397b8e54126e96a7a",
+    "voyages.json.gz": "f8063246da91867220c3979172a809f424a582a23e4053d074f5327d9a0b9b1d",
+    "vessel_sensitivity.json": "d46f3b0eea9e3a7a76b0eae701050a71c1fff76405acde878f98e66f067162cd"
+  }
+}

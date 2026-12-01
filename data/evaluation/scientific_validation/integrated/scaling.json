@@ -1,0 +1,58 @@
+{
+  "host": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "measurements": [
+    {
+      "members": 8,
+      "grid": [
+        16,
+        24
+      ],
+      "routes": 3,
+      "timings": {
+        "fixture_load_s": 0.0015344410001034703,
+        "ensemble_s": 0.002708886000164057,
+        "hazard_s": 0.019706099999893922,
+        "evidence_s": 7.439099999828613e-05,
+        "route_candidates_s": 0.6071946839999782,
+        "whole_route_cvar_s": 1.3861000070392038e-05
+      },
+      "peak_process_kib": 121584
+    },
+    {
+      "members": 24,
+      "grid": [
+        16,
+        24
+      ],
+      "routes": 4,
+      "timings": {
+        "fixture_load_s": 0.001915658999905645,
+        "ensemble_s": 0.014036061000069822,
+        "hazard_s": 0.01725966399999379,
+        "evidence_s": 9.143600004790642e-05,
+        "route_candidates_s": 0.6210433239998565,
+        "whole_route_cvar_s": 1.7831999912232277e-05
+      },
+      "peak_process_kib": 131400
+    },
+    {
+      "members": 48,
+      "grid": [
+        16,
+        24
+      ],
+      "routes": 3,
+      "timings": {
+        "fixture_load_s": 0.0018397650001134025,
+        "ensemble_s": 0.044689856000104555,
+        "hazard_s": 0.05463742300003105,
+        "evidence_s": 8.417399999416375e-05,
+        "route_candidates_s": 0.6196519739999076,
+        "whole_route_cvar_s": 9.245899991583428e-05
+      },
+      "peak_process_kib": 153196
+    }
+  ]
+}

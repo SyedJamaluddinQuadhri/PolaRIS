@@ -893,3 +893,33 @@ Joint historical evaluation requires timestamped matched iceberg targets and eli
 ### Next priority
 
 For a subsequent field-validation study, collect the missing issue-time data and evaluate geographically separate held-out corridors.
+
+## Phase 8 integrated navigation and release audit
+
+### Phase completed
+
+Started from clean main at a5bddd6. Registration f512d0c preceded 60 new independent research-vessel voyages across 15 synthetic strata. Eleven matched settings generated 660 voyage logs. An exploratory ice-capable vessel comparison reused those worlds.
+
+### Root cause
+
+The full policy spent time awaiting evidence and observations. Holding cost combines local exposure, elapsed time and an explicit wait charge. In the acquisition ablation all eight requests increased net realized loss relative to S4. This confirms a cost under the registered simulation conditions. It does not identify a field-optimal acquisition price.
+
+### Code changes
+
+The integrated evaluator reuses the existing hazard fields, route search, sequential execution and finite observation model. A cache-scoped tail weight supports a ranking ablation. A fixed-path, digest-checked API endpoint exposes frozen decision histories. Independent audits check latest release, clock progression, continuous adjacent movement, exposure totals, switch counts and final state. Added performance and vessel sensitivity runners, an offline verification command, tests, source digests and seven reports.
+
+### Verification
+
+194 Python tests passed with five existing deprecation warnings. Ruff passed. Mypy reported zero issues across 34 source files under repository settings; untyped function bodies have limited checking. The frontend production build passed. Nine Playwright tests passed against the running egress-blocked backend. The new integrated endpoint returned HTTP 200. Phase 3 historical metrics and Phase 5 C2 results reproduced byte-for-byte. Exact feasibility agreed for 36/36 entries, production matched 30/32 feasible objectives and the worst relative gap remained 17.44%. The separate evidence-mask stress case retains a 20.48% gap. [Commands](PHASE8_REPRODUCTION_GUIDE.md)
+
+### Scientific implications
+
+Research-vessel S0 minus S5 mean loss was −0.8227 with a 95% interval of −0.9798 to −0.6699. Each system completed 58/60 voyages. Removing coupling tied S5 on all realized losses. The historical environmental ledger still has zero eligible strict joint cases and zero exact retrospective joint cases. The simulated acquisition service is the only acquisition interface evaluated in voyages. [Integrated comparison](PHASE8_END_TO_END_VALIDATION.md) · [Claims matrix](PHASE8_SCIENTIFIC_CLAIMS_MATRIX.md)
+
+### Remaining issues
+
+Scientific limits include uncertain operational calibration, absent clocked joint verification, unresolved candidate-search gaps, metadata conflicts and synthetic operating costs. Public hosting needs enforceable time and resource limits, session handling, current advisory review and deployment rehearsal. [Release classification](PHASE8_RELEASE_READINESS.md)
+
+### Next priority
+
+Proceed to a Phase 9 offline demonstration with paired policy comparisons and explicit evidence provenance. Keep active acquisition experimental.
