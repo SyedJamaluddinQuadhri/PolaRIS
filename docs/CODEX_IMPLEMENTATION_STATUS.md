@@ -923,3 +923,11 @@ Scientific limits include uncertain operational calibration, absent clocked join
 ### Next priority
 
 Proceed to a Phase 9 offline demonstration with paired policy comparisons and explicit evidence provenance. Keep active acquisition experimental.
+
+## Phase 9 dashboard and deployment verification
+
+Integrated the synthetic navigation planner, pre-departure observation scoring and Phase 8 voyage replay in the existing React and FastAPI application. Playback renders archived state transitions, evidence warnings and simulated acquisition outcomes. The planner now includes deterministic pairing, keyboard map inspection, pan and opacity, uncertainty spread, provenance and route export.
+
+The production build, 194 Python tests, Ruff, mypy and 13 egress-blocked browser tests passed. All 42 catalog responses were verified. The complete Phase 8 verifier reproduced the frozen results and historical metrics. Docker Compose configuration passed. The managed Docker layer store exhausted disk during the image build, leaving container startup unverified.
+
+Phase 10 priorities are a fresh container start and venue rehearsal. If external hosting is required, verify ingress, deadlines, access controls, advisory freshness and resource limits on the intended host. Forecast calibration and strict joint historical route validation remain unresolved. [Phase 9 verification](PHASE9_RELEASE_READINESS.md)

@@ -77,3 +77,9 @@ Send an absolute `departure_time` to `POST /route/optimize` and `POST /observati
 | Updated verification | [Implementation status and verification](docs/CODEX_IMPLEMENTATION_STATUS.md), [versioned experiment outputs](data/evaluation/v2) |
 | Scientific modules | `polaris/data.py`, `forecast.py`, `scenarios.py`, `quality.py`, `hazard.py`, `routing.py`, `decision.py`, `voi.py` |
 | API and dashboard | `polaris/api.py`, `frontend/src` |
+
+## Phase 9 dashboard
+
+Open **Navigation** for vessel-aware planning and pre-departure observation scoring. Use **Voyage replay** to play a fixed backend episode and compare all six navigation policies on the same synthetic world. The **Research** view presents archived metrics with their evidence labels.
+
+[Dashboard guide](docs/PHASE9_DASHBOARD_GUIDE.md) · [SIH demo scenarios](docs/PHASE9_DEMO_SCENARIOS.md) · [Deployment](docs/PHASE9_DEPLOYMENT_GUIDE.md) · [Release verification](docs/PHASE9_RELEASE_READINESS.md)

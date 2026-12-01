@@ -149,3 +149,42 @@ tr.selected button {color: var(--mint); font-weight: 700;}
   .field-control {min-width: 110px; max-width: 155px;}
   .report > header {align-items: start; flex-wrap: wrap;}
 }
+
+/* Regional forecast and archived voyage playback */
+.map-panel {position: relative;}
+.map-loading {position: absolute; z-index: 1; top: 110px; left: 16px; background: #101c2b; padding: 8px;}
+.forecast-details {padding: 10px 16px; color: var(--muted); font-size: .76rem; border-top: 1px solid var(--border);}
+.forecast-details p {margin-top: 7px;}
+summary {cursor: pointer;}
+canvas:focus-visible, summary:focus-visible {outline: 2px solid var(--mint); outline-offset: -2px;}
+.pan-controls {position: absolute; left: 12px; bottom: 36px; display: flex; gap: 3px;}
+.pan-controls button, .replay-controls button {
+  background: #14283a; border: 1px solid #51677c; border-radius: 5px; padding: 6px 10px;
+}
+.voyage-selector {display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 18px; padding: 16px;}
+.voyage-selector label, .replay-controls label, .replay-seek {color: #bfcede; font-size: .8rem;}
+.voyage-selector select {margin-top: 5px;}
+.voyage-selector p {grid-column: 1 / -1; color: var(--muted); font-size: .84rem;}
+.voyage-layout {grid-template-columns: minmax(0, 1.5fr) minmax(260px, 1fr); gap: 14px;}
+.voyage-map {display: block; width: 100%; max-width: 710px; margin: 12px auto 0; border-radius: 7px;}
+.replay-controls, .history {display: flex; gap: 8px; flex-wrap: wrap; align-items: end; margin-top: 14px;}
+.replay-controls label {width: 82px;}
+.replay-seek {display: grid; gap: 8px; margin-top: 16px;}
+.replay-seek input {accent-color: var(--mint);}
+.voyage-facts {display: grid; grid-template-columns: 1fr 1fr; gap: 10px; font-size: .82rem;}
+.voyage-facts dt {color: var(--muted);}
+.voyage-facts dd {margin: 0; font-variant-numeric: tabular-nums;}
+.voyage .decision-status {color: var(--amber); font-size: 1.1rem; text-transform: capitalize;}
+.history .reset, .voyage-action {width: auto; margin: 0;}
+.voyage-action {margin-block: 10px;}
+@media (max-width: 720px) {
+  .voyage-layout, .voyage-selector {grid-template-columns: minmax(0, 1fr);}
+  .top nav {gap: 8px;}
+  .map-legend {max-width: calc(100% - 24px); flex-wrap: wrap;}
+}
+@media (max-width: 480px) {
+  .top {grid-template-columns: minmax(0, 1fr); padding-top: 9px;}
+  .top nav {grid-row: 2; min-width: 0;}
+  .top nav button {padding-block: 8px;}
+  .layout {grid-template-columns: minmax(0, 1fr);}
+}

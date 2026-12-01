@@ -5,31 +5,35 @@ import {COLORS, type Cell, type CellId, type Environment, type Field, type Icebe
 interface Props {
   env: Environment | null; icebergs: Icebergs | null; routes: Partial<Record<RouteMode, Route>>;
   selected: RouteMode; prior: Route | null; updated: Route | null; field: Field;
-  showIcebergs: boolean; hour: number; start: CellId; goal: CellId; selectedCell: Cell | null;
+  showIcebergs: boolean; opacity: number; hour: number; start: CellId; goal: CellId; selectedCell: Cell | null;
   onCell: (cell: Cell) => void; picking: boolean;
 }
 
 const palette = ['#112a3b', '#154452', '#1a656b', '#25837f', '#56a7a0', '#a1cbc2', '#e5f1e4'];
 const labels: Record<Field, string> = {
   forecast: 'Forecast SIC', observed: 'Observed SIC', hazard: 'Threshold frequency',
-  quality: 'Evidence class', age: 'Observation age',
+  quality: 'Evidence class', age: 'Observation age', spread: 'SIC member standard deviation',
 };
 
 function cellColor(cell: Cell, field: Field): string {
   if (cell.land) return '#233242';
   if (cell.quality === 'INSUFFICIENT_EVIDENCE') return '#372d49';
   if (field === 'quality') return cell.quality === 'LOW_CONFIDENCE' ? '#6a5634' : '#206868';
-  if (field === 'age') return (cell.sic_age_hours ?? 0) > 24 ? '#745639' : '#267181';
+  if (field === 'age') return cell.sic_age_hours === null ? '#372d49' : cell.sic_age_hours > 24 ? '#745639' : '#267181';
   if (field === 'hazard') {
+    if (cell.hazard_frequency === null) return '#372d49';
     return cell.hazard_frequency ? `rgba(225,116,66,${.4 + cell.hazard_frequency * .6})` : '#174452';
   }
-  const value = (field === 'observed' ? cell.observed_sic : cell.forecast_sic) ?? 0;
+  const value = field === 'spread' ? cell.sic_spread : field === 'observed' ? cell.observed_sic : cell.forecast_sic;
+  if (value === null) return '#372d49';
   return palette[Math.min(palette.length - 1, Math.floor(value * palette.length))];
 }
 
 export function PolarMap(props: Props) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const hit = useRef<(x: number, y: number) => Cell | undefined>(() => undefined);
+  const [pan, setPan] = useState([0, 0]);
+  const [cursor, setCursor] = useState<CellId>([7, 2]);
   const [zoom, setZoom] = useState(1);
   const [size, setSize] = useState({width: 0, height: 0});
 
@@ -55,13 +59,13 @@ export function PolarMap(props: Props) {
     ctx.scale(scale, scale);
     ctx.fillStyle = '#0c1928';
     ctx.fillRect(0, 0, width, height);
-    if (!props.env) return;
+    if (!props.env) {hit.current = () => undefined; return;}
 
     const {x_m, y_m, cells} = props.env;
     const step = x_m[1] - x_m[0];
     const gridWidth = x_m.length, gridHeight = y_m.length;
     const tile = Math.min((width - 58) / gridWidth, (height - 70) / gridHeight) * zoom;
-    const left = (width - gridWidth * tile) / 2, top = (height - gridHeight * tile) / 2;
+    const left = (width - gridWidth * tile) / 2 + pan[0], top = (height - gridHeight * tile) / 2 + pan[1];
     const plot = (x: number, y: number): Position => [
       left + ((x - x_m[0]) / step + .5) * tile,
       top + ((y_m[gridHeight - 1] - y) / step + .5) * tile,
@@ -79,13 +83,15 @@ export function PolarMap(props: Props) {
     ctx.fillRect(0, 0, width, height);
     ctx.save();
     ctx.beginPath();
-    ctx.rect(Math.max(0, left), Math.max(0, top), gridWidth * tile, gridHeight * tile);
+    ctx.rect(left, top, gridWidth * tile, gridHeight * tile);
     ctx.clip();
 
     for (const cell of cells) {
       const [x, y] = plot(x_m[cell.column], y_m[cell.row]);
+      ctx.globalAlpha = props.opacity;
       ctx.fillStyle = cellColor(cell, props.field);
       ctx.fillRect(x - tile / 2, y - tile / 2, tile + .35, tile + .35);
+      ctx.globalAlpha = 1;
       ctx.strokeStyle = 'rgba(10, 23, 38, .25)';
       ctx.lineWidth = .65;
       ctx.strokeRect(x - tile / 2, y - tile / 2, tile, tile);
@@ -189,8 +195,9 @@ export function PolarMap(props: Props) {
       ctx.fillStyle = '#e9faf7'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       ctx.font = '700 10px system-ui, sans-serif'; ctx.fillText(text, x, y);
     }
-    if (props.selectedCell) {
-      const [x, y] = plot(x_m[props.selectedCell.column], y_m[props.selectedCell.row]);
+    const highlight = props.picking ? cursor : props.selectedCell && [props.selectedCell.row, props.selectedCell.column];
+    if (highlight) {
+      const [x, y] = plot(x_m[highlight[1]], y_m[highlight[0]]);
       ctx.strokeStyle = '#fff';
       ctx.lineWidth = 2;
       ctx.strokeRect(x - tile / 2 + 1, y - tile / 2 + 1, tile - 2, tile - 2);
@@ -206,30 +213,54 @@ export function PolarMap(props: Props) {
     ctx.stroke();
     ctx.fillStyle = '#b1c5d1'; ctx.font = '10px system-ui, sans-serif';
     ctx.textAlign = 'left'; ctx.textBaseline = 'bottom'; ctx.fillText('100 km', rulerX, rulerY - 4);
-  }, [props, size, zoom]);
+  }, [props, size, zoom, pan, cursor]);
 
   return <div className="map">
-    <canvas ref={canvas} aria-label="Polar-stereographic forecast grid with selected navigation routes"
+    <canvas ref={canvas} tabIndex={0} aria-describedby="map-keyboard" onKeyDown={(event) => {
+      if (!props.env) return;
+      const offsets: Record<string, CellId> = {ArrowUp: [1, 0], ArrowDown: [-1, 0], ArrowLeft: [0, -1], ArrowRight: [0, 1]};
+      const offset = offsets[event.key];
+      if (!offset && event.key !== 'Enter') return;
+      event.preventDefault();
+      const [row, column] = cursor;
+      if (offset) {
+        const next: CellId = [Math.min(props.env.y_m.length - 1, Math.max(0, row + offset[0])),
+          Math.min(props.env.x_m.length - 1, Math.max(0, column + offset[1]))];
+        setCursor(next);
+        const cell = props.env.cells.find((item) => item.row === next[0] && item.column === next[1]);
+        if (cell && !props.picking) props.onCell(cell);
+      } else {
+        const cell = props.env.cells.find((item) => item.row === row && item.column === column);
+        if (cell) props.onCell(cell);
+      }
+    }} aria-label="Polar-stereographic forecast grid with selected navigation routes"
       onClick={(event) => {
         const rect = event.currentTarget.getBoundingClientRect();
         const cell = hit.current(event.clientX - rect.left, event.clientY - rect.top);
-        if (cell) props.onCell(cell);
+        if (cell) {setCursor([cell.row, cell.column]); props.onCell(cell);}
       }} style={{cursor: props.picking ? 'crosshair' : 'default'}} />
+    <span id="map-keyboard" className="sr-only">Use arrow keys to move the grid cursor and Enter to select the cell.</span>
     <div className="map-tag"><span className="signal" /> {labels[props.field]} <span>· EPSG:3031</span></div>
     <div className="zoom">
       <button type="button" aria-label="Zoom in" onClick={() => setZoom(Math.min(2, zoom + .25))}>+</button>
       <button type="button" aria-label="Zoom out" onClick={() => setZoom(Math.max(.75, zoom - .25))}>−</button>
-      <button type="button" aria-label="Reset map zoom" onClick={() => setZoom(1)}>⌂</button>
+      <button type="button" aria-label="Reset map zoom" onClick={() => {setZoom(1); setPan([0, 0]);}}>⌂</button>
+    </div>
+    <div className="pan-controls" aria-label="Map pan controls">
+      {([['left', -40, 0, '←'], ['right', 40, 0, '→'], ['up', 0, -40, '↑'], ['down', 0, 40, '↓']] as const)
+        .map(([label, x, y, icon]) => <button key={label} aria-label={`Pan map ${label}`}
+          onClick={() => setPan(([a, b]) => [Math.max(-240, Math.min(240, a + x)), Math.max(-190, Math.min(190, b + y))])}>{icon}</button>)}
     </div>
     <div className="map-legend">
-      {props.field === 'forecast' || props.field === 'observed' ? <>
-        <span>0%</span><i className="gradient" /><span>100% ice</span>
+      {props.field === 'forecast' || props.field === 'observed' || props.field === 'spread' ? <>
+        <span>0%</span><i className="gradient" /><span>{props.field === 'spread' ? '100 pp SD' : '100% ice'}</span>
       </> : props.field === 'hazard' ? <>
         <span>0%</span><i className="gradient hazard-gradient" /><span>100% members</span>
       </> : props.field === 'quality' ? <>
         <span className="key assessed" /> Assessed <span className="key stale" /> Low confidence
         <span className="key missing" /> Insufficient
       </> : <><span className="key assessed" /> Recent <span className="key stale" /> Over 24 h</>}
+      <span className="key missing" /> Unavailable
     </div>
   </div>;
 }

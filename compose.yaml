@@ -4,5 +4,7 @@ services:
       context: .
       dockerfile: docker/Dockerfile
     image: polaris-demo:local
+    mem_limit: 768m
+    cpus: 2.0
     ports:
       - "127.0.0.1:8765:8765"

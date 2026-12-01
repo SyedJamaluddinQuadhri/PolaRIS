@@ -133,3 +133,7 @@ Registration `03ebee7`, common evidence-gate clarification `0134aeb` and develop
 ## Phase 8 paired system evaluation
 
 Registration f512d0c fixed the research vessel, 60 fresh worlds, eleven variants, inherited Phase 6 and 7 settings, complete-voyage proxy loss and episode-stratified bootstrap. S0 minus S5 is the confirmatory contrast. Stratum-specific tails, alternative component settings and the ice-capable vessel are descriptive. The latter reuses the same worlds. Separate historical comparisons use the original masks, windows and vintage rules. The December 3 reservation remains intact. [Methods and results](PHASE8_END_TO_END_VALIDATION.md)
+
+## Phase 9 demonstration display
+
+Phase 9 visualizes frozen Phase 8 episodes with their recorded release clocks, decisions and outcomes. The demo selector provides examples of both successful and incomplete voyages. Selected examples are for explanation. Scientific comparisons use the full preregistered population. Windows and source boundaries, including the December 3 reservation, retain their original roles. [Demonstration scenarios](PHASE9_DEMO_SCENARIOS.md)
