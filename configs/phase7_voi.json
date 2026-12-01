@@ -1,0 +1,27 @@
+{
+  "label": "SYNTHETIC / CONTROLLED SIMULATION",
+  "seeds": {"development": 74281, "heldout": 93653, "bootstrap": 84271},
+  "development_per_family": 2,
+  "heldout_per_family": 8,
+  "families": {
+    "stable": "stable", "relevant_ice": "ice_rise", "high_consequence": "berg_approach",
+    "irrelevant_noise": "ice_fall", "missing_sic": "missing_sic", "missing_berg": "missing_berg",
+    "late": "late_release", "expensive": "moving_edge", "unreliable": "conflict",
+    "competing": "strong_coupling", "near_independent": "near_independent",
+    "underdispersed": "underdispersed", "overdispersed": "overdispersed",
+    "outage": "outage", "biased": "forecast_bias"
+  },
+  "opportunity": {"earliest_hour": 8, "latest_hour": 18, "maximum_requests": 1, "budget": 0.4},
+  "actions": {
+    "O1": {"field": "sic", "cost": 0.12, "delay_h": 2, "sensitivity": 0.9, "missing": 0.1},
+    "O2": {"field": "iceberg", "cost": 0.1, "delay_h": 2, "sensitivity": 0.9, "missing": 0.1},
+    "O3": {"field": "wind", "cost": 0.08, "delay_h": 2, "sensitivity": 0.8, "missing": 0.1},
+    "O4": {"field": "current", "cost": 0.08, "delay_h": 2, "sensitivity": 0.8, "missing": 0.1},
+    "O5": {"field": "sic+iceberg", "cost": 0.22, "delay_h": 4, "sensitivity": 0.85, "missing": 0.15}
+  },
+  "selection": "V0 none; V1 SIC at first opportunity; V2 highest normalized spread above development-selected threshold; V3 iceberg if prior next decision risk exceeds development threshold; V4 highest delay-agnostic net EVSI; V5 highest positive delay- and availability-adjusted net value. Use R1 between acquisition decisions; existing strict evidence applies to post-observation choices. Exactly one acquisition opportunity per voyage, at the first eligible waypoint between 8 and 18 hours. A request explicitly holds the vessel until the scheduled response.",
+  "belief": "Continuous forecast feature threshold is its member median. Conditional binary signal flip probability is 1-sensitivity; explicit erasure. O5 supplies a joint binary cross-product with common erasure. Full SIC acquisition support applies to the cropped study grid only, iceberg support to the single modeled target. Both carry timestamp and provenance gates. Only categorical values update probabilities; no new numeric prediction fields are assimilated. Wind/current northward components alone modulate weights.",
+  "estimator": "Exact finite categorical integration, uniform ensemble prior. Optimize expected severity-hours on a common candidate suffix menu plus a wait-to-next-decision alternative. Finite surrogate compares immediate and delayed choices, holding the current forecast fixed. V5 charges expected hold exposure plus Phase 6 wait cost and acquisition cost. Log conditional choices and exact algebra controls. No nested Monte Carlo sampling error within the finite model.",
+  "primary": "Same-world paired V0 minus V5 Phase 6 complete-voyage proxy loss plus fulfilled or failed request cost, 5000 stratified episode-bootstrap draws. Hold exposure and wait charges are included once. Secondary V1-V4 and sensitivity analyses descriptive.",
+  "sensitivity": "Expensive triples price; late adds 4h delay; unreliable truth sensitivity 0.55 with missing probability 0.45 while estimator retains nominal model. Outage service unavailable at request. On original held-out trajectories rescore costs at multipliers 0,1,2 without retuning. Separately compare near-independent, strongly coupled and spread controls. Development threshold choices [0.15,0.40] for normalized spread and [2,4] projected mean severity-hours for hazard."
+}
