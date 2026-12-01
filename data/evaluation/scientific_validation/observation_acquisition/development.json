@@ -1,0 +1,13 @@
+{
+  "thresholds": [
+    0.15,
+    4.0
+  ],
+  "mean_development_loss": {
+    "spread_0.15": 6.701383408441464,
+    "spread_0.4": 6.701383408441464,
+    "hazard_2": 6.922135183620613,
+    "hazard_4": 6.3581656183733495
+  },
+  "config_sha256": "b535a92894a9b33625989fa27bdc7ef1a786fe7c012b8138843aba4a672c5bb7"
+}

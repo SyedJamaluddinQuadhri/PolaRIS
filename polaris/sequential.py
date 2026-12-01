@@ -138,7 +138,7 @@ def operational_loss(trip, cfg, switch_cost):
     )
 
 
-def voyage(policy, releases, truth, cfg, margin, cache):
+def voyage(policy, releases, truth, cfg, margin, cache, *, observation=None, strict_periodic=False):
     start, goal = tuple(cfg["start"]), tuple(cfg["goal"])
     origin = truth.grid.scenario.issue_time
     position: Cell = start
@@ -158,15 +158,19 @@ def voyage(policy, releases, truth, cfg, margin, cache):
         reasons: list[str] = []
         gain = None
         status = "forecast_unavailable"
+        intervention = None
+        strict = strict_periodic or policy in ("R3", "R4")
+        if observation is not None and initial_search_completed:
+            intervention = observation(release, position, goal, now, hour, suffix)
         if release is not None and release.graph is not None:
             physical = cache.setdefault(
                 ("physical", release.graph), RouteGraph(release.graph.grid, strict=False)
             )
-            graph = release.graph if policy in ("R3", "R4") else physical
+            graph = release.graph if strict else physical
             previous = (
                 previous_release.graph if previous_release and previous_release is not release else None
             )
-            if previous is not None and policy not in ("R3", "R4"):
+            if previous is not None and not strict:
                 previous = cache.setdefault(
                     ("physical", previous), RouteGraph(previous.grid, strict=False)
                 )
@@ -184,7 +188,7 @@ def voyage(policy, releases, truth, cfg, margin, cache):
                         suffix = cells(selected)
                     else:
                         status = "no_feasible_alternative"
-            else:
+            elif intervention is None:
                 selected, status, candidates, reasons, gain = choose(
                     policy,
                     suffix,
@@ -205,9 +209,13 @@ def voyage(policy, releases, truth, cfg, margin, cache):
             if candidates or status == "replanning_timed_out" or (reasons and policy != "R0"):
                 reviews += 1
                 last_review = hour
-            if selected is None and policy in ("R3", "R4") and suffix and physical.replay(suffix, now):
+            if selected is None and strict and suffix and physical.replay(suffix, now):
                 if status != "replanning_timed_out":
                     status = "updated_evidence_required"
+        if intervention is not None:
+            status, updated_graph, selected = intervention
+            if updated_graph is not None:
+                graph = updated_graph
         active_path = suffix
         event = {
             "utc": now.isoformat(),
@@ -225,6 +233,7 @@ def voyage(policy, releases, truth, cfg, margin, cache):
             "candidates": [cells(r) for r in candidates],
             "forecast_risk": summarize(selected),
             "predicted_score_gain": gain,
+            **({"observation_intervention": intervention[0]} if intervention is not None else {}),
         }
         nxt = position
         end = hour + STEP_H
