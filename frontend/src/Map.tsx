@@ -17,7 +17,7 @@ const labels: Record<Field, string> = {
 
 function cellColor(cell: Cell, field: Field): string {
   if (cell.land) return '#233242';
-  if (cell.quality === 'INSUFFICIENT_EVIDENCE') return '#372d49';
+  if (field === 'quality' && cell.quality === 'INSUFFICIENT_EVIDENCE') return '#372d49';
   if (field === 'quality') return cell.quality === 'LOW_CONFIDENCE' ? '#6a5634' : '#206868';
   if (field === 'age') return cell.sic_age_hours === null ? '#372d49' : cell.sic_age_hours > 24 ? '#745639' : '#267181';
   if (field === 'hazard') {
@@ -179,7 +179,7 @@ export function PolarMap(props: Props) {
     if (active) {
       drawRoute(active, '#091723d4', 7);
       drawRoute(active, COLORS[props.selected], 3.5);
-      const node = active.path.find((point) => point.arrival_hours >= props.hour);
+      const node = [...active.path].reverse().find((point) => point.arrival_hours <= props.hour);
       if (node && props.hour >= active.path[0].arrival_hours) {
         const [x, y] = plot(node.x_m, node.y_m);
         ctx.fillStyle = COLORS[props.selected];

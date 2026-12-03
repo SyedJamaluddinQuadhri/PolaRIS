@@ -64,3 +64,22 @@ test('scores actual planner observations and exposes the keyboard map inspector'
   await page.getByRole('button', {name: 'Pan map left'}).click();
   await page.getByRole('button', {name: 'Reset map zoom'}).click();
 });
+
+test('judge rehearsal fits four viewport sizes and exports the selected route', async ({page}, info) => {
+  for (const [width,height] of [[1440,900],[1280,720],[768,1024],[375,812]]) {
+    await page.setViewportSize({width,height});
+    await page.goto('/');
+    await expect(page.getByRole('button',{name:'Export selected route'})).toBeVisible();
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  }
+  const downloading = page.waitForEvent('download');
+  await page.getByRole('button',{name:'Export selected route'}).click();
+  const download = await downloading;
+  expect(download.suggestedFilename()).toMatch(/^polaris-.*\.json$/);
+  await download.saveAs(info.outputPath('route.json'));
+  await page.getByRole('button',{name:'Voyage replay'}).click();
+  await page.getByLabel('Demo scenario').selectOption('22');
+  await page.getByRole('button',{name:'Advance one step'}).click();
+  await page.reload();
+  await expect(page.getByRole('heading',{name:'Navigation command center'})).toBeVisible();
+});

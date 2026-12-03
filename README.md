@@ -83,3 +83,9 @@ Send an absolute `departure_time` to `POST /route/optimize` and `POST /observati
 Open **Navigation** for vessel-aware planning and pre-departure observation scoring. Use **Voyage replay** to play a fixed backend episode and compare all six navigation policies on the same synthetic world. The **Research** view presents archived metrics with their evidence labels.
 
 [Dashboard guide](docs/PHASE9_DASHBOARD_GUIDE.md) · [SIH demo scenarios](docs/PHASE9_DEMO_SCENARIOS.md) · [Deployment](docs/PHASE9_DEPLOYMENT_GUIDE.md) · [Release verification](docs/PHASE9_RELEASE_READINESS.md)
+
+## SIH final release
+
+The local demonstration release is **v1.0.0-sih**. Open the [six-minute walkthrough](docs/SIH_DEMO_SCRIPT.md), [editable technical presentation](docs/PolaRIS_SIH_Presentation.pptx) or [final project report](docs/FINAL_PROJECT_REPORT.md). The [test ledger](docs/FINAL_TEST_REPORT.md) and [claims register](docs/FINAL_SCIENTIFIC_VALIDATION_SUMMARY.md) document the distinction between verified software behavior and historical evidence. The full research test suite requires CPU PyTorch in addition to demo dependencies. [Developer setup](docs/FINAL_DEVELOPER_GUIDE.md)
+
+For data attribution and provider terms see [source records](docs/sources.md). The repository does not declare a project-wide software license.
