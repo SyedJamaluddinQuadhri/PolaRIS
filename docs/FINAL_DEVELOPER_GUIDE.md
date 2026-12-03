@@ -7,7 +7,7 @@ Scientific code lives in polaris/, versioned experiments in configs/ and scripts
 For the full scientific suite on the tested Linux x86-64 platform install the archived CPU version before pytest:
 
 ```sh
-python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.10.0
+python -m pip install -r requirements-research.txt
 pytest -q
 python -m scripts.verify_integrated --output /tmp/polaris-science
 ```

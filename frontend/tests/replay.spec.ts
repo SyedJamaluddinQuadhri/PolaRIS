@@ -170,3 +170,15 @@ test('map inspector uses the backend value for the selected SIC layer', async ({
   await page.getByLabel('Map layer').selectOption('observed');
   await expect(inspector).toContainText('Observed SIC ' + observed);
 });
+
+test('recovers when the initial forecast fails before a departure is known', async ({page}) => {
+  const forecast = '**/environment?**';
+  await page.route(forecast, route => route.fulfill({status: 503, json: {detail: 'Forecast unavailable'}}));
+  await page.goto('/');
+  await expect(page.getByRole('alert').filter({hasText: 'Forecast unavailable'})).toBeVisible();
+  await expect(page.getByText('Computing route alternatives…')).toHaveCount(0);
+  await expect(page.getByRole('button', {name: 'Compute routes'})).toBeDisabled();
+  await page.unroute(forecast);
+  await page.getByRole('button', {name: 'Retry forecast'}).click();
+  await expect(page.getByRole('row').filter({hasText: 'Balanced'})).toContainText('km');
+});

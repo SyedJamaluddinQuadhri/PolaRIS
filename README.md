@@ -14,7 +14,7 @@ python -m venv .venv
 python -m pip install -e '.[dev]'
 npm --prefix frontend ci
 npm --prefix frontend run build
-./scripts/demo.sh
+sh scripts/demo.sh
 ```
 
 Open http://127.0.0.1:8765 for the dashboard or http://127.0.0.1:8765/docs for the typed API. After installation and the frontend build, the dashboard, API documentation, data, scenario blocks, and metric reports run without external network calls. A source bundle may already include the built frontend.
@@ -23,10 +23,12 @@ Docker is an alternative where sufficient build storage is available. Build whil
 
 ## Verify and reproduce
 
+For the full suite on Linux x86-64, install the CPU research dependencies in the activated environment with `python -m pip install -r requirements-research.txt`.
+
 ```sh
 pytest -q
 ruff check .
-mypy polaris --ignore-missing-imports
+mypy --cache-dir=/dev/null polaris --ignore-missing-imports
 npm --prefix frontend run build
 POLARIS_URL=http://127.0.0.1:8765 npm --prefix frontend test
 ```

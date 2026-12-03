@@ -57,9 +57,10 @@ function App() {
   const [pick, setPick] = useState<'start' | 'goal' | null>(null);
   const [scenario, setScenario] = useState<Case>('initial');
   const [change, setChange] = useState<Exclude<Case, 'initial'>>('update');
-  const [routePending, setRoutePending] = useState(true);
+  const [routePending, setRoutePending] = useState(false);
   const [updatePending, setUpdatePending] = useState(false);
   const [requestId, setRequestId] = useState(0);
+  const [forecastRequestId, setForecastRequestId] = useState(0);
   const [mapError, setMapError] = useState('');
   const [routeError, setRouteError] = useState('');
   const departures = initialIssue ? departureHours.map((h) => (
@@ -95,7 +96,7 @@ function App() {
     })
       .catch((error: Error) => {if (!controller.signal.aborted) {setMapError(error.message); setMapPending(false); setEnv(null); setIcebergs(null);}});
     return () => controller.abort();
-  }, [scenario, method, hour, vessel]);
+  }, [scenario, method, hour, vessel, forecastRequestId]);
 
   useEffect(() => {
     if (!departureTime) return;
@@ -179,7 +180,7 @@ function App() {
                 {Object.entries(fieldNames).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
               </select></div>
           </header>
-          {mapError && <p className="notice" role="alert">{mapError}</p>}
+          {mapError && <p className="notice" role="alert">{mapError} <button onClick={() => setForecastRequestId(n => n + 1)}>Retry forecast</button></p>}
           {mapPending && <p className="map-loading" role="status">Loading forecast layers…</p>}
           <PolarMap env={mapPending ? null : env} icebergs={mapPending ? null : icebergs} opacity={opacity} routes={routePending ? {} : routes} selected={selected}
             prior={trace ? active ?? null : null} updated={trace?.route ?? null} field={field}
@@ -275,7 +276,7 @@ function App() {
               }}>Export selected route</button>
             </>}
             {routePending && <p className="notice" role="status">Computing route alternatives…</p>}
-            <button className="reset" disabled={inputsDisabled || routePending} onClick={() => setRequestId((n) => n + 1)}>Compute routes</button>
+            <button className="reset" disabled={inputsDisabled || routePending || !departureTime} onClick={() => setRequestId((n) => n + 1)}>Compute routes</button>
             {routeError && <p className="notice error" role="alert">{routeError}</p>}
           </section>
           <section className="panel update">
